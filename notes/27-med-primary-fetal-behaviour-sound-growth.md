@@ -42,7 +42,7 @@ fails (figures and tables named per section).
 | BW89 | R. A. Brace, E. J. Wolf, "Normal amniotic fluid volume changes throughout pregnancy", *Am J Obstet Gynecol* 161(2) (1989) 382–388. No DOI printed | `brace1989.pdf` (7 pdf pp.; includes the end and start of neighbouring articles) | **read in full**; Figs. 4–6 and methods paragraph checked on 110–220-dpi renders; Figs. 1–3, 7 seen in the text layer only |
 | GEO14 | L. Georgiadis, L. Keski-Nisula, M. Harju, S. Räisänen, S. Georgiadis, M.-L. Hannila, S. Heinonen, "Umbilical cord length in singleton gestations: a Finnish population-based retrospective register study", *Placenta* 35 (2014) 275–280, doi:10.1016/j.placenta.2014.02.001 | `georgiadis2014.pdf` (6 pdf pp.) | **read in full**; Table 1 checked against a 200-dpi render; Fig. 1 (5th/95th centiles) not read for values; Tables 2–3 from the text layer (minus signs lost there) |
 
-All files in `/Users/m0/incoming/ebooks/prenatal/anatomie/`. Text extracted with
+All files in `<sources>/prenatal/anatomie/`. Text extracted with
 `pdftotext -layout`; arithmetic on equations with `python3 -I` scripts in $TMPDIR.
 
 ## 2. de Vries, Visser & Prechtl 1982, 1985, 1988 — the primary movement list (DV82, DV85, DV88)

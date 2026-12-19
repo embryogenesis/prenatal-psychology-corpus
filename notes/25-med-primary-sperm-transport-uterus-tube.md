@@ -27,7 +27,7 @@ exceeds ~30 words.
 
 | id | citation (DOI as printed in the PDF; "not printed" where absent) | file | read how |
 | --- | --- | --- | --- |
-| NIR | A. Nir, "The fertilization dance: a mechanical view of the egg rotation during the initial spermatozoa–ovum interaction", *J Theor Biol* 214, 171–179 (2002), doi:10.1006/jtbi.2001.2464 | `incoming/ebooks/prenatal/nir2002.pdf` (9 pdf pp.) | read in full, all text, equations as far as the extraction keeps them, Figs 1–7 legends, reference list; Fig. 1 viewed as image (pdf p. 2) |
+| NIR | A. Nir, "The fertilization dance: a mechanical view of the egg rotation during the initial spermatozoa–ovum interaction", *J Theor Biol* 214, 171–179 (2002), doi:10.1006/jtbi.2001.2464 | `<sources>/prenatal/nir2002.pdf` (9 pdf pp.) | read in full, all text, equations as far as the extraction keeps them, Figs 1–7 legends, reference list; Fig. 1 viewed as image (pdf p. 2) |
 | KUN96 | G. Kunz, D. Beil, H. Deininger, L. Wildt, G. Leyendecker, "The dynamics of rapid sperm transport through the female genital tract: evidence from vaginal sonography of uterine peristalsis and hysterosalpingoscintigraphy", *Hum Reprod* 11(3), 627–632 (1996); DOI not printed | `anatomie/kunz1996.pdf` (6 pdf pp.) | read in full; Figs 2 and 5 read from page images (Fig. 5 at 250 dpi); Figs 3–4 (colour scintigrams) seen in greyscale only |
 | KUN98 | G. Kunz, M. Noe, M. Herbertz, G. Leyendecker, "Uterine peristalsis during the follicular phase of the menstrual cycle: effects of oestrogen, antioestrogen and oxytocin", *Hum Reprod Update* 4(5), 647–654 (1998); DOI not printed | `anatomie/kunz1998.pdf` (8 pdf pp.) | read in full; Figs 1–4 read from page images |
 | VGE | I. van Gestel, M. M. IJland, H. J. Hoogland, J. L. H. Evers, "Endometrial wave-like activity in the non-pregnant uterus", *Hum Reprod Update* 9(2), 131–138 (2003), DOI:10.1093/humupd/dmg011 | `anatomie/vangestel2003.pdf` (8 pdf pp.) | read in full, Tables I–VI; Fig. 1 (MRI) legend only; reference list consulted |
@@ -38,7 +38,7 @@ exceeds ~30 words.
 | SCU25 | D. M. Scully, T. Xia, G. R. Musina, M. A. McCown, K. Umezu, B. K. Kircher, R. R. Behringer, I. V. Larina, "Region-specific roles of oviductal motile cilia in oocyte/embryo transport and fertility", *Biol Reprod* 112(4), 651–662 (2025), https://doi.org/10.1093/biolre/ioaf005 | `anatomie/Region-specific-roles-of-oviductal-motile-cilia-in-oocyte-embryo-transport-and-fertility.pdf` (12 pdf pp.) | read in full except the reference list (first entries only); Fig. 5 viewed as page image; Figs 1–4 legends only; supplementary figures and video not held |
 
 All nine read by me; no sub-readers. Paths are under
-`/Users/m0/incoming/ebooks/prenatal/`.
+`<sources>/prenatal/`.
 
 ## 2. Nir 2002 — what was actually observed?
 

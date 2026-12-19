@@ -632,7 +632,7 @@ G. Corkidi, F. Montoya, A. L. González-Cota, P. Hernández-Herrera, N. C.
 Bruce, H. Bloomfield-Gadêlha, A. Darszon, "Human sperm rotate with a
 conserved direction during free swimming in four dimensions", *J Cell Sci*
 136 (2023) jcs261306, doi:10.1242/jcs.261306. File:
-`~/incoming/ebooks/prenatal/anatomie/jcs261306.pdf` (11 pp.). Read by the
+`<sources>/prenatal/anatomie/jcs261306.pdf` (11 pp.). Read by the
 main session: abstract, Table 1, the Results section on direction, the
 Discussion, and the Materials and Methods on samples and imaging (pdf
 pp. 1, 7–9); the optics sections (pp. 2–6) were searched, not read.

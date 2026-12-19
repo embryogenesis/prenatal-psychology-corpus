@@ -9,16 +9,20 @@ sections remain the full lists.
 
 ## Held but not yet readable
 
+Cleared 2026-12-19: the Janus *Erscheinungsweisen* volumes, both Harms books
+and Auhagen-Stephanos were already OCR'd and read (note 15, note 50); Janus,
+*Das Seelenleben des Ungeborenen*, re-read by OCR; 479 IJPPPM stubs replaced
+by full texts from the publisher, Renggli's four papers among them; 35 videos
+transcribed; the further Grof, Adzema, Somé and Graf titles extracted. The
+picture sources (van der Wal's slide deck, Nilsson, England, the adult
+atlases) are dropped from this list: they are looked at when a drawing needs
+them, not read. See `CATALOG.md` for each.
+
 | pri | item | what is wrong | remedy |
 | --- | --- | --- | --- |
-| 1 | Ludwig Janus, *Erscheinungsweisen pränatalen und perinatalen Erlebens in den psychotherapeutischen Settings* (3 PDFs, `prenatal/Ludwig Janus/de/`) | image-only scan | OCR |
-| 2 | Thomas Harms, *Emotionelle Erste Hilfe*; *Körperpsychotherapie mit Säuglingen und Eltern* | image-only scan | OCR, or extract the EPUB edition of the latter again |
-| 2 | Ute Auhagen-Stephanos, *Der Mutter-Embryo-Dialog* | EPUB extraction holds front and back matter only | extract the PDF in `therapy/` |
-| 2 | Renggli's four IJPPPM papers; most of the 518 IJPPPM files | abstract-and-first-page stubs | full texts from the ISPPM archive or franz-renggli.ch |
-| 2 | Janus, *Das Seelenleben des Ungeborenen* | letter-spaced text defeats phrase search | re-extract with layout off, or OCR |
-| 2 | van der Wal's slide deck (*Embryokurs DE 2024*), Nilsson, England, Netter, Sobotta, Prometheus | picture sources; text extraction discards what matters | look at them page by page as drawing reference |
-| 2 | 46 videos without subtitles in `~/to-watch/doku/Prenatal and Perinatal Healing/` | no text | speech-to-text (priority set done 2026-11-29; see `CATALOG.md` §9) |
-| 3 | Grof — seven further titles in `tolino/`; Adzema — four further titles; Sobonfu Somé; Kristin Graf | not extracted | extract if a question calls for them |
+| 3 | Leslie Petruk, "Where Family Systems Meets Attachment" (video, 2025) | the file has no sound track | download it again |
+| 3 | IJPPPM 10/2, Panthuraamphorn | the publisher's site has no full text | ask ISPPM or the publisher |
+| 3 | Extracted 2026-12-19 but not yet read: 35 video transcripts, the IJPPPM full texts, Grof (7), Adzema (4), Somé (3), Graf | text held, no reading note | read when a question calls for them |
 
 ## Not held
 
@@ -28,7 +32,7 @@ sections remain the full lists.
 | --- | --- | --- |
 | 1 | Franz Renggli, *Früheste Erfahrungen – ein Schlüssel zum Leben* (Psychosozial 2017/18) = *Das goldene Tor zum Leben* (Arkana 2013) | his main case-and-method book; the project is primarily based on him and the held texts are the course scripts and a late book |
 | 1 | William Emerson — *Prenatal Stages Manual* (2003); *Birth Trauma: The Psychological Effects of Obstetrical Interventions* (1997); *Shock: A Universal Malady*; seminar handouts before 1992; Emerson & Schorr-Kon, "Somatotropic Therapy" in *Innovative Therapies* (1993) | Emerson is the common source for discovery, twin loss, sperm and egg journeys, birth stages, and probably for the term "womb surround"; almost nothing of his is held as primary text |
-| 1 | Castellino, Takikawa & Wood, *The Caregiver's Role in Birth and Newborn Self-Attachment Needs* (1997); "Somatotropic Facilitation of Prenatal and Birth Trauma" (1998 class notes); "How Babies Heal" (1995); "Cesarean section trauma, impact and treatment" (1996) | see `~/incoming/ebooks/prenatal/Ray Castellino/SOURCES.md` for what the web collection obtained |
+| 1 | Castellino, Takikawa & Wood, *The Caregiver's Role in Birth and Newborn Self-Attachment Needs* (1997); "Somatotropic Facilitation of Prenatal and Birth Trauma" (1998 class notes); "How Babies Heal" (1995); "Cesarean section trauma, impact and treatment" (1996) | see `<sources>/prenatal/Ray Castellino/SOURCES.md` for what the web collection obtained |
 | 2 | BEBA, *Supporting Families to Integrate their Birth Experiences* (coord. Tara Blasco) | the family-clinic side of the method |
 | 2 | Graham Farrant — sperm- and egg-journey memory material | named by Terry as the origin of the two-journeys idea |
 | 2 | Karlton Terry, *The Sperm Journey*; *The Egg Journey* (2005); his 12-stage conception scheme | the opening chapter of the atlas is exactly this ground |
@@ -102,7 +106,7 @@ Cherionna Menzam-Sills; Jaap van der Wal; Klaus Evertz and Ludwig Janus
 
 Looked up in OpenAlex and Europe PMC; fetched only from publishers'
 open-access files, repositories and the PubMed Central interfaces. Files
-are in `~/incoming/ebooks/prenatal/anatomie/primary-papers-2026-11-29/wanted-2026-11-29/`.
+are in `<sources>/prenatal/anatomie/primary-papers-2026-11-29/wanted-2026-11-29/`.
 All are read: notes 22 (tube, sperm rotation), 23 (growth, loss, cord,
 fluid) and 24 (labour, first hour, maternal stress).
 

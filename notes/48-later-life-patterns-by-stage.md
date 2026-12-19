@@ -538,7 +538,7 @@ Emerson, Sills and Castellino read this as a time of pressure while the way is n
 
 **H65** — A sense of being stuck, hopeless, with no way out. Grof links such states to the second of his four “matrices”, stages of birth as relived in his sessions.  
 - kind: struggle; who: Grof; register/warrant: psychological, claimed (from LSD and breathwork sessions)
-- locator: Stanislav Grof, Psychology of the Future (State University of New York Press, 2000), ch. 2; extract `trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr) - libgen.li.txt` L920
+- locator: Stanislav Grof, Psychology of the Future (State University of New York Press, 2000), ch. 2; extract `trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr).txt` L920
 - quote: > the sense of being stuck, hopelessness with feelings of no exit
 - note: Grof uses it to reinterpret depression; in Realms he writes that a causal link with actual birth "still remains to be established" (L705).
 
@@ -1133,8 +1133,8 @@ H63 anchor OK  L570 p1 x1  cranio/cranio-podcast-036-cherionna-menzam-sills-shad
 H63 quote  OK  L570 p1 x1  cranio/cranio-podcast-036-cherionna-menzam-sills-shadow-elements-of-pre-and-perinatal-experience.txt  "someone who's experiencing being stuck in that stage uh might have an …"
 H64 anchor OK  L536 p11 x1  womb/renggli-kurs-2.txt  "Mögliche Gefühle und Erlebnisweisen im späteren erwachsenen Leben sind…"
 H64 quote  OK  L537 p11 x1  womb/renggli-kurs-2.txt  "„ich stecke fest“, „hier gibt es keinen Ausweg, kein Licht am Ende des…"
-H65 anchor OK  L920 p1 x1  trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr) - libgen.li.txt  "the sense of being stuck, hopelessness with feelings of no exit"
-H65 quote  OK  L920 p1 x1  trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr) - libgen.li.txt  "the sense of being stuck, hopelessness with feelings of no exit"
+H65 anchor OK  L920 p1 x1  trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr).txt  "the sense of being stuck, hopelessness with feelings of no exit"
+H65 quote  OK  L920 p1 x1  trauma/Stanislav Grof - Psychology of the Future_ Lessons from Modern Consciousness Research (2000, State Univ of New York Pr).txt  "the sense of being stuck, hopelessness with feelings of no exit"
 H66 anchor OK  L1488 p1 x1  trauma/Cherionna Menzam-Sills - The Prenatal Shadow.txt  "Physical pressures may generate a C-curve in the body which becomes a …"
 H66 quote  OK  L1488 p1 x1  trauma/Cherionna Menzam-Sills - The Prenatal Shadow.txt  "Physical pressures may generate a C-curve in the body which becomes a …"
 H67 anchor OK  L1670 p56 x1  womb/harms-koerperpsychotherapie-saeuglinge_OCR.txt  "Die hiermit verbundenen Themen sind »Anfänge« und"
@@ -1233,7 +1233,7 @@ H111 also   OK  L2141 p1 x1  cranio/sills-foundations-vol2-sentient-embryo.txt  
 --- howToRead (since removed from the chapter)  OK  L250 x1  trauma/Cherionna Menzam-Sills - The Prenatal Shadow.txt  "It has never occurred to me that prenatal or birth trauma is the fault…"
 --- closing          OK  L28 x1  doku/stt_Sills_Being_and_Becoming_-_4_-_Birth_Dynamics.txt  "all of this are possibilities. It doesn't have to come out this way"
 --- closing          OK  L39 x2  doku/video_The_Teachings_of_Ray_Castellino_(2020)_07_-_Summary,_Q&A,_Conclusions.txt  "It's never too late."
---- note             OK  L705 x1  trauma/Stanislav Grof - Realms of the Human Unconscious_ Observations from LSD Research (2016, Souvenir Press) - libgen.li.txt  "A causal nexus between the actual biological birth and the unconscious…"
+--- note             OK  L705 x1  trauma/Stanislav Grof - Realms of the Human Unconscious_ Observations from LSD Research (2016, Souvenir Press).txt  "A causal nexus between the actual biological birth and the unconscious…"
 --- note             OK  L6 x1  doku/stt_Klaus_Käppeli_Schwangerschaft.txt  "es gibt keine Wenn-Dann-Beziehung"
 --- note             OK  L77 x1  doku/stt_Klaus_Käppeli_Bonding.txt  "es kann so sein, es muss aber nicht. Für mich gibt es keine Linearität…"
 --- note             OK  L564 x1  cranio/cranio-podcast-036-cherionna-menzam-sills-shadow-elements-of-pre-and-perinatal-experience.txt  "I haven't found that the most important thing in working with people w…"

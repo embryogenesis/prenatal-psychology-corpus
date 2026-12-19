@@ -220,9 +220,8 @@ What each source states:
 
 Who appears to hold the rights in his wording: Castellino Training Corp. (which publishes his 2020 teaching) and/or his estate or
 family; the held texts name Ray Castellino personally as copyright holder, and the memorial site names Sean and Sasha Castellino. It is
-not clear from the pages which of them holds the 2004 article and the 2020 transcripts today. Contact found on
-https://castellinotraining.com/contact-us/ (accessed 2026-12-04): Sandra Castellino, "primary administrator", sandra@castellinotraining.com,
-+1 805 687 2897 and +1 805 705 6144; no permissions page or form exists.
+not clear from the pages which of them holds the 2004 article and the 2020 transcripts today. Contact: the
+contact page of castellinotraining.com (accessed 2026-12-04) names an administrator; no permissions page or form exists.
 
 Consequences for the prototype:
 1. Using his full wording (any of ET-1, BF-04, the V20-x speech) in a published AGPL app needs written permission from the rights holder.

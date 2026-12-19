@@ -1282,7 +1282,7 @@ Works he cites that the library lacks and that would carry a chapter:
   490); for the biodynamic layer of chapters 8 and 10.
 - **John E. Upledger, *A Brain Is Born*** (1996) — the source of the birth
   narration (p. 594). **Held but not extracted**:
-  `~/incoming/ebooks/cranio/John Upledger - A brain is born.pdf`. Extract it
+  `<sources>/cranio/John Upledger - A brain is born.pdf`. Extract it
   before using §13's Upledger lines further.
 - **David Chamberlain, *Consciousness at Birth*** (1983) / *The Mind of Your
   Newborn Baby* (1998) — behind §12's movement list and §14's newborn-crying

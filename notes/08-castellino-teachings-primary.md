@@ -12,7 +12,7 @@ to note 01); Leads.
 ## Sources read
 
 Corpora: `doku` = `library/extracted/doku/`; `cast` = `library/extracted/castellino/`.
-Source details and URLs for `cast` files: `/Users/m0/incoming/ebooks/prenatal/Ray Castellino/SOURCES.md`
+Source details and URLs for `cast` files: `<sources>/prenatal/Ray Castellino/SOURCES.md`
 (all accessed 2026-11-29). Reading was split across five parallel readers of
 the same protocol; every quotation in this note was re-checked with
 `flatgrep.py` against the flat file before being written down.

@@ -2,7 +2,7 @@
 
 # Catalogue of local holdings
 
-Survey date 2026-11-28. Source collection: `~/incoming/ebooks/` (2,586
+Survey date 2026-11-28. Source collection: `<sources>/` (2,586
 document files outside the fiction shelves). Text extractions:
 `../../library/extracted/<corpus>/`, search copies `../../library/flat/<corpus>/`.
 Neither is in git. Sizes are kB of extracted text; a size near zero means the
@@ -68,7 +68,7 @@ contributor, **C** context.
 | A | Arthur Janov — *Frühe Prägungen* (Imprints) | `trauma/` | 840 | 05 |
 | B | Arthur Janov — *Primal Healing*; *Der neue Urschrei*; *Das befreite Kind*; *Das neue Bewusstsein*; *Beyond Belief* | `trauma/` | 657–1310 | 05 |
 | B | Stanislav Grof — *Realms of the Human Unconscious*; *Psychology of the Future*; *Holotropic Breathwork* (with C. Grof) | `trauma/` | 563–797 | 05 |
-| — | Stanislav Grof — *Beyond the Brain*; *The Adventure of Self-Discovery*; *The Cosmic Game*; *When the Impossible Happens*; *Der Weg des Psychonauten*; *Psychonautik*; *Revision der Psychologie* — held in `tolino/`, **not extracted** | — | — | — |
+| C | Stanislav Grof — *Beyond the Brain*; *The Adventure of Self-Discovery*; *The Cosmic Game*; *When the Impossible Happens*; *Der Weg des Psychonauten*; *Psychonautik* (short); *Revision der Psychologie* (short) — extracted 2026-12-19, not yet read | `trauma/grof-*` | 115–1108 | — |
 | A | Donald Winnicott — *Playing and Reality* | `trauma/` | 355 | 05 |
 | A | Donald Winnicott — *The Maturational Processes and the Facilitating Environment* (papers 1957–1963; added 2026-11-29; OCR'd scan). Contains "The Theory of the Parent-Infant Relationship" (1960) with holding, impingement, going-on-being and primary maternal preoccupation | `womb/winnicott-maturational-processes` | 680 | 16 |
 | A | Donald Winnicott — *Through Paediatrics to Psycho-Analysis* (added 2026-11-29; OCR'd scan). Contains "Birth Memories, Birth Trauma, and Anxiety" (1949) and "Primary Maternal Preoccupation" (1956) | `womb/winnicott-through-paediatrics` | 900 | 16 |
@@ -82,7 +82,7 @@ contributor, **C** context.
 | C | Franz Ruppert — seven further titles | `trauma/` | — | — |
 | B | Michel Odent — *Primal Health*; *Die Natur des Orgasmus* | `womb/` | 331, 270 | 05 |
 | C | Jean Liedloff — *Auf der Suche nach dem verlorenen Glück* | `womb/` | 437 | 05 |
-| C | Michael Adzema — *Dance of the Seven Veils II* (volume I and three further titles held in `spiritual/Michael Adzema - Prenatal/`, not extracted) | `womb/` | 1433 | 05 |
+| C | Michael Adzema — *Dance of the Seven Veils II*; volume I, *Experience Is Divinity*, *Funny God*, *The Secret Life of Stones* extracted 2026-12-19, not yet read | `womb/adzema-*` | 518–1433 | 05 |
 
 ## 4. Academic and empirical prenatal psychology
 
@@ -98,11 +98,11 @@ contributor, **C** context.
 | C | Ute Auhagen-Stephanos — *Der Mutter-Embryo-Dialog* (only 33 kB extracted: probably partial) | `womb/` | 33 | 06 |
 | C | Gunhild Knöbl — *Geburtscoaching – Geburtsbonding* | `womb/` | 132 | 06 |
 | C | Olivia Mitscherlich-Schönherr (ed.) — *Gelingende Geburt* | `womb/` | 927 | 06 |
-| A | *International Journal of Prenatal and Perinatal Psychology and Medicine* — 518 papers, vols. 3–21 (1991–2009), classified EMP / CASE / THEORY in `../../library/captures/ijpppm-classified.txt` | `ijpppm/` | — | 06 |
+| A | *International Journal of Prenatal and Perinatal Psychology and Medicine* — 518 papers, vols. 3–21 (1991–2009), classified EMP / CASE / THEORY in `../../library/captures/ijpppm-classified.txt`. Until 2026-12-19 mostly abstract-and-first-page stubs; now full texts from the publisher's free PDFs (mattes.de) for 479 of them, 38 were already complete, one (Panthuraamphorn, 10/2) is not online | `ijpppm/` | — | 06 |
 | C | Allan Schore — *The Development of the Unconscious Mind*; Brisch — two attachment titles; Thomas Harms — *Verkörperte Bindung*; Ursula Henzinger — *Bindung und Autonomie in der frühen Kindheit* | `trauma/`, `womb/` | — | — |
-| B | Ludwig Janus — about 125 papers and talks, German and English (added 2026-11-29). Roughly a dozen concern prenatal experience directly (*Das Seelenleben des Ungeborenen*; *Die psychologische Dimension in der Schwangerschaft und Geburt*; *Die Psychodynamik der fötalen Gefühle*; physiologische Frühgeburtlichkeit; overview of the field); the rest are psychohistory and the Rank reception. Includes a conference volume on prenatal roots of violence with chapters by Fedor-Freybergh, Verny, Grof, Emerson, Sonne, Chamberlain, Turner, Ingalls | `janus/` | — | 06 |
-| — | Ludwig Janus — *Erscheinungsweisen pränatalen und perinatalen Erlebens in den psychotherapeutischen Settings* (three PDFs, 12–84 MB) — **image-only, extraction failed**. OCR needed; likely the most relevant Janus title | — | 0 | — |
-| — | Thomas Harms — *Emotionelle Erste Hilfe*; *Körperpsychotherapie mit Säuglingen und Eltern* — **image-only, extraction failed** (0 kB). OCR needed — superseded: OCR text now held, see the three Harms rows below | — | 0 | — |
+| B | Ludwig Janus — about 125 papers and talks, German and English (added 2026-11-29). Roughly a dozen concern prenatal experience directly (*Das Seelenleben des Ungeborenen* — letter-spaced type, re-read by OCR 2026-12-19 as `janus/de-Das_Seelenleben_des_Ungeborenen-ocr`; *Die psychologische Dimension in der Schwangerschaft und Geburt*; *Die Psychodynamik der fötalen Gefühle*; physiologische Frühgeburtlichkeit; overview of the field); the rest are psychohistory and the Rank reception. Includes a conference volume on prenatal roots of violence with chapters by Fedor-Freybergh, Verny, Grof, Emerson, Sonne, Chamberlain, Turner, Ingalls | `janus/` | — | 06 |
+| — | Ludwig Janus — *Erscheinungsweisen pränatalen und perinatalen Erlebens in den psychotherapeutischen Settings* (three PDFs, 12–84 MB) — image-only; OCR text held (2026-11-29) | `janus/de-Erscheinungsweisen_T1–T3_OCR` | 750 | 15 |
+| — | Thomas Harms — *Emotionelle Erste Hilfe*; *Körperpsychotherapie mit Säuglingen und Eltern* — image-only; OCR text held, see the two rows below | — | — | — |
 | B | Thomas Harms — *Emotionelle Erste Hilfe. Bindungsförderung – Krisenintervention – Eltern-Baby-Therapie* (Psychosozial-Verlag, e-book 2016; revised new edition of the 2008 Ulrich Leutner edition). OCR text, form feed per page, printed page = file page − 2; the non-OCR twin is empty | `womb/harms-emotionelle-erste-hilfe_OCR` | 558 | 15, 50 |
 | B | Thomas Harms (ed.) — *Körperpsychotherapie mit Säuglingen und Eltern. Grundlagen und Praxis* (Psychosozial-Verlag, e-book 2016; 21 chapters, incl. Appleton, Bücher after Castellino, Käppeli, Renggli, Diederichs et al., Poerschke, Saltuari, Merkel). OCR text, printed page = file page − 2; the EPUB extract `trauma/Thomas Harms - Körperpsychotherapie mit Säuglingen und Eltern` holds only the cover (113 bytes) | `womb/harms-koerperpsychotherapie-saeuglinge_OCR` | 1019 | 15, 48, 50 |
 | B | Thomas Harms — *Verkörperte Bindung. Frühes Trauma heilen, Emotionen regulieren, Beziehungsfähigkeit stärken* (Kösel-Verlag, 2026; EPUB extract, no page numbers; the publisher reserves text and data mining under § 44b UrhG) | `trauma/Thomas Harms - Verkoerperte Bindung` | 540 | 50 |
@@ -143,7 +143,7 @@ contributor, **C** context.
 | B | Cheryl Rosenfeld (ed.) — *The Epigenome and Developmental Origins of Health and Disease* (Academic Press/Elsevier 2016; isbn 9780128013830; added 2026-12-05). The file named after "The Developmental Origins of Health and Disease" (Gluckman, Buklijas, Hanson) is the **whole volume**, 537 PDF pp., 26 chapters; that title is chapter 1 (printed pp. 1–11, PDF 8–18). Text layer, 3,816 characters per page; all 26 chapter openers present; the offset PDF page − printed page drifts from +7 (ch. 1) to −5 (ch. 26), so some 12 printed pages are not in the PDF (which, unchecked) — cite the folio in the page text. Slug is the editor's | `prenatal/rosenfeld-ed-epigenome-and-dohad-2016` | 2062 | 43 |
 
 **Primary papers fetched 2026-11-29** (21 open-access papers in
-`~/incoming/ebooks/prenatal/anatomie/primary-papers-2026-11-29/`, read from
+`<sources>/prenatal/anatomie/primary-papers-2026-11-29/`, read from
 the Europe PMC full text or PDF, not copied into the flat library). All tier
 A; each note's source table says how much of each was read.
 
@@ -192,7 +192,7 @@ A; each note's source table says how much of each was read.
 
 Notes 22–24 read the files in `primary-papers-2026-11-29/wanted-2026-11-29/`;
 notes 25–28 read the PDFs added by hand on 2026-11-29 to
-`~/incoming/ebooks/prenatal/anatomie/` (Nir 2002 in `prenatal/`).
+`<sources>/prenatal/anatomie/` (Nir 2002 in `prenatal/`).
 
 The picture atlases (Nilsson, England, Netter, Sobotta, Prometheus, van der
 Wal's slides) matter here as **images**, which text extraction discards. They
@@ -205,10 +205,10 @@ redistributed and their plates cannot be traced.
 | --- | --- | --- | --- |
 | C | Frances Garrett — *Religion, Medicine and the Human Embryo in Tibet* (Routledge) | `womb/garrett-religion-medicine-human-embryo-tibet` | 640 |
 | C | Maiden & Farwell — *The Tibetan Art of Parenting: From Before Conception Through Early Childhood* | `womb/` | 380 |
-| C | Sobonfu Somé — *Welcoming Spirit Home* | not extracted | — |
+| C | Sobonfu Somé — *Welcoming Spirit Home*; *Falling Out of Grace*; *The Spirit of Intimacy* (extracted 2026-12-19, not yet read) | `womb/some-*` | 164–189 |
 | C | Eliot Jay Rosen — *Experiencing the Soul: Before Birth, During Life, After Death* | `womb/` | 527 |
 | C | Daulter et al. — *Sacred Pregnancy* | `womb/` | 282 |
-| C | Kristin Graf — *Die friedliche Geburt* | not extracted | — |
+| C | Kristin Graf — *Die friedliche Geburt* (extracted 2026-12-19, not yet read) | `womb/graf-die-friedliche-geburt` | 587 |
 
 ## 7. Trauma therapy background (held, not central)
 
@@ -222,7 +222,7 @@ more than on what it shows. Not read for this survey.
 His course scripts and articles are public at
 <https://franz-renggli.ch/weiterbildungen> and <https://franz-renggli.ch/artikel>
 (footer "© Franz Renggli 2021"; no usage terms stated). Source files:
-`~/incoming/ebooks/prenatal/Franz Renggli - Website (franz-renggli.ch, 2026-11-29)/`,
+`<sources>/prenatal/Franz Renggli - Website (franz-renggli.ch, 2026-11-29)/`,
 33 PDFs. Extracted to `renggli/`. Note 11.
 
 | weight | item |
@@ -235,7 +235,7 @@ His course scripts and articles are public at
 
 ## 8. Castellino — collected from the web, 2026-11-29
 
-Source files and their provenance: `~/incoming/ebooks/prenatal/Ray Castellino/`
+Source files and their provenance: `<sources>/prenatal/Ray Castellino/`
 with its own `SOURCES.md` (URL, archive snapshot, reproduction notice per
 file). Extracted to `castellino/`. Read for note 08.
 
@@ -252,11 +252,11 @@ file). Extracted to `castellino/`. Read for note 08.
 
 ## 9. Videos, slide decks and course material
 
-Source: `~/to-watch/doku/Prenatal and Perinatal Healing/` (68 videos, 92.5
+Source: `<videos>/Prenatal and Perinatal Healing/` (68 videos, 92.5
 hours; 21 PDFs). Extracted to `doku/`: PDFs under their own names, embedded
 subtitles as `video_*.txt`, speech-to-text transcripts as `stt_*.txt`
 (made 2026-11-29 with `macparakeet-cli`, Parakeet v3; an `.srt` lies beside
-each video). All transcripts are machine-made, without speaker labels.
+each video). All transcripts are machine-made; the 2026-11-29 set has no speaker labels, the 2026-12-19 set labels speakers as "Speaker N".
 
 | weight | item | form | note |
 | --- | --- | --- | --- |
@@ -274,7 +274,8 @@ each video). All transcripts are machine-made, without speaker labels.
 | B | Talks with subtitles: Ludwig Janus, "Prenatal Memory"; Wilks & Devoy, "Does In-utero Consciousness Exist"; G. & A. Schroth, "Bonding Before Birth"; Duesmann, "Prenatal Bonding"; Coy; Rebollo; Machin; the documentary *Pregnancy Civilization* (2022) | subtitles | 09 |
 | C | Ivor Browne, "Psychological Trauma or Unexperienced Experience" | PDF | 09 |
 | — | *Bindungsanalyse – 100 Jahre György Hidas*: the subtitle file contains invented Polish passages (about 00:01–00:09, 00:26–00:29) | faulty | 09 |
-| — | **Not transcribed** (31 videos, about 37 h): Appleton, "Every Baby Has a Story to Tell"; Kalef, "The Realm Before Life"; Verny; Highsmith; Guittier; Ohkado; Ikegawa; Ogikubo; "The Hearth"; Sills parts 1–2, 5–9; Harms (two, one of seven hours); Petruk; two Bindungsanalyse films; and the films *Birth As We Know It* (2006), *Babies* (2010), *All My Babies* (1953), *The Healing of Birth*, *Cry Baby Cry*, *Flüstern und Schreien*, *Faszination Liebe – Das Wunder des Lebens* (2001) | — | — |
+| B | Transcribed 2026-12-19 (35 videos, about 44 h; machine-made, not yet read): Appleton, "Every Baby Has a Story to Tell"; Kalef, "The Realm Before Life"; Verny; Highsmith; Guittier; Ohkado; Ikegawa; Ogikubo; "The Hearth"; Sills, *Being and Becoming* parts 1–2, 5–9; Harms (two talks, one of seven hours); EEH and Bindungsanalyse talks; the films *Birth As We Know It*, *Babies*, *All My Babies*, *The Healing of Birth*, *Cry Baby Cry*, *Flüstern und Schreien*, *Faszination Liebe*. Karlton Terry's 2026 series came with subtitles (`video_0N_-_*`) | transcribed | — |
+| — | Petruk, "Where Family Systems Meets Attachment" (2025): the file has no sound track; needs a new download | faulty | — |
 
 The documentary films are visual sources: watch them, do not only transcribe
 them.
