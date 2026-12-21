@@ -26619,5 +26619,963 @@
   ],
   "tagsFrom": "line",
   "moments": []
+ },
+ {
+  "id": "70.12b1d8bd",
+  "note": "70",
+  "line": 121,
+  "section": "`fet.movement`, `fet.states` — the fetal day at 13 and 20–22 weeks (proposed id fet.daily-rhythm)",
+  "kind": "verbatim",
+  "text": "At 20-22 weeks, however, significant diurnal changes were observed in the total activity, the incidence of general movements and the breathing movements, with the lowest values in the morning and the highest during the evening.",
+  "sourceKey": "DV87",
+  "source": "70/DV87",
+  "locator": "pdf p. 1 (printed 333); `empirical-psych`, `measured` (n = 10)",
+  "attribution": "DV87, pdf p. 1 (printed 333); `empirical-psych`, `measured` (n = 10)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.movement",
+   "fet.states"
+  ]
+ },
+ {
+  "id": "70.eccd8271",
+  "note": "70",
+  "line": 125,
+  "section": "`fet.movement`, `fet.states` — the fetal day at 13 and 20–22 weeks (proposed id fet.daily-rhythm)",
+  "kind": "verbatim",
+  "text": "No diurnal variations were found for any of the movement patterns at 13 weeks.",
+  "sourceKey": "DV87",
+  "source": "70/DV87",
+  "locator": "pdf p. 1 (printed 333); `empirical-psych`, `measured` (n = 7; the authors allow that the sample may be too small, pdf p. 14)",
+  "attribution": "DV87, pdf p. 1 (printed 333); `empirical-psych`, `measured` (n = 7; the authors allow that the sample may be too small, pdf p. 14)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.movement",
+   "fet.states"
+  ]
+ },
+ {
+  "id": "70.cad9b661",
+  "note": "70",
+  "line": 129,
+  "section": "`fet.movement`, `fet.states` — the fetal day at 13 and 20–22 weeks (proposed id fet.daily-rhythm)",
+  "kind": "verbatim",
+  "text": "However, these changes in mid-pregnancy only covered approximately one third of the ranges which have been found in the third trimester",
+  "sourceKey": "DV87",
+  "source": "70/DV87",
+  "locator": "pdf p. 13 (printed 345); `empirical-psych`, `measured`",
+  "attribution": "DV87, pdf p. 13 (printed 345); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.movement",
+   "fet.states"
+  ]
+ },
+ {
+  "id": "70.9e81a2f0",
+  "note": "70",
+  "line": 133,
+  "section": "`fet.movement`, `fet.states` — the fetal day at 13 and 20–22 weeks (proposed id fet.daily-rhythm)",
+  "kind": "verbatim",
+  "text": "Maternal sleep is unlikely to be of importance as the changes occur before the onset of the mother’s sleep",
+  "sourceKey": "DV87",
+  "source": "70/DV87",
+  "locator": "pdf p. 14 (printed 346); `empirical-psych`, `inferred` (from cited near-term studies; maternal sleep was not recorded here)",
+  "attribution": "DV87, pdf p. 14 (printed 346); `empirical-psych`, `inferred` (from cited near-term studies; maternal sleep was not recorded here)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.movement",
+   "fet.states"
+  ]
+ },
+ {
+  "id": "70.836cd3c3",
+  "note": "70",
+  "line": 175,
+  "section": "`fet.senses`, `post.self-attachment` — the smell of the waters on the breast",
+  "kind": "verbatim",
+  "text": "23 of 30 infants chose the AF-treated breast",
+  "sourceKey": "VAR96",
+  "source": "70/VAR96",
+  "locator": "pdf p. 1 (printed 1223); `empirical-psych`, `measured`",
+  "attribution": "VAR96, pdf p. 1 (printed 1223); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "70.660be934",
+  "note": "70",
+  "line": 179,
+  "section": "`fet.senses`, `post.self-attachment` — the smell of the waters on the breast",
+  "kind": "verbatim",
+  "text": "We tentatively suggest that the observed attraction to AF odor may reflect fetal exposure to that substance (i.e. prenatal olfactory learning).",
+  "sourceKey": "VAR96",
+  "source": "70/VAR96",
+  "locator": "pdf p. 1 (printed 1223); `empirical-psych`, `inferred`",
+  "attribution": "VAR96, pdf p. 1 (printed 1223); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "70.39000af0",
+  "note": "70",
+  "line": 183,
+  "section": "`fet.senses`, `post.self-attachment` — the smell of the waters on the breast",
+  "kind": "verbatim",
+  "text": "The biological significance of our findings is unclear, but the presence of familiar stimuli from the intrauterine environment may help the newborns adapt to their novel postnatal existence.",
+  "sourceKey": "VAR96",
+  "source": "70/VAR96",
+  "locator": "pdf p. 4 (printed 1226); `empirical-psych`, `inferred`",
+  "attribution": "VAR96, pdf p. 4 (printed 1226); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "70.b4cec02e",
+  "note": "70",
+  "line": 187,
+  "section": "`fet.senses`, `post.self-attachment` — the smell of the waters on the breast",
+  "kind": "verbatim",
+  "text": "These movements appeared to substitute effectively for uterine massage",
+  "sourceKey": "VAR96",
+  "source": "70/VAR96",
+  "locator": "pdf p. 4 (printed 1226); `empirical-psych`, `inferred` (observed, not counted)",
+  "attribution": "VAR96, pdf p. 4 (printed 1226); `empirical-psych`, `inferred` (observed, not counted)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "70.e512c0fc",
+  "note": "70",
+  "line": 222,
+  "section": "`fet.third-trimester`, `pre.ancestral` — the mother's PTSD after an attack and the infant's cortisol",
+  "kind": "verbatim",
+  "text": "Lower cortisol levels were most apparent in babies born to mothers with PTSD exposed in their third trimesters.",
+  "sourceKey": "YEH05",
+  "source": "70/YEH05",
+  "locator": "pdf p. 1 (printed 4115); `empirical-psych`, `measured` (third-trimester subgroup ≈ 10–12 infants)",
+  "attribution": "YEH05, pdf p. 1 (printed 4115); `empirical-psych`, `measured` (third-trimester subgroup ≈ 10–12 infants)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.8178df5a",
+  "note": "70",
+  "line": 226,
+  "section": "`fet.third-trimester`, `pre.ancestral` — the mother's PTSD after an attack and the infant's cortisol",
+  "kind": "verbatim",
+  "text": "In contrast, cortisol levels in babies were unrelated to maternal depression.",
+  "sourceKey": "YEH05",
+  "source": "70/YEH05",
+  "locator": "pdf p. 3 (printed 4117); `empirical-psych`, `measured`",
+  "attribution": "YEH05, pdf p. 3 (printed 4117); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.e73fed28",
+  "note": "70",
+  "line": 230,
+  "section": "`fet.third-trimester`, `pre.ancestral` — the mother's PTSD after an attack and the infant's cortisol",
+  "kind": "verbatim",
+  "text": "Thus, mothers with PTSD postpartum may display different or inconsistent behavior toward their offspring, affecting glucocorticoid regulation.",
+  "sourceKey": "YEH05",
+  "source": "70/YEH05",
+  "locator": "pdf p. 3 (printed 4117); `empirical-psych`, `inferred` (from cited animal and neglect studies)",
+  "attribution": "YEH05, pdf p. 3 (printed 4117); `empirical-psych`, `inferred` (from cited animal and neglect studies)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.90d040db",
+  "note": "70",
+  "line": 234,
+  "section": "`fet.third-trimester`, `pre.ancestral` — the mother's PTSD after an attack and the infant's cortisol",
+  "kind": "verbatim",
+  "text": "even effects related to in utero programing and/or early stress can change over time",
+  "sourceKey": "YEH05",
+  "source": "70/YEH05",
+  "locator": "pdf p. 3 (printed 4117); `empirical-psych`, `inferred`",
+  "attribution": "YEH05, pdf p. 3 (printed 4117); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.54c1b2ad",
+  "note": "70",
+  "line": 267,
+  "section": "`birth.complications`, `pre.ancestral` — breech in families",
+  "kind": "verbatim",
+  "text": "Men and women who themselves were delivered in breech presentation had more than twice the risk of breech delivery in their own first pregnancies compared with men and women who had been cephalic presentations",
+  "sourceKey": "NOR08",
+  "source": "70/NOR08",
+  "locator": "pdf p. 1; `empirical-psych`, `measured` (term-born, first-born parents)",
+  "attribution": "NOR08, pdf p. 1; `empirical-psych`, `measured` (term-born, first-born parents)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.complications",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.6ce4618b",
+  "note": "70",
+  "line": 271,
+  "section": "`birth.complications`, `pre.ancestral` — breech in families",
+  "kind": "verbatim",
+  "text": "Increased risk of recurrence of breech delivery in offspring was present only for parents delivered at term.",
+  "sourceKey": "NOR08",
+  "source": "70/NOR08",
+  "locator": "pdf p. 1; `empirical-psych`, `measured`",
+  "attribution": "NOR08, pdf p. 1; `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.complications",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.de8e6020",
+  "note": "70",
+  "line": 275,
+  "section": "`birth.complications`, `pre.ancestral` — breech in families",
+  "kind": "verbatim",
+  "text": "Thus 6% of the breech deliveries in the population offspring were accounted for by parental influence.",
+  "sourceKey": "NOR08",
+  "source": "70/NOR08",
+  "locator": "pdf p. 5; `empirical-psych`, `measured`",
+  "attribution": "NOR08, pdf p. 5; `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.complications",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.ff1d0eaa",
+  "note": "70",
+  "line": 279,
+  "section": "`birth.complications`, `pre.ancestral` — breech in families",
+  "kind": "verbatim",
+  "text": "At lower gestational ages, the breech position is more likely to be a random event.",
+  "sourceKey": "NOR08",
+  "source": "70/NOR08",
+  "locator": "pdf p. 6; `empirical-psych`, `inferred`",
+  "attribution": "NOR08, pdf p. 6; `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.complications",
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "70.15d04e5f",
+  "note": "70",
+  "line": 345,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "Among the couples with no abnormal findings, women receiving specific antenatal counseling and psychological support had a pregnancy success rate of 86%, as compared to a success rate of 33% observed in women who were given no specific antenatal care",
+  "sourceKey": "SP84",
+  "source": "70/SP84",
+  "locator": "pdf p. 1 (printed 140); `empirical-psych`, `measured` (37 vs 24 women; allocation by distance from the hospital)",
+  "attribution": "SP84, pdf p. 1 (printed 140); `empirical-psych`, `measured` (37 vs 24 women; allocation by distance from the hospital)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "70.591bf6fb",
+  "note": "70",
+  "line": 349,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "An appropriately decorated room was established in a hospital ward for the women if they wished to come into hospital, for example at the times of threatened miscarriage, or at the anniversary gestation of previous losses.",
+  "sourceKey": "LID91",
+  "source": "70/LID91",
+  "locator": "pdf p. 2 (printed 321); `empirical-psych`, `reported` (description of the service)",
+  "attribution": "LID91, pdf p. 2 (printed 321); `empirical-psych`, `reported` (description of the service)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "70.af8b8451",
+  "note": "70",
+  "line": 353,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "fear of going to the toilet or of examining underwear in case of finding bleeding",
+  "sourceKey": "LID91",
+  "source": "70/LID91",
+  "locator": "pdf p. 3 (printed 322); `psychological`, `reported` (clinic observation, not measured)",
+  "attribution": "LID91, pdf p. 3 (printed 322); `psychological`, `reported` (clinic observation, not measured)",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "70.eb04eb58",
+  "note": "70",
+  "line": 357,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "At the very least it is a far safer placebo than other medical and surgical therapies for this condition.",
+  "sourceKey": "LID91",
+  "source": "70/LID91",
+  "locator": "pdf p. 3 (printed 322); `empirical-psych`, `inferred`",
+  "attribution": "LID91, pdf p. 3 (printed 322); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "70.8749d09b",
+  "note": "70",
+  "line": 361,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "Of 160 women who attended the early pregnancy clinic, 42 (26%) miscarried in the next pregnancy compared with 21 out of 41 (51%) who did not attend the clinic",
+  "sourceKey": "CLI97",
+  "source": "70/CLI97",
+  "locator": "pdf p. 1 (printed 387); `empirical-psych`, `measured` (attendance not randomised)",
+  "attribution": "CLI97, pdf p. 1 (printed 387); `empirical-psych`, `measured` (attendance not randomised)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "70.56b01dec",
+  "note": "70",
+  "line": 365,
+  "section": "`emb.discovery` — the next pregnancy after repeated miscarriage (proposed id pre.previous-loss)",
+  "kind": "verbatim",
+  "text": "The accumulation of data on this subject suggests that this is a genuine phenomenon although the mechanism is unclear.",
+  "sourceKey": "CLI97",
+  "source": "70/CLI97",
+  "locator": "pdf p. 2 (printed 388); `empirical-psych`, `inferred`",
+  "attribution": "CLI97, pdf p. 2 (printed 388); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.discovery"
+  ]
+ },
+ {
+  "id": "71.3b6b9eb8",
+  "note": "71",
+  "line": 101,
+  "section": "4a. Design",
+  "kind": "verbatim",
+  "text": "MRI scans were performed on all 27 included patients during the final 4 days of their pregnancy and before the onset of labor",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 2 (§Clinical protocol); `morphological`, `measured`",
+  "attribution": "MAR18, pdf p. 2 (§Clinical protocol); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.58ab28d6",
+  "note": "71",
+  "line": 138,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "An inversion of the levator ani muscle’s curvature was observed in all cases, regardless of the fetal head descent level.",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 4 (§Anatomic changes in UGS); `morphological`, `measured`, `birth.stage2`",
+  "attribution": "MAR18, pdf p. 4 (§Anatomic changes in UGS); `morphological`, `measured`, `birth.stage2`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.stage2"
+  ]
+ },
+ {
+  "id": "71.a208a137",
+  "note": "71",
+  "line": 142,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "The right ICM was 8.1 mm longer on average than the left ICM during the second stage of labor",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 4; `morphological`, `measured`, `birth.stage2`",
+  "attribution": "MAR18, pdf p. 4; `morphological`, `measured`, `birth.stage2`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.stage2"
+  ]
+ },
+ {
+  "id": "71.0eba348b",
+  "note": "71",
+  "line": 146,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "the various musculofascial structures of the pelvic cavity were sequentially mobilized during the passage of the fetal head",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 8 (§Discussion); `morphological`, `inferred`",
+  "attribution": "MAR18, pdf p. 8 (§Discussion); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.d0e43407",
+  "note": "71",
+  "line": 150,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "these changes all minimized the hindrance of the organs in the pelvic cavity to allow the passage of the fetal head",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 8 (§Discussion); `morphological`, `inferred`",
+  "attribution": "MAR18, pdf p. 8 (§Discussion); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.85890eb8",
+  "note": "71",
+  "line": 162,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "The TALA is a central node of tension and did not show any significant changes during the descent of the fetal head, which supports the hypothesis of its protective role.",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 9 (§Conclusion); `morphological`, `inferred`",
+  "attribution": "MAR18, pdf p. 9 (§Conclusion); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.d0683add",
+  "note": "71",
+  "line": 166,
+  "section": "4c. What the pelvic floor does",
+  "kind": "verbatim",
+  "text": "The bladder being in semi-repletion seems to be protective for the urethrovesical junction from a biomechanical point of view.",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 9 (§Conclusion); `morphological`, `inferred`",
+  "attribution": "MAR18, pdf p. 9 (§Conclusion); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.3b76a864",
+  "note": "71",
+  "line": 189,
+  "section": "4d. Statistical wording",
+  "kind": "verbatim",
+  "text": "remained statistically significantly conserved in length",
+  "sourceKey": "MAR18",
+  "source": "71/MAR18",
+  "locator": "pdf p. 4; `morphological`, `contested`",
+  "attribution": "MAR18, pdf p. 4; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.d89f703a",
+  "note": "71",
+  "line": 214,
+  "section": "5a. Design",
+  "kind": "verbatim",
+  "text": "The study participants self-selected to labor without any pain medication or to labor with epidural anesthesia.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 3 (printed 321); `empirical-psych`, `measured`",
+  "attribution": "BRI15, pdf p. 3 (printed 321); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.b9855f75",
+  "note": "71",
+  "line": 218,
+  "section": "5a. Design",
+  "kind": "verbatim",
+  "text": "This paper reports only on the achievement of the baby regarding Stage 8, suckling",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 4 (printed 322); `empirical-psych`, `measured`",
+  "attribution": "BRI15, pdf p. 4 (printed 322); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.9f701644",
+  "note": "71",
+  "line": 239,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "A strong inverse correlation was found between the amount and duration of exposure to epidural fentanyl and the amount of synthetic oxytocin against the likelihood of achieving suckling during the ﬁrst hour after a vaginal birth.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 1 (printed 319), Abstract; `empirical-psych`, `measured`, `post.self-attachment`",
+  "attribution": "BRI15, pdf p. 1 (printed 319), Abstract; `empirical-psych`, `measured`, `post.self-attachment`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "71.c04df0fa",
+  "note": "71",
+  "line": 243,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "the stepwise decrease in proportion of infant suckling within the ﬁrst hour begins at about 150 mcg of fentanyl",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 5 (printed 323); `empirical-psych`, `measured`, `post.self-attachment`",
+  "attribution": "BRI15, pdf p. 5 (printed 323); `empirical-psych`, `measured`, `post.self-attachment`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "71.5d625c98",
+  "note": "71",
+  "line": 247,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "It is well known that synOT leads to stronger contractions that are associated with higher pain levels.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 7 (printed 325); `empirical-psych`, `inferred`",
+  "attribution": "BRI15, pdf p. 7 (printed 325); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.787e852f",
+  "note": "71",
+  "line": 262,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "Knowledge of this association should be taken into account when considering risks and beneﬁts of administering these medications during the course of labor management.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 9 (printed 327), §Conclusions; `empirical-psych`, `inferred`",
+  "attribution": "BRI15, pdf p. 9 (printed 327), §Conclusions; `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.5e5eb86b",
+  "note": "71",
+  "line": 266,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "Mothers who desire to breastfeed their babies should also evaluate this risk when considering the use of these medications.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 9 (printed 327), §Conclusions; `empirical-psych`, `inferred`",
+  "attribution": "BRI15, pdf p. 9 (printed 327), §Conclusions; `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.e0c374a4",
+  "note": "71",
+  "line": 280,
+  "section": "5b. Findings",
+  "kind": "verbatim",
+  "text": "Future research should investigate why > 25 percent of the consented, low-risk mothers moved into the medically high-risk category.",
+  "sourceKey": "BRI15",
+  "source": "71/BRI15",
+  "locator": "pdf p. 7 (printed 325); `empirical-psych`, `measured`",
+  "attribution": "BRI15, pdf p. 7 (printed 325); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.f4e09d33",
+  "note": "71",
+  "line": 321,
+  "section": "6b. The pathway (Fig. 1, pdf p. 4; text pdf pp. 3–5)",
+  "kind": "verbatim",
+  "text": "31 of 84 newborns (37%) did not receive immediate SSC after vaginal birth as planned and only 23 (27.4%) self-attached and suckled.",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 1, Abstract; `empirical-psych`, `measured`, `post.self-attachment`",
+  "attribution": "CAD18, pdf p. 1, Abstract; `empirical-psych`, `measured`, `post.self-attachment`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.self-attachment"
+  ]
+ },
+ {
+  "id": "71.be2b5e7a",
+  "note": "71",
+  "line": 325,
+  "section": "6b. The pathway (Fig. 1, pdf p. 4; text pdf pp. 3–5)",
+  "kind": "verbatim",
+  "text": "self-attaches and begins to suckle (eighth stage), usually within the first hour or so",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 2; `empirical-psych`, `reported`",
+  "attribution": "CAD18, pdf p. 2; `empirical-psych`, `reported`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "71.7b69eb46",
+  "note": "71",
+  "line": 342,
+  "section": "6c. By labour onset",
+  "kind": "verbatim",
+  "text": "Of these neonates, only 5 (14.7%) reached the suckling stage",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 5 (of the inductions); `empirical-psych`, `measured`, `birth.interventions`",
+  "attribution": "CAD18, pdf p. 5 (of the inductions); `empirical-psych`, `measured`, `birth.interventions`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.interventions"
+  ]
+ },
+ {
+  "id": "71.f3678697",
+  "note": "71",
+  "line": 346,
+  "section": "6c. By labour onset",
+  "kind": "verbatim",
+  "text": "Of the 34 inductions, 21 (61.8%) were separated immediately after birth",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 7; `empirical-psych`, `measured`, `post.separation`",
+  "attribution": "CAD18, pdf p. 7; `empirical-psych`, `measured`, `post.separation`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.separation"
+  ]
+ },
+ {
+  "id": "71.7317ad51",
+  "note": "71",
+  "line": 357,
+  "section": "6d. The authors' questions to the hospital",
+  "kind": "verbatim",
+  "text": "Why are so many mothers and babies that were categorized as ‘‘healthy’’ during labor unable to experience SSC immediately after the birth?",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 7 (§Discussion); `empirical-psych`, `inferred`, `post.separation`",
+  "attribution": "CAD18, pdf p. 7 (§Discussion); `empirical-psych`, `inferred`, `post.separation`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.separation"
+  ]
+ },
+ {
+  "id": "71.5decad9e",
+  "note": "71",
+  "line": 361,
+  "section": "6d. The authors' questions to the hospital",
+  "kind": "verbatim",
+  "text": "Could these examination and resuscitation procedures that took less than 5 minutes have taken place while the baby remained in SSC with mom?",
+  "sourceKey": "CAD18",
+  "source": "71/CAD18",
+  "locator": "pdf p. 7 (§Discussion); `empirical-psych`, `inferred`, `post.separation`",
+  "attribution": "CAD18, pdf p. 7 (§Discussion); `empirical-psych`, `inferred`, `post.separation`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.separation"
+  ]
  }
 ]

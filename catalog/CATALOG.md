@@ -92,6 +92,8 @@ contributor, **C** context.
 | B | David B. Chamberlain — *Windows to the Womb* (2013; added 2026-12-21) | `prenatal/chamberlain-windows-to-the-womb` | 474 | 68 |
 | B | Peter W. Nathanielsz — *Life in the Womb: The Origin of Health and Disease* (added 2026-12-21) | `prenatal/nathanielsz-life-in-the-womb` | 789 | 69 |
 | B | Primary papers on fetal hearing, learning and the mother's voice (added 2026-12-21): Hepper 1991; Hepper & Shahidullah 1994; Querleu et al. 1988; DeCasper & Spence 1986; Kisilevsky & Hains 2011 | `fetal/hepper-1991-…`, `fetal/hepper-shahidullah-1994-…`, `fetal/querleu-1988-…`, `fetal/decasper-spence-1986-…`, `fetal/kisilevsky-hains-2011-…` | 33–62 each | 67 |
+| B | Primary papers on the fetal day, smell, breech and stress (added 2026-12-21): de Vries et al. 1987 (diurnal variation at 20–22 weeks); Varendi, Porter & Winberg 1996 (amniotic-fluid odour); Nordtveit et al. 2008 (breech across generations); Yehuda et al. 2005 (maternal PTSD after 11 September, infant cortisol) | `fetal/devries-1987-…`, `fetal/varendi-1996-…`, `fetal/nordtveit-2008-…`, `fetal/yehuda-2005-…` | 22–33 each | 70 |
+| B | Primary papers on the first hour after birth (added 2026-12-21): Brimdyr et al. 2015 (labour drugs and suckling); Cadwell et al. 2018 (mapping skin-to-skin); one cohort | `fetal/brimdyr-2015-…`, `fetal/cadwell-2018-…` | 36–39 each | 71 |
 | A | Klaus Evertz — *Psychologie der pränatalen Entwicklung* / *The Psychology of Prenatal Development* | `prenatal/evertz_de`, `evertz_psych_prenatal_dev` | 443, 415 | 06 |
 | B | Hidas, Raffai, Vollner — *Prenatal Bonding Analysis: The Invisible Umbilical Cord* (2022) | `prenatal/hidas` | 543 | 06 |
 | B | Alessandra Piontelli — *Citizen Fetus* | `womb/` | 660 | 06 |
@@ -126,6 +128,8 @@ contributor, **C** context.
 | C | P. G. Hepper — "Fetal memory: does it exist? What does it do?", *Acta Paediatrica* Suppl 416 (1996); added 2026-12-21 so that note 27's quotations can be checked. The other papers of note 27 are read from PDFs outside the library | `fetal/hepper-1996-fetal-memory` | 24 | 27 |
 | B | A. T. Papageorghiou et al. (INTERGROWTH-21st) — international standard for crown–rump length (2014; added 2026-12-21) | `fetal/papageorghiou-2014-crown-rump-length` | 43 | 67 |
 | B | Settlage et al. — sperm transport from the external cervical os to the tubes in women, a time and quantitation study (1973; added 2026-12-21) | `anat/settlage-1973-sperm-transport` | 20 | 67 |
+| B | Recurrent miscarriage and supportive care: Stray-Pedersen & Stray-Pedersen 1984; Liddell et al. 1991; Clifford et al. 1997 (added 2026-12-21) | `anat/stray-pedersen-1984-…`, `anat/liddell-1991-…`, `anat/clifford-1997-…` | 12–35 each | 70 |
+| B | Maran et al. 2018 — 3-D MRI of the urogenital sinus and periurethral area before and in the second stage of labour (same seven women as Ami 2019; added 2026-12-21) | `anat/maran-2018-mri-urogenital-sinus-labour` | 38 | 71 |
 | A | Bruce M. Carlson — *Human Embryology and Developmental Biology* | `anat/carlson-…` | 1688 | 12, 13 |
 | B | Inderbir Singh — *Human Embryology* | `anat/singh-human-embryology` | 976 | 12, 13 |
 | B | Webster & de Wreede — *Embryology at a Glance*, 2nd ed. (2016) | `anat/webster-…` | 391 | 12, 13 |
@@ -212,6 +216,8 @@ A; each note's source table says how much of each was read.
 | 67 | primary papers on fetal hearing, learning and the mother's voice, crown–rump length, sperm transport (added 2026-12-21): Hepper 1991, Hepper & Shahidullah 1994, Querleu 1988, DeCasper & Spence 1986, Kisilevsky & Hains 2011, Papageorghiou 2014, Settlage 1973; about 40 corrections to second-hand figures in earlier notes |
 | 68 | Chamberlain, *Windows to the Womb* (2013) (added 2026-12-21): his claims checked against the held primaries; candidate voices for notes 40/46 |
 | 69 | Nathanielsz, *Life in the Womb* (1999) (added 2026-12-21): the fetal side of starting labour, sheep and primate, marked by species; corrections to notes 04, 24, 27, 43 |
+| 70 | primary papers (added 2026-12-21): de Vries 1987 (the fetal day at 20–22 weeks), Varendi 1996 (amniotic-fluid odour), Nordtveit 2008 (breech), Yehuda 2005 (maternal PTSD, infant cortisol), Stray-Pedersen 1984, Liddell 1991, Clifford 1997 (supportive care after recurrent miscarriage); corrections to notes 05, 27, 34, 62, 68 |
+| 71 | primary papers (added 2026-12-21): Maran 2018 (pelvic floor on MRI in labour), Brimdyr 2015 and Cadwell 2018 (labour drugs, skin-to-skin and suckling in the first hour); corrections to notes 21, 24, 28 |
 
 Notes 22–24 read the files in `primary-papers-2026-11-29/wanted-2026-11-29/`;
 notes 25–28 read the PDFs added by hand on 2026-11-29 to

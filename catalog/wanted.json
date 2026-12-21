@@ -678,29 +678,6 @@
   }
  },
  {
-  "id": "nordtveit-2008",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Nordtveit"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2008
-    ]
-   ]
-  },
-  "container-title": "BMJ",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "breech presentation across generations; relayed in IJPPPM 21 (note 62)"
-  }
- },
- {
   "id": "markert-hla-g",
   "type": "article-journal",
   "author": [
@@ -713,130 +690,6 @@
    "status": "not held",
    "section": "second-hand figures whose primary is not held",
    "why": "HLA-G, the embryo and the mother's immune response; second-hand (note 62)"
-  }
- },
- {
-  "id": "stray-pedersen-1984",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Stray-Pedersen",
-    "given": "B."
-   },
-   {
-    "family": "Stray-Pedersen",
-    "given": "S."
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1984
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "supportive care after recurrent miscarriage (note 62)"
-  }
- },
- {
-  "id": "liddell-1991",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Liddell"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1991
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "supportive care after recurrent miscarriage (note 62)"
-  }
- },
- {
-  "id": "clifford-1997",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Clifford"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1997
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "supportive care after recurrent miscarriage (note 62)"
-  }
- },
- {
-  "id": "yehuda-2005",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Yehuda"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2005
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "maternal PTSD after 11 September, infant cortisol; relayed by House 2009 (note 62)"
-  }
- },
- {
-  "id": "varendi-porter-winberg",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Varendi",
-    "given": "H."
-   },
-   {
-    "family": "Porter",
-    "given": "R. H."
-   },
-   {
-    "family": "Winberg",
-    "given": "J."
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1996
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "amniotic-fluid odour and the breast; note 62 gives 1986 and 1996, check the year"
   }
  },
  {
@@ -1127,28 +980,6 @@
   }
  },
  {
-  "id": "devries-1987",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "de Vries"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1987
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "diurnal rhythm (note 27)"
-  }
- },
- {
   "id": "richards-1992",
   "type": "article-journal",
   "author": [
@@ -1206,60 +1037,6 @@
    "status": "not held",
    "section": "empirical fetal development",
    "why": "with a crown–heel length standard by week: body length after the first trimester is in no source held (notes 23, 27)"
-  }
- },
- {
-  "id": "cadwell-2018",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Cadwell"
-   },
-   {
-    "literal": "Brimdyr"
-   },
-   {
-    "literal": "Phillips"
-   }
-  ],
-  "title": "Mapping, measuring, and analyzing the process of skin-to-skin contact and early breastfeeding in the first hour after birth",
-  "issued": {
-   "date-parts": [
-    [
-     2018
-    ]
-   ]
-  },
-  "container-title": "Breastfeeding Medicine",
-  "volume": "13",
-  "page": "485",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": ""
-  }
- },
- {
-  "id": "brimdyr-2015",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Brimdyr"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2015
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "the nine stages after medicated labour (notes 24, 28)"
   }
  },
  {
@@ -1401,31 +1178,6 @@
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
    "why": "watch it: Nir 2002's only in-vivo source for the rotating egg (note 25); NOVA broadcast 1983"
-  }
- },
- {
-  "id": "maran-2018",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Maran"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2018
-    ]
-   ]
-  },
-  "container-title": "Surgical and Radiologic Anatomy",
-  "volume": "40",
-  "page": "371",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": "companion to Ami 2019 (notes 21, 28)"
   }
  },
  {

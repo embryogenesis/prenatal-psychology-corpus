@@ -15,7 +15,7 @@ author and a year, because the notes cite them that way.
 
 This is the consolidated list. The full per-topic lists stay in the notes:
 the "Wanted" sections of notes 29–39 (with DOIs), "Still unanswered / wanted"
-in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 and 40–69.
+in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 and 40–71.
 
 ## Held but not readable
 
@@ -53,11 +53,7 @@ Relayed in notes 62 and 65; use only after the primary is read.
 
 | pri | item | why |
 | --- | --- | --- |
-| 2 | Nordtveit et al., *BMJ* 2008 (breech presentation across generations) | relayed in IJPPPM 21 (note 62) |
 | 2 | Markert et al. (HLA-G, the embryo and the mother's immune response) | reported from Jena, second-hand (note 62) |
-| 2 | Stray-Pedersen & Stray-Pedersen 1984 (supportive care after recurrent miscarriage); Liddell 1991; Clifford 1997 | note 62 |
-| 2 | Yehuda et al. 2005 (maternal PTSD after 11 September, infant cortisol) | relayed by House 2009 (note 62) |
-| 2 | Varendi, Porter & Winberg (amniotic-fluid odour and the breast; note 62 gives 1986 and 1996) | the "23 of 30 newborns" figure is second-hand; check the year |
 | 2 | EWG 2005, cord blood of 10 US babies, 287 industrial chemicals | quoted in Adzema, *Funny God* notes (note 65) |
 
 ### Phenomenological embryology
@@ -80,9 +76,8 @@ Relayed in notes 62 and 65; use only after the primary is read.
 | pri | item | why |
 | --- | --- | --- |
 | 2 | Glover 1999 | maternal–fetal cortisol |
-| 2 | de Vries 1987 (diurnal rhythm); Richards 1992; Gagnon 1992 | fetal rest–activity and the primary sound-level studies (note 27) |
+| 2 | Richards 1992; Gagnon 1992 | fetal rest–activity and the primary sound-level studies (note 27) |
 | 2 | INTERGROWTH-21st appendix tables; a crown–heel length standard by week | body length by week after the first trimester is in no source held (notes 23, 27); the crown–rump standard is held (note 67) |
-| 2 | Cadwell et al. 2018; Brimdyr et al. 2015 | further measured timings of the nine stages after birth, incl. after medicated labour (notes 24, 28) |
 | 3 | Parncutt 2015/2016; Teie 2016; López-Teijón 2015 | the intrauterine sound world, for audio |
 | 3 | Magann 2001 (amniotic fluid volume) | Magann 2011 and 2021 are held. Not openly available |
 
@@ -97,7 +92,7 @@ due date in note 30 §14.
 | 1 | An independent 3D measurement of the human sperm's head-roll direction (neither the Corkidi nor the Kaupp/Gong laboratory) | Corkidi 2023 against Gong 2021, unresolved (notes 19, 22 §4) |
 | 1 | Human data on cumulus size at ovulation, sperm numbers at the egg in a woman, the path through the human zona, zona-crossing and fusion times, how long the calcium pulses go on, flow and temperature in a woman's tube | the opening scenes' counts and tempi rest on mouse and hamster (notes 07, 29) |
 | 2 | A human time-lapse hatching series; a measured blastocyst diameter and zona thickness by stage | Istanbul 2025 Table 1 stops at the expanded blastocyst (note 20 §3) |
-| 2 | A measured sequence of the cardinal movements (any imaging or tracking of descent and rotation over time); Maran et al. 2018, the companion to Ami 2019; Bamberg 2016 | the MRI births held are snapshots (notes 21, 24, 28) |
+| 2 | A measured sequence of the cardinal movements (any imaging or tracking of descent and rotation over time); Bamberg 2016 | the MRI births held are snapshots (notes 21, 24, 28) |
 | 2 | Braaksma 1970 | the source behind the uterine pressure amplitudes (note 25) |
 | 2 | Jarvis 2016b, "Estimating limits for natural human embryo mortality" | the basis of his 10–40 % and 40–60 % ranges (note 23) |
 | 2 | Baskett & Nagele 2000; Loytved & Fleming 2016; ACOG Committee Opinions 579 and 700; Spong 2013; Khambalia 2013; Mongelli 1996 | the history of the due-date rule, the definition of term, the share of births on the day (note 30 §14) |
