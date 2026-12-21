@@ -9,7 +9,9 @@ sections remain the full lists.
 
 ## Held but not yet readable
 
-Cleared 2026-12-19: the Janus *Erscheinungsweisen* volumes, both Harms books
+Read 2026-12-21: the 35 videos (31 found; note 63), the IJPPPM full texts
+(notes 60–62), Grof (7), Adzema (4), Somé (3), Graf (notes 64, 65); what
+remains is below. Cleared 2026-12-19: the Janus *Erscheinungsweisen* volumes, both Harms books
 and Auhagen-Stephanos were already OCR'd and read (note 15, note 50); Janus,
 *Das Seelenleben des Ungeborenen*, re-read by OCR; 479 IJPPPM stubs replaced
 by full texts from the publisher, Renggli's four papers among them; 35 videos
@@ -22,7 +24,12 @@ them, not read. See `CATALOG.md` for each.
 | --- | --- | --- | --- |
 | 3 | Leslie Petruk, "Where Family Systems Meets Attachment" (video, 2025) | the file has no sound track | download it again |
 | 3 | IJPPPM 10/2, Panthuraamphorn | the publisher's site has no full text | ask ISPPM or the publisher |
-| 3 | Extracted 2026-12-19 but not yet read: 35 video transcripts, the IJPPPM full texts, Grof (7), Adzema (4), Somé (3), Graf | text held, no reading note | read when a question calls for them |
+| 2 | Ogikubo, "Smiles from the Womb" (video; transcript `stt_*` failed) | audio is Japanese, the STT ran as English and gave romanised nonsense (note 63) | transcribe again with the language set to Japanese |
+| 3 | four of the 35 videos counted as transcribed 2026-12-19 | only 31 `stt_` files exist under `doku/` (note 63); the other four may be Petruk, Terry's 2026 series (subtitles) or not yet copied | find which four; transcribe or copy |
+| 3 | `PP_20_3-4_CongressReport` (IJPPPM) | font-garbled extraction, about 43 readable words in 35 kB (note 62) | OCR the PDF |
+| 3 | Magli/Jones ESHRE atlas (`anat/magli-jones-…`) | two-column extraction interleaved line by line; sentences not searchable (note 66) | second extraction without `-layout`, or OCR |
+| 3 | Carman, *Cosmic Cradle* (`womb/carman-cosmic-cradle`) | extraction lost the "fi" and "ff" ligatures; phrase searches fail (note 66) | re-extract from another copy or OCR |
+| 2 | IJPPPM papers worth a later pass for the piece, not read: Verny 8/3; Buchholz 11/1; Hungar 8/1; Mothander 11/1; Nesci et al. 8/2; Dolto-Tolitch 9/2 | triaged out of note 61 by abstract only | read when the matching chapter is worked |
 
 ## Not held
 
@@ -40,6 +47,19 @@ them, not read. See `CATALOG.md` for each.
 | 2 | Barbara Schlochow, *Gesucht: mein verlorener Zwilling* (2007) | Renggli's recommended twin book |
 | 3 | Frank Lake, *Tight Corners in Pastoral Counselling* and research reports 1978–79; Francis Mott, *The Universal Design of Creation* (1964), *Mythology of the Prenatal Life* (1960); Maret, *The Prenatal Person*; Fodor; Peerbolte; Laing, *The Facts of Life* | the trunk of the lineage |
 | 3 | Menzam-Sills, dissertation "Dancing Our Birth"; Myrna Martin's video series; Kate White's descriptions at ppncenter.com | |
+
+### Second-hand figures whose primary is not held
+
+Relayed in notes 62 and 65; use only after the primary is read.
+
+| pri | item | why |
+| --- | --- | --- |
+| 2 | Nordtveit et al., *BMJ* 2008 (breech presentation across generations) | relayed in IJPPPM 21 (note 62) |
+| 2 | Markert et al. (HLA-G, embryo and the mother's immune response) | reported from Jena, second-hand (note 62) |
+| 2 | Stray-Pedersen & Stray-Pedersen 1984 (supportive care after recurrent miscarriage); Liddell 1991; Clifford 1997 | note 62 |
+| 2 | Yehuda et al. 2005 (maternal PTSD after 11 September, infant cortisol) | relayed by House 2009 (note 62) |
+| 2 | Varendi, Porter & Winberg (amniotic-fluid odour and the breast; note 62 gives 1986 and 1996) | "23 of 30 newborns" figure, second-hand; check year |
+| 2 | EWG 2005, cord blood of 10 US babies, 287 industrial chemicals | quoted in Adzema, *Funny God* notes (note 65) |
 
 ### Phenomenological embryology
 

@@ -140,6 +140,23 @@ As in note 40 (chapter → ids in `../catalog/MOMENTS.md`), with no new proposal
 | KAF-KW | Kafkalides, The Knowledge of the Womb, 1995 | Athanassios Kafkalides, The Knowledge of the Womb: Autopsychognosia with Psychedelic Drugs, transl. Sandra Morris (first Greek edition 1980; English edition 1995) | `prenatal/kafkalides-knowledge-of-the-womb.txt` | whole book read (corpus note 52, entries K03, K08, K09) | 3 |
 | NEW | Newton, Journey of Souls | Michael Newton, Journey of Souls: Case Studies of Life Between Lives, Llewellyn (edition and year not printed in the copy read) | `spirit/newton-journey-of-souls.txt` | Introduction, chs. 12–15 and Conclusion read in full, the rest by search (corpus note 58). What adults said under hypnosis in answer to the hypnotist’s questions; a lineage source | 21 |
 | MAK | Makichen, Spirit Babies, 2005 | Walter Makichen, Spirit Babies: How to Communicate with the Child You’re Meant to Have, Delta Trade Paperbacks (Bantam Dell), 2005 | `spirit/makichen-spirit-babies.txt` | whole book read (corpus note 57). Clients’ and parents’ own words as a clairvoyant quotes them; none is a regression; a lineage source | 25 |
+| SAH-94 | Sahlberg, Die Wiedergeburt aus dem Herzen, 1994 | Oskar N. Sahlberg, ‘Die Wiedergeburt aus dem Herzen. Heilung durch Neugestaltung von Empfängnis, Einnistung, Geburt’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 6 No. 3 (1994) 413-433 | `ijpppm/PP_06_3_Sahlberg.txt` | corpus note 60 (`pre.ancestral`); the quotation as the note gives it | 1 |
+| BLA-94 | Blazy, Der Keim, der ich war, 1994 | Helga Blazy, ‘Der Keim, der ich war – das Kind, das ich wünsche’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 6 No. 4 (1994) 541-545 | `ijpppm/PP_06_4_Blazy.txt` | corpus note 60 (`pre.ancestral`); the quotation as the note gives it. The “[…]” inside the quotation is a running head of the printed page that the extraction places inside the sentence, not words left out; the app joins the sentence (tools/lib/corrections.mjs) | 1 |
+| STA-91 | Staude, The Trauma of Premature Birth, 1991 | J.-R. Staude, ‘The Trauma of Premature Birth and Its Impact in Adult Life: “The Man Who Couldn’t Stop Running Away”’, International Journal of Prenatal and Perinatal Studies Vol. 3 (1991) 97-110 | `ijpppm/PP_03_1-2_Staude.txt` | corpus note 60 (`con.sperm-journey`, `imp.implantation`); the quotations as the note gives them | 2 |
+| TUR-91 | Turner and Turner, Prebirth Memory Therapy, 1991 | J.-R. Turner and T. Turner, ‘Prebirth Memory Therapy’, International Journal of Prenatal and Perinatal Studies Vol. 3 (1991) 111-117 | `ijpppm/PP_03_1-2_Turner.txt` | corpus note 60 (`post.premature`); the quotation as the note gives it | 1 |
+| LAG-93 | LaGoy, The Loss of a Twin In Utero, 1993 | L. LaGoy, ‘The Loss of a Twin In Utero's Affect on Pre-Natal and Post-Natal Bonding’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 5 No. 4 (1993) 439-444 | `ijpppm/PP_05_4_LaGoy.txt` | corpus note 60 (`imp.twin-loss`); the quotation as the note gives it | 1 |
+| VER-95 | Verny, Working with Pre- and Perinatal Material in Psychotherapy, 1995 | Thomas R. Verny, ‘Working with Pre- and Perinatal Material in Psychotherapy’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 7 No. 3 (1995) 271-284, quoting R. D. Laing, The Facts of Life (1976) | `ijpppm/PP_07_3_Verny.txt` | corpus note 61 (`tube.cleavage`); the quotation as the note gives it | 1 |
+| REI-95 | Reiter, Pränatale Wurzeln phobischer Ängste, 1995 | Alfons Reiter, ‘Pränatale Wurzeln phobischer Ängste. Kasuistik eines seriellen Traumas des “Nicht-gewollt-Seins”’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 7 No. 4 (1995) 509-528 | `ijpppm/PP_07_4_Reiter.txt` | corpus note 61 (`emb.*` to `emb.limbs-face`); the quotations as the note gives them | 2 |
+| AUH-09 | Auhagen-Stephanos, Biologie ohne Begehren, 2009 | Ute Auhagen-Stephanos, ‘Biologie ohne Begehren – von der Bestellung zum Wunsch’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 21 No. 3/4 (2009) 252-262 | `ijpppm/PP_21_3-4_Auhagen2.txt` | corpus note 62 (`con.assisted`); the quotation as the note gives it | 1 |
+| HOC-08B | Hochauf, Zur Spezifik pränataler Traumatisierungen, 2008 | Renate Hochauf, Zur Spezifik pränataler Traumatisierungen und deren Bearbeitung in der Therapie erwachsener Patienten, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 20 No. 3/4 (2008) 269-282 (the paper of HOC-08; a second passage) | `ijpppm/PP_20_3-4_Hochauf.txt` | corpus note 62 (`emb.limbs-face`); the quotation as the note gives it | 1 |
+| UNF-99 | Unfried, Erfahrungsbilanz der Behandlung von Kindern mit prä- und perinatalen Traumen, 1999 | Natascha Unfried, ‘Erfahrungsbilanz der Behandlung von Kindern mit prä- und perinatalen Traumen’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 11 No. 4 (1999) 519-528 | `ijpppm/PP_11_4_Unfried.txt` | corpus note 62 (`birth.interventions` / `birth.complications`); the quotations as the note gives them | 1 |
+| MCV-00 | McVey et al., An Intervention to Reduce Distress in Mothers of Very Preterm Babies, 2000 | Cynthia J. McVey, Catherine A. Niven, Samuel A. Ibhanesebhor and Layla AlRoomi, ‘An Intervention to Reduce Distress in Mothers of Very Preterm Babies’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 12 No. 1 (2000) 97-107 | `ijpppm/PP_12_1_McVey.txt` | corpus note 62 (`post.premature`); the quotation as the note gives it | 1 |
+| SILLS-BB2 | Sills, Being and Becoming 2 | Franklyn Sills, “Being and Becoming” talk 2: The Relational Field, transcript | `doku/stt_Being_and_Becoming_-_2_-_The_Relational_Field.txt` | corpus note 63 (SB); the quotations as the note gives them | 1 |
+| IB-BA | Interview on bonding analysis (Meyer-Fritsch) | ‘Interview über das Erleben in der Bindungsanalyse’, Wiltrud Meyer-Fritsch interviewing two mothers, Sarah Sommer and ‘Sabrina’, video transcript (year not given) | `doku/stt_Interview_uber_das_Erleben_in_der_Bindungsanalyse-_wie_wir_die_Methode_fuhlbar_machen.txt` | corpus note 63 (IB); the quotation as the note gives it | 1 |
+| HOB | The Healing of Birth (film) | The Healing of Birth: Invitation to Intimacy, documentary film (year not stated), transcript | `doku/stt_The_Healing_of_Birth_-_Invitation_to_Intimacy.txt` | corpus note 63 (HOB); the quotation as the note gives it | 1 |
+| AMB-53 | All My Babies (film), 1953 | All My Babies, a training film for Georgia midwives by George C. Stoney, 1953, transcript | `doku/stt_All_My_Babies_(1953)_George_C_Stoney.txt` | corpus note 63 (AMB); the quotation as the note gives it | 1 |
+| GROF-AS | Grof, The Adventure of Self-Discovery, 1988 | Stanislav Grof, The Adventure of Self-Discovery, SUNY 1988 | `trauma/grof-adventure-of-self-discovery.txt` | corpus note 64 (`fet.umbilical`); the quotation as the note gives it | 1 |
+| VSL-81 | Verny, The Secret Life of the Unborn Child, 1981 | Thomas Verny with John Kelly, The Secret Life of the Unborn Child, 1981 | `womb/verny-secret-life-of-the-unborn-child.txt` | corpus note 66 (`fet.hearing`); the quotation as the note gives it | 1 |
 
 ## Dropped in curation
 
@@ -173,7 +190,7 @@ Mined, checked, and left out. None of them is in the journey.
 
 ## 0 Before
 
-32 entries added to the 6 of note 40: 28 verbatim, 4 invented by us.
+34 entries added to the 6 of note 40: 30 verbatim, 4 invented by us.
 
 > I know for myself, there was a choice to come into the Creation. … In my memory I did not choose the family I was born into. It felt as if I was sent to that family.
 
@@ -348,6 +365,18 @@ speaker: a (not a regression) · in plain words: a woman, of what she saw in a m
 — MAK: Walter Makichen, Spirit Babies: How to Communicate with the Child You’re Meant to Have, Delta Trade Paperbacks (Bantam Dell), 2005, Chapter 4: Why Can’t We Get Pregnant?, section ‘Past Lives and the Conception Contract’
 speaker: s (not a regression) · in plain words: a mother, of her six-year-old daughter, as she told the author · setting: A small child’s own words as her mother reported them to the author almost eight years after the reading, when the girl was six: not a regression, no session. The author tells that Cecily died about a month after the reading and the girl was born later, so the girl cannot have met her. Reported twice over (mother to author, author to reader). · assigned by: doubtful (the child’s words are about a time before her birth only on the author’s reading) · quality (mine): knowing before meeting
 
+> Sie ist in ihrer Mutter, als eine rötliche Eizelle, groß wie ein Zimmer, eine schwebende Qualle, leicht schwingende Schleier, mit einem Liebestraum darin
+
+gloss: She is in her mother, as a reddish egg cell, as large as a room, a floating jellyfish, gently swaying veils, with a dream of love inside it
+— SAH-94: Oskar N. Sahlberg, ‘Die Wiedergeburt aus dem Herzen. Heilung durch Neugestaltung von Empfängnis, Einnistung, Geburt’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 6 No. 3 (1994) 413-433, p. 427, his fourteenth session
+speaker: c · in plain words: an author, of his own breathwork session · setting: Holotropic breathwork in a group, after Grof, his fourteenth session. As a baby in his mother's arm he looks through her eyes and sees her as an egg cell inside her own mother, met by her father; later in the session he hears ‘Ich liebe dich’ in two voices · assigned by: the author; the image of his mother's beginning inside his grandmother is his · quality (mine): floating, a dream of love
+
+> Wäre er am Leben geblieben, […] wäre ich nicht da.
+
+gloss: If he had stayed alive, […] I would not be here.
+— BLA-94: Helga Blazy, ‘Der Keim, der ich war – das Kind, das ich wünsche’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 6 No. 4 (1994) 541-545, pp. 544-545
+speaker: a (not a regression) · in plain words: a woman, in a first talk with a psychotherapist · setting: A woman in her mid-twenties, in a first psychotherapy interview. She had recently learned that her mother lost a son in the sixth month of pregnancy before her; this is her own conclusion. · assigned by: the woman herself (what came before her) · quality (mine): here in a lost brother's place
+
 ## 1 Parents
 
 6 entries added to the 3 of note 40: 5 verbatim, 1 invented by us.
@@ -388,7 +417,7 @@ speaker: a (not a regression) · in plain words: a woman planning a first child,
 
 ## 2 Sperm
 
-4 entries added to the 7 of note 40: 4 verbatim, 0 invented by us.
+5 entries added to the 7 of note 40: 5 verbatim, 0 invented by us.
 
 > I had the feeling of being propelled through space and time toward some unknown goal; I had a very vague awareness of the final destination, but the mission appeared to be one of utmost importance.
 
@@ -409,6 +438,11 @@ speaker: s (not a regression) · in plain words: a six-year-old boy, as the auth
 
 — EM-HB-INF: William R. Emerson, ‘Psychotherapy with Infants and Children’, in K. Evertz et al. (eds.), Handbook of Prenatal and Perinatal Psychology, Springer 2021, case ‘Ben’, Fig. 3a
 speaker: a · in plain words: a seven-year-old boy, in a play session, as the therapist records it · setting: A child in a therapy session, not an adult’s regression. Play-womb regression and drawing; Ben, a 7-year-old British boy, parents recently separated; his verbatim words as Emerson records them · assigned by: the therapist (Emerson) reads the rocket as a sperm and the planet as the egg · quality (mine): urgent, racing
+
+> The sperm was weak and exhausted, swimming to the egg. It barely made it and almost gave up en route.
+
+— STA-91: J.-R. Staude, ‘The Trauma of Premature Birth and Its Impact in Adult Life: “The Man Who Couldn’t Stop Running Away”’, International Journal of Prenatal and Perinatal Studies Vol. 3 (1991) 97-110, p. 104
+speaker: a · in plain words: a man, answering a guided question about his beginning · setting: R., a man of 45, in work with Turner's Prebirth Analysis Matrix, whose guided questions name each stage; his answer as the author prints it · assigned by: the method (the question names the stage) · quality (mine): tired, nearly giving up
 
 ## 3 Egg
 
@@ -530,7 +564,7 @@ speaker: a (not a regression) · in plain words: a woman, of a dream, as a clair
 
 ## 6 Tube
 
-5 entries added to the 3 of note 40: 3 verbatim, 2 invented by us.
+7 entries added to the 3 of note 40: 5 verbatim, 2 invented by us.
 
 > In a condensed and accelerated way, I experienced embryogenesis following conception. There was again the full conscious awareness of biochemical processes, cellular divisions, and tissue growth.
 
@@ -564,9 +598,20 @@ gloss: I have five brothers and three sisters. My other brothers and sisters are
 — AS-17: Ute Auhagen-Stephanos, Der Mutter-Embryo-Dialog: Fruchtbarkeit und Unfruchtbarkeit im Spiegel der Psychotherapie, Psychosozial-Verlag, 2017
 speaker: s (not a regression) · in plain words: a small boy, after a dream, as a therapist’s observation is cited · setting: A small child’s own words as an adult reported them, not a regression. A 4.5-year-old IVF twin child after a dream, answering his mother; observed by Karlton Terry (2004), as cited by Auhagen-Stephanos; the mother confirmed seven frozen embryos · assigned by: Terry and the author link it to the frozen embryos; the child does not · quality (mine): cold, sad siblings
 
+> I do not feel myself to have a front, back, up, down, or laterality. I float, fly, spin. Sensations come from everywhere. It is as though all I am is a spherical eye.
+
+— VER-95: Thomas R. Verny, ‘Working with Pre- and Perinatal Material in Psychotherapy’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 7 No. 3 (1995) 271-284, PDF p. 6, quoting R. D. Laing, The Facts of Life (1976)
+speaker: b · in plain words: R. D. Laing, putting into words what adults say or dream, as Verny quotes him · setting: Not one person's session: Laing's first-person summary of what adults describe, or dream, of themselves as a sphere, a ball, a balloon with no arms and no legs, quoted by Verny · assigned by: Verny, to his ‘oviduct stage’ · quality (mine): no front, no back, all eye
+
+> wie wenn ein Angehöriger verreist, und man hat keine Ahnung, wie es dort ist.
+
+gloss: as when a relative goes travelling and you have no idea what it is like there.
+— AUH-09: Ute Auhagen-Stephanos, ‘Biologie ohne Begehren – von der Bestellung zum Wunsch’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 21 No. 3/4 (2009) 252-262, p. 259
+speaker: a (not a regression) · in plain words: a woman in IVF, at the retrieval of her eggs · setting: Dagmar, in her mid-thirties, both tubes blocked, after two failed IVF cycles, in the author's guided mother–embryo dialogue; what she said at the retrieval of her eggs. Pregnant later, she still missed, in the author's words, the embryo's five days in the laboratory · assigned by: the woman herself (her eggs leaving her body); chapter 6, the days in the dish in place of the tube, is ours · quality (mine): letting go, not knowing
+
 ## 7 Implantation
 
-11 entries added to the 4 of note 40: 7 verbatim, 4 invented by us.
+13 entries added to the 4 of note 40: 9 verbatim, 4 invented by us.
 
 > I went along this trail and it suddenly felt really scary, like there was like a something like a grave. I felt like I was in a cemetery and felt like i needed to move somewhere else
 
@@ -636,9 +681,19 @@ basis: a 40-year-old client passes through a regression with a focus on her nida
 speaker: b · in plain words: Invented by us, after a therapist’s summary of a woman’s regression · setting: Deep regression focused on nidation; a 40-year-old woman, as the author summarises it (a drawing by her is mentioned); her mother's war experiences are named as the source of the panic · assigned by: the therapist-author, by the regression's focus · quality (mine): alone, barely holding
 warrant: the sentence is ours; only the basis is the source’s. Register `psychological`, warrant `invented-after-narration`.
 
+> Had problems getting anchored. At first as the egg settled it scorched the earth below it, rather like a spaceship landing. … Once I took root, I transformed into a beautiful big tree.
+
+— STA-91: J.-R. Staude, ‘The Trauma of Premature Birth and Its Impact in Adult Life: “The Man Who Couldn’t Stop Running Away”’, International Journal of Prenatal and Perinatal Studies Vol. 3 (1991) 97-110, p. 104
+speaker: a · in plain words: a man, answering a guided question about his beginning · setting: R., a man of 45, in work with Turner's Prebirth Analysis Matrix, whose guided questions name each stage; his answer as the author prints it · assigned by: the method (the question names the stage) · quality (mine): scorched, then rooted
+
+> Thank you for keeping me.
+
+— LAG-93: L. LaGoy, ‘The Loss of a Twin In Utero's Affect on Pre-Natal and Post-Natal Bonding’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 5 No. 4 (1993) 439-444, p. 442, Case 2
+speaker: a · in plain words: a small boy, to his mother, in a play-therapy session · setting: A child in play therapy, not an adult's regression. G. J., a second-born boy (his age is not given; the practice sees children from 14 months to nine years), sitting on his mother's lap after the therapist told him the ‘story’ of his play, which she reads as the loss of a twin. At the end of an earlier, quiet session he had said ‘I didn’t die’; no twin was confirmed medically · assigned by: the therapist, who reads a lost twin in the child's play · quality (mine): thankful, kept
+
 ## 8 First form
 
-4 entries added to the 1 of note 40: 4 verbatim, 0 invented by us.
+5 entries added to the 1 of note 40: 5 verbatim, 0 invented by us.
 
 > There were numerous tasks to be met and critical periods to overcome. I was witnessing the differentiation of tissues and formation of new organs.
 
@@ -661,6 +716,12 @@ speaker: c (not a regression) · in plain words: a psychoanalyst, of his own beg
 
 — SILLS-BB: R. D. Laing, The Facts of Life (Pantheon, 1976), as quoted in Franklyn Sills, Being and Becoming (North Atlantic Books, 2009), ch. 2 “Sentience and Early Experience”, section “Sentience, Cellular Consciousness, and Memory”
 speaker: c (not a regression) · in plain words: R. D. Laing, writing about himself, as Sills quotes him · setting: R. D. Laing writing about himself (not a regression), quoted by Sills; the ellipsis is in Sills's quotation · assigned by: Laing names the embryological stages in general; placing it at chapter 8 is ours · quality (mine): resonant, wondering
+
+> Ich war ein kleiner Wurm, lag da am Rücken auf einem Blatt. Ich trieb im Wasser in einer wohligen Höhle, wie schwerelos, ein wunderschönes Gefühl.
+
+gloss: I was a little worm, lying on my back on a leaf. I drifted in the water in a cosy cave, as if weightless, a wonderful feeling.
+— REI-95: Alfons Reiter, ‘Pränatale Wurzeln phobischer Ängste. Kasuistik eines seriellen Traumas des “Nicht-gewollt-Seins”’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 7 No. 4 (1995) 509-528, p. 513
+speaker: a · in plain words: a woman in psychoanalysis, telling an inner image · setting: A woman in psychoanalysis for phobias (Salzburg, about 180 hours over three years). At her wish for relaxation the analyst offered the image of a pupa becoming a butterfly; from then on she told an ‘inner film’ that went on from hour to hour. She names no stage; the analyst calls the state embryo-like · assigned by: the analyst (‘embryonal anmutend’); placing it at chapter 8 is ours (doubtful) · quality (mine): weightless, cosy
 
 ## 9 Being found
 
@@ -790,7 +851,7 @@ speaker: a (not a regression) · in plain words: a woman, of an abortion fifteen
 
 ## 10 Becoming a body
 
-1 entries added to the 2 of note 40: 1 verbatim, 0 invented by us.
+3 entries added to the 2 of note 40: 3 verbatim, 0 invented by us.
 
 > Meine eingewachsenen Nägel sind besser geworden, seit in einer Aufstellung mein Embryo spürte, dass sich die Zehennägel vor Angst eindrehen!
 
@@ -798,9 +859,21 @@ gloss: My ingrown nails have got better since, in a constellation, my embryo fel
 — RUP-FT: Franz Ruppert, with co-authors, Frühes Trauma, Klett-Cotta, 2014, ch. 5.9 (Gabriele Hoppe), testimony of a survivor of an abortion attempt
 speaker: a · in plain words: a woman, in writing, after constellation sessions · setting: Written report by a woman after several constellation sessions (a surrogate played her embryo); abortion attempt by her mother in the third month · assigned by: the client, in a constellation · quality (mine): fear in the toes
 
+> Heute war das nicht mehr so angenehm. Heute hatte ich schon Hände. Ich bin so winzig klein, noch durchsichtig.
+
+gloss: Today it wasn't so pleasant any more. Today I already had hands. I am so tiny, still transparent.
+— REI-95: Alfons Reiter, ‘Pränatale Wurzeln phobischer Ängste. Kasuistik eines seriellen Traumas des “Nicht-gewollt-Seins”’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 7 No. 4 (1995) 509-528, p. 513
+speaker: a · in plain words: the same woman, in the next hour · setting: The same woman, the next hour of the inner film that began with the analyst's image of a pupa becoming a butterfly. She doubted it herself: ‘I wouldn't believe anyone who described to me what I'm seeing’, she said a little later · assigned by: the analyst; placing it at chapter 10 (the hands) is ours (doubtful) · quality (mine): tiny, see-through, uneasy
+
+> ein großer Kopf, ein winziger Körper, keine Empfindungen für die Ellenbogengelenke, Sauerstoffmangel, Körperschmerzen – wie vergiftet.
+
+gloss: a big head, a tiny body, no feeling for the elbow joints, lack of oxygen, body pain — as if poisoned.
+— HOC-08B: Renate Hochauf, Zur Spezifik pränataler Traumatisierungen und deren Bearbeitung in der Therapie erwachsener Patienten, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 20 No. 3/4 (2008) 269-282, p. 278
+speaker: a · in plain words: a woman, in imaginative body therapy · setting: A woman of 44 in imaginative body therapy, asked to feel her way into ‘the child’. Her mother had a severe kidney disease and a metabolic crisis early in the pregnancy, and refused a termination · assigned by: the therapist's question; placing it at chapter 10 (a big head, a tiny body) is ours (doubtful) · quality (mine): big head, poisoned
+
 ## 11 Womb
 
-45 entries added to the 22 of note 40: 41 verbatim, 4 invented by us.
+47 entries added to the 22 of note 40: 43 verbatim, 4 invented by us.
 
 > It was dark. Warm. Floating. Tap tap.
 
@@ -1044,9 +1117,19 @@ speaker: a (not a regression) · in plain words: a woman in her second trimester
 — MAK: Walter Makichen, Spirit Babies: How to Communicate with the Child You’re Meant to Have, Delta Trade Paperbacks (Bantam Dell), 2005, Chapter 9: The Birth Shaman, section ‘“You Have to Carry Me”’
 speaker: a (not a regression) · in plain words: a woman in her eighth month, as a clairvoyant quotes her · setting: At a reading with the author in her eighth month. Not a regression; her own report of a feeling. · assigned by: the woman herself (eighth month) · quality (mine): night, whispering
 
+> I was aware of the placentary connection with my mother and clearly sensed the flow of blood through the arterial and venous circuits, the passage of oxygen and nourishment, and the disposal of metabolic products.
+
+— GROF-AS: Stanislav Grof, The Adventure of Self-Discovery, SUNY 1988, p. 14
+speaker: c · in plain words: Stanislav Grof, of one of his own LSD training sessions · setting: From the records of his own psychedelic training sessions (300 µg LSD), as he prints them · assigned by: Grof, to the good womb of his first perinatal matrix · quality (mine): connected, fed
+
+> this may sound strange, but music has been a part of me since before birth.
+
+— VSL-81: Thomas Verny with John Kelly, The Secret Life of the Unborn Child, 1981, ch. 1, p. 22
+speaker: a (not a regression) · in plain words: a conductor, in a radio interview, as Verny retells it · setting: Not a regression: the conductor Boris Brott, heard by Verny in a radio interview. He said he knew certain scores ‘sight unseen’, the cello line above all; his mother, a cellist, found they were the pieces she had played while she was pregnant with him. Told by Verny; not checked · assigned by: Brott himself (before birth) · quality (mine): music known before
+
 ## 12 Birth
 
-37 entries added to the 28 of note 40: 35 verbatim, 2 invented by us.
+39 entries added to the 28 of note 40: 37 verbatim, 2 invented by us.
 
 > I experienced at first a really beautiful, calm breathing rhythm and everything was natural and harmonious. But slowly I felt how an enormous pressure on my body, especially on my left side, became gradually stronger and stronger so that I almost couldn’t stand it any longer.
 
@@ -1247,9 +1330,21 @@ speaker: a (not a regression) · in plain words: a woman, of her labour, as a cl
 — MAK: Walter Makichen, Spirit Babies: How to Communicate with the Child You’re Meant to Have, Delta Trade Paperbacks (Bantam Dell), 2005, Chapter 9: The Birth Shaman, section ‘“You Have to Carry Me”’
 speaker: a (not a regression) · in plain words: a husband, telephoning during his wife’s labour, as a clairvoyant quotes him · setting: A telephone call to the author a little over a month after the reading. He says his wife wants him to ask whether it is time to do the visualisation; the author says yes and the man hangs up in a hurry. The birth followed, two days later by the author’s account. · assigned by: the man himself (the labour) · quality (mine): waiting, helpless
 
+> es wird immer enger - wie erdrückt … ich gehe wie nach Hause
+
+gloss: it gets narrower and narrower — as if crushed … I go as if going home.
+— UNF-99: Natascha Unfried, ‘Erfahrungsbilanz der Behandlung von Kindern mit prä- und perinatalen Traumen’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 11 No. 4 (1999) 519-528, p. 526
+speaker: a · in plain words: a boy of twelve, in a guided regression with his doctor · setting: A child, not an adult: M., 12, in a children's doctor's guided ‘controlled regression’ after Hochauf's method. The second words come at the end, when ‘a man with a mask’ makes the opening · assigned by: the doctor's method · quality (mine): crushed, then home
+
+> du bist verzweifelt und du suchst da den Weg und findest ihn nicht. Und ich kann nur sagen, dass ich bei dir bin.
+
+gloss: You are in despair and you are looking for the way and not finding it. And all I can say is that I am with you.
+— IB-BA: ‘Interview über das Erleben in der Bindungsanalyse’, Wiltrud Meyer-Fritsch with two mothers, video transcript (year not given)
+speaker: a (not a regression) · in plain words: a mother, to her child in labour, as she tells it in an interview · setting: Not a regression: Sarah Sommer, a mother who had gone through bonding analysis, telling of her third birth, after two caesareans. In the labour she could feel, she says, that her daughter was in despair, and this is what she said to her; the birth ended in a caesarean. Speech-to-text transcript · assigned by: the mother (a labour that did not progress) · quality (mine): staying with
+
 ## 13 Arrival
 
-30 entries added to the 7 of note 40: 25 verbatim, 5 invented by us.
+36 entries added to the 7 of note 40: 31 verbatim, 5 invented by us.
 
 > I dreamt that I was a small baby and somebody or other was hitting me on my bare back. This gave me a terrible shock. I was very small, no bigger than a doll, and the shock was like flames of light which shot into my brain.
 
@@ -1427,9 +1522,34 @@ speaker: a · in plain words: a woman under hypnosis, as her hypnotist quotes he
 — NEW: Michael Newton, Journey of Souls: Case Studies of Life Between Lives, Llewellyn (edition and year not printed in the copy read), ch. 15 “Rebirth”, Case 29
 speaker: a · in plain words: a woman under hypnosis, as her hypnotist quotes her · setting: Hypnosis session with Michael Newton (“Dr. N”), as printed in his book; a woman (Newton: “the soul of a woman”); age not given; she places her current life in the twentieth century. Question put before the answer: “So, will you have fleeting thoughts of other lives as a child?” · assigned by: The subject (first years); chapter 13 is ours. The question is leading (“other lives”). · quality (mine): playful, fading
 
+> I’m terribly lonely and most of all feel fear! My hands are wet and I can hardly breathe. There is fear I will die if the incubator is not there. … I completely realize that I did it! I am alive so I’m strong enough!
+
+— TUR-91: J.-R. Turner and T. Turner, ‘Prebirth Memory Therapy’, International Journal of Prenatal and Perinatal Studies Vol. 3 (1991) 111-117, p. 117
+speaker: a · in plain words: a woman born two months early, in a letter after her sessions · setting: A woman born two months early, writing to the authors after work with Turner's Prebirth Analysis Matrix, whose guided questions name each stage down to the crib or the incubator · assigned by: the method (the question names the stage) · quality (mine): afraid, then strong
+
+> I felt useful having left the baby something from me and that he can hear my voice and know I and his family love him.
+
+— MCV-00: Cynthia J. McVey, Catherine A. Niven, Samuel A. Ibhanesebhor and Layla AlRoomi, ‘An Intervention to Reduce Distress in Mothers of Very Preterm Babies’, Int. J. Prenatal and Perinatal Psychology and Medicine Vol. 12 No. 1 (2000) 97-107, p. 105
+speaker: a (not a regression) · in plain words: a mother of a very premature baby, in a study · setting: Not a regression: a mother in a Glasgow study of babies born at 23 to 30 weeks. The mothers recorded about five minutes of their own voice, to be played to the baby in the incubator while they were away. Their anxiety fell; what the babies did was not measured · assigned by: the study (the weeks in intensive care) · quality (mine): useful, there from afar
+
+> And I experienced my mom's womb as smothering, just flooding me with anxiety and and and and and unfortunately hateful, which it wasn't. Little ones don't have the ability to contextualize their experience. … However, it wasn't all bad news because my mom did love me. I just couldn't feel it.
+
+— SILLS-BB2: Franklyn Sills, “Being and Becoming” talk 2: The Relational Field, transcript
+speaker: c (not a regression) · in plain words: a craniosacral teacher, of his own beginning, in a talk · setting: Told in a talk, not in a session. Franklyn Sills, born two months early, put into an incubator and not touched for a month, by his own account; he says that only at thirty-two could he receive his mother's love. Speech-to-text transcript, with the speaker's repetitions · assigned by: himself · quality (mine): loved, and not able to feel it
+
+> And I think I'm angry too. I'm angry that the arms that took me out of there weren't hers.
+
+— HOB: The Healing of Birth: Invitation to Intimacy, documentary film (year not stated), transcript
+speaker: a · in plain words: an adopted woman, in a therapeutic group, in a film · setting: Teresa, adopted and separated from her mother at birth, speaking of her birth in a therapeutic group shown in the film; just before, she says she did not want to live without her mother. The film says only that her mother may have died; that is not established. Speech-to-text transcript · assigned by: the woman herself (the moment after birth) · quality (mine): angry, the wrong arms
+
+> Hold still now, honey baby. I'm about ready to cut you loose.
+
+— AMB-53: All My Babies, a training film for Georgia midwives by George C. Stoney, 1953, transcript
+speaker: a (not a regression) · in plain words: a midwife, to a newborn, in a film of 1953 · setting: Not a regression: the midwife ‘Miss Mary’ of Albany, Georgia, at a home birth, speaking to the baby as she cuts the cord, in a training film; what it shows is the practice of 1953. Speech-to-text transcript · assigned by: the film (the cutting of the cord) · quality (mine): unhurried, tender
+
 ## Verification
 
 All 133 verbatim quotations and all 32 basis passages in this note were checked by a script that normalises whitespace and Unicode (NFC) and requires an
 exact substring match in the source file (also with line-end hyphens joined, where the file has them); passages with ` … ` were checked segment by segment,
-each segment within 600 characters of the one before. Result: 165 of 165 found. Three verbatim entries from Kafkalides (KAF-KW; chapters 5 and 11) were added later and checked the same way: 3 of 3 found; the note then held 136 verbatim quotations and 168 entries. On 2026-12-13, 46 verbatim entries were added from Newton (NEW, 21) and Makichen (MAK, 25), each checked the same way against its extract in corpus notes 58 and 57: 46 of 46 found; the note now holds 182 verbatim quotations and 214 entries. Every invented sentence was counted: at most 35 words.
+each segment within 600 characters of the one before. Result: 165 of 165 found. Three verbatim entries from Kafkalides (KAF-KW; chapters 5 and 11) were added later and checked the same way: 3 of 3 found; the note then held 136 verbatim quotations and 168 entries. On 2026-12-13, 46 verbatim entries were added from Newton (NEW, 21) and Makichen (MAK, 25), each checked the same way against its extract in corpus notes 58 and 57: 46 of 46 found; the note then held 182 verbatim quotations and 214 entries. On 2026-12-21, 19 verbatim entries were added from the reading notes 60 to 66 (IJPPPM full texts, video transcripts, Grof, new books; source ids SAH-94 to VSL-81 in the table), each taken as the reading note gives it and checked the same way against its extract in the library (the speech-to-text transcripts with their “Speaker N:” labels left out): 19 of 19 found; tools/verify-voices.mjs also checks each of them against the reading note its source row names. The note now holds 201 verbatim quotations and 233 entries. Every invented sentence was counted: at most 35 words.
 Not checked by script: the setting lines, the plain-words fields and the sources table, which are the curators’ words around the quotations.
