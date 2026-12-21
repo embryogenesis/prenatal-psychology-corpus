@@ -7,6 +7,7 @@
 //   - a source id is defined twice, or a record lacks its id, note, key or citation;
 //   - a quotation names no source, or a source that does not resolve; an invented text gives no basis;
 //   - a register or warrant is not one of the allowed values; a moment id is not in catalog/MOMENTS.md;
+//   - catalog/wanted.json: an id twice, an unknown type, priority or status, an entry with neither title nor author;
 //   - with the library present: a verbatim quotation (or the basis of an invented one) is not found in it.
 // Gaps (listed, exit code 0 unless --strict): a quotation without a register or without a warrant.
 //
@@ -61,7 +62,23 @@ for (const q of quotations) {
   if (!q.warrant.length) gaps.push(`${at}: no warrant`);
 }
 
-// 4. verbatim, against the library
+// 4. the wanted list (catalog/wanted.json, CSL-JSON kept by hand beside WANTED.md)
+{
+  const TYPES = ['book', 'chapter', 'article-journal', 'thesis', 'report', 'manuscript', 'document', 'motion_picture', 'dataset'];
+  const seenW = new Set();
+  for (const w of JSON.parse(fs.readFileSync(path.join(root, 'catalog/wanted.json'), 'utf8'))) {
+    const at = `catalog/wanted.json ${w.id ?? '?'}`;
+    if (!w.id || seenW.has(w.id)) err(`${at}: id missing or twice`);
+    seenW.add(w.id);
+    if (!TYPES.includes(w.type)) err(`${at}: type "${w.type}" is not one of ${TYPES.join(', ')}`);
+    if (!w.title && !w.author && !w.editor) err(`${at}: neither title nor author`);
+    if (![1, 2, 3].includes(w.custom?.priority)) err(`${at}: priority must be 1, 2 or 3`);
+    if (!['not held', 'held-unreadable'].includes(w.custom?.status)) err(`${at}: status must be "not held" or "held-unreadable"`);
+    if (w.DOI && !/^10\.\d{4,}\//.test(w.DOI)) err(`${at}: DOI "${w.DOI}" is not a DOI`);
+  }
+}
+
+// 5. verbatim, against the library
 const LIB = process.env.LIBRARY_DIR ?? path.resolve(root, '../library');
 let libNote = '';
 if (args.has('--no-library')) libNote = 'library check skipped (--no-library)';

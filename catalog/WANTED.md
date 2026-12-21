@@ -7,9 +7,15 @@ listed; what has been obtained is in `CATALOG.md` and the notes that read it.
 Priority: **1** blocks a design decision or a claim the piece will show;
 **2** would strengthen a section; **3** background.
 
+`wanted.json` beside this file holds the works below as a bibliography in
+CSL-JSON (for Zotero, Pandoc and the like), with priority, status and reason
+under `custom`; change both together. Wants that are not a work (a measured
+sequence, human data on a count) stand only here. Many entries have only an
+author and a year, because the notes cite them that way.
+
 This is the consolidated list. The full per-topic lists stay in the notes:
 the "Wanted" sections of notes 29–39 (with DOIs), "Still unanswered / wanted"
-in note 43, and the "Leads" sections of notes 01–28 and 40–66.
+in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 and 40–69.
 
 ## Held but not readable
 
@@ -73,10 +79,9 @@ Relayed in notes 62 and 65; use only after the primary is read.
 
 | pri | item | why |
 | --- | --- | --- |
-| 2 | Hepper 1991; DeCasper & Spence 1986; Kisilevsky & Hains 2011; Glover | hearing, learning, maternal stress — the best-evidenced items of the fetal period. Not openly available |
-| 2 | de Vries 1987 (diurnal rhythm); Hepper & Shahidullah 1994; Querleu 1988; Richards 1992; Gagnon | fetal rest–activity and the primary hearing and sound-level studies (note 27) |
-| 2 | INTERGROWTH-21st appendix tables; a crown–rump and crown–heel length standard by week (e.g. Papageorghiou 2014b on crown–rump length) | body length by week is in no source held (notes 23, 27) |
-| 2 | Chamberlain, *Windows to the Womb* (2013); Nathanielsz, *Life in the Womb* | |
+| 2 | Glover 1999 | maternal–fetal cortisol |
+| 2 | de Vries 1987 (diurnal rhythm); Richards 1992; Gagnon 1992 | fetal rest–activity and the primary sound-level studies (note 27) |
+| 2 | INTERGROWTH-21st appendix tables; a crown–heel length standard by week | body length by week after the first trimester is in no source held (notes 23, 27); the crown–rump standard is held (note 67) |
 | 2 | Cadwell et al. 2018; Brimdyr et al. 2015 | further measured timings of the nine stages after birth, incl. after medicated labour (notes 24, 28) |
 | 3 | Parncutt 2015/2016; Teie 2016; López-Teijón 2015 | the intrauterine sound world, for audio |
 | 3 | Magann 2001 (amniotic fluid volume) | Magann 2011 and 2021 are held. Not openly available |
@@ -93,11 +98,10 @@ due date in note 30 §14.
 | 1 | Human data on cumulus size at ovulation, sperm numbers at the egg in a woman, the path through the human zona, zona-crossing and fusion times, how long the calcium pulses go on, flow and temperature in a woman's tube | the opening scenes' counts and tempi rest on mouse and hamster (notes 07, 29) |
 | 2 | A human time-lapse hatching series; a measured blastocyst diameter and zona thickness by stage | Istanbul 2025 Table 1 stops at the expanded blastocyst (note 20 §3) |
 | 2 | A measured sequence of the cardinal movements (any imaging or tracking of descent and rotation over time); Maran et al. 2018, the companion to Ami 2019; Bamberg 2016 | the MRI births held are snapshots (notes 21, 24, 28) |
-| 2 | Settlage 1973; Braaksma 1970 | the sources behind "sperm in the tube after 5 minutes" and the uterine pressure amplitudes (note 25) |
+| 2 | Braaksma 1970 | the source behind the uterine pressure amplitudes (note 25) |
 | 2 | Jarvis 2016b, "Estimating limits for natural human embryo mortality" | the basis of his 10–40 % and 40–60 % ranges (note 23) |
 | 2 | Baskett & Nagele 2000; Loytved & Fleming 2016; ACOG Committee Opinions 579 and 700; Spong 2013; Khambalia 2013; Mongelli 1996 | the history of the due-date rule, the definition of term, the share of births on the day (note 30 §14) |
 | 2 | Robert D. Martin, *How We Do It* (2013); Emily Martin, "The Egg and the Sperm" (*Signs* 1991) | the history of the "macho sperm" story, for the myths layer. Emily Martin is not openly available |
-| 3 | Coticchio 2025 | Coticchio 2023 is held (note 39) |
 
 ## People, not texts
 

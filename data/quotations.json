@@ -23373,5 +23373,3251 @@
   ],
   "tagsFrom": "line",
   "moments": []
+ },
+ {
+  "id": "67.4b930533",
+  "note": "67",
+  "line": 100,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "The first response was observed at 19 weeks of gestational age by a single fetus who responded to the 500 Hz tone.",
+  "sourceKey": "HS94",
+  "source": "67/HS94",
+  "locator": "pdf p. 2 (printed F82); `empirical-psych`, `measured`",
+  "attribution": "HS94, pdf p. 2 (printed F82); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.6ea24142",
+  "note": "67",
+  "line": 104,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "At this age none responded to the 1000 Hz or 3000 Hz tone.",
+  "sourceKey": "HS94",
+  "source": "67/HS94",
+  "locator": "pdf p. 2 (printed F82); `empirical-psych`, `measured` (the age is 27 weeks, \"96% responding … to the 500 Hz and 250 Hz tones\" in the sentence before)",
+  "attribution": "HS94, pdf p. 2 (printed F82); `empirical-psych`, `measured` (the age is 27 weeks, \"96% responding … to the 500 Hz and 250 Hz tones\" in the sentence before)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.9ddb96fd",
+  "note": "67",
+  "line": 108,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "the externally measured sound levels do not necessarily correspond to intensity levels inside",
+  "sourceKey": "HS94",
+  "source": "67/HS94",
+  "locator": "pdf p. 3 (printed F83); `empirical-psych`, `measured` (the authors' own limit on their levels)",
+  "attribution": "HS94, pdf p. 3 (printed F83); `empirical-psych`, `measured` (the authors' own limit on their levels)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.ae426d28",
+  "note": "67",
+  "line": 112,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "the findings obtained here cannot be used to assess absolute thresholds",
+  "sourceKey": "HS94",
+  "source": "67/HS94",
+  "locator": "pdf p. 5 (printed F85); `empirical-psych`, `measured` (a movement is a behavioural response, not a threshold of hearing)",
+  "attribution": "HS94, pdf p. 5 (printed F85); `empirical-psych`, `measured` (a movement is a behavioural response, not a threshold of hearing)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.3b1c24b2",
+  "note": "67",
+  "line": 116,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "Consistent responses to acoustic stimuli have been observed from 28 weeks onwards.",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 1 (printed 191); `empirical-psych`, `measured` (summary of cited work)",
+  "attribution": "QUE88, pdf p. 1 (printed 191); `empirical-psych`, `measured` (summary of cited work)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.a1267d46",
+  "note": "67",
+  "line": 127,
+  "section": "`fet.hearing` — the first responses to sound (HS94, QUE88)",
+  "kind": "verbatim",
+  "text": "The onset of hearing of airborne sounds has been established at about 29 weeks GA",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 1 (printed 214); `empirical-psych`, `measured` (a statement of earlier work by the same authors, Kisilevsky, Pang & Hains 2000, not held)",
+  "attribution": "KH11, pdf p. 1 (printed 214); `empirical-psych`, `measured` (a statement of earlier work by the same authors, Kisilevsky, Pang & Hains 2000, not held)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "67.93727d6b",
+  "note": "67",
+  "line": 160,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "Only 30% of the phonetic information is available to the fetus, but intonation is almost perfectly transmitted to the amniotic sac.",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 1 (printed 191); `empirical-psych`, `measured` (an adult-listener test, not a measure of fetal perception)",
+  "attribution": "QUE88, pdf p. 1 (printed 191); `empirical-psych`, `measured` (an adult-listener test, not a measure of fetal perception)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.516e62fe",
+  "note": "67",
+  "line": 164,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "The higher intensities (85, 90 dB), published earlier, actually correspond to lower frequencies (within 32 Hz) to which the auditory system is not responsive.",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 6 (printed 196); `empirical-psych`, `measured`",
+  "attribution": "QUE88, pdf p. 6 (printed 196); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.ec6aff25",
+  "note": "67",
+  "line": 168,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "show a sound-pressure level of 28 dB only",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 6 (printed 196); `empirical-psych`, `measured` (the sentence: \"the last measurements of the uterine basal noise, appearing in dB A (A weighted curve), show a sound-pressure level of 28 dB only (for a one-second time-span), away from the placenta\")",
+  "attribution": "QUE88, pdf p. 6 (printed 196); `empirical-psych`, `measured` (the sentence: \"the last measurements of the uterine basal noise, appearing in dB A (A weighted curve), show a sound-pressure level of 28 dB only (for a one-second time-span), away from the placenta\")",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.e28e2279",
+  "note": "67",
+  "line": 172,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "emerge above the basal noise, by + 8 to 12 dB for exterior voices, and by +24 dB for the mother’s voice",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 9 (printed 199); `empirical-psych`, `measured`",
+  "attribution": "QUE88, pdf p. 9 (printed 199); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.2b1e67b1",
+  "note": "67",
+  "line": 176,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "the data in the human, all gathered after rupture of the membranes, could overestimate the importance of the background noise",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 16 (printed 206); `empirical-psych`, `measured` (the authors' own caveat, drawn from the sheep recordings of Vince et al. 1985)",
+  "attribution": "QUE88, pdf p. 16 (printed 206); `empirical-psych`, `measured` (the authors' own caveat, drawn from the sheep recordings of Vince et al. 1985)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.0c453e35",
+  "note": "67",
+  "line": 180,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "the reality of fetal perception of the same phonemes should not be inferred therefrom",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 13 (printed 203); `empirical-psych`, `measured`",
+  "attribution": "QUE88, pdf p. 13 (printed 203); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.ad028adf",
+  "note": "67",
+  "line": 184,
+  "section": "`fet.senses` — the sounds that arrive (QUE88)",
+  "kind": "verbatim",
+  "text": "whatever the voice quality (male or female), the hearing conditions of outside voices are comparable",
+  "sourceKey": "QUE88",
+  "source": "67/QUE88",
+  "locator": "pdf p. 12 (printed 202); `empirical-psych`, `measured`",
+  "attribution": "QUE88, pdf p. 12 (printed 202); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.460c321e",
+  "note": "67",
+  "line": 224,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "Interestingly, fetuses increased their movements on hearing the tune",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 1 (printed 95); `empirical-psych`, `measured` (the sentence goes on: \"whilst newboms decreased their movements\")",
+  "attribution": "HEP91, pdf p. 1 (printed 95); `empirical-psych`, `measured` (the sentence goes on: \"whilst newboms decreased their movements\")",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.b4a41be3",
+  "note": "67",
+  "line": 228,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "Evidence of learning had disappeared by 21 days of age.",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 1 (printed 95); `empirical-psych`, `measured` (8 infants)",
+  "attribution": "HEP91, pdf p. 1 (printed 95); `empirical-psych`, `measured` (8 infants)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.e212d65a",
+  "note": "67",
+  "line": 232,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "no evidence of learning was present at 30 weeks of age",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 11 (printed 105); `empirical-psych`, `measured` (the sentence is about the fetal Experiment 2c, 29–30 weeks of *gestational* age; the \"30 weeks\" is the paper's own wording)",
+  "attribution": "HEP91, pdf p. 11 (printed 105); `empirical-psych`, `measured` (the sentence is about the fetal Experiment 2c, 29–30 weeks of *gestational* age; the \"30 weeks\" is the paper's own wording)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.2c5f0903",
+  "note": "67",
+  "line": 236,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "It was estimated that this group would have heard the theme tune a minimum of 360 times during their pregnancy.",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 3 (printed 97); `empirical-psych`, `inferred`",
+  "attribution": "HEP91, pdf p. 3 (printed 97); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.d5a70028",
+  "note": "67",
+  "line": 240,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "mothers in the study reported relaxing whilst watching the programme during pregnancy",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 12 (printed 106); `empirical-psych`, `reported`",
+  "attribution": "HEP91, pdf p. 12 (printed 106); `empirical-psych`, `reported`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.d065af70",
+  "note": "67",
+  "line": 244,
+  "section": "`fet.hearing` / `fet.senses` — learning a sound: the tune (HEP91)",
+  "kind": "verbatim",
+  "text": "the persistence of fetal learning has yet to be experimentally assessed",
+  "sourceKey": "HEP91",
+  "source": "67/HEP91",
+  "locator": "pdf p. 3 (printed 97); `empirical-psych`, `measured`",
+  "attribution": "HEP91, pdf p. 3 (printed 97); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.a00c86e0",
+  "note": "67",
+  "line": 277,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "Onset of response to the mother’s voice occurred at 32–34 weeks GA.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 1 (printed 214); `empirical-psych`, `measured` (Abstract; group of 13; see the paragraph above)",
+  "attribution": "KH11, pdf p. 1 (printed 214); `empirical-psych`, `measured` (Abstract; group of 13; see the paragraph above)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.04c4a3bf",
+  "note": "67",
+  "line": 281,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "The percentage of fetuses responding increased over gestation from 46% at 32–34 weeks GA to 83% at term.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 1 (printed 214); `empirical-psych`, `measured`",
+  "attribution": "KH11, pdf p. 1 (printed 214); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.c85f28d1",
+  "note": "67",
+  "line": 285,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "at an average of 95 dB A via a loud speaker placed 10 cm above the maternal abdomen",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 3 (printed 216); `empirical-psych`, `measured`",
+  "attribution": "KH11, pdf p. 3 (printed 216); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.2764ad97",
+  "note": "67",
+  "line": 289,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "The reason for the sustained fetal heart rate increase to the mother’s voice is unknown.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 8 (printed 221); `empirical-psych`, `measured` (the authors' own statement)",
+  "attribution": "KH11, pdf p. 8 (printed 221); `empirical-psych`, `measured` (the authors' own statement)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.d71463ee",
+  "note": "67",
+  "line": 293,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "Whether the fetus has a bias to speech sounds similar to the neonate has not yet been examined.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 8 (printed 222); `empirical-psych`, `measured`",
+  "attribution": "KH11, pdf p. 8 (printed 222); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.3e87b6c6",
+  "note": "67",
+  "line": 297,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "At 29 to 31 weeks only 33% (chance) of fetuses demonstrated a heart rate increase.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 7 (printed 220); `empirical-psych`, `measured`",
+  "attribution": "KH11, pdf p. 7 (printed 220); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.ee10ffbe",
+  "note": "67",
+  "line": 301,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "Hepper failed to show an effect of music exposure at 29 to 30 weeks GA.",
+  "sourceKey": "KH11",
+  "source": "67/KH11",
+  "locator": "pdf p. 2 (printed 215); `empirical-psych`, `measured` (KH11's reading of HEP91; HEP91 had no control group at 29–30 weeks)",
+  "attribution": "KH11, pdf p. 2 (printed 215); `empirical-psych`, `measured` (KH11's reading of HEP91; HEP91 had no control group at 29–30 weeks)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.6444b8ea",
+  "note": "67",
+  "line": 332,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "Thus, third-trimester fetuses experience their mothers’ speech sounds and that prenatal auditory experience can influence postnatal auditory preferences.",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 1 (printed 133); `empirical-psych`, `measured` (abstract)",
+  "attribution": "DS86, pdf p. 1 (printed 133); `empirical-psych`, `measured` (abstract)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.f458e86a",
+  "note": "67",
+  "line": 336,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "The 16 had been prenatally exposed to their target story an average of 67 times or for about 3.5 hours in all.",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.6e8f135c",
+  "note": "67",
+  "line": 340,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "13 of the 16 infants had larger target ratios than novel ratios",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 9 (printed 141); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 9 (printed 141); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.5406486e",
+  "note": "67",
+  "line": 344,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "This implication, however, cannot be directly tested for obvious ethical and practical reasons.",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 2 (printed 134); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 2 (printed 134); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.29328027",
+  "note": "67",
+  "line": 348,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "The specific acoustic cues that register in utero and which influence subsequent perception of speech and voice sounds are not known at present.",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 12 (printed 144); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 12 (printed 144); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.8854c334",
+  "note": "67",
+  "line": 352,
+  "section": "`fet.senses` — the mother's voice, before birth (KH11, DS86)",
+  "kind": "verbatim",
+  "text": "Nonmaternal speech, for example male speech, is less audible because of attenuation by maternal tissue",
+  "sourceKey": "DS86",
+  "source": "67/DS86",
+  "locator": "pdf p. 1 (printed 133); `empirical-psych`, `contested` (a premise, cited to Querleu & Renard 1981; QUE88 measured no male/female difference, pdf p. 13)",
+  "attribution": "DS86, pdf p. 1 (printed 133); `empirical-psych`, `contested` (a premise, cited to Querleu & Renard 1981; QUE88 measured no male/female difference, pdf p. 13)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "67.6e490831",
+  "note": "67",
+  "line": 389,
+  "section": "`fet.transition` — length and age in the first trimester (PAP14b); proposed id `fet.size-dating`",
+  "kind": "verbatim",
+  "text": "reflecting how fetuses should grow rather than how they have grown in a given place and time",
+  "sourceKey": "PAP14b",
+  "source": "67/PAP14b",
+  "locator": "pdf p. 2; `morphological`, `measured`",
+  "attribution": "PAP14b, pdf p. 2; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "67.902c2dfe",
+  "note": "67",
+  "line": 393,
+  "section": "`fet.transition` — length and age in the first trimester (PAP14b); proposed id `fet.size-dating`",
+  "kind": "verbatim",
+  "text": "affluent, clinically healthy women who were at low risk of intrauterine growth restriction and preterm birth",
+  "sourceKey": "PAP14b",
+  "source": "67/PAP14b",
+  "locator": "pdf p. 2; `morphological`, `measured`",
+  "attribution": "PAP14b, pdf p. 2; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "67.07d1e264",
+  "note": "67",
+  "line": 397,
+  "section": "`fet.transition` — length and age in the first trimester (PAP14b); proposed id `fet.size-dating`",
+  "kind": "verbatim",
+  "text": "A discrepancy between GA based on LMP and that derived from CRL of more than 7 days was a reason to exclude the woman from the study.",
+  "sourceKey": "PAP14b",
+  "source": "67/PAP14b",
+  "locator": "pdf p. 3; `morphological`, `measured`",
+  "attribution": "PAP14b, pdf p. 3; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "67.227e6589",
+  "note": "67",
+  "line": 401,
+  "section": "`fet.transition` — length and age in the first trimester (PAP14b); proposed id `fet.size-dating`",
+  "kind": "verbatim",
+  "text": "all biological variation in GA for a given value of CRL disappears",
+  "sourceKey": "PAP14b",
+  "source": "67/PAP14b",
+  "locator": "pdf p. 7; `morphological`, `measured`",
+  "attribution": "PAP14b, pdf p. 7; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "67.86856cd0",
+  "note": "67",
+  "line": 405,
+  "section": "`fet.transition` — length and age in the first trimester (PAP14b); proposed id `fet.size-dating`",
+  "kind": "verbatim",
+  "text": "head circumference is typically used for dating, as CRL can no longer be measured owing to curling of the growing fetus",
+  "sourceKey": "PAP14b",
+  "source": "67/PAP14b",
+  "locator": "pdf p. 2; `morphological`, `measured`",
+  "attribution": "PAP14b, pdf p. 2; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "67.527cc7c0",
+  "note": "67",
+  "line": 440,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "Sperm were present in the oviducts of 2 subjects within 5 min. following insemination",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 4 (printed 658); `morphological`, `measured`",
+  "attribution": "SET73, pdf p. 4 (printed 658); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.09bc6952",
+  "note": "67",
+  "line": 444,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "No sperm were found in tubes removed before insemination or in tubes removed 2 min. after insemination.",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 4 (printed 658); `morphological`, `measured`",
+  "attribution": "SET73, pdf p. 4 (printed 658); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.a69abd28",
+  "note": "67",
+  "line": 448,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "placing a syringe at the external cervical os and gently expelling the inseminate in a pulsatile fashion to mimic coitus",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 2 (printed 656); `morphological`, `measured`",
+  "attribution": "SET73, pdf p. 2 (printed 656); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.16f51c80",
+  "note": "67",
+  "line": 452,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "identified sperm in the oviduct within 5 min. from deposition in the proximal vagina",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 6 (printed 660); `morphological`, `measured` (the paper's own summary uses \"proximal vagina\"; the Methods say the syringe was at the cervical os)",
+  "attribution": "SET73, pdf p. 6 (printed 660); `morphological`, `measured` (the paper's own summary uses \"proximal vagina\"; the Methods say the syringe was at the cervical os)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.6a9a6bf5",
+  "note": "67",
+  "line": 456,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "Recovery of more sperm from the fimbria",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 5 (printed 659); `morphological`, `measured` (the sentence continues \"than from other segments of the oviduct is counter to an assumption that sperm remain in the ampulla until fertilization occurs\")",
+  "attribution": "SET73, pdf p. 5 (printed 659); `morphological`, `measured` (the sentence continues \"than from other segments of the oviduct is counter to an assumption that sperm remain in the ampulla until fertilization occurs\")",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.b4c67b40",
+  "note": "67",
+  "line": 460,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "the presence of sperm in the endometrial cavity is not a feature of early sperm transport in the human",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 6 (printed 660); `morphological`, `measured` (one subject, at 80 min)",
+  "attribution": "SET73, pdf p. 6 (printed 660); `morphological`, `measured` (one subject, at 80 min)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "67.418960d0",
+  "note": "67",
+  "line": 464,
+  "section": "`con.sperm-journey` — how soon sperm are in the tube (SET73)",
+  "kind": "verbatim",
+  "text": "all subjects were restricted from coitus for 11-14 days preoperatively",
+  "sourceKey": "SET73",
+  "source": "67/SET73",
+  "locator": "pdf p. 2 (printed 656); `morphological`, `measured`",
+  "attribution": "SET73, pdf p. 2 (printed 656); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey"
+  ]
+ },
+ {
+  "id": "68.9aef730e",
+  "note": "68",
+  "line": 67,
+  "section": "Summary of the lineage (≤ 400 words)",
+  "kind": "verbatim",
+  "text": "my purpose is to offer scientifically based chapters in story form",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 11 (printed xi); `psychological`, `claimed`",
+  "attribution": "CHW, pdf p. 11 (printed xi); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.325e8b58",
+  "note": "68",
+  "line": 81,
+  "section": "Summary of the lineage (≤ 400 words)",
+  "kind": "verbatim",
+  "text": "I recognize as valid a full range of empirical data, including experimental results, clinical findings, and self-reports",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 90 (printed 78); `psychological`, `claimed`",
+  "attribution": "CHW, pdf p. 90 (printed 78); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.0528e794",
+  "note": "68",
+  "line": 88,
+  "section": "Summary of the lineage (≤ 400 words)",
+  "kind": "verbatim",
+  "text": "it is human consciousness that is primal, formative, and overarching, not the physical brain",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 162 (printed 150); `cosmological`, `claimed`; `con.fusion`",
+  "attribution": "CHW, pdf p. 162 (printed 150); `cosmological`, `claimed`; `con.fusion`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion"
+  ]
+ },
+ {
+  "id": "68.c387d18e",
+  "note": "68",
+  "line": 110,
+  "section": "`pre.ancestral` — before conception: dreams and voices of the child-to-be (ch. 9, second half)",
+  "kind": "verbatim",
+  "text": "We know each other. I love you and want to help you. I will be your son.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 175 (printed 163); `cosmological`, `reported`; `pre.ancestral`",
+  "attribution": "CHW, pdf p. 175 (printed 163); `cosmological`, `reported`; `pre.ancestral`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.fb05f0a7",
+  "note": "68",
+  "line": 114,
+  "section": "`pre.ancestral` — before conception: dreams and voices of the child-to-be (ch. 9, second half)",
+  "kind": "verbatim",
+  "text": "my third child’s Spirit visited me late one night",
+  "sourceKey": "CAR",
+  "source": "68/CAR",
+  "locator": "pdf p. 241, the same account under the name \"Mary Jane\"; `cosmological`, `reported`",
+  "attribution": "CAR, pdf p. 241, the same account under the name \"Mary Jane\"; `cosmological`, `reported`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.b03b7ff5",
+  "note": "68",
+  "line": 118,
+  "section": "`pre.ancestral` — before conception: dreams and voices of the child-to-be (ch. 9, second half)",
+  "kind": "verbatim",
+  "text": "One day during meditation, Julie’s spirit appeared to me",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 156 (printed 144); `cosmological`, `reported`",
+  "attribution": "CHW, pdf p. 156 (printed 144); `cosmological`, `reported`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.5e6eb5e6",
+  "note": "68",
+  "line": 122,
+  "section": "`pre.ancestral` — before conception: dreams and voices of the child-to-be (ch. 9, second half)",
+  "kind": "verbatim",
+  "text": "One day during meditation, Mira appeared to me",
+  "sourceKey": "CAR",
+  "source": "68/CAR",
+  "locator": "pdf p. 217, the same account under the name \"Jan\"; `cosmological`, `reported`",
+  "attribution": "CAR, pdf p. 217, the same account under the name \"Jan\"; `cosmological`, `reported`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.ecfab202",
+  "note": "68",
+  "line": 139,
+  "section": "`con.intercourse` → `tube.cleavage` — conception as he tells it (ch. 2)",
+  "kind": "verbatim",
+  "text": "causing the ovum to rotate counterclockwise",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 34 (printed 22), of the sperm still lashing outside the fertilised egg; `morphological`, `refuted`; `con.encounter`",
+  "attribution": "CHW, pdf p. 34 (printed 22), of the sperm still lashing outside the fertilised egg; `morphological`, `refuted`; `con.encounter`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.encounter",
+   "con.intercourse",
+   "tube.cleavage"
+  ]
+ },
+ {
+  "id": "68.df0448be",
+  "note": "68",
+  "line": 148,
+  "section": "`con.intercourse` → `tube.cleavage` — conception as he tells it (ch. 2)",
+  "kind": "verbatim",
+  "text": "About twelve hours after the two different sex cells become one, the newly combined zygote splits",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 35 (printed 23); `morphological`, `refuted`; `tube.cleavage`",
+  "attribution": "CHW, pdf p. 35 (printed 23); `morphological`, `refuted`; `tube.cleavage`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage",
+   "con.intercourse"
+  ]
+ },
+ {
+  "id": "68.f553a045",
+  "note": "68",
+  "line": 196,
+  "section": "`fet.umbilical` — what reaches the child: shock, alarm, alcohol, needles (ch. 4)",
+  "kind": "verbatim",
+  "text": "Ultrasonography showed the baby sitting upright in the womb, immobile, unresponsive to mechanical stimulation, and with a racing heartbeat for forty-eight hours.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 56 (printed 44), a mother who received a 220-volt shock while ironing, sixteen weeks after conception; `empirical-psych`, `reported` (one case report, cited second-hand; his notes list Ianniruberto & Tajani 1981, not held); `fet.umbilical`",
+  "attribution": "CHW, pdf p. 56 (printed 44), a mother who received a 220-volt shock while ironing, sixteen weeks after conception; `empirical-psych`, `reported` (one case report, cited second-hand; his notes list Ianniruberto & Tajani 1981, not held); `fet.umbilical`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "68.16fd1b62",
+  "note": "68",
+  "line": 200,
+  "section": "`fet.umbilical` — what reaches the child: shock, alarm, alcohol, needles (ch. 4)",
+  "kind": "verbatim",
+  "text": "they found all fetuses in a hyperactive state lasting from two to eight hours",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 56 (printed 44), 28 mothers after the 1980 earthquake in southern Italy; `empirical-psych`, `measured` (cited second-hand; Ianniruberto & Tajani 1981, not held)",
+  "attribution": "CHW, pdf p. 56 (printed 44), 28 mothers after the 1980 earthquake in southern Italy; `empirical-psych`, `measured` (cited second-hand; Ianniruberto & Tajani 1981, not held)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "68.f46e83f5",
+  "note": "68",
+  "line": 232,
+  "section": "`fet.senses` — amniocentesis and the needle (ch. 4, ch. 8)",
+  "kind": "verbatim",
+  "text": "struck the barrel of the needle repeatedly",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 58 (printed 46); `empirical-psych`, `reported` (one case, cited second-hand; no reference given)",
+  "attribution": "CHW, pdf p. 58 (printed 46); `empirical-psych`, `reported` (one case, cited second-hand; no reference given)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.02ab1e50",
+  "note": "68",
+  "line": 248,
+  "section": "`fet.twin-contact` — twins (ch. 4)",
+  "kind": "verbatim",
+  "text": "they found first touches and reactions at seven weeks from conception",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 62 (printed 50), Arabin et al. 1996, 25 twin pairs scanned weekly; `empirical-psych`, `measured` (cited second-hand; Arabin et al., *Ultrasound Obstet Gynecol* 8 (1996) 166–173, not held); `fet.twin-contact`",
+  "attribution": "CHW, pdf p. 62 (printed 50), Arabin et al. 1996, 25 twin pairs scanned weekly; `empirical-psych`, `measured` (cited second-hand; Arabin et al., *Ultrasound Obstet Gynecol* 8 (1996) 166–173, not held); `fet.twin-contact`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.twin-contact"
+  ]
+ },
+ {
+  "id": "68.f12ab438",
+  "note": "68",
+  "line": 264,
+  "section": "`fet.hearing`, `fet.senses` — twelve senses (ch. 5)",
+  "kind": "verbatim",
+  "text": "began at fourteen weeks conceptual age",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 78 (printed 66); `empirical-psych`, `measured` (cited second-hand; the Belfast group; his notes list Shahidullah & Hepper 1992); `fet.hearing`",
+  "attribution": "CHW, pdf p. 78 (printed 66); `empirical-psych`, `measured` (cited second-hand; the Belfast group; his notes list Shahidullah & Hepper 1992); `fet.hearing`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing",
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.c8228b03",
+  "note": "68",
+  "line": 288,
+  "section": "`fet.hearing`, `fet.senses` — twelve senses (ch. 5)",
+  "kind": "verbatim",
+  "text": "womb babies know whether they are wanted or not, and discern the character of their parents.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 87 (printed 75); `cosmological`, `claimed`; `fet.senses`",
+  "attribution": "CHW, pdf p. 87 (printed 75); `cosmological`, `claimed`; `fet.senses`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "68.525c00c4",
+  "note": "68",
+  "line": 329,
+  "section": "`hard` — not being wanted (ch. 6–7)",
+  "kind": "verbatim",
+  "text": "This message is especially important for parents who are not in a position to buy products to stimulate their babies.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 104 (printed 92); `psychological`, `claimed`; `fet.senses`",
+  "attribution": "CHW, pdf p. 104 (printed 92); `psychological`, `claimed`; `fet.senses`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.cb20e9a8",
+  "note": "68",
+  "line": 351,
+  "section": "`hard.fet.attempted-abortion` region — attempted abortion (ch. 8–9)",
+  "kind": "verbatim",
+  "text": "an unsuccessful attempt at abortion can be remembered (unconsciously) by the child and much later commemorated by repeated and unsuccessful suicide attempts.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 148 (printed 136), quoting Andrew Feldmar; `psychological`, `reported` (four cases, one therapist); `imp.implantation`",
+  "attribution": "CHW, pdf p. 148 (printed 136), quoting Andrew Feldmar; `psychological`, `reported` (four cases, one therapist); `imp.implantation`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "68.8b451050",
+  "note": "68",
+  "line": 368,
+  "section": "`con.fusion`, `con.assisted` — memories of conception (ch. 9, first half)",
+  "kind": "verbatim",
+  "text": "a feat that should be impossible because there is no brain anywhere in sight to account for it.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 158 (printed 146); `cosmological`, `claimed`; `con.fusion`",
+  "attribution": "CHW, pdf p. 158 (printed 146); `cosmological`, `claimed`; `con.fusion`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion",
+   "con.assisted"
+  ]
+ },
+ {
+  "id": "68.18908a91",
+  "note": "68",
+  "line": 377,
+  "section": "`birth.*`, `post.reception` — birth and the first hour",
+  "kind": "verbatim",
+  "text": "Hospital rules sent babies to nurseries immediately after delivery, often before mothers or fathers could see or touch them.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 193 (printed 181); `psychological`, `claimed` (historical summary); `post.separation`",
+  "attribution": "CHW, pdf p. 193 (printed 181); `psychological`, `claimed` (historical summary); `post.separation`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.separation",
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.cd8b2165",
+  "note": "68",
+  "line": 381,
+  "section": "`birth.*`, `post.reception` — birth and the first hour",
+  "kind": "verbatim",
+  "text": "I would stand with them in declaring",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 195 (printed 183), continuing: \"sacred space\" after birth \"for undisturbed privacy, quiet, and intimacy for all parents and newborns at every birth possible\"; `psychological`, `claimed`; `post.self-attachment`",
+  "attribution": "CHW, pdf p. 195 (printed 183), continuing: \"sacred space\" after birth \"for undisturbed privacy, quiet, and intimacy for all parents and newborns at every birth possible\"; `psychological`, `claimed`; `post.self-attachment`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.self-attachment",
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.018eaa92",
+  "note": "68",
+  "line": 396,
+  "section": "His birth-memory \"test\"",
+  "kind": "verbatim",
+  "text": "After comparing the recordings, and counting conflicts and matches in the narratives, the evidence indicated that the memories were indeed real, not fantasies.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 106 (printed 94); `psychological`, `contested`",
+  "attribution": "CHW, pdf p. 106 (printed 94); `psychological`, `contested`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.317517ef",
+  "note": "68",
+  "line": 409,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "mothers were asked to read The Cat in the Hat to their prenates twice a day for six weeks before birth.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 91 (printed 79); `empirical-psych`, `measured` (cited second-hand)",
+  "attribution": "CHW, pdf p. 91 (printed 79); `empirical-psych`, `measured` (cited second-hand)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.e4a7046d",
+  "note": "68",
+  "line": 413,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "the prenates preferred to suck at the speed that gave them the familiar Cat in the Hat rhythm rather than that of an alternative story.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 91 (printed 79); `empirical-psych`, `measured` (cited second-hand)",
+  "attribution": "CHW, pdf p. 91 (printed 79); `empirical-psych`, `measured` (cited second-hand)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.dfe36132",
+  "note": "68",
+  "line": 419,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "recited a particular speech passage aloud each day during their last 6 weeks of pregnancy",
+  "sourceKey": "DS86",
+  "source": "68/DS86",
+  "locator": "pdf p. 1 (printed 133); `empirical-psych`, `measured`; `fet.senses`",
+  "attribution": "DS86, pdf p. 1 (printed 133); `empirical-psych`, `measured`; `fet.senses`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.9f701443",
+  "note": "68",
+  "line": 423,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "The previously recited passage was more reinforcing",
+  "sourceKey": "DS86",
+  "source": "68/DS86",
+  "locator": "pdf p. 1 (printed 133); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 1 (printed 133); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.e7557646",
+  "note": "68",
+  "line": 427,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Sixteen of the 33 fetal subjects completed testing as newborns",
+  "sourceKey": "DS86",
+  "source": "68/DS86",
+  "locator": "pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.73f6e957",
+  "note": "68",
+  "line": 431,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "average of 67 times or for about 3.5 hours in all",
+  "sourceKey": "DS86",
+  "source": "68/DS86",
+  "locator": "pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 4 (printed 136); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.ab4e4b4a",
+  "note": "68",
+  "line": 435,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "the target story was independent of who recited the story",
+  "sourceKey": "DS86",
+  "source": "68/DS86",
+  "locator": "pdf p. 11 (printed 143); `empirical-psych`, `measured`",
+  "attribution": "DS86, pdf p. 11 (printed 143); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.ff671cd0",
+  "note": "68",
+  "line": 451,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "at least once per day and often twice, for the duration of their pregnancy",
+  "sourceKey": "HEP91",
+  "source": "68/HEP91",
+  "locator": "pdf p. 3 (printed 97), the exposure of the learning group (estimated minimum 360 hearings); `empirical-psych`, `measured`; `fet.senses`",
+  "attribution": "HEP91, pdf p. 3 (printed 97), the exposure of the learning group (estimated minimum 360 hearings); `empirical-psych`, `measured`; `fet.senses`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.458d904a",
+  "note": "68",
+  "line": 455,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Evidence of learning had disappeared by 21 days of age.",
+  "sourceKey": "HEP91",
+  "source": "68/HEP91",
+  "locator": "pdf p. 1 (printed 95), abstract; `empirical-psych`, `measured`",
+  "attribution": "HEP91, pdf p. 1 (printed 95), abstract; `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.e233b7fe",
+  "note": "68",
+  "line": 459,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Certain psychotherapeutic traditions argue that memories of birth or from the time in the womb, can cause psychological problems",
+  "sourceKey": "HEP91",
+  "source": "68/HEP91",
+  "locator": "pdf p. 2 (printed 96), followed on p. 97 by his remark that inadequate controls \"cast doubt on this claim\"; `empirical-psych`, `inferred`",
+  "attribution": "HEP91, pdf p. 2 (printed 96), followed on p. 97 by his remark that inadequate controls \"cast doubt on this claim\"; `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.15ac45c8",
+  "note": "68",
+  "line": 476,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Four hundred and fifty fetuses, from singleton uncomplicated pregnancies, were studied.",
+  "sourceKey": "HS94",
+  "source": "68/HS94",
+  "locator": "pdf p. 2 (F82); `empirical-psych`, `measured`; `fet.hearing`",
+  "attribution": "HS94, pdf p. 2 (F82); `empirical-psych`, `measured`; `fet.hearing`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "68.be73b813",
+  "note": "68",
+  "line": 480,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "The first response was observed at 19 weeks of gestational age by a single fetus who responded to the 500 Hz tone.",
+  "sourceKey": "HS94",
+  "source": "68/HS94",
+  "locator": "pdf p. 2 (F82); `empirical-psych`, `measured`; `fet.hearing`",
+  "attribution": "HS94, pdf p. 2 (F82); `empirical-psych`, `measured`; `fet.hearing`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "68.fcf9fbcc",
+  "note": "68",
+  "line": 496,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "sounds from outside the mother are attenuated, but rarely by more than 30 decibels",
+  "sourceKey": "QUE88",
+  "source": "68/QUE88",
+  "locator": "pdf p. 1 (printed 191), summary; `empirical-psych`, `measured`; `fet.hearing`",
+  "attribution": "QUE88, pdf p. 1 (printed 191), summary; `empirical-psych`, `measured`; `fet.hearing`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "68.bc614d6a",
+  "note": "68",
+  "line": 500,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Only 30% of the phonetic information is available to the fetus",
+  "sourceKey": "QUE88",
+  "source": "68/QUE88",
+  "locator": "pdf p. 1 (printed 191), summary; `empirical-psych`, `measured`",
+  "attribution": "QUE88, pdf p. 1 (printed 191), summary; `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.62abd009",
+  "note": "68",
+  "line": 512,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "Onset of response to the mother’s voice occurred at 32–34 weeks GA.",
+  "sourceKey": "KH11",
+  "source": "68/KH11",
+  "locator": "pdf p. 1 (p. 214), abstract; `empirical-psych`, `measured`; `fet.senses`",
+  "attribution": "KH11, pdf p. 1 (p. 214), abstract; `empirical-psych`, `measured`; `fet.senses`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.9cf4e6f7",
+  "note": "68",
+  "line": 516,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "from 46% at 32–34 weeks GA to 83% at term",
+  "sourceKey": "KH11",
+  "source": "68/KH11",
+  "locator": "pdf p. 1 (p. 214); `empirical-psych`, `measured`",
+  "attribution": "KH11, pdf p. 1 (p. 214); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.7ab2316f",
+  "note": "68",
+  "line": 537,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "At birth, Mark’s mother described his facial expression saying",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 63 (printed 51), continuing \"his forehead is permanently corrugated; somehow he looks permanently tired and old\", and later the mother \"testified he 'often knocked her out!'\"; `psychological`, `claimed`",
+  "attribution": "CHW, pdf p. 63 (printed 51), continuing \"his forehead is permanently corrugated; somehow he looks permanently tired and old\", and later the mother \"testified he 'often knocked her out!'\"; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.fd057da4",
+  "note": "68",
+  "line": 541,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "his forehead was permanently wrinkled in a frown; somehow he looked permanently tired and old",
+  "sourceKey": "PIO92",
+  "source": "68/PIO92",
+  "locator": "pdf p. 130 (printed 117), Piontelli's own description of Marco, not the mother's; `psychological`, `reported`",
+  "attribution": "PIO92, pdf p. 130 (printed 117), Piontelli's own description of Marco, not the mother's; `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.377e6ecd",
+  "note": "68",
+  "line": 545,
+  "section": "Checks against the primaries",
+  "kind": "verbatim",
+  "text": "he pushed her away and later often even knocked her down",
+  "sourceKey": "PIO92",
+  "source": "68/PIO92",
+  "locator": "pdf p. 132 (printed 119), again Piontelli's narration; `psychological`, `reported`",
+  "attribution": "PIO92, pdf p. 132 (printed 119), again Piontelli's narration; `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.dc6afd8c",
+  "note": "68",
+  "line": 586,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I remember putting my ear closer to the wall hoping to hear better.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 132 (printed 120); `psychological`, `reported`; `fet.hearing`",
+  "attribution": "CHW, pdf p. 132 (printed 120); `psychological`, `reported`; `fet.hearing`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "68.38b8feb0",
+  "note": "68",
+  "line": 591,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I liked the place where I was. It was warm and felt secure. It was my own world.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 132 (printed 120); `psychological`, `reported`; `fet.third-trimester`",
+  "attribution": "CHW, pdf p. 132 (printed 120); `psychological`, `reported`; `fet.third-trimester`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "68.4baaf605",
+  "note": "68",
+  "line": 596,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I was surprised by the chilly air. I saw a bright light coming through the window.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 132 (printed 120); `psychological`, `reported`; `post.reception`",
+  "attribution": "CHW, pdf p. 132 (printed 120); `psychological`, `reported`; `post.reception`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.b5ba97b8",
+  "note": "68",
+  "line": 601,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "It was like a game. I could put my arm out and she would touch me.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 136 (printed 124); `psychological`, `reported`; `fet.quickening`",
+  "attribution": "CHW, pdf p. 136 (printed 124); `psychological`, `reported`; `fet.quickening`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.quickening"
+  ]
+ },
+ {
+  "id": "68.b8321a4d",
+  "note": "68",
+  "line": 606,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I liked it there. It was always warm and nice.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 139 (printed 127); `psychological`, `reported`; `fet.third-trimester`",
+  "attribution": "CHW, pdf p. 139 (printed 127); `psychological`, `reported`; `fet.third-trimester`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "68.795c169c",
+  "note": "68",
+  "line": 611,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I feel cushioned, gently moving around. I feel comfortable in my world, in my mother.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 140 (printed 128); `psychological`, `reported`; `fet.movement`",
+  "attribution": "CHW, pdf p. 140 (printed 128); `psychological`, `reported`; `fet.movement`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.movement"
+  ]
+ },
+ {
+  "id": "68.554fa0c9",
+  "note": "68",
+  "line": 616,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Sometimes she talks to herself, but she is really talking to me.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 95 (printed 83); `psychological`, `reported`; `fet.senses`",
+  "attribution": "CHW, pdf p. 95 (printed 83); `psychological`, `reported`; `fet.senses`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.c9714c31",
+  "note": "68",
+  "line": 621,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "There’s no rock or place to stand on. Everything is unstable.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 122 (printed 110); `psychological`, `reported`; `fet.umbilical`",
+  "attribution": "CHW, pdf p. 122 (printed 110); `psychological`, `reported`; `fet.umbilical`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "68.faa062ca",
+  "note": "68",
+  "line": 626,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I was way up there, just teeny.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 134 (printed 122); `psychological`, `reported`; `imp.implantation`",
+  "attribution": "CHW, pdf p. 134 (printed 122); `psychological`, `reported`; `imp.implantation`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "68.61ec9efb",
+  "note": "68",
+  "line": 631,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I’m very little, and I can’t see.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 125 (printed 113); `psychological`, `reported`; `fet.third-trimester`",
+  "attribution": "CHW, pdf p. 125 (printed 113); `psychological`, `reported`; `fet.third-trimester`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "68.cfa88497",
+  "note": "68",
+  "line": 636,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I think I was sent there but I don’t think I chose to be there.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 161 (printed 149); `psychological`, `reported`; `con.fusion`",
+  "attribution": "CHW, pdf p. 161 (printed 149); `psychological`, `reported`; `con.fusion`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion"
+  ]
+ },
+ {
+  "id": "68.c4ff9041",
+  "note": "68",
+  "line": 641,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "It’s real comfortable, peaceful, really nice.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 161 (printed 149); `cosmological`, `reported`; `pre.ancestral`",
+  "attribution": "CHW, pdf p. 161 (printed 149); `cosmological`, `reported`; `pre.ancestral`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.bd06ce04",
+  "note": "68",
+  "line": 646,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I felt glad I was conceived, like I chose that place, those people.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 164 (printed 152); `psychological`, `reported`; `con.fusion`",
+  "attribution": "CHW, pdf p. 164 (printed 152); `psychological`, `reported`; `con.fusion`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion"
+  ]
+ },
+ {
+  "id": "68.a8ee1857",
+  "note": "68",
+  "line": 651,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I was conceived, yet I wasn’t supposed to be there",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 163 (printed 151); `psychological`, `reported`; `con.intercourse`",
+  "attribution": "CHW, pdf p. 163 (printed 151); `psychological`, `reported`; `con.intercourse`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.intercourse"
+  ]
+ },
+ {
+  "id": "68.f72d1c03",
+  "note": "68",
+  "line": 656,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I remember when there was no disharmony. Everything that I needed was there.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 165 (printed 153); `cosmological`, `reported`; `pre.ancestral`",
+  "attribution": "CHW, pdf p. 165 (printed 153); `cosmological`, `reported`; `pre.ancestral`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ancestral"
+  ]
+ },
+ {
+  "id": "68.9fca549e",
+  "note": "68",
+  "line": 661,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I’m cold and I wish they would cover me up.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 166 (printed 154); `psychological`, `reported`; `post.reception`",
+  "attribution": "CHW, pdf p. 166 (printed 154); `psychological`, `reported`; `post.reception`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.ea47874d",
+  "note": "68",
+  "line": 666,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "a wise person in a child’s body",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 142 (printed 130); `psychological`, `reported`; `post.reception`",
+  "attribution": "CHW, pdf p. 142 (printed 130); `psychological`, `reported`; `post.reception`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.8f132616",
+  "note": "68",
+  "line": 671,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I have to put myself in that baby body.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 142 (printed 130); `cosmological`, `reported`; `birth.emergence`",
+  "attribution": "CHW, pdf p. 142 (printed 130); `cosmological`, `reported`; `birth.emergence`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "68.1f40751e",
+  "note": "68",
+  "line": 676,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "They don’t think I’m a person! I know I am.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 142 (printed 130); `psychological`, `reported`; `post.first-look`",
+  "attribution": "CHW, pdf p. 142 (printed 130); `psychological`, `reported`; `post.first-look`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.first-look"
+  ]
+ },
+ {
+  "id": "68.6b33a1f0",
+  "note": "68",
+  "line": 681,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I never thought about being a person, just a mind.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 143 (printed 131); `psychological`, `reported`; `post.reception`",
+  "attribution": "CHW, pdf p. 143 (printed 131); `psychological`, `reported`; `post.reception`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "68.73e1f56f",
+  "note": "68",
+  "line": 686,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Perhaps the whole thing was a mistake. I wanted to go back.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 142 (printed 130); `psychological`, `reported`; `post.separation`",
+  "attribution": "CHW, pdf p. 142 (printed 130); `psychological`, `reported`; `post.separation`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.separation"
+  ]
+ },
+ {
+  "id": "68.0a94b6c4",
+  "note": "68",
+  "line": 691,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Somebody’s missing! It’s lonely.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 150 (printed 138); `psychological`, `reported`; `imp.twin-loss`",
+  "attribution": "CHW, pdf p. 150 (printed 138); `psychological`, `reported`; `imp.twin-loss`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.twin-loss"
+  ]
+ },
+ {
+  "id": "68.9d45638c",
+  "note": "68",
+  "line": 696,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I don’t want to be here alone. It doesn’t seem right to be alone.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 145 (printed 133); `psychological`, `reported`; `imp.twin-loss`",
+  "attribution": "CHW, pdf p. 145 (printed 133); `psychological`, `reported`; `imp.twin-loss`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.twin-loss"
+  ]
+ },
+ {
+  "id": "68.db9299b0",
+  "note": "68",
+  "line": 701,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "I could understand all the communication around me.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 91 (printed 79); `psychological`, `reported`; `post.in-arms`",
+  "attribution": "CHW, pdf p. 91 (printed 79); `psychological`, `reported`; `post.in-arms`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "68.1cfc45a1",
+  "note": "68",
+  "line": 706,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Daddy, I’ve heard this story before.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 91 (printed 79); `psychological`, `reported`; `fet.senses`",
+  "attribution": "CHW, pdf p. 91 (printed 79); `psychological`, `reported`; `fet.senses`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "68.beebb147",
+  "note": "68",
+  "line": 711,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Then it was not Claudia … I saw with me in your stomach!",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 150 (printed 138); `psychological`, `reported`; `imp.twin-loss`",
+  "attribution": "CHW, pdf p. 150 (printed 138); `psychological`, `reported`; `imp.twin-loss`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.twin-loss"
+  ]
+ },
+ {
+  "id": "68.efbe2658",
+  "note": "68",
+  "line": 716,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Because they said I couldn’t stay. They said it wasn’t the time. They pulled me back.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 177 (printed 165); `cosmological`, `reported`; `imp.implantation`",
+  "attribution": "CHW, pdf p. 177 (printed 165); `cosmological`, `reported`; `imp.implantation`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "68.6f29ba8b",
+  "note": "68",
+  "line": 721,
+  "section": "Voices — candidates for the voice notes (not entered in note 46)",
+  "kind": "verbatim",
+  "text": "Last time when I was four inches long and in your tummy, Daddy wasn’t ready to marry you yet, so I went away. But then I came back.",
+  "sourceKey": "CHW",
+  "source": "68/CHW",
+  "locator": "pdf p. 183 (printed 171); `cosmological`, `reported`; `fet.transition`",
+  "attribution": "CHW, pdf p. 183 (printed 171); `cosmological`, `reported`; `fet.transition`",
+  "register": [
+   "cosmological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.transition"
+  ]
+ },
+ {
+  "id": "69.878afefd",
+  "note": "69",
+  "line": 119,
+  "section": "`fet.maternal-inflow`, `fet.umbilical` — the placenta first (weeks n.d.)",
+  "kind": "verbatim",
+  "text": "The first third of pregnancy can be considered a time for the placenta to grow rather than the fetus.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 121 (printed 99); `morphological`, `inferred` (from pig and sheep)",
+  "attribution": "NAT, pdf p. 121 (printed 99); `morphological`, `inferred` (from pig and sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.maternal-inflow",
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "69.4a928abe",
+  "note": "69",
+  "line": 123,
+  "section": "`fet.maternal-inflow`, `fet.umbilical` — the placenta first (weeks n.d.)",
+  "kind": "verbatim",
+  "text": "62 percent of the variation in birthweight between children is determined by the environment in the uterus in which they developed.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 116 (printed 94); `empirical-psych`, `measured` (human, cited without source in the text)",
+  "attribution": "NAT, pdf p. 116 (printed 94); `empirical-psych`, `measured` (human, cited without source in the text)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.maternal-inflow",
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "69.315a6684",
+  "note": "69",
+  "line": 142,
+  "section": "Fingertip ridges — proposed `fet.skin-ridges` (no id fits; nearest `emb.limbs-face`)",
+  "kind": "verbatim",
+  "text": "Fingerprint ridges begin to form around the tenth week of fetal life.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 36 (printed 14); `morphological`, `claimed`",
+  "attribution": "NAT, pdf p. 36 (printed 14); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.limbs-face"
+  ]
+ },
+ {
+  "id": "69.eeee8885",
+  "note": "69",
+  "line": 146,
+  "section": "Fingertip ridges — proposed `fet.skin-ridges` (no id fits; nearest `emb.limbs-face`)",
+  "kind": "verbatim",
+  "text": "The formation of fetal fingertip ridges at sixteen to nineteen weeks of fetal life.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 37 (printed 15), caption to fig. 1.4; `morphological`, `claimed`",
+  "attribution": "NAT, pdf p. 37 (printed 15), caption to fig. 1.4; `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.limbs-face"
+  ]
+ },
+ {
+  "id": "69.cd8a92bb",
+  "note": "69",
+  "line": 167,
+  "section": "`fet.umbilical` — cortisol, the placental barrier and the stress axis",
+  "kind": "verbatim",
+  "text": "The human correlate would be that the more attention, love and care received in the days immediately after birth, the less stressed the individual will be in later life in any given environment.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 153 (printed 131); `empirical-psych`, `inferred` (from rat)",
+  "attribution": "NAT, pdf p. 153 (printed 131); `empirical-psych`, `inferred` (from rat)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "69.35cd2b05",
+  "note": "69",
+  "line": 171,
+  "section": "`fet.umbilical` — cortisol, the placental barrier and the stress axis",
+  "kind": "verbatim",
+  "text": "This is fortunate since the placenta has an enzyme that inactivates most of the mother's Cortisol that tries to cross the placenta.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 145 (printed 123); `morphological`, `measured` (several species, cited)",
+  "attribution": "NAT, pdf p. 145 (printed 123); `morphological`, `measured` (several species, cited)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "69.b40ed119",
+  "note": "69",
+  "line": 175,
+  "section": "`fet.umbilical` — cortisol, the placental barrier and the stress axis",
+  "kind": "verbatim",
+  "text": "This stress stimulus was repeated three times a day between fourteen days of pregnancy and the day of delivery.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 150 (printed 128); `empirical-psych`, `measured` (rat)",
+  "attribution": "NAT, pdf p. 150 (printed 128); `empirical-psych`, `measured` (rat)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "69.bd70036a",
+  "note": "69",
+  "line": 208,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "contractions last less than a minute while contractures last several minutes",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 230 (printed 208); `morphological`, `measured` (sheep, rat, guinea pig, monkey, baboon, cow)",
+  "attribution": "NAT, pdf p. 230 (printed 208); `morphological`, `measured` (sheep, rat, guinea pig, monkey, baboon, cow)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.d8aca686",
+  "note": "69",
+  "line": 212,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "Throughout pregnancy in sheep, a contracture occurs about every half hour and lasts three to fifteen minutes.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 230 (printed 208); `morphological`, `measured` (sheep)",
+  "attribution": "NAT, pdf p. 230 (printed 208); `morphological`, `measured` (sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.f6061891",
+  "note": "69",
+  "line": 216,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "Measurements made during a contracture in late pregnancy show that the dimensions of the fetal lamb's chest can decrease by as much as a third.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 231 (printed 209); `morphological`, `measured` (sheep)",
+  "attribution": "NAT, pdf p. 231 (printed 209); `morphological`, `measured` (sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.99ee3856",
+  "note": "69",
+  "line": 220,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "Recording directly from the fetal sheep shows that if the fetal sheep is in a period of REM sleep when a contracture occurs, the fetus switches out of REM sleep.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 234 (printed 212); `empirical-psych`, `measured` (sheep)",
+  "attribution": "NAT, pdf p. 234 (printed 212); `empirical-psych`, `measured` (sheep)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.f5dc6481",
+  "note": "69",
+  "line": 232,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "Studies in animal fetuses have shown that fetuses that do not spend a good proportion of their time undertaking breathing movements are born with smaller lungs.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 221 (printed 199); `morphological`, `measured` (animal, species not named)",
+  "attribution": "NAT, pdf p. 221 (printed 199); `morphological`, `measured` (animal, species not named)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.ac1c311a",
+  "note": "69",
+  "line": 236,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "It has been shown that alcohol increases the production of prostaglandins in the human placenta and in the fetal sheep brain. As a result, fetal breathing movements and fetal REM sleep are suppressed.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 353 (printed 331); `morphological`, `measured` (human placenta, sheep)",
+  "attribution": "NAT, pdf p. 353 (printed 331); `morphological`, `measured` (human placenta, sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.f9668a18",
+  "note": "69",
+  "line": 240,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "When short of oxygen in the womb, normal babies stop breathing and moving to conserve oxygen for their brain.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 208 (printed 186); `morphological`, `inferred` (from sheep)",
+  "attribution": "NAT, pdf p. 208 (printed 186); `morphological`, `inferred` (from sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.41fb43a9",
+  "note": "69",
+  "line": 254,
+  "section": "`fet.states`, `fet.third-trimester` — the womb's \"hugs\", sleep, breathing",
+  "kind": "verbatim",
+  "text": "fetuses shut down the blood supply to less important organs such as their skin, gut and muscles of the limbs and increase the supply to their heart, brain, adrenal glands and placenta.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 306 (printed 284); `morphological`, `measured` (sheep and other species, reviewed)",
+  "attribution": "NAT, pdf p. 306 (printed 284); `morphological`, `measured` (sheep and other species, reviewed)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.states",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "69.69d44a18",
+  "note": "69",
+  "line": 270,
+  "section": "`fet.senses` — day and night, seasons, sound",
+  "kind": "verbatim",
+  "text": "Since melatonin can cross the placenta very easily, as the melatonin level rises in the mother's blood, it will also rise in the baby's blood.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 125 (printed 103); `morphological`, `measured` (sheep)",
+  "attribution": "NAT, pdf p. 125 (printed 103); `morphological`, `measured` (sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "69.1559c92f",
+  "note": "69",
+  "line": 274,
+  "section": "`fet.senses` — day and night, seasons, sound",
+  "kind": "verbatim",
+  "text": "The rise and fall in melatonin in the baby's blood tells the fetus whether it is day or night out there.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 125 (printed 103); `morphological`, `inferred`",
+  "attribution": "NAT, pdf p. 125 (printed 103); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "69.7dd8eca7",
+  "note": "69",
+  "line": 285,
+  "section": "`fet.senses` — day and night, seasons, sound",
+  "kind": "verbatim",
+  "text": "there is no evidence that the fetus can learn while still in the womb",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 232 (printed 210); `empirical-psych`, `contested`",
+  "attribution": "NAT, pdf p. 232 (printed 210); `empirical-psych`, `contested`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "69.77202ba9",
+  "note": "69",
+  "line": 289,
+  "section": "`fet.senses` — day and night, seasons, sound",
+  "kind": "verbatim",
+  "text": "These studies show that babies have a limited ability to retain sound and other memories of challenges to which they were exposed in the uterus.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 308 (printed 286); `empirical-psych`, `measured` (human, Hepper, cited)",
+  "attribution": "NAT, pdf p. 308 (printed 286); `empirical-psych`, `measured` (human, Hepper, cited)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "69.cbe3a9fb",
+  "note": "69",
+  "line": 293,
+  "section": "`fet.senses` — day and night, seasons, sound",
+  "kind": "verbatim",
+  "text": "However, the newborn baby very quickly forgets these tunes and the heart rate change is lost very quickly.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 233 (printed 211); `empirical-psych`, `inferred`",
+  "attribution": "NAT, pdf p. 233 (printed 211); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "69.00581f8c",
+  "note": "69",
+  "line": 319,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "At the end of a normal pregnancy, the fetal adrenal gland secretes hormones that circulate in the fetal blood to the placenta and change placental function, starting off a cascade of events that leads to birth.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 247 (printed 225); `morphological`, `inferred` (from sheep and monkey)",
+  "attribution": "NAT, pdf p. 247 (printed 225); `morphological`, `inferred` (from sheep and monkey)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.582b09db",
+  "note": "69",
+  "line": 323,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "In some ways, primates, including pregnant women, do not seem to be as clever as sheep. The levels of progesterone in the mother's blood do not fall at the end of pregnancy.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 249 (printed 227); `morphological`, `measured` (monkey, human)",
+  "attribution": "NAT, pdf p. 249 (printed 227); `morphological`, `measured` (monkey, human)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.e7e8abe9",
+  "note": "69",
+  "line": 327,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "Primate placentas, including monkey and human placentas, lack the enzymes required to convert progesterone to estrogen.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 364 (printed 342); `morphological`, `measured` (monkey, human)",
+  "attribution": "NAT, pdf p. 364 (printed 342); `morphological`, `measured` (monkey, human)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.98da69c7",
+  "note": "69",
+  "line": 331,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "Ewes receiving the embryos from the donor breed with short lengths of pregnancy delivered earlier than those receiving embryos whose period of development in the womb usually takes longer.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 364 (printed 342); `morphological`, `measured` (sheep)",
+  "attribution": "NAT, pdf p. 364 (printed 342); `morphological`, `measured` (sheep)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.18d4c85e",
+  "note": "69",
+  "line": 344,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "The idea that birth depends upon the creation of an adverse environment that is not good for fetal growth, that is not good for fetal development, that is not good for neuronal structure, doesn't make sense to me. Biology is smarter than that.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 365 (printed 343), quoting John Challis from *New Scientist* 1998; `morphological`, `contested`",
+  "attribution": "NAT, pdf p. 365 (printed 343), quoting John Challis from *New Scientist* 1998; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.cc3bc0ce",
+  "note": "69",
+  "line": 348,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "plays a role as a signal to both normal birth at the correct time",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 331 (printed 309), of placental CRH in the mother's blood, \"Some researchers hold the view\"; `morphological`, `contested`",
+  "attribution": "NAT, pdf p. 331 (printed 309), of placental CRH in the mother's blood, \"Some researchers hold the view\"; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.93da6467",
+  "note": "69",
+  "line": 352,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "the possibility that the placenta acts as a clock, secreting more and more corticotropin releasing hormone as labor approaches.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 369 (printed 347); `morphological`, `contested`",
+  "attribution": "NAT, pdf p. 369 (printed 347); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.08ee8913",
+  "note": "69",
+  "line": 367,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "In monkeys and baboons, the switch is very dramatic, occurring one night around the time darkness falls.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 251 (printed 229); `morphological`, `measured` (monkey, baboon)",
+  "attribution": "NAT, pdf p. 251 (printed 229); `morphological`, `measured` (monkey, baboon)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.9173e82a",
+  "note": "69",
+  "line": 371,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "Although the fetus determines the duration of pregnancy, under normal circumstances the mother determines the precise time of the day or night she goes into labor.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 364 (printed 342); `morphological`, `inferred` (from monkey)",
+  "attribution": "NAT, pdf p. 364 (printed 342); `morphological`, `inferred` (from monkey)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.d0eccac5",
+  "note": "69",
+  "line": 375,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "The mother's brain produces more of the hormone oxytocin at nighttime and signals to the uterus to start contracting.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 364 (printed 342); `morphological`, `measured` (monkey)",
+  "attribution": "NAT, pdf p. 364 (printed 342); `morphological`, `measured` (monkey)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.bf7a2c33",
+  "note": "69",
+  "line": 379,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "Often, a pregnant woman will not feel the nightly switch until the last night of her pregnancy when she is finally going to deliver.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 251 (printed 229); `morphological`, `inferred` (from monkey)",
+  "attribution": "NAT, pdf p. 251 (printed 229); `morphological`, `inferred` (from monkey)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.b7452fc3",
+  "note": "69",
+  "line": 387,
+  "section": "`birth.onset` — who starts labour, and at what hour",
+  "kind": "verbatim",
+  "text": "The timing of labor should be baby-driven, not doctor-driven.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "attribution": "NAT, pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "69.334e0747",
+  "note": "69",
+  "line": 400,
+  "section": "`birth.stage1`, `birth.interventions` — the three processes; caesarean",
+  "kind": "verbatim",
+  "text": "For example, cesarean section compromises the newborn baby's ability to regulate body temperature, an activity the baby did not have to undertake in the uterus.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "attribution": "NAT, pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.stage1",
+   "birth.interventions"
+  ]
+ },
+ {
+  "id": "69.f4340e0b",
+  "note": "69",
+  "line": 404,
+  "section": "`birth.stage1`, `birth.interventions` — the three processes; caesarean",
+  "kind": "verbatim",
+  "text": "The baby also takes longer to establish regular, efficient, air breathing after a cesarean section delivery.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "attribution": "NAT, pdf p. 261 (printed 239); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.stage1",
+   "birth.interventions"
+  ]
+ },
+ {
+  "id": "69.f9ae7324",
+  "note": "69",
+  "line": 421,
+  "section": "`post.premature` — born too soon",
+  "kind": "verbatim",
+  "text": "Prematurely born babies are hyperexcitable by touch.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 261 (printed 239); `empirical-psych`, `measured` (human and rat, cited)",
+  "attribution": "NAT, pdf p. 261 (printed 239); `empirical-psych`, `measured` (human and rat, cited)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.premature"
+  ]
+ },
+ {
+  "id": "69.b64b83bc",
+  "note": "69",
+  "line": 463,
+  "section": "Cautions",
+  "kind": "verbatim",
+  "text": "They have been prisoners of their mothers.",
+  "sourceKey": "NAT",
+  "source": "69/NAT",
+  "locator": "pdf p. 206 (printed 184); `empirical-psych`, `claimed`",
+  "attribution": "NAT, pdf p. 206 (printed 184); `empirical-psych`, `claimed`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
  }
 ]

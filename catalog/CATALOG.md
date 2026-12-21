@@ -89,6 +89,9 @@ contributor, **C** context.
 | weight | author — title | extracted | kB | note |
 | --- | --- | --- | --- | --- |
 | A | Evertz, Janus, Linder (eds.) — *Handbook of Prenatal and Perinatal Psychology* (Springer 2021) | `prenatal/handbook_epub` | 2850 | 06 |
+| B | David B. Chamberlain — *Windows to the Womb* (2013; added 2026-12-21) | `prenatal/chamberlain-windows-to-the-womb` | 474 | 68 |
+| B | Peter W. Nathanielsz — *Life in the Womb: The Origin of Health and Disease* (added 2026-12-21) | `prenatal/nathanielsz-life-in-the-womb` | 789 | 69 |
+| B | Primary papers on fetal hearing, learning and the mother's voice (added 2026-12-21): Hepper 1991; Hepper & Shahidullah 1994; Querleu et al. 1988; DeCasper & Spence 1986; Kisilevsky & Hains 2011 | `fetal/hepper-1991-…`, `fetal/hepper-shahidullah-1994-…`, `fetal/querleu-1988-…`, `fetal/decasper-spence-1986-…`, `fetal/kisilevsky-hains-2011-…` | 33–62 each | 67 |
 | A | Klaus Evertz — *Psychologie der pränatalen Entwicklung* / *The Psychology of Prenatal Development* | `prenatal/evertz_de`, `evertz_psych_prenatal_dev` | 443, 415 | 06 |
 | B | Hidas, Raffai, Vollner — *Prenatal Bonding Analysis: The Invisible Umbilical Cord* (2022) | `prenatal/hidas` | 543 | 06 |
 | B | Alessandra Piontelli — *Citizen Fetus* | `womb/` | 660 | 06 |
@@ -121,6 +124,8 @@ contributor, **C** context.
 | A | Lennart Nilsson, A. Ingelman-Sundberg — *A Child Is Born* (two editions) | `morph/nilsson*` | 128, 150 | 07 |
 | A | Schoenwolf, Bleyl, Brauer, Francis-West — *Larsen's Human Embryology*, 6th ed. (2021) | `anat/larsen-human-embryology-6e-2021` | 2094 | 12, 13 |
 | C | P. G. Hepper — "Fetal memory: does it exist? What does it do?", *Acta Paediatrica* Suppl 416 (1996); added 2026-12-21 so that note 27's quotations can be checked. The other papers of note 27 are read from PDFs outside the library | `fetal/hepper-1996-fetal-memory` | 24 | 27 |
+| B | A. T. Papageorghiou et al. (INTERGROWTH-21st) — international standard for crown–rump length (2014; added 2026-12-21) | `fetal/papageorghiou-2014-crown-rump-length` | 43 | 67 |
+| B | Settlage et al. — sperm transport from the external cervical os to the tubes in women, a time and quantitation study (1973; added 2026-12-21) | `anat/settlage-1973-sperm-transport` | 20 | 67 |
 | A | Bruce M. Carlson — *Human Embryology and Developmental Biology* | `anat/carlson-…` | 1688 | 12, 13 |
 | B | Inderbir Singh — *Human Embryology* | `anat/singh-human-embryology` | 976 | 12, 13 |
 | B | Webster & de Wreede — *Embryology at a Glance*, 2nd ed. (2016) | `anat/webster-…` | 391 | 12, 13 |
@@ -204,6 +209,9 @@ A; each note's source table says how much of each was read.
 | 64 | Grof, seven further titles (added 2026-12-21): *Beyond the Brain*, *The Adventure of Self-Discovery*, *When the Impossible Happens*, *The Cosmic Game*, *Der Weg des Psychonauten*, *Psychonautik*, *Revision der Psychologie* read against note 05 for conception to the first hour; *Psychonautik* is a pre-print duplicate of *Weg des Psychonauten* chs. 1–2; *Revision* adds nothing beyond note 05; nothing failed; year of *When the Impossible Happens* unverified | Grof 1985, 1988, 1998, 2006 (unverified), 2015, 2018, 2019 |
 | 65 | Adzema, Somé, Graf (added 2026-12-21): three unrelated lineages kept apart — Adzema's self-published primal therapy (four titles; *Dance of the Seven Veils II* stays in note 05; most of the four extrapolates from myth and film rather than reporting), Somé's Dagara teaching on the child's arrival and miscarriage (*Welcoming Spirit Home* chs. "Birth", "Miscarriage"; *Spirit of Intimacy* ch. 5), Graf's hypnobirthing course (*Die friedliche Geburt*, mother-centred); nothing failed; one second-hand figure (EWG 2005 cord blood, 287 industrial chemicals in 10 babies, in ADZ-FG notes) usable only once the primary is held | Adzema 2013, 2015, 2016, 2017; Somé 1997, 1999, 2003; Graf 2022 |
 | 66 | new books of 2026-12-20 (added 2026-12-21): Verny & Kelly 1981 (*Secret Life of the Unborn Child*, long listed as not held) and Verny & Weintraub 1991 (*Nurturing the Unborn Child*), Carman & Carman *Cosmic Cradle*, Leboyer *Birth without Violence* (EPUB and scan), the Magli/Jones ESHRE atlas of oocytes to preimplantation embryos; Muntinga, Barral and Clark triaged only (nothing usable). Extraction cautions: MAG two-column text interleaved in `flat/` (only short contiguous runs quoted), CAR lost its "fi"/"ff" ligatures, VSL OCR layer with scattered errors | Verny 1981, 1991; Carman 2013; Leboyer 2002; Magli et al. 2012; Muntinga 2015; Barral; Clark |
+| 67 | primary papers on fetal hearing, learning and the mother's voice, crown–rump length, sperm transport (added 2026-12-21): Hepper 1991, Hepper & Shahidullah 1994, Querleu 1988, DeCasper & Spence 1986, Kisilevsky & Hains 2011, Papageorghiou 2014, Settlage 1973; about 40 corrections to second-hand figures in earlier notes |
+| 68 | Chamberlain, *Windows to the Womb* (2013) (added 2026-12-21): his claims checked against the held primaries; candidate voices for notes 40/46 |
+| 69 | Nathanielsz, *Life in the Womb* (1999) (added 2026-12-21): the fetal side of starting labour, sheep and primate, marked by species; corrections to notes 04, 24, 27, 43 |
 
 Notes 22–24 read the files in `primary-papers-2026-11-29/wanted-2026-11-29/`;
 notes 25–28 read the PDFs added by hand on 2026-11-29 to

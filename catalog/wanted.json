@@ -1,0 +1,1787 @@
+[
+ {
+  "id": "ogikubo-smiles",
+  "type": "motion_picture",
+  "author": [
+   {
+    "family": "Ogikubo",
+    "given": "Norio"
+   }
+  ],
+  "title": "Smiles from the Womb",
+  "custom": {
+   "priority": 2,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "Japanese audio transcribed as English; transcribe again with the language set to Japanese (note 63)"
+  }
+ },
+ {
+  "id": "petruk-2025",
+  "type": "motion_picture",
+  "author": [
+   {
+    "family": "Petruk",
+    "given": "Leslie"
+   }
+  ],
+  "title": "Where Family Systems Meets Attachment",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "the file has no sound track; download again"
+  }
+ },
+ {
+  "id": "panthuraamphorn-ijpppm-10-2",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Panthuraamphorn",
+    "given": "Chairat"
+   }
+  ],
+  "container-title": "International Journal of Prenatal and Perinatal Psychology and Medicine",
+  "volume": "10",
+  "issue": "2",
+  "custom": {
+   "priority": 3,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "a 6 kB stub without full text; ask ISPPM or the publisher"
+  }
+ },
+ {
+  "id": "ijpppm-20-3-4-congress-report",
+  "type": "article-journal",
+  "title": "Congress report",
+  "container-title": "International Journal of Prenatal and Perinatal Psychology and Medicine",
+  "volume": "20",
+  "issue": "3-4",
+  "custom": {
+   "priority": 3,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "font-garbled extraction; OCR the PDF (note 62)"
+  }
+ },
+ {
+  "id": "magli-jones-atlas",
+  "type": "article-journal",
+  "title": "Atlas of Human Embryology: from Oocytes to Preimplantation Embryos",
+  "editor": [
+   {
+    "family": "Magli",
+    "given": "M. C."
+   },
+   {
+    "family": "Jones",
+    "given": "G. M."
+   },
+   {
+    "family": "Lundin",
+    "given": "K."
+   },
+   {
+    "family": "Van den Abbeel",
+    "given": "E."
+   }
+  ],
+  "container-title": "Human Reproduction",
+  "volume": "27",
+  "issue": "Suppl. 1",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "two-column extraction interleaved; extract again without -layout, or OCR (note 66)"
+  }
+ },
+ {
+  "id": "carman-cosmic-cradle",
+  "type": "book",
+  "author": [
+   {
+    "family": "Carman",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Carman",
+    "given": "Neil"
+   }
+  ],
+  "title": "Cosmic Cradle: Spiritual Dimensions of Life before Birth",
+  "edition": "rev. ed.",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "held-unreadable",
+   "section": "held but not readable",
+   "why": "extraction lost the fi/ff ligatures; re-extract or OCR (note 66)"
+  }
+ },
+ {
+  "id": "renggli-frueheste-erfahrungen",
+  "type": "book",
+  "author": [
+   {
+    "family": "Renggli",
+    "given": "Franz"
+   }
+  ],
+  "title": "Früheste Erfahrungen – ein Schlüssel zum Leben",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "publisher": "Psychosozial",
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "his main case-and-method book; = Das goldene Tor zum Leben (Arkana 2013)"
+  }
+ },
+ {
+  "id": "renggli-goldene-tor",
+  "type": "book",
+  "author": [
+   {
+    "family": "Renggli",
+    "given": "Franz"
+   }
+  ],
+  "title": "Das goldene Tor zum Leben",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "publisher": "Arkana",
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "earlier edition of Früheste Erfahrungen – ein Schlüssel zum Leben"
+  }
+ },
+ {
+  "id": "emerson-prenatal-stages-manual",
+  "type": "book",
+  "author": [
+   {
+    "family": "Emerson",
+    "given": "William"
+   }
+  ],
+  "title": "Prenatal Stages Manual",
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "Emerson is the common source for discovery, twin loss, sperm and egg journeys, birth stages"
+  }
+ },
+ {
+  "id": "emerson-birth-trauma",
+  "type": "book",
+  "author": [
+   {
+    "family": "Emerson",
+    "given": "William"
+   }
+  ],
+  "title": "Birth Trauma: The Psychological Effects of Obstetrical Interventions",
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "emerson-shock",
+  "type": "book",
+  "author": [
+   {
+    "family": "Emerson",
+    "given": "William"
+   }
+  ],
+  "title": "Shock: A Universal Malady",
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "emerson-schorr-kon-1993",
+  "type": "chapter",
+  "author": [
+   {
+    "family": "Emerson",
+    "given": "William"
+   },
+   {
+    "literal": "Schorr-Kon"
+   }
+  ],
+  "title": "Somatotropic Therapy",
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "container-title": "Innovative Therapies",
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "castellino-takikawa-wood-1997",
+  "type": "book",
+  "author": [
+   {
+    "family": "Castellino",
+    "given": "Ray"
+   },
+   {
+    "literal": "Takikawa"
+   },
+   {
+    "literal": "Wood"
+   }
+  ],
+  "title": "The Caregiver's Role in Birth and Newborn Self-Attachment Needs",
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "castellino-1998",
+  "type": "manuscript",
+  "author": [
+   {
+    "family": "Castellino",
+    "given": "Ray"
+   }
+  ],
+  "title": "Somatotropic Facilitation of Prenatal and Birth Trauma",
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "class notes"
+  }
+ },
+ {
+  "id": "castellino-1995",
+  "type": "document",
+  "author": [
+   {
+    "family": "Castellino",
+    "given": "Ray"
+   }
+  ],
+  "title": "How Babies Heal",
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "castellino-1996",
+  "type": "document",
+  "author": [
+   {
+    "family": "Castellino",
+    "given": "Ray"
+   }
+  ],
+  "title": "Cesarean section trauma, impact and treatment",
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "beba-supporting-families",
+  "type": "document",
+  "author": [
+   {
+    "literal": "BEBA"
+   }
+  ],
+  "title": "Supporting Families to Integrate their Birth Experiences",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "coordinated by Tara Blasco; the family-clinic side of the method"
+  }
+ },
+ {
+  "id": "farrant-journeys",
+  "type": "document",
+  "author": [
+   {
+    "family": "Farrant",
+    "given": "Graham"
+   }
+  ],
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "sperm- and egg-journey memory material, named by Terry as the origin of the two-journeys idea; no title identified"
+  }
+ },
+ {
+  "id": "terry-sperm-journey",
+  "type": "document",
+  "author": [
+   {
+    "family": "Terry",
+    "given": "Karlton"
+   }
+  ],
+  "title": "The Sperm Journey",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "terry-egg-journey",
+  "type": "document",
+  "author": [
+   {
+    "family": "Terry",
+    "given": "Karlton"
+   }
+  ],
+  "title": "The Egg Journey",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "renggli-ursprung-der-angst",
+  "type": "book",
+  "author": [
+   {
+    "family": "Renggli",
+    "given": "Franz"
+   }
+  ],
+  "title": "Der Ursprung der Angst",
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "the book; the article of that title is held"
+  }
+ },
+ {
+  "id": "schlochow-2007",
+  "type": "book",
+  "author": [
+   {
+    "family": "Schlochow",
+    "given": "Barbara"
+   }
+  ],
+  "title": "Gesucht: mein verlorener Zwilling",
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "Renggli's recommended twin book"
+  }
+ },
+ {
+  "id": "lake-tight-corners",
+  "type": "book",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Tight Corners in Pastoral Counselling",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "lake-research-reports",
+  "type": "report",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Research reports 1978–79",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "mott-1964",
+  "type": "book",
+  "author": [
+   {
+    "family": "Mott",
+    "given": "Francis"
+   }
+  ],
+  "title": "The Universal Design of Creation",
+  "issued": {
+   "date-parts": [
+    [
+     1964
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "mott-1960",
+  "type": "book",
+  "author": [
+   {
+    "family": "Mott",
+    "given": "Francis"
+   }
+  ],
+  "title": "Mythology of the Prenatal Life",
+  "issued": {
+   "date-parts": [
+    [
+     1960
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "maret-prenatal-person",
+  "type": "book",
+  "author": [
+   {
+    "literal": "Maret"
+   }
+  ],
+  "title": "The Prenatal Person",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "fodor-1949",
+  "type": "book",
+  "author": [
+   {
+    "family": "Fodor",
+    "given": "Nandor"
+   }
+  ],
+  "title": "The Search for the Beloved",
+  "issued": {
+   "date-parts": [
+    [
+     1949
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "peerbolte",
+  "type": "book",
+  "author": [
+   {
+    "literal": "Peerbolte"
+   }
+  ],
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "no title identified"
+  }
+ },
+ {
+  "id": "laing-facts-of-life",
+  "type": "book",
+  "author": [
+   {
+    "literal": "Laing"
+   }
+  ],
+  "title": "The Facts of Life",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "menzam-sills-dancing-our-birth",
+  "type": "thesis",
+  "author": [
+   {
+    "family": "Menzam-Sills",
+    "given": "Cherionna"
+   }
+  ],
+  "title": "Dancing Our Birth",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": ""
+  }
+ },
+ {
+  "id": "nordtveit-2008",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Nordtveit"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "BMJ",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "breech presentation across generations; relayed in IJPPPM 21 (note 62)"
+  }
+ },
+ {
+  "id": "markert-hla-g",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Markert"
+   }
+  ],
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "HLA-G, the embryo and the mother's immune response; second-hand (note 62)"
+  }
+ },
+ {
+  "id": "stray-pedersen-1984",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Stray-Pedersen",
+    "given": "B."
+   },
+   {
+    "family": "Stray-Pedersen",
+    "given": "S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "supportive care after recurrent miscarriage (note 62)"
+  }
+ },
+ {
+  "id": "liddell-1991",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Liddell"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "supportive care after recurrent miscarriage (note 62)"
+  }
+ },
+ {
+  "id": "clifford-1997",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Clifford"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "supportive care after recurrent miscarriage (note 62)"
+  }
+ },
+ {
+  "id": "yehuda-2005",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Yehuda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "maternal PTSD after 11 September, infant cortisol; relayed by House 2009 (note 62)"
+  }
+ },
+ {
+  "id": "varendi-porter-winberg",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Varendi",
+    "given": "H."
+   },
+   {
+    "family": "Porter",
+    "given": "R. H."
+   },
+   {
+    "family": "Winberg",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "amniotic-fluid odour and the breast; note 62 gives 1986 and 1996, check the year"
+  }
+ },
+ {
+  "id": "ewg-2005",
+  "type": "report",
+  "author": [
+   {
+    "literal": "EWG"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "second-hand figures whose primary is not held",
+   "why": "cord blood of 10 US babies, 287 industrial chemicals; quoted in Adzema (note 65)"
+  }
+ },
+ {
+  "id": "vanderwal-2004",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "van der Wal",
+    "given": "Jaap"
+   }
+  ],
+  "title": "Human Conception: How to Overcome Reproduction?",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Energy & Character",
+  "volume": "33",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": "the English original of the conception article"
+  }
+ },
+ {
+  "id": "shea-bct-vol1",
+  "type": "book",
+  "author": [
+   {
+    "family": "Shea",
+    "given": "Michael J."
+   }
+  ],
+  "title": "Biodynamic Craniosacral Therapy, Volume One",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": "reprints van der Wal's conception article; only vol. 5 is held"
+  }
+ },
+ {
+  "id": "appenzeller-genesis",
+  "type": "book",
+  "author": [
+   {
+    "literal": "Appenzeller"
+   }
+  ],
+  "title": "Genesis im Lichte der Embryologie",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": "source of van der Wal's drawing of the attraction complex"
+  }
+ },
+ {
+  "id": "blechschmidt-1973",
+  "type": "book",
+  "author": [
+   {
+    "family": "Blechschmidt",
+    "given": "Erich"
+   }
+  ],
+  "title": "Die pränatalen Organsysteme des Menschen",
+  "issued": {
+   "date-parts": [
+    [
+     1973
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": ""
+  }
+ },
+ {
+  "id": "blechschmidt-1963",
+  "type": "book",
+  "author": [
+   {
+    "family": "Blechschmidt",
+    "given": "Erich"
+   }
+  ],
+  "title": "The Human Embryo",
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": ""
+  }
+ },
+ {
+  "id": "hartmann-1959",
+  "type": "book",
+  "author": [
+   {
+    "family": "Hartmann",
+    "given": "O. J."
+   }
+  ],
+  "title": "Dynamische Morphologie",
+  "issued": {
+   "date-parts": [
+    [
+     1959
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": ""
+  }
+ },
+ {
+  "id": "vanderbie-2001",
+  "type": "book",
+  "author": [
+   {
+    "family": "van der Bie",
+    "given": "Guus"
+   }
+  ],
+  "title": "Embryology",
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "publisher": "Louis Bolk",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": ""
+  }
+ },
+ {
+  "id": "hinrichsen-humanembryologie",
+  "type": "book",
+  "author": [
+   {
+    "literal": "Hinrichsen"
+   }
+  ],
+  "title": "Humanembryologie",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": ""
+  }
+ },
+ {
+  "id": "greenacre-1941",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Greenacre",
+    "given": "Phyllis"
+   }
+  ],
+  "title": "The predisposition to anxiety",
+  "issued": {
+   "date-parts": [
+    [
+     1941
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": ""
+  }
+ },
+ {
+  "id": "greenacre-1945",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Greenacre",
+    "given": "Phyllis"
+   }
+  ],
+  "title": "The biological economy of birth",
+  "issued": {
+   "date-parts": [
+    [
+     1945
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": ""
+  }
+ },
+ {
+  "id": "newton-1987",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Newton",
+    "given": "Niles"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": "the fetus ejection reflex; not openly available"
+  }
+ },
+ {
+  "id": "glover-1999",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Glover"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "maternal–fetal cortisol"
+  }
+ },
+ {
+  "id": "devries-1987",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "de Vries"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "diurnal rhythm (note 27)"
+  }
+ },
+ {
+  "id": "richards-1992",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Richards"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1992
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "sound levels (note 27)"
+  }
+ },
+ {
+  "id": "gagnon-1992",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Gagnon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1992
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "internal noise, human, in labour (note 27)"
+  }
+ },
+ {
+  "id": "intergrowth-appendix",
+  "type": "dataset",
+  "author": [
+   {
+    "literal": "INTERGROWTH-21st"
+   }
+  ],
+  "title": "Appendix tables",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "with a crown–heel length standard by week: body length after the first trimester is in no source held (notes 23, 27)"
+  }
+ },
+ {
+  "id": "cadwell-2018",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Cadwell"
+   },
+   {
+    "literal": "Brimdyr"
+   },
+   {
+    "literal": "Phillips"
+   }
+  ],
+  "title": "Mapping, measuring, and analyzing the process of skin-to-skin contact and early breastfeeding in the first hour after birth",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Breastfeeding Medicine",
+  "volume": "13",
+  "page": "485",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": ""
+  }
+ },
+ {
+  "id": "brimdyr-2015",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Brimdyr"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the nine stages after medicated labour (notes 24, 28)"
+  }
+ },
+ {
+  "id": "parncutt-2015",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Parncutt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": ""
+  }
+ },
+ {
+  "id": "parncutt-2016",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Parncutt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": ""
+  }
+ },
+ {
+  "id": "teie-2016",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Teie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": ""
+  }
+ },
+ {
+  "id": "lopez-teijon-2015",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "López-Teijón"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "music response at 16 weeks"
+  }
+ },
+ {
+  "id": "magann-2001",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Magann"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "amniotic fluid volume; not openly available"
+  }
+ },
+ {
+  "id": "nilsson-miracle-of-life",
+  "type": "motion_picture",
+  "author": [
+   {
+    "family": "Nilsson",
+    "given": "Lennart"
+   },
+   {
+    "literal": "Eriksson"
+   },
+   {
+    "literal": "Löfman"
+   }
+  ],
+  "title": "The Miracle of Life",
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "publisher": "Swedish Television",
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "watch it: Nir 2002's only in-vivo source for the rotating egg (note 25); NOVA broadcast 1983"
+  }
+ },
+ {
+  "id": "maran-2018",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Maran"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Surgical and Radiologic Anatomy",
+  "volume": "40",
+  "page": "371",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "companion to Ami 2019 (notes 21, 28)"
+  }
+ },
+ {
+  "id": "bamberg-2016",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Bamberg"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "braaksma-1970",
+  "type": "thesis",
+  "author": [
+   {
+    "literal": "Braaksma"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "the source behind the uterine pressure amplitudes (note 25)"
+  }
+ },
+ {
+  "id": "jarvis-2016b",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Jarvis",
+    "given": "G. E."
+   }
+  ],
+  "title": "Estimating limits for natural human embryo mortality",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "F1000Research",
+  "volume": "5",
+  "page": "2083",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "the basis of his 10–40 % and 40–60 % ranges (note 23)"
+  }
+ },
+ {
+  "id": "baskett-nagele-2000",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Baskett",
+    "given": "T. F."
+   },
+   {
+    "family": "Nagele",
+    "given": "F."
+   }
+  ],
+  "title": "Naegele's rule: a reappraisal",
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1471-0528.2000.tb11661.x",
+  "container-title": "BJOG",
+  "volume": "107",
+  "issue": "11",
+  "page": "1433-1435",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "loytved-fleming-2016",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Loytved",
+    "given": "C. A."
+   },
+   {
+    "family": "Fleming",
+    "given": "V."
+   }
+  ],
+  "title": "Naegele's rule revisited",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.srhc.2016.01.005",
+  "container-title": "Sexual & Reproductive Healthcare",
+  "volume": "8",
+  "page": "100-101",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "acog-579",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "ACOG Committee on Obstetric Practice"
+   }
+  ],
+  "title": "Committee Opinion No 579: Definition of term pregnancy",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1097/01.AOG.0000437385.88715.4a",
+  "container-title": "Obstetrics & Gynecology",
+  "volume": "122",
+  "issue": "5",
+  "page": "1139-1140",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "acog-700",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "ACOG Committee on Obstetric Practice"
+   }
+  ],
+  "title": "Committee Opinion No 700: Methods for estimating the due date",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.1097/AOG.0000000000002046",
+  "container-title": "Obstetrics & Gynecology",
+  "volume": "129",
+  "issue": "5",
+  "page": "e150-e154",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "spong-2013",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Spong",
+    "given": "C. Y."
+   }
+  ],
+  "title": "Defining 'term' pregnancy: recommendations from the Defining 'Term' Pregnancy Workgroup",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1001/jama.2013.6235",
+  "container-title": "JAMA",
+  "volume": "309",
+  "issue": "23",
+  "page": "2445-2446",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "khambalia-2013",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Khambalia",
+    "given": "A. Z."
+   },
+   {
+    "family": "Roberts",
+    "given": "C. L."
+   },
+   {
+    "family": "Nguyen",
+    "given": "M."
+   },
+   {
+    "family": "Algert",
+    "given": "C. S."
+   },
+   {
+    "family": "Nicholl",
+    "given": "M. C."
+   },
+   {
+    "family": "Morris",
+    "given": "J."
+   }
+  ],
+  "title": "Predicting date of birth and examining the best time to date a pregnancy",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.ijgo.2013.05.007",
+  "container-title": "International Journal of Gynaecology and Obstetrics",
+  "volume": "123",
+  "issue": "2",
+  "page": "105-109",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "mongelli-1996",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Mongelli",
+    "given": "M."
+   },
+   {
+    "family": "Wilcox",
+    "given": "M."
+   },
+   {
+    "family": "Gardosi",
+    "given": "J."
+   }
+  ],
+  "title": "Estimating the date of confinement: ultrasonographic biometry versus certain menstrual dates",
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "DOI": "10.1016/s0002-9378(96)70408-8",
+  "container-title": "American Journal of Obstetrics and Gynecology",
+  "volume": "174",
+  "issue": "1",
+  "page": "278-281",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": ""
+  }
+ },
+ {
+  "id": "martin-rd-2013",
+  "type": "book",
+  "author": [
+   {
+    "family": "Martin",
+    "given": "Robert D."
+   }
+  ],
+  "title": "How We Do It",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "the history of the 'macho sperm' story"
+  }
+ },
+ {
+  "id": "martin-e-1991",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Martin",
+    "given": "Emily"
+   }
+  ],
+  "title": "The Egg and the Sperm",
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "Signs",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "not openly available"
+  }
+ }
+]

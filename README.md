@@ -16,6 +16,7 @@ with locators, paraphrase, and the mapping of claims onto moments.
 catalog/CATALOG.md   what is held, where, how large, how central, which note covers it
 catalog/MOMENTS.md   shared ids for the developmental moments
 catalog/WANTED.md    what is missing or unreadable, by priority
+catalog/wanted.json  the same works as a bibliography (CSL-JSON)
 notes/README.md      the reading protocol: locators, quotation rules, registers, warrants
 notes/NN-*.md        one reading report per source cluster
 data/*.json          the same notes as typed records, generated (see "The data")
@@ -100,8 +101,8 @@ skipped and says so.
 How far to trust the fields:
 
 - **Text, source and locator** are read off the notes mechanically and the
-  text is checked against the library. As of 2026-12-21: 1,203 quotations,
-  1,198 long enough to check (four words or more), all 1,198 found.
+  text is checked against the library. As of 2026-12-21: 1,351 quotations,
+  1,346 long enough to check (four words or more), all 1,346 found.
 - **Register and warrant** are read off the notes, which mostly tag a
   paragraph or a whole note rather than each quotation. `tagsFrom` says
   where the tags were found: `line` (the attribution or the entry itself),
@@ -109,14 +110,14 @@ How far to trust the fields:
   `note` (the note's own default). `section` is an approximation: a paragraph
   that tags several claims gives all its tags to the quotation below it. A
   default that names several warrants for several kinds of entry is not
-  applied. 631 quotations carry both, 260 have no register and 556 no
+  applied. 779 quotations carry both, 260 have no register and 556 no
   warrant; `validate.mjs --list` names them. Filling them is reading work on
   the notes, not on the data.
 - **Author, title and year** are parsed from the citation as written and are
   missing where the note writes it in another form; the `citation` field is
   the authority.
 - **Moments** are only those named in a quotation's attribution or its
-  section heading (154 quotations).
+  section heading (284 quotations).
 - A source key used in several notes for the same work resolves to the
   earliest note's record; the others stay in `sources.json` as written.
 
