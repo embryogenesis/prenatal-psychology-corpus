@@ -10456,7 +10456,7 @@
   "id": "46/HARMS-KPS",
   "note": "46",
   "key": "HARMS-KPS",
-  "citation": "R. D. Laing, The Facts of Life (1976), p. 73, as quoted in Matthew Appleton, chapter “Jedes Baby hat eine Geschichte zu erzählen”, in Thomas Harms (ed.), Körperpsychotherapie mit Säuglingen und Eltern. Grundlagen und Praxis, Psychosozial-Verlag, 2016, p. 53",
+  "citation": "R. D. Laing, The Facts of Life (1976), p. 76, as quoted in Matthew Appleton, chapter “Jedes Baby hat eine Geschichte zu erzählen”, in Thomas Harms (ed.), Körperpsychotherapie mit Säuglingen und Eltern. Grundlagen und Praxis, Psychosozial-Verlag, 2016, p. 53",
   "author": null,
   "title": "Jedes Baby hat eine Geschichte zu erzählen",
   "year": 1976,
@@ -10724,6 +10724,19 @@
   "size": null,
   "read": "corpus note 66 (`fet.hearing`); the quotation as the note gives it",
   "definedAt": 159
+ },
+ {
+  "id": "46/LAI76",
+  "note": "46",
+  "key": "LAI76",
+  "citation": "R. D. Laing, The Facts of Life (Pantheon, 1976), p. 35 (note 74); quoted shortened in Franklyn Sills, Being and Becoming (North Atlantic Books, 2009), ch. 2 “Sentience and Early Experience”, section “Sentience, Cellular Consciousness, and Memory”",
+  "author": null,
+  "title": "Sentience and Early Experience",
+  "year": 1976,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 717
  },
  {
   "id": "50/V-H01",
