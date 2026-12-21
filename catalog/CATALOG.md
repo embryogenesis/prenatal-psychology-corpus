@@ -120,6 +120,7 @@ contributor, **C** context.
 | A | Marjorie England — *A Colour Atlas of Life Before Birth* (1983, 1990); *Life Before Birth*, 2nd ed. | `morph/england*`, `lifebeforebirth` | 271–312 | 07 |
 | A | Lennart Nilsson, A. Ingelman-Sundberg — *A Child Is Born* (two editions) | `morph/nilsson*` | 128, 150 | 07 |
 | A | Schoenwolf, Bleyl, Brauer, Francis-West — *Larsen's Human Embryology*, 6th ed. (2021) | `anat/larsen-human-embryology-6e-2021` | 2094 | 12, 13 |
+| C | P. G. Hepper — "Fetal memory: does it exist? What does it do?", *Acta Paediatrica* Suppl 416 (1996); added 2026-12-21 so that note 27's quotations can be checked. The other papers of note 27 are read from PDFs outside the library | `fetal/hepper-1996-fetal-memory` | 24 | 27 |
 | A | Bruce M. Carlson — *Human Embryology and Developmental Biology* | `anat/carlson-…` | 1688 | 12, 13 |
 | B | Inderbir Singh — *Human Embryology* | `anat/singh-human-embryology` | 976 | 12, 13 |
 | B | Webster & de Wreede — *Embryology at a Glance*, 2nd ed. (2016) | `anat/webster-…` | 391 | 12, 13 |
