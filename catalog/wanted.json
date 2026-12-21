@@ -630,37 +630,6 @@
   }
  },
  {
-  "id": "peerbolte",
-  "type": "book",
-  "author": [
-   {
-    "literal": "Peerbolte"
-   }
-  ],
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": "no title identified"
-  }
- },
- {
-  "id": "laing-facts-of-life",
-  "type": "book",
-  "author": [
-   {
-    "literal": "Laing"
-   }
-  ],
-  "title": "The Facts of Life",
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": ""
-  }
- },
- {
   "id": "menzam-sills-dancing-our-birth",
   "type": "thesis",
   "author": [
@@ -675,21 +644,6 @@
    "status": "not held",
    "section": "the womb-surround lineage",
    "why": ""
-  }
- },
- {
-  "id": "markert-hla-g",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Markert"
-   }
-  ],
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "second-hand figures whose primary is not held",
-   "why": "HLA-G, the embryo and the mother's immune response; second-hand (note 62)"
   }
  },
  {
@@ -846,31 +800,6 @@
   }
  },
  {
-  "id": "vanderbie-2001",
-  "type": "book",
-  "author": [
-   {
-    "family": "van der Bie",
-    "given": "Guus"
-   }
-  ],
-  "title": "Embryology",
-  "issued": {
-   "date-parts": [
-    [
-     2001
-    ]
-   ]
-  },
-  "publisher": "Louis Bolk",
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "phenomenological embryology",
-   "why": ""
-  }
- },
- {
   "id": "hinrichsen-humanembryologie",
   "type": "book",
   "author": [
@@ -883,30 +812,6 @@
    "priority": 3,
    "status": "not held",
    "section": "phenomenological embryology",
-   "why": ""
-  }
- },
- {
-  "id": "greenacre-1941",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Greenacre",
-    "given": "Phyllis"
-   }
-  ],
-  "title": "The predisposition to anxiety",
-  "issued": {
-   "date-parts": [
-    [
-     1941
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "depth psychology and birth",
    "why": ""
   }
  },
@@ -935,29 +840,6 @@
   }
  },
  {
-  "id": "newton-1987",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Newton",
-    "given": "Niles"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1987
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "depth psychology and birth",
-   "why": "the fetus ejection reflex; not openly available"
-  }
- },
- {
   "id": "glover-1999",
   "type": "article-journal",
   "author": [
@@ -977,28 +859,6 @@
    "status": "not held",
    "section": "empirical fetal development",
    "why": "maternal–fetal cortisol"
-  }
- },
- {
-  "id": "richards-1992",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Richards"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     1992
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "sound levels (note 27)"
   }
  },
  {
@@ -1059,94 +919,6 @@
    "status": "not held",
    "section": "empirical fetal development",
    "why": ""
-  }
- },
- {
-  "id": "parncutt-2016",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Parncutt"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2016
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": ""
-  }
- },
- {
-  "id": "teie-2016",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Teie"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2016
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": ""
-  }
- },
- {
-  "id": "lopez-teijon-2015",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "López-Teijón"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2015
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "music response at 16 weeks"
-  }
- },
- {
-  "id": "magann-2001",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Magann"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2001
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "amniotic fluid volume; not openly available"
   }
  },
  {
@@ -1221,7 +993,7 @@
    "priority": 2,
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
-   "why": "the source behind the uterine pressure amplitudes (note 25)"
+   "why": "the thesis behind the uterine pressure amplitudes (note 25); the 1970 methods paper is held and has no amplitude table (note 72)"
   }
  },
  {
@@ -1249,127 +1021,6 @@
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
    "why": "the basis of his 10–40 % and 40–60 % ranges (note 23)"
-  }
- },
- {
-  "id": "baskett-nagele-2000",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Baskett",
-    "given": "T. F."
-   },
-   {
-    "family": "Nagele",
-    "given": "F."
-   }
-  ],
-  "title": "Naegele's rule: a reappraisal",
-  "issued": {
-   "date-parts": [
-    [
-     2000
-    ]
-   ]
-  },
-  "DOI": "10.1111/j.1471-0528.2000.tb11661.x",
-  "container-title": "BJOG",
-  "volume": "107",
-  "issue": "11",
-  "page": "1433-1435",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
-  "id": "loytved-fleming-2016",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Loytved",
-    "given": "C. A."
-   },
-   {
-    "family": "Fleming",
-    "given": "V."
-   }
-  ],
-  "title": "Naegele's rule revisited",
-  "issued": {
-   "date-parts": [
-    [
-     2016
-    ]
-   ]
-  },
-  "DOI": "10.1016/j.srhc.2016.01.005",
-  "container-title": "Sexual & Reproductive Healthcare",
-  "volume": "8",
-  "page": "100-101",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
-  "id": "acog-579",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "ACOG Committee on Obstetric Practice"
-   }
-  ],
-  "title": "Committee Opinion No 579: Definition of term pregnancy",
-  "issued": {
-   "date-parts": [
-    [
-     2013
-    ]
-   ]
-  },
-  "DOI": "10.1097/01.AOG.0000437385.88715.4a",
-  "container-title": "Obstetrics & Gynecology",
-  "volume": "122",
-  "issue": "5",
-  "page": "1139-1140",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
-  "id": "acog-700",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "ACOG Committee on Obstetric Practice"
-   }
-  ],
-  "title": "Committee Opinion No 700: Methods for estimating the due date",
-  "issued": {
-   "date-parts": [
-    [
-     2017
-    ]
-   ]
-  },
-  "DOI": "10.1097/AOG.0000000000002046",
-  "container-title": "Obstetrics & Gynecology",
-  "volume": "129",
-  "issue": "5",
-  "page": "e150-e154",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
   }
  },
  {
@@ -1402,92 +1053,6 @@
   }
  },
  {
-  "id": "khambalia-2013",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Khambalia",
-    "given": "A. Z."
-   },
-   {
-    "family": "Roberts",
-    "given": "C. L."
-   },
-   {
-    "family": "Nguyen",
-    "given": "M."
-   },
-   {
-    "family": "Algert",
-    "given": "C. S."
-   },
-   {
-    "family": "Nicholl",
-    "given": "M. C."
-   },
-   {
-    "family": "Morris",
-    "given": "J."
-   }
-  ],
-  "title": "Predicting date of birth and examining the best time to date a pregnancy",
-  "issued": {
-   "date-parts": [
-    [
-     2013
-    ]
-   ]
-  },
-  "DOI": "10.1016/j.ijgo.2013.05.007",
-  "container-title": "International Journal of Gynaecology and Obstetrics",
-  "volume": "123",
-  "issue": "2",
-  "page": "105-109",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
-  "id": "mongelli-1996",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Mongelli",
-    "given": "M."
-   },
-   {
-    "family": "Wilcox",
-    "given": "M."
-   },
-   {
-    "family": "Gardosi",
-    "given": "J."
-   }
-  ],
-  "title": "Estimating the date of confinement: ultrasonographic biometry versus certain menstrual dates",
-  "issued": {
-   "date-parts": [
-    [
-     1996
-    ]
-   ]
-  },
-  "DOI": "10.1016/s0002-9378(96)70408-8",
-  "container-title": "American Journal of Obstetrics and Gynecology",
-  "volume": "174",
-  "issue": "1",
-  "page": "278-281",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
   "id": "martin-rd-2013",
   "type": "book",
   "author": [
@@ -1509,31 +1074,6 @@
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
    "why": "the history of the 'macho sperm' story"
-  }
- },
- {
-  "id": "martin-e-1991",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Martin",
-    "given": "Emily"
-   }
-  ],
-  "title": "The Egg and the Sperm",
-  "issued": {
-   "date-parts": [
-    [
-     1991
-    ]
-   ]
-  },
-  "container-title": "Signs",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": "not openly available"
   }
  }
 ]

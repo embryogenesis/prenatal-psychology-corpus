@@ -59,6 +59,7 @@ contributor, **C** context.
 | C | Richard Grossinger — *Embryos, Galaxies, and Sentient Beings* | `tolino/` | `womb/grossinger-embryos-galaxies` | 954 | 03 |
 | C | Richard Grossinger — *Embryogenesis: Species, Gender, and Identity* (North Atlantic Books 2000; plates by Gloeckner and O'Malley; added 2026-12-04). Internet Archive scan with an OCR text layer, 980 PDF pp.; printed pp. 134–135 missing, 146–147 scanned twice; PDF page offset +22 to +44 by plate section (note 41 §0). Human embryology retold from Moore 1977 — secondary for the biology, primary for its own readings | `prenatal/anatomie/` | `womb/grossinger-embryogenesis-2000` | 2527 | 41 |
 | C | Jean-Paul Höppner — *Life as a Verb. In Search of the Origin and Nature of Form and Function* (SKRIBIS, Gent, self-published; 4th ed. 2025, 1st ed. 2022; isbn 9789464445169; added 2026-12-06). Text layer, 479 PDF pp., about 4,060 characters per page, 18 near-empty pages; form feed kept per page; PDF page = printed page − 1 (printed = PDF + 1, 466 footers checked). An osteopath-teacher's morphology in Blechschmidt's line, with his own schematic drawings; secondary for Blechschmidt, primary for its own readings. Bearing on the journey: ch. 3.3–3.5, 7, 10, 11, 30, 34.3, 37 (about a fifth); no egg, sperm, fetal months, birth or first breath | `health/anatomie/` | `anat/hoeppner-life-as-a-verb` | 1929 | 47 |
+| B | Guus van der Bie — *Embryology: Early development from a phenomenological point of view* (Louis Bolk Institute 2001; from a Microsoft Reader ebook, no pages) | `prenatal/` | `steiner/vanderbie-2001-embryology` | 74 | 75 |
 | — | van der Wal's slide deck "PowerPointPresentation Embryokurs DE 2024" — held as PDF, images; **not read**. A visual source: view it, do not grep it | `prenatal/Jaap van der Wal/A1…` | — | — | — |
 
 ## 3. Primal, perinatal and depth-psychological
@@ -83,6 +84,9 @@ contributor, **C** context.
 | B | Michel Odent — *Primal Health*; *Die Natur des Orgasmus* | `womb/` | 331, 270 | 05 |
 | C | Jean Liedloff — *Auf der Suche nach dem verlorenen Glück* | `womb/` | 437 | 05 |
 | C | Michael Adzema — *Dance of the Seven Veils II*; volume I, *Experience Is Divinity*, *Funny God*, *The Secret Life of Stones* extracted 2026-12-19, read 2026-12-21 (note 65) | `womb/adzema-*` | 518–1433 | 05, 65 |
+| B | Phyllis Greenacre — "The Predisposition to Anxiety" (*Psychoanalytic Quarterly* 10, 1941) (added 2026-12-22) | `trauma/` | 61 | 74 |
+| B | M. Lietaert Peerbolte — "Psychotherapeutic Evaluations of Birth-Trauma Analysis" (1951) (added 2026-12-22) | `trauma/` | 34 | 74 |
+| A | R. D. Laing — *The Facts of Life* (1976) (added 2026-12-22) | `trauma/` | 198 | 74 |
 
 ## 4. Academic and empirical prenatal psychology
 
@@ -115,6 +119,10 @@ contributor, **C** context.
 | B | Thomas Harms (ed.) — *Körperpsychotherapie mit Säuglingen und Eltern. Grundlagen und Praxis* (Psychosozial-Verlag, e-book 2016; 21 chapters, incl. Appleton, Bücher after Castellino, Käppeli, Renggli, Diederichs et al., Poerschke, Saltuari, Merkel). OCR text, printed page = file page − 2; the EPUB extract `trauma/Thomas Harms - Körperpsychotherapie mit Säuglingen und Eltern` holds only the cover (113 bytes) | `womb/harms-koerperpsychotherapie-saeuglinge_OCR` | 1019 | 15, 48, 50 |
 | B | Thomas Harms — *Verkörperte Bindung. Frühes Trauma heilen, Emotionen regulieren, Beziehungsfähigkeit stärken* (Kösel-Verlag, 2026; EPUB extract, no page numbers; the publisher reserves text and data mining under § 44b UrhG) | `trauma/Thomas Harms - Verkoerperte Bindung` | 540 | 50 |
 | C | David F. Bjorklund, Anthony D. Pellegrini — *The Origins of Human Nature: Evolutionary Developmental Psychology* (American Psychological Association 2002; isbn 9781557988782; added 2026-12-05). Text layer, 439 PDF pp. (printed to 443; folio runs 4–5 pages off the PDF count), 2,720 characters per page, 2 near-empty pages; form feed kept per page. Prenatal matter is slight: pregnancy sickness as adaptation (pp. 28–30), ontogenetic adaptations (p. 38), parent–offspring conflict in pregnancy (pp. 233–234) | `prenatal/bjorklund-pellegrini-origins-of-human-nature-2002` | 1199 | 43 |
+| B | Womb sound and music (added 2026-12-22): Richards et al. 1992 (SPO abstract 359); Teie 2016; López-Teijón et al. 2015; Parncutt, "Prenatal development", ch. 1 of McPherson (ed.), *The Child as Musician* (2nd ed. 2016; whole handbook held) | `fetal/richards-1992-…`, `fetal/teie-2016-…`, `fetal/lopez-teijon-2015-…`, `prenatal/mcpherson-2016-child-as-musician` | 6–39; 2430 | 73 |
+| C | Magann et al. 2001 — subjective versus objective evaluation of amniotic fluid volume before 24 weeks (added 2026-12-22) | `fetal/magann-2001-amniotic-fluid-volume` | 17 | 72 |
+| B | Emily Martin — "The Egg and the Sperm" (*Signs* 16, 1991), for the myths layer (added 2026-12-22) | `prenatal/martin-1991-egg-and-sperm` | 43 | 74 |
+| B | Niles Newton — "The Fetus Ejection Reflex Revisited" (*Birth* 14, 1987) (added 2026-12-22) | `prenatal/newton-1987-fetus-ejection-reflex` | 14 | 74 |
 
 ## 5. Embryology and fetal anatomy
 
@@ -158,6 +166,9 @@ contributor, **C** context.
 | B | Andreas Plagemann (ed.) — *Perinatal Programming: The State of the Art* (de Gruyter 2011; isbn 9781283399890; added 2026-12-05). Text layer, 310 PDF pp., 2,920 characters per page, 16 near-empty pages; PDF page = printed page + 16. Ch. 20 is the editor's own hypothesis and argues against the thrifty-phenotype reading | `prenatal/plagemann-perinatal-programming-state-of-the-art-2011` | 912 | 43 |
 | B | Deborah Hodgson, Christopher Coe (eds.) — *Perinatal Programming: Early Life Determinants of Adult Health and Disease* (Taylor & Francis 2006; isbn 9781842142943; added 2026-12-05). Scan with an OCR text layer, 360 PDF pp., 4,096 characters per page, 17 near-empty pages; OCR noise in tables and the contents page (illegible there); 11β printed as "11B"; PDF page = printed page + 24 | `prenatal/hodgson-coe-perinatal-programming-2006` | 1480 | 43 |
 | B | Cheryl Rosenfeld (ed.) — *The Epigenome and Developmental Origins of Health and Disease* (Academic Press/Elsevier 2016; isbn 9780128013830; added 2026-12-05). The file named after "The Developmental Origins of Health and Disease" (Gluckman, Buklijas, Hanson) is the **whole volume**, 537 PDF pp., 26 chapters; that title is chapter 1 (printed pp. 1–11, PDF 8–18). Text layer, 3,816 characters per page; all 26 chapter openers present; the offset PDF page − printed page drifts from +7 (ch. 1) to −5 (ch. 26), so some 12 printed pages are not in the PDF (which, unchecked) — cite the folio in the page text. Slug is the editor's | `prenatal/rosenfeld-ed-epigenome-and-dohad-2016` | 2062 | 43 |
+| B | The due date and term (added 2026-12-22): Baskett & Nagele 2000; Loytved & Fleming 2016; ACOG Committee Opinions 579 (2013) and 700 (2017); Khambalia et al. 2013; Mongelli et al. 1996 | `anat/baskett-nagele-2000-…`, `anat/loytved-fleming-2016-…`, `anat/acog-579-2013-…`, `anat/acog-700-2017-…`, `anat/khambalia-2013-…`, `anat/mongelli-1996-…` | 7–27 each | 72 |
+| B | Braaksma et al. 1970 — pressure recording in the non-pregnant uterus (methods paper; added 2026-12-22) | `anat/braaksma-1970-uterine-pressure` | 19 | 72 |
+| B | Poehlmann, Markert et al. 2006 — soluble HLA-G1 and term decidual NK cells (the "Markert" paper of note 62; added 2026-12-22) | `anat/poehlmann-2006-hla-g-decidual-nk` | 42 | 72 |
 
 **Primary papers fetched 2026-11-29** (21 open-access papers in
 `<sources>/prenatal/anatomie/primary-papers-2026-11-29/`, read from
@@ -218,6 +229,10 @@ A; each note's source table says how much of each was read.
 | 69 | Nathanielsz, *Life in the Womb* (1999) (added 2026-12-21): the fetal side of starting labour, sheep and primate, marked by species; corrections to notes 04, 24, 27, 43 |
 | 70 | primary papers (added 2026-12-21): de Vries 1987 (the fetal day at 20–22 weeks), Varendi 1996 (amniotic-fluid odour), Nordtveit 2008 (breech), Yehuda 2005 (maternal PTSD, infant cortisol), Stray-Pedersen 1984, Liddell 1991, Clifford 1997 (supportive care after recurrent miscarriage); corrections to notes 05, 27, 34, 62, 68 |
 | 71 | primary papers (added 2026-12-21): Maran 2018 (pelvic floor on MRI in labour), Brimdyr 2015 and Cadwell 2018 (labour drugs, skin-to-skin and suckling in the first hour); corrections to notes 21, 24, 28 |
+| 72 | primary papers (added 2026-12-22): the due date and term (Baskett & Nagele 2000, Loytved & Fleming 2016, ACOG 579 and 700, Khambalia 2013, Mongelli 1996), Braaksma 1970, Magann 2001, Poehlmann/Markert 2006 (HLA-G); corrections to notes 25, 30, 62 |
+| 73 | womb sound and music (added 2026-12-22): Richards 1992, Teie 2016, López-Teijón 2015, Parncutt 2016; the mother's voice inside disputed by the same team; corrections to notes 06, 21, 27, 32, 34 |
+| 74 | Greenacre 1941, Peerbolte 1951, Laing *The Facts of Life* (1976), Newton 1987, Emily Martin 1991 (added 2026-12-22); corrections to notes 02, 05, 46, 49, 50, 61 and to voices on the site |
+| 75 | van der Bie, *Embryology* (Louis Bolk 2001) (added 2026-12-22): read in full; set against van der Wal and the textbooks; corrections to notes 03, 07, 12, 33 |
 
 Notes 22–24 read the files in `primary-papers-2026-11-29/wanted-2026-11-29/`;
 notes 25–28 read the PDFs added by hand on 2026-11-29 to

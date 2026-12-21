@@ -15,7 +15,7 @@ author and a year, because the notes cite them that way.
 
 This is the consolidated list. The full per-topic lists stay in the notes:
 the "Wanted" sections of notes 29–39 (with DOIs), "Still unanswered / wanted"
-in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 and 40–71.
+in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 and 40–75.
 
 ## Held but not readable
 
@@ -44,7 +44,7 @@ in note 43, and the "Leads" or "Still open / wanted" sections of notes 01–28 a
 | 2 | Karlton Terry, *The Sperm Journey*; *The Egg Journey* (2005); his 12-stage conception scheme | the opening chapters are exactly this ground |
 | 2 | Franz Renggli, *Der Ursprung der Angst* (book, 2001) | the article of that title is held |
 | 2 | Barbara Schlochow, *Gesucht: mein verlorener Zwilling* (2007) | Renggli's recommended twin book |
-| 3 | Frank Lake, *Tight Corners in Pastoral Counselling* and the research reports 1978–79; Francis Mott, *The Universal Design of Creation* (1964), *Mythology of the Prenatal Life* (1960); Maret, *The Prenatal Person*; Fodor; Peerbolte; Laing, *The Facts of Life* | the trunk of the lineage; of Lake only *In the Spirit of Truth* is held |
+| 3 | Frank Lake, *Tight Corners in Pastoral Counselling* and the research reports 1978–79; Francis Mott, *The Universal Design of Creation* (1964), *Mythology of the Prenatal Life* (1960); Maret, *The Prenatal Person*; Fodor | the trunk of the lineage; of Lake only *In the Spirit of Truth* is held |
 | 3 | Menzam-Sills, dissertation "Dancing Our Birth"; Myrna Martin's video series; Kate White's descriptions at ppncenter.com | two podcast interviews with Myrna Martin are held |
 
 ### Second-hand figures whose primary is not held
@@ -53,7 +53,6 @@ Relayed in notes 62 and 65; use only after the primary is read.
 
 | pri | item | why |
 | --- | --- | --- |
-| 2 | Markert et al. (HLA-G, the embryo and the mother's immune response) | reported from Jena, second-hand (note 62) |
 | 2 | EWG 2005, cord blood of 10 US babies, 287 industrial chemicals | quoted in Adzema, *Funny God* notes (note 65) |
 
 ### Phenomenological embryology
@@ -63,23 +62,22 @@ Relayed in notes 62 and 65; use only after the primary is read.
 | 2 | van der Wal, "Human Conception: How to Overcome Reproduction?" (*Energy & Character* 33, 2004; reprinted in Shea, *Biodynamic Craniosacral Therapy* vol. 1) | the English original of the conception article; the held German is a third-party translation with errors. Of Shea only vol. 5 is held |
 | 2 | Appenzeller, *Genesis im Lichte der Embryologie* | source of van der Wal's drawing of the attraction complex |
 | 2 | Blechschmidt, *Die pränatalen Organsysteme des Menschen* (1973); *The Human Embryo* (1963) | the drawings and photographs — visual reference for the growth gestures |
-| 3 | O. J. Hartmann, *Dynamische Morphologie* (1959); van der Bie, *Embryology* (Louis Bolk 2001); Hinrichsen, *Humanembryologie* | |
+| 3 | O. J. Hartmann, *Dynamische Morphologie* (1959); Hinrichsen, *Humanembryologie* | |
 
 ### Depth psychology and birth
 
 | pri | item | why |
 | --- | --- | --- |
-| 3 | Greenacre 1941, 1945; Niles Newton on the fetus ejection reflex (Newton 1987) | Uvnäs-Moberg on oxytocin is held (2019, 2020; note 37) |
+| 3 | Greenacre 1945; Newton's mouse experiments (1966, 1968) | Uvnäs-Moberg on oxytocin is held (2019, 2020; note 37) |
 
 ### Empirical fetal development
 
 | pri | item | why |
 | --- | --- | --- |
 | 2 | Glover 1999 | maternal–fetal cortisol |
-| 2 | Richards 1992; Gagnon 1992 | fetal rest–activity and the primary sound-level studies (note 27) |
+| 2 | Gagnon 1992 | fetal rest–activity and the primary sound-level studies (note 27) |
 | 2 | INTERGROWTH-21st appendix tables; a crown–heel length standard by week | body length by week after the first trimester is in no source held (notes 23, 27); the crown–rump standard is held (note 67) |
-| 3 | Parncutt 2015/2016; Teie 2016; López-Teijón 2015 | the intrauterine sound world, for audio |
-| 3 | Magann 2001 (amniotic fluid volume) | Magann 2011 and 2021 are held. Not openly available |
+| 3 | Parncutt 2015 | the intrauterine sound world, for audio |
 
 ### Fertilisation, the first days, birth mechanics
 
@@ -93,10 +91,10 @@ due date in note 30 §14.
 | 1 | Human data on cumulus size at ovulation, sperm numbers at the egg in a woman, the path through the human zona, zona-crossing and fusion times, how long the calcium pulses go on, flow and temperature in a woman's tube | the opening scenes' counts and tempi rest on mouse and hamster (notes 07, 29) |
 | 2 | A human time-lapse hatching series; a measured blastocyst diameter and zona thickness by stage | Istanbul 2025 Table 1 stops at the expanded blastocyst (note 20 §3) |
 | 2 | A measured sequence of the cardinal movements (any imaging or tracking of descent and rotation over time); Bamberg 2016 | the MRI births held are snapshots (notes 21, 24, 28) |
-| 2 | Braaksma 1970 | the source behind the uterine pressure amplitudes (note 25) |
+| 2 | Braaksma's thesis (1970) | the source behind the uterine pressure amplitudes (note 25); the methods paper is held and has none (note 72) |
 | 2 | Jarvis 2016b, "Estimating limits for natural human embryo mortality" | the basis of his 10–40 % and 40–60 % ranges (note 23) |
-| 2 | Baskett & Nagele 2000; Loytved & Fleming 2016; ACOG Committee Opinions 579 and 700; Spong 2013; Khambalia 2013; Mongelli 1996 | the history of the due-date rule, the definition of term, the share of births on the day (note 30 §14) |
-| 2 | Robert D. Martin, *How We Do It* (2013); Emily Martin, "The Egg and the Sperm" (*Signs* 1991) | the history of the "macho sperm" story, for the myths layer. Emily Martin is not openly available |
+| 2 | Spong 2013; Naegele's and Boerhaave's own texts | the history of the due-date rule, the definition of term, the share of births on the day (note 30 §14) |
+| 2 | Robert D. Martin, *How We Do It* (2013) | the history of the "macho sperm" story, for the myths layer; Emily Martin 1991 is held (note 74) |
 
 ## People, not texts
 

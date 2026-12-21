@@ -27577,5 +27577,3130 @@
   "moments": [
    "post.separation"
   ]
+ },
+ {
+  "id": "72.553546b7",
+  "note": "72",
+  "line": 109,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "Naegele’s rule assumes a 28-day-cycle with ovulation on day fourteen. By adding seven to the first day of the last menstrual period and counting back three months the expected date of confinement is reached.",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 1 (printed 1433); `morphological`, `claimed`, `birth.onset`",
+  "attribution": "BAS, pdf p. 1 (printed 1433); `morphological`, `claimed`, `birth.onset`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.0e2a73b2",
+  "note": "72",
+  "line": 118,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "Naegele did not invent this rule or lay claim to have done so.",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 1 (printed 1433); `morphological`, `reported`",
+  "attribution": "BAS, pdf p. 1 (printed 1433); `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.789d18a5",
+  "note": "72",
+  "line": 122,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "for of one hundred births altogether, ninety-nine came about in the ninth month after the last menstruation by counting one week after the last period and by reckoning the nine months of gestation from that time",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 1 (printed 1433), translating Boerhaave, *Praelectiones*, ed. Haller (Amsterdam 1744), p. 437; `morphological`, `reported`",
+  "attribution": "BAS, pdf p. 1 (printed 1433), translating Boerhaave, *Praelectiones*, ed. Haller (Amsterdam 1744), p. 437; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.7310860d",
+  "note": "72",
+  "line": 133,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "The time the woman is most likely to conceive is immediately after menstruation",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 1 (printed 1433), translating Naegele 1812; `morphological`, `reported`",
+  "attribution": "BAS, pdf p. 1 (printed 1433), translating Naegele 1812; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.70a1106e",
+  "note": "72",
+  "line": 137,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "of the cycle or in the second half between two periods is unusual and an exception to the rule.",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 1 (printed 1433), translating Naegele 1812 (the words before are garbled in the text layer: \"conception within the last t h d\"); `morphological`, `reported`",
+  "attribution": "BAS, pdf p. 1 (printed 1433), translating Naegele 1812 (the words before are garbled in the text layer: \"conception within the last t h d\"); `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.af196c0f",
+  "note": "72",
+  "line": 143,
+  "section": "4a. The rule as now taught, and where it came from",
+  "kind": "verbatim",
+  "text": "it was Gunning Bedford who first attributed the rule to Naegele",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 2 (printed 1434), after Speert 1996; `morphological`, `reported`",
+  "attribution": "BAS, pdf p. 2 (printed 1434), after Speert 1996; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.4a1d9432",
+  "note": "72",
+  "line": 165,
+  "section": "4b. BAS's proposal and LOY's rebuttal",
+  "kind": "verbatim",
+  "text": "there is much to be said for refining Naegele’s rule and adding ten days to the first day of the last menstrual period rather than seven",
+  "sourceKey": "BAS",
+  "source": "72/BAS",
+  "locator": "pdf p. 3 (printed 1435); `morphological`, `claimed`, `birth.onset`",
+  "attribution": "BAS, pdf p. 3 (printed 1435); `morphological`, `claimed`, `birth.onset`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.b130a02f",
+  "note": "72",
+  "line": 175,
+  "section": "4b. BAS's proposal and LOY's rebuttal",
+  "kind": "verbatim",
+  "text": "Man rechnet von dem Tage an, wo die Reinigung zum letzten Male sich eingestellt hat, 3 ganze Monate zurück und zählt dann 7 Tage hinzu",
+  "gloss": "One counts from the day on which the period last set in, back three whole months, and then adds 7 days.",
+  "sourceKey": "LOY",
+  "source": "72/LOY",
+  "locator": "pdf p. 2 (printed 101), quoting Naegele 1847, pp. 89–90; `morphological`, `reported`, `birth.onset`",
+  "attribution": "LOY, pdf p. 2 (printed 101), quoting Naegele 1847, pp. 89–90; `morphological`, `reported`, `birth.onset`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.de77f5dc",
+  "note": "72",
+  "line": 181,
+  "section": "4b. BAS's proposal and LOY's rebuttal",
+  "kind": "verbatim",
+  "text": "The German wording unequivocally refers to the first day of menstruation as the reflexive verb “sich einstellen” can only be used as a synonym for “to start/to arrive”.",
+  "sourceKey": "LOY",
+  "source": "72/LOY",
+  "locator": "pdf p. 2 (printed 101); `morphological`, `claimed`",
+  "attribution": "LOY, pdf p. 2 (printed 101); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.00e4cffe",
+  "note": "72",
+  "line": 198,
+  "section": "5. The committee texts (ACO579, ACO700)",
+  "kind": "verbatim",
+  "text": "Gestation in singleton pregnancies lasts an average of 40 weeks (280 days) from the first day of the last menstrual period to the estimated date of delivery.",
+  "sourceKey": "ACO579",
+  "source": "72/ACO579",
+  "locator": "pdf p. 1 (printed 1139); `morphological`, `claimed`, `birth.onset`",
+  "attribution": "ACO579, pdf p. 1 (printed 1139); `morphological`, `claimed`, `birth.onset`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.815b5441",
+  "note": "72",
+  "line": 207,
+  "section": "5. The committee texts (ACO579, ACO700)",
+  "kind": "verbatim",
+  "text": "The frequency of adverse neonatal outcomes is lowest among uncomplicated pregnancies delivered between 39 0/7 weeks of gestation and 40 6/7 weeks of gestation",
+  "sourceKey": "ACO579",
+  "source": "72/ACO579",
+  "locator": "pdf p. 1 (printed 1139), citing Tita 2009 and Reddy 2011; `morphological`, `reported`",
+  "attribution": "ACO579, pdf p. 1 (printed 1139), citing Tita 2009 and Reddy 2011; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.b7e0f77e",
+  "note": "72",
+  "line": 216,
+  "section": "5. The committee texts (ACO579, ACO700)",
+  "kind": "verbatim",
+  "text": "By convention, the EDD is 280 days after the first day of the LMP.",
+  "sourceKey": "ACO700",
+  "source": "72/ACO700",
+  "locator": "pdf p. 2 (printed e151); `morphological`, `claimed`, `birth.onset`",
+  "attribution": "ACO700, pdf p. 2 (printed e151); `morphological`, `claimed`, `birth.onset`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.43c4effd",
+  "note": "72",
+  "line": 220,
+  "section": "5. The committee texts (ACO579, ACO700)",
+  "kind": "verbatim",
+  "text": "It has been reported that approximately one half of women accurately recall their LMP",
+  "sourceKey": "ACO700",
+  "source": "72/ACO700",
+  "locator": "pdf p. 2 (printed e151), citing Wegienka & Baird 2005, Savitz 2002, Barr & Pecci 2004; `empirical-psych`, `reported`",
+  "attribution": "ACO700, pdf p. 2 (printed e151), citing Wegienka & Baird 2005, Savitz 2002, Barr & Pecci 2004; `empirical-psych`, `reported`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.3d0594de",
+  "note": "72",
+  "line": 224,
+  "section": "5. The committee texts (ACO579, ACO700)",
+  "kind": "verbatim",
+  "text": "gestational age assessment based on measurement of the crown–rump length (CRL) has an accuracy of ±5–7 days",
+  "sourceKey": "ACO700",
+  "source": "72/ACO700",
+  "locator": "pdf p. 2 (printed e151); `morphological`, `reported`",
+  "attribution": "ACO700, pdf p. 2 (printed e151); `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.0eb06b16",
+  "note": "72",
+  "line": 259,
+  "section": "6a. KHA — one Australian district, spontaneous labour only",
+  "kind": "verbatim",
+  "text": "Results show that 1 in 20 births occur on the eDOB and approximately 66% of births occur within a week (±7 days) of the eDOB.",
+  "sourceKey": "KHA",
+  "source": "72/KHA",
+  "locator": "pdf p. 2 (printed 106); `empirical-psych`, `measured`, `birth.onset`",
+  "attribution": "KHA, pdf p. 2 (printed 106); `empirical-psych`, `measured`, `birth.onset`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.2b299dc8",
+  "note": "72",
+  "line": 275,
+  "section": "6a. KHA — one Australian district, spontaneous labour only",
+  "kind": "verbatim",
+  "text": "expectant mothers should be informed that there is only a 35% chance that they will actually go into labor during the … week of their eDOB (±3 days)",
+  "sourceKey": "KHA",
+  "source": "72/KHA",
+  "locator": "pdf pp. 4–5 (printed 108–109; the omission is the running head between the pages); `empirical-psych`, `inferred`, `birth.onset`",
+  "attribution": "KHA, pdf pp. 4–5 (printed 108–109; the omission is the running head between the pages); `empirical-psych`, `inferred`, `birth.onset`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.499cbc31",
+  "note": "72",
+  "line": 279,
+  "section": "6a. KHA — one Australian district, spontaneous labour only",
+  "kind": "verbatim",
+  "text": "it has been suggested that anxiety might be alleviated if a range of dates (e.g. 38–42 weeks) were to be given instead of a specific date of delivery",
+  "sourceKey": "KHA",
+  "source": "72/KHA",
+  "locator": "pdf p. 5 (printed 109), citing Saunders & Paterson 1991; `psychological`, `claimed`",
+  "attribution": "KHA, pdf p. 5 (printed 109), citing Saunders & Paterson 1991; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.d404b8aa",
+  "note": "72",
+  "line": 301,
+  "section": "6b. MON — East Midlands, term births, certain LMP and scan",
+  "kind": "verbatim",
+  "text": "Confinement occurred on the day predicted in 3.6% if the EDC was based on the LMP and in 4.3%",
+  "sourceKey": "MON",
+  "source": "72/MON",
+  "locator": "pdf p. 2 (printed 279); `empirical-psych`, `measured`, `birth.onset`",
+  "attribution": "MON, pdf p. 2 (printed 279); `empirical-psych`, `measured`, `birth.onset`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset"
+  ]
+ },
+ {
+  "id": "72.0cb0b9f0",
+  "note": "72",
+  "line": 310,
+  "section": "6b. MON — East Midlands, term births, certain LMP and scan",
+  "kind": "verbatim",
+  "text": "By ultrasonographic dating 99 % of pregnancies had been delivered by 42 weeks 2 days, whereas dating by LMP resulted in this figure not being reached until 44 weeks 5 days.",
+  "sourceKey": "MON",
+  "source": "72/MON",
+  "locator": "pdf p. 2 (printed 279); `empirical-psych`, `measured`, `birth.interventions`",
+  "attribution": "MON, pdf p. 2 (printed 279); `empirical-psych`, `measured`, `birth.interventions`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.interventions"
+  ]
+ },
+ {
+  "id": "72.e095e7fe",
+  "note": "72",
+  "line": 314,
+  "section": "6b. MON — East Midlands, term births, certain LMP and scan",
+  "kind": "verbatim",
+  "text": "Even if the LMP is recalled with accuracy, it will not be a reliable indicator of the actual day of conception.",
+  "sourceKey": "MON",
+  "source": "72/MON",
+  "locator": "pdf p. 3 (printed 280); `morphological`, `inferred`",
+  "attribution": "MON, pdf p. 3 (printed 280); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.4270c3fb",
+  "note": "72",
+  "line": 318,
+  "section": "6b. MON — East Midlands, term births, certain LMP and scan",
+  "kind": "verbatim",
+  "text": "Mothers, midwives, and physicians are often uncertain as to which date should be used, and this may lead to considerable parental confusion.",
+  "sourceKey": "MON",
+  "source": "72/MON",
+  "locator": "pdf p. 3 (printed 280); `psychological`, `claimed`",
+  "attribution": "MON, pdf p. 3 (printed 280); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.5e0ddb76",
+  "note": "72",
+  "line": 339,
+  "section": "7. Braaksma et al. 1970 (BRA70) — recording pressure in the non-pregnant uterus",
+  "kind": "verbatim",
+  "text": "From a total of 61 recordings from 24 women at different days of the menstrual cycle, the 7 records outlined below were chosen as typical.",
+  "sourceKey": "BRA70",
+  "source": "72/BRA70",
+  "locator": "pdf p. 2 (printed 289); `morphological`, `measured`, `pre.ovulation`",
+  "attribution": "BRA70, pdf p. 2 (printed 289); `morphological`, `measured`, `pre.ovulation`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.ovulation"
+  ]
+ },
+ {
+  "id": "72.7595c80f",
+  "note": "72",
+  "line": 343,
+  "section": "7. Braaksma et al. 1970 (BRA70) — recording pressure in the non-pregnant uterus",
+  "kind": "verbatim",
+  "text": "Balloon tip catheters not only fail to record accurately, but are also subject to additional errors as the recording continues",
+  "sourceKey": "BRA70",
+  "source": "72/BRA70",
+  "locator": "pdf p. 1 (printed 288), Abstract; `morphological`, `measured`",
+  "attribution": "BRA70, pdf p. 1 (printed 288), Abstract; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.1653c7c1",
+  "note": "72",
+  "line": 353,
+  "section": "7. Braaksma et al. 1970 (BRA70) — recording pressure in the non-pregnant uterus",
+  "kind": "verbatim",
+  "text": "Additional studies done at even more sensitive pressure ranges show the same pattern. No negative pressures were recorded.",
+  "sourceKey": "BRA70",
+  "source": "72/BRA70",
+  "locator": "pdf p. 3 (printed 290); `morphological`, `measured`",
+  "attribution": "BRA70, pdf p. 3 (printed 290); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.0485bc89",
+  "note": "72",
+  "line": 368,
+  "section": "7. Braaksma et al. 1970 (BRA70) — recording pressure in the non-pregnant uterus",
+  "kind": "verbatim",
+  "text": "It is illogical to consider that the uterus behaves one way for one investigator and quite another way for another investigator",
+  "sourceKey": "BRA70",
+  "source": "72/BRA70",
+  "locator": "pdf p. 1 (printed 288), quoting Reynolds 1965; `morphological`, `reported`",
+  "attribution": "BRA70, pdf p. 1 (printed 288), quoting Reynolds 1965; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.393a4e2a",
+  "note": "72",
+  "line": 392,
+  "section": "8. Magann et al. 2001 (MAG01) — judging the fluid at 15–23 weeks",
+  "kind": "verbatim",
+  "text": "We acknowledge that this is an indirect method and that the only way to actually measure AF volume is by collecting fluid and measuring it.",
+  "sourceKey": "MAG01",
+  "source": "72/MAG01",
+  "locator": "pdf p. 3 (printed 193); `morphological`, `inferred`",
+  "attribution": "MAG01, pdf p. 3 (printed 193); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.fd0bec1c",
+  "note": "72",
+  "line": 396,
+  "section": "8. Magann et al. 2001 (MAG01) — judging the fluid at 15–23 weeks",
+  "kind": "verbatim",
+  "text": "In the 8 pregnancies with oligohydramnios, subjective determinations of AF volume were accurate in only 50% of the cases.",
+  "sourceKey": "MAG01",
+  "source": "72/MAG01",
+  "locator": "pdf p. 3 (printed 193); `morphological`, `measured`",
+  "attribution": "MAG01, pdf p. 3 (printed 193); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.eb91581f",
+  "note": "72",
+  "line": 400,
+  "section": "8. Magann et al. 2001 (MAG01) — judging the fluid at 15–23 weeks",
+  "kind": "verbatim",
+  "text": "Hydramnios was correctly detected in only 1 of 5 cases by each group.",
+  "sourceKey": "MAG01",
+  "source": "72/MAG01",
+  "locator": "pdf p. 3 (printed 193); `morphological`, `measured`",
+  "attribution": "MAG01, pdf p. 3 (printed 193); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.a96d1efe",
+  "note": "72",
+  "line": 411,
+  "section": "8. Magann et al. 2001 (MAG01) — judging the fluid at 15–23 weeks",
+  "kind": "verbatim",
+  "text": "normal AF volume is readily confirmed both subjectively and objectively, but the extremes of AF volume are poorly identified",
+  "sourceKey": "MAG01",
+  "source": "72/MAG01",
+  "locator": "pdf p. 4 (printed 194); `morphological`, `inferred`",
+  "attribution": "MAG01, pdf p. 4 (printed 194); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.5bcef50c",
+  "note": "72",
+  "line": 431,
+  "section": "9. Poehlmann et al. 2006 (POE06) — soluble HLA-G1 and NK cells from the decidua at term",
+  "kind": "verbatim",
+  "text": "Natural killer cells were isolated from decidual layers of term placentae",
+  "sourceKey": "POE06",
+  "source": "72/POE06",
+  "locator": "pdf p. 1 (printed 275), Abstract; `morphological`, `measured`",
+  "attribution": "POE06, pdf p. 1 (printed 275), Abstract; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.cce2477d",
+  "note": "72",
+  "line": 442,
+  "section": "9. Poehlmann et al. 2006 (POE06) — soluble HLA-G1 and NK cells from the decidua at term",
+  "kind": "verbatim",
+  "text": "Our findings lead to the suggestion that decidual NK cell functions are modified from a certain distance, possibly by sHLA-G1 secreting trophoblast cells or some other cell of fetal origin, before their reaching of potential targets.",
+  "sourceKey": "POE06",
+  "source": "72/POE06",
+  "locator": "pdf p. 5 (printed 279); `morphological`, `inferred`, `imp.implantation`",
+  "attribution": "POE06, pdf p. 5 (printed 279); `morphological`, `inferred`, `imp.implantation`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "72.c2e35d1b",
+  "note": "72",
+  "line": 446,
+  "section": "9. Poehlmann et al. 2006 (POE06) — soluble HLA-G1 and NK cells from the decidua at term",
+  "kind": "verbatim",
+  "text": "These trophoblast cells lack expression of classical human leukocyte antigen (HLA)-A and -B alleles but express some HLA-C, and non-classical HLA-G, -E and -F.",
+  "sourceKey": "POE06",
+  "source": "72/POE06",
+  "locator": "pdf p. 1 (printed 275), Introduction, citing reviews; `morphological`, `reported`, `imp.implantation`",
+  "attribution": "POE06, pdf p. 1 (printed 275), Introduction, citing reviews; `morphological`, `reported`, `imp.implantation`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "72.8d38b8e3",
+  "note": "72",
+  "line": 450,
+  "section": "9. Poehlmann et al. 2006 (POE06) — soluble HLA-G1 and NK cells from the decidua at term",
+  "kind": "verbatim",
+  "text": "It is, therefore, also difficult to estimate the relevance of the findings for earlier stages of pregnancy, because the NK cell subsets change substantially.",
+  "sourceKey": "POE06",
+  "source": "72/POE06",
+  "locator": "pdf p. 7 (printed 281); `morphological`, `inferred`",
+  "attribution": "POE06, pdf p. 7 (printed 281); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "72.dd93b3c2",
+  "note": "72",
+  "line": 454,
+  "section": "9. Poehlmann et al. 2006 (POE06) — soluble HLA-G1 and NK cells from the decidua at term",
+  "kind": "verbatim",
+  "text": "Our results suggest that sHLA-G assists in at least prolonging pregnancies in which IL-2 might be produced.",
+  "sourceKey": "POE06",
+  "source": "72/POE06",
+  "locator": "pdf p. 6 (printed 280); `morphological`, `inferred`",
+  "attribution": "POE06, pdf p. 6 (printed 280); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "73.336f9a5c",
+  "note": "73",
+  "line": 84,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "with enhancement at low frequencies, and attenuation at high frequencies.",
+  "sourceKey": "RIC92s",
+  "source": "73/RIC92s",
+  "locator": "pdf p. 1 (printed 375); `empirical-psych`, `measured`",
+  "attribution": "RIC92s, pdf p. 1 (printed 375); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.30c8cc23",
+  "note": "73",
+  "line": 88,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "Intrauterine SPL was very similar to air SPL for the male voice; there was substantial attenuation of the pregnant woman's voice.",
+  "sourceKey": "RIC92s",
+  "source": "73/RIC92s",
+  "locator": "pdf p. 1 (printed 375); `empirical-psych`, `measured` (OCR reads \"sUbstantial\"; n = 5, in labour)",
+  "attribution": "RIC92s, pdf p. 1 (printed 375); `empirical-psych`, `measured` (OCR reads \"sUbstantial\"; n = 5, in labour)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.8672c358",
+  "note": "73",
+  "line": 92,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "placed transcervically in five laboring women",
+  "sourceKey": "RIC92s",
+  "source": "73/RIC92s",
+  "locator": "pdf p. 1 (printed 375); `empirical-psych`, `measured`",
+  "attribution": "RIC92s, pdf p. 1 (printed 375); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.e4b6c5a3",
+  "note": "73",
+  "line": 106,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "The most important sounds to which the human fetus is regularly exposed are its mother’s voice, her heartbeat, her movements (including footsteps), her breathing, and her digestion",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 28 (printed 3); `empirical-psych`, `inferred` (a review's list, cited from Lecanuet 1996)",
+  "attribution": "PAR16, pdf p. 28 (printed 3); `empirical-psych`, `inferred` (a review's list, cited from Lecanuet 1996)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.be8a83a7",
+  "note": "73",
+  "line": 110,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "Sounds below about 300 Hz may not be attenuated at all, while higher frequencies are increasingly attenuated; frequencies beyond about 2 kHz are generally inaudible",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 28 (printed 3); `empirical-psych`, `measured` (cited from Abrams et al. 1998, not his own)",
+  "attribution": "PAR16, pdf p. 28 (printed 3); `empirical-psych`, `measured` (cited from Abrams et al. 1998, not his own)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.92cf2b76",
+  "note": "73",
+  "line": 114,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "Uterine muffling does not affect the ups and downs in pitch (prosody or intonation)",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 28 (printed 3); `empirical-psych`, `measured` (cited from Smith et al. 2003)",
+  "attribution": "PAR16, pdf p. 28 (printed 3); `empirical-psych`, `measured` (cited from Smith et al. 2003)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.c106d96a",
+  "note": "73",
+  "line": 118,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "is contradictory, suggesting misunderstandings of relevant physics and underestimation of the difficulty of the measurement task",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 30 (printed 5); `empirical-psych`, `inferred` (of \"the literature about sound levels … as perceived by the fetus\")",
+  "attribution": "PAR16, pdf p. 30 (printed 5); `empirical-psych`, `inferred` (of \"the literature about sound levels … as perceived by the fetus\")",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.80098314",
+  "note": "73",
+  "line": 128,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "In the womb the inhalation is louder than the exhalation.",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 4; `psychological`, `claimed` (no source given; no measurement held in the corpus)",
+  "attribution": "TEI16, pdf p. 4; `psychological`, `claimed` (no source given; no measurement held in the corpus)",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.97258a12",
+  "note": "73",
+  "line": 132,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "the consonants of speech are nearly inaudible in the womb",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 5; `psychological`, `claimed` (consistent with Querleu's 30 % of phonemes recovered by adults, note 67, which is milder than \"nearly inaudible\")",
+  "attribution": "TEI16, pdf p. 5; `psychological`, `claimed` (consistent with Querleu's 30 % of phonemes recovered by adults, note 67, which is milder than \"nearly inaudible\")",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.d597fb10",
+  "note": "73",
+  "line": 143,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "The maternal voice is heard in the uterus nearly four times more strongly than it is heard externally",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 2; `empirical-psych`, `contested` (cited from Richards et al. 1992; RIC92s says the opposite)",
+  "attribution": "TEI16, pdf p. 2; `empirical-psych`, `contested` (cited from Richards et al. 1992; RIC92s says the opposite)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.d08436db",
+  "note": "73",
+  "line": 147,
+  "section": "`fet.senses` — the sound world of the womb (RIC92s, PAR16, TEI16)",
+  "kind": "verbatim",
+  "text": "They found that the average mother’s voice in the womb is 77.2 dB, nearly four times greater than the intensity measured in the air at a distance of 24 inches",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 5; `empirical-psych`, `contested` (the figures are not in either Richards abstract; full paper not held)",
+  "attribution": "TEI16, pdf p. 5; `empirical-psych`, `contested` (the figures are not in either Richards abstract; full paper not held)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses"
+  ]
+ },
+ {
+  "id": "73.a0dbb4bb",
+  "note": "73",
+  "line": 174,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "Fetuses at 16–39 weeks of gestation respond to intravaginally emitted music with repetitive MT and TE movements not observed with ABM or IVV.",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 1 (printed 216); `empirical-psych`, `measured` (MT = mouthing, TE = tongue expulsion, ABM = music from headphones on the belly, IVV = intravaginal vibration)",
+  "attribution": "LT15, pdf p. 1 (printed 216); `empirical-psych`, `measured` (MT = mouthing, TE = tongue expulsion, ABM = music from headphones on the belly, IVV = intravaginal vibration)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.9310d979",
+  "note": "73",
+  "line": 178,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "There were no changes from baseline in ABM and IVV.",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 1 (printed 216); `empirical-psych`, `measured`",
+  "attribution": "LT15, pdf p. 1 (printed 216); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.5580cf42",
+  "note": "73",
+  "line": 182,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "did not show any significant variation during stimulation in FA or MT in any of the modalities, and none of them showed TE",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 3 (printed 218); `empirical-psych`, `measured` (of the fetuses under 16 weeks)",
+  "attribution": "LT15, pdf p. 3 (printed 218); `empirical-psych`, `measured` (of the fetuses under 16 weeks)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.a99151ef",
+  "note": "73",
+  "line": 186,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "This suggests that the intensity of the ABM may have been too low for the fetal ear, or that the distortion with this route is too high to elicit a response",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 5 (printed 220); `empirical-psych`, `inferred` (the authors' reading of their null result for the belly headphones)",
+  "attribution": "LT15, pdf p. 5 (printed 220); `empirical-psych`, `inferred` (the authors' reading of their null result for the belly headphones)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.1dafcb81",
+  "note": "73",
+  "line": 190,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "although the intensity or quality of the perception remains unknown",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 6 (printed 221); `empirical-psych`, `inferred`",
+  "attribution": "LT15, pdf p. 6 (printed 221); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.4c30ed2c",
+  "note": "73",
+  "line": 194,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "participated in the design of the prototype for the intravaginal device, the patent for which belongs to MusicInBaby",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 7 (printed 222); `empirical-psych`, `measured` (the declaration of competing interests, of Dr López-Teijón)",
+  "attribution": "LT15, pdf p. 7 (printed 222); `empirical-psych`, `measured` (the declaration of competing interests, of Dr López-Teijón)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.7e281e1c",
+  "note": "73",
+  "line": 198,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "Postpartum follow-up of the neonates for correlation of the results with neurodevelopmental variables was not planned",
+  "sourceKey": "LT15",
+  "source": "73/LT15",
+  "locator": "pdf p. 6 (printed 221); `empirical-psych`, `measured`",
+  "attribution": "LT15, pdf p. 6 (printed 221); `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.301320eb",
+  "note": "73",
+  "line": 214,
+  "section": "`fet.hearing` — the first responses to sound and music (LT15, PAR16)",
+  "kind": "verbatim",
+  "text": "anecdotal reports of the fetus turning its head toward a sound (e.g., Bitnour, 2000) are implausible",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 30 (printed 5); `empirical-psych`, `inferred`",
+  "attribution": "PAR16, pdf p. 30 (printed 5); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.00480bef",
+  "note": "73",
+  "line": 230,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "it may be more accurate to speak of “transnatal retention of auditory experience”",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 35 (printed 10); `empirical-psych`, `inferred` (citing Arabin 2002, p. 428)",
+  "attribution": "PAR16, pdf p. 35 (printed 10); `empirical-psych`, `inferred` (citing Arabin 2002, p. 428)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.acd761f9",
+  "note": "73",
+  "line": 238,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "There is no conclusive evidence for the psychological or physiological reality of prenatal emotion.",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 35 (printed 10); `psychological`, `contested`",
+  "attribution": "PAR16, pdf p. 35 (printed 10); `psychological`, `contested`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.4898e163",
+  "note": "73",
+  "line": 246,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "It can also explain the belief that the womb is a safe and happy place",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 42 (printed 17); `psychological`, `contested`",
+  "attribution": "PAR16, pdf p. 42 (printed 17); `psychological`, `contested`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.99167d88",
+  "note": "73",
+  "line": 250,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "I committed the same logical error in Parncutt, 1993, 1997",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 42 (printed 17); `psychological`, `contested`",
+  "attribution": "PAR16, pdf p. 42 (printed 17); `psychological`, `contested`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.e54b85d7",
+  "note": "73",
+  "line": 258,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "I could find no plausible empirical evidence for this claim",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 37 (printed 12); `empirical-psych`, `contested` (the claim that the fetus \"dances\" to music)",
+  "attribution": "PAR16, pdf p. 37 (printed 12); `empirical-psych`, `contested` (the claim that the fetus \"dances\" to music)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.247232c9",
+  "note": "73",
+  "line": 270,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "All of these universal features of music can be traced to the womb and all of the sounds heard in the womb are represented in the music of all cultures.",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 2; `psychological`, `claimed`",
+  "attribution": "TEI16, pdf p. 2; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.f3d7198c",
+  "note": "73",
+  "line": 274,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "because we recognize the drum sound, each of us who can hear heard it constantly for four months before we were born.",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 3; `psychological`, `claimed` (the heartbeat as the constant sound is contested by the labour recordings, note 32 §8)",
+  "attribution": "TEI16, pdf p. 3; `psychological`, `claimed` (the heartbeat as the constant sound is contested by the labour recordings, note 32 §8)",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.7c6ba25c",
+  "note": "73",
+  "line": 278,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "the probability that they are similar by coincidence would seem to be astronomically remote",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 7; `psychological`, `claimed` (no probability is computed; the paper says one cannot be)",
+  "attribution": "TEI16, pdf p. 7; `psychological`, `claimed` (no probability is computed; the paper says one cannot be)",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.a5b5b60e",
+  "note": "73",
+  "line": 282,
+  "section": "Memory, emotion and the music that is supposed to come from the womb (PAR16, TEI16) — nearest moments `fet.senses`, `fet.third-trimester`",
+  "kind": "verbatim",
+  "text": "The human fetus is able to hear at 24 weeks",
+  "sourceKey": "TEI16",
+  "source": "73/TEI16",
+  "locator": "pdf p. 2; `empirical-psych`, `contested` (cited from Birnholz & Benacerraf 1983, which other sources date to 16 or 28 weeks)",
+  "attribution": "TEI16, pdf p. 2; `empirical-psych`, `contested` (cited from Birnholz & Benacerraf 1983, which other sources date to 16 or 28 weeks)",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.senses",
+   "fet.third-trimester"
+  ]
+ },
+ {
+  "id": "73.8836e12e",
+  "note": "73",
+  "line": 295,
+  "section": "\"Prenatal music education\" and its risks (PAR16) — nearest moment `fet.hearing`",
+  "kind": "verbatim",
+  "text": "We thus have no convincing evidence that prenatal fetal acoustic, tactile, or movement stimulation influences intelligence, creativity, or later development.",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 43 (printed 18); `empirical-psych`, `inferred`",
+  "attribution": "PAR16, pdf p. 43 (printed 18); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.0a24f255",
+  "note": "73",
+  "line": 299,
+  "section": "\"Prenatal music education\" and its risks (PAR16) — nearest moment `fet.hearing`",
+  "kind": "verbatim",
+  "text": "The fetus is not evolutionarily prepared to hear sound more loudly than the mother does, as it may do when a loudspeaker is strapped to its mother’s abdomen",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 43 (printed 18); `empirical-psych`, `inferred`",
+  "attribution": "PAR16, pdf p. 43 (printed 18); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "73.ddf8cc64",
+  "note": "73",
+  "line": 303,
+  "section": "\"Prenatal music education\" and its risks (PAR16) — nearest moment `fet.hearing`",
+  "kind": "verbatim",
+  "text": "Until things become clearer, it may be better to avoid such procedures altogether",
+  "sourceKey": "PAR16",
+  "source": "73/PAR16",
+  "locator": "pdf p. 44 (printed 19); `empirical-psych`, `inferred`",
+  "attribution": "PAR16, pdf p. 44 (printed 19); `empirical-psych`, `inferred`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "74.d24c00fb",
+  "note": "74",
+  "line": 128,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "an almost dogged insistence on casting female processes in a negative light",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 5 (printed 488); `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 5 (printed 488); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.0f63003f",
+  "note": "74",
+  "line": 132,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "One popular account has it that the sperm carry out a \"perilous journey\" into the \"warm darkness,\" where some fall away \"exhausted.\"",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 7 (printed 490); `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 7 (printed 490); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.75ed1a5c",
+  "note": "74",
+  "line": 136,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "The egg is also passive, which means it must depend on sperm",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 7 (printed 490); `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 7 (printed 490); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.77d8966e",
+  "note": "74",
+  "line": 140,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "a dormant bride awaiting her mate's magic kiss",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 7 (printed 490), quoting Schatten and Schatten 1984; `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 7 (printed 490), quoting Schatten and Schatten 1984; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.40953cf6",
+  "note": "74",
+  "line": 162,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "In all of the texts quoted above, sperm are described as penetrating the egg, and specific substances on a sperm's head are described as binding to the egg.",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 9 (printed 492); `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 9 (printed 492); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.ec826b60",
+  "note": "74",
+  "line": 166,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "sperm is extremely weak, which contradicts the assumption that",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 9 (printed 492), on the Baltz–Cone finding; `morphological`, `measured`",
+  "attribution": "MAR91, pdf p. 9 (printed 492), on the Baltz–Cone finding; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.e871640f",
+  "note": "74",
+  "line": 178,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "With the sperm designated as the \"key\" and the egg the \"lock,\" it is obvious which one acts and which one is acted upon.",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 13 (printed 496); `morphological`, `contested`",
+  "attribution": "MAR91, pdf p. 13 (printed 496); `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.8a409fca",
+  "note": "74",
+  "line": 182,
+  "section": "`con.sperm-journey`, `con.encounter`, `con.zona` — the egg and the sperm as a story (MAR91)",
+  "kind": "verbatim",
+  "text": "serves as a sophisticated biological security system that screens incoming sperm",
+  "sourceKey": "MAR91",
+  "source": "74/MAR91",
+  "locator": "pdf p. 13 (printed 496), quoting Wassarman 1988; `morphological`, `claimed`",
+  "attribution": "MAR91, pdf p. 13 (printed 496), quoting Wassarman 1988; `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.sperm-journey",
+   "con.encounter",
+   "con.zona"
+  ]
+ },
+ {
+  "id": "74.9706fd6a",
+  "note": "74",
+  "line": 224,
+  "section": "`tube.cleavage` and the way to the womb — Laing's \"uterine milk\" and the hero in a box (LAI76)",
+  "kind": "verbatim",
+  "text": "the secretions of the uterine tube, which nourish, or famish, us in the first seven and a half days before implantation",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 56 (printed 38); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 56 (printed 38); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage"
+  ]
+ },
+ {
+  "id": "74.f2fa5fd3",
+  "note": "74",
+  "line": 233,
+  "section": "`tube.cleavage` and the way to the womb — Laing's \"uterine milk\" and the hero in a box (LAI76)",
+  "kind": "verbatim",
+  "text": "When I look at embryological stages in my life cycle I experience what feel to me like sympathetic reverberations, vibrations in me now with how I now feel I felt then.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 53 (printed 35); `psychological`, `reported` (of himself)",
+  "attribution": "LAI76, pdf p. 53 (printed 35); `psychological`, `reported` (of himself)",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage"
+  ]
+ },
+ {
+  "id": "74.b4e5ca9e",
+  "note": "74",
+  "line": 242,
+  "section": "`tube.cleavage` and the way to the womb — Laing's \"uterine milk\" and the hero in a box (LAI76)",
+  "kind": "verbatim",
+  "text": "Asking women I receive answers of 50 percent to 98 percent undesired.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 45 (printed 27); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 45 (printed 27); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage"
+  ]
+ },
+ {
+  "id": "74.9726999c",
+  "note": "74",
+  "line": 246,
+  "section": "`tube.cleavage` and the way to the womb — Laing's \"uterine milk\" and the hero in a box (LAI76)",
+  "kind": "verbatim",
+  "text": "We cannot take the life cycle of the wanted as the statistical norm.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 47 (printed 29); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 47 (printed 29); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage"
+  ]
+ },
+ {
+  "id": "74.23b86e92",
+  "note": "74",
+  "line": 262,
+  "section": "`imp.implantation` — \"birth is implantation in reverse\" (LAI76)",
+  "kind": "verbatim",
+  "text": "Implantation may have been as horrific and as wonderful as birth",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 63 (printed 45); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 63 (printed 45); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "74.dd96c61a",
+  "note": "74",
+  "line": 266,
+  "section": "`imp.implantation` — \"birth is implantation in reverse\" (LAI76)",
+  "kind": "verbatim",
+  "text": "To put my proposition succinctly: birth is implantation in reverse",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 64 (printed 46); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 64 (printed 46); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "74.a4727a60",
+  "note": "74",
+  "line": 281,
+  "section": "`imp.implantation` — \"birth is implantation in reverse\" (LAI76)",
+  "kind": "verbatim",
+  "text": "clinging to crumbling rocks liable to be swept away in the torrent",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 64 (printed 46); `psychological`, `reported`",
+  "attribution": "LAI76, pdf p. 64 (printed 46); `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "74.19e49fdf",
+  "note": "74",
+  "line": 285,
+  "section": "`imp.implantation` — \"birth is implantation in reverse\" (LAI76)",
+  "kind": "verbatim",
+  "text": "Others feel they have never been implanted",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 73 (printed 55); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 73 (printed 55); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation"
+  ]
+ },
+ {
+  "id": "74.7b73ac34",
+  "note": "74",
+  "line": 308,
+  "section": "`fet.umbilical` — the placenta as the child's own, as its double (LAI76, PEE51)",
+  "kind": "verbatim",
+  "text": "The placenta, amniotic sack, umbilical cord (all the fetal \"membranes\") are cellularily, biologically, physically, genetically, me.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 77 (printed 59); `morphological`, `claimed` (Laing's sentence; its content is textbook consensus)",
+  "attribution": "LAI76, pdf p. 77 (printed 59); `morphological`, `claimed` (Laing's sentence; its content is textbook consensus)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "74.167c78fe",
+  "note": "74",
+  "line": 312,
+  "section": "`fet.umbilical` — the placenta as the child's own, as its double (LAI76, PEE51)",
+  "kind": "verbatim",
+  "text": "Many people seem to confuse the placenta with the uterus.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 77 (printed 59); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 77 (printed 59); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "74.86ffb09b",
+  "note": "74",
+  "line": 316,
+  "section": "`fet.umbilical` — the placenta as the child's own, as its double (LAI76, PEE51)",
+  "kind": "verbatim",
+  "text": "Many of the above suggestions, and more, have been put forward by Francis J. Mott",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 79 (printed 61), footnote; `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 79 (printed 61), footnote; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "74.3d810b9e",
+  "note": "74",
+  "line": 328,
+  "section": "`fet.umbilical` — the placenta as the child's own, as its double (LAI76, PEE51)",
+  "kind": "verbatim",
+  "text": "the placenta is the biologic center of regulation for food and oxygen.",
+  "sourceKey": "PEE51",
+  "source": "74/PEE51",
+  "locator": "pdf p. 11 (printed 599); `psychological`, `claimed`",
+  "attribution": "PEE51, pdf p. 11 (printed 599); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.umbilical"
+  ]
+ },
+ {
+  "id": "74.934fdefd",
+  "note": "74",
+  "line": 348,
+  "section": "`fet.hearing` — Greenacre on the fetus's responses, and her guess that water amplifies sound",
+  "kind": "verbatim",
+  "text": "Responsiveness to sound began at the thirty-first week of intrauterine life",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 6 (printed 70), after Sontag and Wallace 1935; `empirical-psych`, `measured`",
+  "attribution": "GRE41, pdf p. 6 (printed 70), after Sontag and Wallace 1935; `empirical-psych`, `measured`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "74.6d8bb292",
+  "note": "74",
+  "line": 359,
+  "section": "`fet.hearing` — Greenacre on the fetus's responses, and her guess that water amplifies sound",
+  "kind": "verbatim",
+  "text": "the amniotic fluid may absorb mechanical shock but amplify sound.",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 9 (printed 73); `empirical-psych`, `contested`",
+  "attribution": "GRE41, pdf p. 9 (printed 73); `empirical-psych`, `contested`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "74.3c264384",
+  "note": "74",
+  "line": 370,
+  "section": "`fet.hearing` — Greenacre on the fetus's responses, and her guess that water amplifies sound",
+  "kind": "verbatim",
+  "text": "is there a preanxiety response which has very little psychological content?",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 6 (printed 70); `psychological`, `claimed`",
+  "attribution": "GRE41, pdf p. 6 (printed 70); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "74.2131fa14",
+  "note": "74",
+  "line": 374,
+  "section": "`fet.hearing` — Greenacre on the fetus's responses, and her guess that water amplifies sound",
+  "kind": "verbatim",
+  "text": "'danger' does not begin with birth but may be present earlier",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 29 (printed 93); `psychological`, `claimed`",
+  "attribution": "GRE41, pdf p. 29 (printed 93); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "fet.hearing"
+  ]
+ },
+ {
+  "id": "74.696b04d0",
+  "note": "74",
+  "line": 391,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "a fetus ejection reflex, similar to the milk ejection reflex, existed and could be used to improve the management of labor.",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 1 (printed 106); `morphological`, `inferred`",
+  "attribution": "NEW87, pdf p. 1 (printed 106); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.cc7abaf8",
+  "note": "74",
+  "line": 404,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "Newton et al. demonstrated in experiments on 100 mice at term that the birth of the first pup was significantly delayed under conditions of continuous disturbance",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 2 (printed 107); `morphological`, `measured`",
+  "attribution": "NEW87, pdf p. 2 (printed 107); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.8100f22f",
+  "note": "74",
+  "line": 408,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "12.5 percent of 480 mouse pups born in glass bowls with cat odor were dead, whereas only 7.2 percent of 568 mouse pups born in homelike cages were dead.",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 2 (printed 107); `morphological`, `measured`",
+  "attribution": "NEW87, pdf p. 2 (printed 107); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.11d6a560",
+  "note": "74",
+  "line": 412,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "The mother with a fetus in her birth canal is not in an optimal position to fight or flee, so that rapid emptying of the vagina promotes survival",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 2 (printed 107); `morphological`, `inferred`",
+  "attribution": "NEW87, pdf p. 2 (printed 107); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.6f4fa3b9",
+  "note": "74",
+  "line": 425,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "those randomly assigned to continuous social support had fewer cesarean sections (7% vs 17%).",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 2 (printed 107), citing Klaus et al. 1986; `morphological`, `reported`",
+  "attribution": "NEW87, pdf p. 2 (printed 107), citing Klaus et al. 1986; `morphological`, `reported`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.3027920d",
+  "note": "74",
+  "line": 429,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "labor and delivery suites it is noted how labor slows in many women at the time their environment changes from home to hospital",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 3 (printed 108); `morphological`, `reported` (clinical observation)",
+  "attribution": "NEW87, pdf p. 3 (printed 108); `morphological`, `reported` (clinical observation)",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.0d1bba1c",
+  "note": "74",
+  "line": 439,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "Unfortunately, the psychologic aspects of labor regulation get sparse attention in academic texts.",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 3 (printed 108); `morphological`, `claimed`",
+  "attribution": "NEW87, pdf p. 3 (printed 108); `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.e66a52a2",
+  "note": "74",
+  "line": 450,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "but to the fact of ejection from the womb by an overwhelming natural force.",
+  "sourceKey": "PEE51",
+  "source": "74/PEE51",
+  "locator": "pdf p. 3 (printed 591); `psychological`, `claimed`",
+  "attribution": "PEE51, pdf p. 3 (printed 591); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.ac60af38",
+  "note": "74",
+  "line": 454,
+  "section": "`birth.onset`, `birth.stage1` — the fetus ejection reflex in Newton's own words (NEW87); the \"ejecting force\" (PEE51)",
+  "kind": "verbatim",
+  "text": "the pursuer, is birth itself: the contraction of the uterine muscles compelling the child to leave its mother's womb.",
+  "sourceKey": "PEE51",
+  "source": "74/PEE51",
+  "locator": "pdf p. 12 (printed 600); `psychological`, `claimed`",
+  "attribution": "PEE51, pdf p. 12 (printed 600); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.onset",
+   "birth.stage1"
+  ]
+ },
+ {
+  "id": "74.7de4ae09",
+  "note": "74",
+  "line": 471,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "this \"type 4\" reflex should be called the \"Odent fetus ejection reflex\" to emphasize the importance of environment to its manifestation.",
+  "sourceKey": "NEW87",
+  "source": "74/NEW87",
+  "locator": "pdf p. 3 (printed 108); `morphological`, `inferred`",
+  "attribution": "NEW87, pdf p. 3 (printed 108); `morphological`, `inferred`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "inferred"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.e2e504b7",
+  "note": "74",
+  "line": 486,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "it is not credible that the child has preserved any other than tactile and general sensations from the act of birth",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 4 (printed 68), quoting Freud, *The Problem of Anxiety*; `psychological`, `claimed`",
+  "attribution": "GRE41, pdf p. 4 (printed 68), quoting Freud, *The Problem of Anxiety*; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.7295c18f",
+  "note": "74",
+  "line": 490,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "may cause some to conclude that I am just dusting off and reviving the birth trauma theory with slight modifications and an intrauterine embellishment",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 28 (printed 92), on how she expects to be misread; `psychological`, `claimed`",
+  "attribution": "GRE41, pdf p. 28 (printed 92), on how she expects to be misread; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.e64ced32",
+  "note": "74",
+  "line": 498,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "Please do not think that I am implying that anxiety comes from blood in the meninges.",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 18 (printed 82); `psychological`, `claimed`",
+  "attribution": "GRE41, pdf p. 18 (printed 82); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.e7670c0a",
+  "note": "74",
+  "line": 510,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "we cannot accept the view that sensorial awareness enables a baby to observe such things.",
+  "sourceKey": "PEE51",
+  "source": "74/PEE51",
+  "locator": "pdf p. 13 (printed 601); `psychological`, `reported`",
+  "attribution": "PEE51, pdf p. 13 (printed 601); `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.88700495",
+  "note": "74",
+  "line": 526,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "The way the whole birth process is shredded to pieces by technological interference is a most remarkable feature of our time.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 94 (printed 76); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 94 (printed 76); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.c61cfae1",
+  "note": "74",
+  "line": 530,
+  "section": "`birth.emergence` — Ferguson's four reflexes; the \"Odent fetus ejection reflex\" (NEW87); birth as the organiser of anxiety (GRE41)",
+  "kind": "verbatim",
+  "text": "Thousands of people in every walk of life, of both sexes, in all income groups, of all ages, claim to remember their birth and before",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 75 (printed 57); `psychological`, `reported`",
+  "attribution": "LAI76, pdf p. 75 (printed 57); `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "birth.emergence"
+  ]
+ },
+ {
+  "id": "74.0288f63f",
+  "note": "74",
+  "line": 546,
+  "section": "`post.cord` — \"Cutting the Umbilical Cord\" (LAI76)",
+  "kind": "verbatim",
+  "text": "It seems to me more than likely that many of us are suffering",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 77 (printed 59), continuing \"lasting effects from our umbilical cords being cut too soon\"; `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 77 (printed 59), continuing \"lasting effects from our umbilical cords being cut too soon\"; `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.cord"
+  ]
+ },
+ {
+  "id": "74.7d619995",
+  "note": "74",
+  "line": 550,
+  "section": "`post.cord` — \"Cutting the Umbilical Cord\" (LAI76)",
+  "kind": "verbatim",
+  "text": "It has been suggested that we may lose 30 percent of the blood we would have if our cord and placenta",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 77 (printed 59); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 77 (printed 59); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.cord"
+  ]
+ },
+ {
+  "id": "74.9e0c9d30",
+  "note": "74",
+  "line": 560,
+  "section": "`post.cord` — \"Cutting the Umbilical Cord\" (LAI76)",
+  "kind": "verbatim",
+  "text": "There are no nerves in the umbilical cord. But it does happen. I've seen it happen. It does not always happen however.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 91 (printed 73); `psychological`, `reported`",
+  "attribution": "LAI76, pdf p. 91 (printed 73); `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.cord"
+  ]
+ },
+ {
+  "id": "74.9d2273f2",
+  "note": "74",
+  "line": 570,
+  "section": "`post.cord` — \"Cutting the Umbilical Cord\" (LAI76)",
+  "kind": "verbatim",
+  "text": "It was a body blow right here (pointing to navel)",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 94 (printed 76); `psychological`, `reported`",
+  "attribution": "LAI76, pdf p. 94 (printed 76); `psychological`, `reported`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.cord"
+  ]
+ },
+ {
+  "id": "74.1e868386",
+  "note": "74",
+  "line": 576,
+  "section": "`post.cord` — \"Cutting the Umbilical Cord\" (LAI76)",
+  "kind": "verbatim",
+  "text": "How we now feel about a past that is beyond conscious recall does not necessarily tell us anything about the past as it was then.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 92 (printed 74); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 92 (printed 74); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.cord"
+  ]
+ },
+ {
+  "id": "74.95b1e300",
+  "note": "74",
+  "line": 597,
+  "section": "`post.reception` — the newborn as Watson, Blanton and Laing saw it",
+  "kind": "verbatim",
+  "text": "walking with a baby quiets it even on the first day, and that in her experience, babies almost never cried when being carried through the hospital corridor.",
+  "sourceKey": "GRE41",
+  "source": "74/GRE41",
+  "locator": "pdf p. 13 (printed 77), after Blanton 1917; `empirical-psych`, `reported`",
+  "attribution": "GRE41, pdf p. 13 (printed 77), after Blanton 1917; `empirical-psych`, `reported`",
+  "register": [
+   "empirical-psych"
+  ],
+  "warrant": [
+   "reported"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "74.295b4c97",
+  "note": "74",
+  "line": 605,
+  "section": "`post.reception` — the newborn as Watson, Blanton and Laing saw it",
+  "kind": "verbatim",
+  "text": "I would say that the baby at birth is feeling it.",
+  "sourceKey": "LAI76",
+  "source": "74/LAI76",
+  "locator": "pdf p. 93 (printed 75); `psychological`, `claimed`",
+  "attribution": "LAI76, pdf p. 93 (printed 75); `psychological`, `claimed`",
+  "register": [
+   "psychological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "post.reception"
+  ]
+ },
+ {
+  "id": "75.30409add",
+  "note": "75",
+  "line": 99,
+  "section": "`pre.egg-origin` / `pre.sperm-origin` — gametes as a polarity (§2)",
+  "kind": "verbatim",
+  "text": "All phenomena and characteristics of the polarization of the two gametes can be summarized as follows: the oocyte tends to specialize and unidirectionally differentiate to express the features and qualities of the cytoplasm of the normal cell.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§2.1.1 \"Gametogenesis\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §2.1.1 \"Gametogenesis\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.egg-origin",
+   "pre.sperm-origin"
+  ]
+ },
+ {
+  "id": "75.3a7f07b1",
+  "note": "75",
+  "line": 103,
+  "section": "`pre.egg-origin` / `pre.sperm-origin` — gametes as a polarity (§2)",
+  "kind": "verbatim",
+  "text": "At fertilization both oocyte and sperm cell each can live only one or two more days and then will die if fertilization does not take place.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§2.1.2 \"Fertilization\"; `morphological`, `contested`",
+  "attribution": "VDB, §2.1.2 \"Fertilization\"; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.egg-origin",
+   "pre.sperm-origin"
+  ]
+ },
+ {
+  "id": "75.0e7abf3a",
+  "note": "75",
+  "line": 107,
+  "section": "`pre.egg-origin` / `pre.sperm-origin` — gametes as a polarity (§2)",
+  "kind": "verbatim",
+  "text": "The only function they have left is to give away their complete physical substance in fertilization.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§2.1.2 \"Fertilization\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §2.1.2 \"Fertilization\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "pre.egg-origin",
+   "pre.sperm-origin"
+  ]
+ },
+ {
+  "id": "75.378d6bf8",
+  "note": "75",
+  "line": 122,
+  "section": "`con.fusion` / `con.pronuclei` — membrane continuity and \"fusion of nuclei\" (§3.1.1–3.1.3)",
+  "kind": "verbatim",
+  "text": "During fertilization there is not a single moment of dehiscence in the cell membrane",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.2 \"Cell membrane continuity\"; `morphological`, `measured`",
+  "attribution": "VDB, §3.1.2 \"Cell membrane continuity\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion",
+   "con.pronuclei"
+  ]
+ },
+ {
+  "id": "75.6bc1312b",
+  "note": "75",
+  "line": 126,
+  "section": "`con.fusion` / `con.pronuclei` — membrane continuity and \"fusion of nuclei\" (§3.1.1–3.1.3)",
+  "kind": "verbatim",
+  "text": "The fusion of the gametes is a threefold process, in sequential order: fusion of the cell membranes, fusion of the cytoplasm of both cells, and fusion of the nucleotic substances.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.2 \"Cell membrane continuity\"; `morphological`, `refuted`",
+  "attribution": "VDB, §3.1.2 \"Cell membrane continuity\"; `morphological`, `refuted`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion",
+   "con.pronuclei"
+  ]
+ },
+ {
+  "id": "75.d6881fe3",
+  "note": "75",
+  "line": 130,
+  "section": "`con.fusion` / `con.pronuclei` — membrane continuity and \"fusion of nuclei\" (§3.1.1–3.1.3)",
+  "kind": "verbatim",
+  "text": "the zona pellucida changes to become an impermeable membrane, separating the zygote physically and physiologically from the environment.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.3 \"Zona pellucida\"; `morphological`, `contested`",
+  "attribution": "VDB, §3.1.3 \"Zona pellucida\"; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "con.fusion",
+   "con.pronuclei"
+  ]
+ },
+ {
+  "id": "75.bc63f378",
+  "note": "75",
+  "line": 158,
+  "section": "`tube.cleavage` / `tube.morula` — the first week as a seed (§3.1.4–3.2.2, §8.2.1)",
+  "kind": "verbatim",
+  "text": "During the process of cleavage the overall size of the zygote does not change",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.4 \"Cell cleavage\"; `morphological`, `measured`",
+  "attribution": "VDB, §3.1.4 \"Cell cleavage\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage",
+   "tube.morula"
+  ]
+ },
+ {
+  "id": "75.f8b972ac",
+  "note": "75",
+  "line": 162,
+  "section": "`tube.cleavage` / `tube.morula` — the first week as a seed (§3.1.4–3.2.2, §8.2.1)",
+  "kind": "verbatim",
+  "text": "Therefore, the morula phase has its own time cycle which is not dependent upon that of pregnancy.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.7 \"From fertilization to implantation: a special period of time?\"; `biokinetic`, `contested`",
+  "attribution": "VDB, §3.1.7 \"From fertilization to implantation: a special period of time?\"; `biokinetic`, `contested`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage",
+   "tube.morula"
+  ]
+ },
+ {
+  "id": "75.c5f2d6cc",
+  "note": "75",
+  "line": 166,
+  "section": "`tube.cleavage` / `tube.morula` — the first week as a seed (§3.1.4–3.2.2, §8.2.1)",
+  "kind": "verbatim",
+  "text": "The morula (and the young blastula) can be considered to be ‘living’ organisms; yet it is striking that this ‘life’ does not have a biological clock or evident growth or intense metabolism like most biological processes.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.2.2 \"Goethean aspects\"; `biokinetic`, `contested`",
+  "attribution": "VDB, §3.2.2 \"Goethean aspects\"; `biokinetic`, `contested`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage",
+   "tube.morula"
+  ]
+ },
+ {
+  "id": "75.38501e49",
+  "note": "75",
+  "line": 170,
+  "section": "`tube.cleavage` / `tube.morula` — the first week as a seed (§3.1.4–3.2.2, §8.2.1)",
+  "kind": "verbatim",
+  "text": "There is only a short period in early development during which it is possible to preserve the embryo by freezing. This is at the morula stage.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.2.2 \"Goethean aspects\"; `morphological`, `refuted`",
+  "attribution": "VDB, §3.2.2 \"Goethean aspects\"; `morphological`, `refuted`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.cleavage",
+   "tube.morula"
+  ]
+ },
+ {
+  "id": "75.caface62",
+  "note": "75",
+  "line": 191,
+  "section": "`tube.blastocyst` — twins and the end of \"autonomous\" development (§3.1.8)",
+  "kind": "verbatim",
+  "text": "This is due to the fact that morula cells are multipotent, meaning that each morula cell can grow into a complete and healthy organism.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.8 \"The development of twins\"; `morphological`, `measured`",
+  "attribution": "VDB, §3.1.8 \"The development of twins\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.blastocyst"
+  ]
+ },
+ {
+  "id": "75.1bf6f282",
+  "note": "75",
+  "line": 195,
+  "section": "`tube.blastocyst` — twins and the end of \"autonomous\" development (§3.1.8)",
+  "kind": "verbatim",
+  "text": "nearly 99% of twins develop before or at this stage of development",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.8 \"The development of twins\"; `morphological`, `measured`",
+  "attribution": "VDB, §3.1.8 \"The development of twins\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.blastocyst"
+  ]
+ },
+ {
+  "id": "75.552b349c",
+  "note": "75",
+  "line": 199,
+  "section": "`tube.blastocyst` — twins and the end of \"autonomous\" development (§3.1.8)",
+  "kind": "verbatim",
+  "text": "the process of cloning is done at this stage and can take place only at this stage",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§3.1.8 \"The development of twins\"; `morphological`, `refuted`",
+  "attribution": "VDB, §3.1.8 \"The development of twins\"; `morphological`, `refuted`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "tube.blastocyst"
+  ]
+ },
+ {
+  "id": "75.78ab1d65",
+  "note": "75",
+  "line": 224,
+  "section": "`imp.implantation` / `imp.hcg` — week 2: outward, alive like a plant (§4, §8.2.2)",
+  "kind": "verbatim",
+  "text": "Cells in the lacunae will, from about the twelfth day, come into contact with maternal blood.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§4.1.3 \"Metabolism\"; `morphological`, `measured`",
+  "attribution": "VDB, §4.1.3 \"Metabolism\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation",
+   "imp.hcg"
+  ]
+ },
+ {
+  "id": "75.1e38ff7b",
+  "note": "75",
+  "line": 228,
+  "section": "`imp.implantation` / `imp.hcg` — week 2: outward, alive like a plant (§4, §8.2.2)",
+  "kind": "verbatim",
+  "text": "Giving up its own boundaries, morphologically and physiologically, the embryo comes into contact with a wider periphery.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§4.1.3 \"Metabolism\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §4.1.3 \"Metabolism\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation",
+   "imp.hcg"
+  ]
+ },
+ {
+  "id": "75.3d72fef3",
+  "note": "75",
+  "line": 232,
+  "section": "`imp.implantation` / `imp.hcg` — week 2: outward, alive like a plant (§4, §8.2.2)",
+  "kind": "verbatim",
+  "text": "The striving to become more and more peripheral is illustrative of a tendency to be limitless.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§4.2.1 \"Morphology\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §4.2.1 \"Morphology\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation",
+   "imp.hcg"
+  ]
+ },
+ {
+  "id": "75.043d98e0",
+  "note": "75",
+  "line": 236,
+  "section": "`imp.implantation` / `imp.hcg` — week 2: outward, alive like a plant (§4, §8.2.2)",
+  "kind": "verbatim",
+  "text": "Thus, the physical substance of the first week comes ‘to life’ in the same way plants are alive.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§4.2.2 \"Goethean aspects\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §4.2.2 \"Goethean aspects\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation",
+   "imp.hcg"
+  ]
+ },
+ {
+  "id": "75.ebe06846",
+  "note": "75",
+  "line": 240,
+  "section": "`imp.implantation` / `imp.hcg` — week 2: outward, alive like a plant (§4, §8.2.2)",
+  "kind": "verbatim",
+  "text": "If trophoblast formation does not come to an end, development will become pathological. This pathological development results in a hydatiform mole.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§8.2.3 \"Morphodynamics in the third phase\"; `morphological`, `refuted`",
+  "attribution": "VDB, §8.2.3 \"Morphodynamics in the third phase\"; `morphological`, `refuted`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "refuted"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "imp.implantation",
+   "imp.hcg"
+  ]
+ },
+ {
+  "id": "75.db9fa02e",
+  "note": "75",
+  "line": 264,
+  "section": "`emb.gastrulation` / `emb.heart` — week 3: inward again, \"animalization\" (§5, §7.4, §8.2.3)",
+  "kind": "verbatim",
+  "text": "The first organ to develop is the heart.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§5.1.4 \"Differentiation of the internal organs\"; `morphological`, `measured`",
+  "attribution": "VDB, §5.1.4 \"Differentiation of the internal organs\"; `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.gastrulation",
+   "emb.heart"
+  ]
+ },
+ {
+  "id": "75.67d83fa7",
+  "note": "75",
+  "line": 268,
+  "section": "`emb.gastrulation` / `emb.heart` — week 3: inward again, \"animalization\" (§5, §7.4, §8.2.3)",
+  "kind": "verbatim",
+  "text": "Morphologically, an ‘inner world’ develops between ectoderm and endoderm.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§5.2.1 \"Morphology\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §5.2.1 \"Morphology\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.gastrulation",
+   "emb.heart"
+  ]
+ },
+ {
+  "id": "75.4b2c0058",
+  "note": "75",
+  "line": 272,
+  "section": "`emb.gastrulation` / `emb.heart` — week 3: inward again, \"animalization\" (§5, §7.4, §8.2.3)",
+  "kind": "verbatim",
+  "text": "This phase of the developmental process can be described as animalization of the body.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§5.2.2 \"Goethean aspects\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §5.2.2 \"Goethean aspects\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.gastrulation",
+   "emb.heart"
+  ]
+ },
+ {
+  "id": "75.3c3dc1ad",
+  "note": "75",
+  "line": 296,
+  "section": "`emb.folding` and proposed `emb.unfolding` (note 03) — week 4 to birth: folding, then the human unfolding (§6, §7.5, §8.2.4)",
+  "kind": "verbatim",
+  "text": "From the 4th and 5th week of human embryological development onward, the folding process of the third week is partly unfolded to reach the typical human external bodily form: upright posture.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§6.1.2 \"Process of unfolding\"; `morphological`, `contested`",
+  "attribution": "VDB, §6.1.2 \"Process of unfolding\"; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.folding"
+  ]
+ },
+ {
+  "id": "75.1122f94f",
+  "note": "75",
+  "line": 300,
+  "section": "`emb.folding` and proposed `emb.unfolding` (note 03) — week 4 to birth: folding, then the human unfolding (§6, §7.5, §8.2.4)",
+  "kind": "verbatim",
+  "text": "In humans unfolding is prominent in the vertebral column and inhibited at the level of the pelvic region (fig. 6.2) and skull (fig. 6.3).",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§6.1.2 \"Process of unfolding\"; `morphological`, `contested`",
+  "attribution": "VDB, §6.1.2 \"Process of unfolding\"; `morphological`, `contested`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "contested"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.folding"
+  ]
+ },
+ {
+  "id": "75.2559a815",
+  "note": "75",
+  "line": 304,
+  "section": "`emb.folding` and proposed `emb.unfolding` (note 03) — week 4 to birth: folding, then the human unfolding (§6, §7.5, §8.2.4)",
+  "kind": "verbatim",
+  "text": "The upright bodily form can be understood as a manifestation of the characteristic human capacity to be free of instinctual behavior.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§6.2.2 \"Goetheanistic aspects\"; `anthroposophic`, `claimed`",
+  "attribution": "VDB, §6.2.2 \"Goetheanistic aspects\"; `anthroposophic`, `claimed`",
+  "register": [
+   "anthroposophic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.folding"
+  ]
+ },
+ {
+  "id": "75.28354736",
+  "note": "75",
+  "line": 308,
+  "section": "`emb.folding` and proposed `emb.unfolding` (note 03) — week 4 to birth: folding, then the human unfolding (§6, §7.5, §8.2.4)",
+  "kind": "verbatim",
+  "text": "Human beings ‘can do whatever they want’. Animals ‘must do what they can do’.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§7.5 \"Consciousness, behavior and determinism\"; `anthroposophic`, `claimed`",
+  "attribution": "VDB, §7.5 \"Consciousness, behavior and determinism\"; `anthroposophic`, `claimed`",
+  "register": [
+   "anthroposophic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.folding"
+  ]
+ },
+ {
+  "id": "75.8e041e08",
+  "note": "75",
+  "line": 312,
+  "section": "`emb.folding` and proposed `emb.unfolding` (note 03) — week 4 to birth: folding, then the human unfolding (§6, §7.5, §8.2.4)",
+  "kind": "verbatim",
+  "text": "only humans can overcome the force of determinism and enter the realm of freedom.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§7.5 \"Consciousness, behavior and determinism\"; `anthroposophic`, `claimed`",
+  "attribution": "VDB, §7.5 \"Consciousness, behavior and determinism\"; `anthroposophic`, `claimed`",
+  "register": [
+   "anthroposophic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": [
+   "emb.folding"
+  ]
+ },
+ {
+  "id": "75.60897cb4",
+  "note": "75",
+  "line": 323,
+  "section": "Method and synopsis (cross-cutting; §1, §8.1, §9.1)",
+  "kind": "verbatim",
+  "text": "In analytical science, the scientist has the attitude of ‘onlooker’. In Goetheanistic science, the scientist works with a participative attitude.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§1 \"Introduction\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §1 \"Introduction\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "75.b6da098e",
+  "note": "75",
+  "line": 327,
+  "section": "Method and synopsis (cross-cutting; §1, §8.1, §9.1)",
+  "kind": "verbatim",
+  "text": "We want to emphasize that this module does not replace the textbook on embryology.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "Preface; `morphological`, `claimed`",
+  "attribution": "VDB, Preface; `morphological`, `claimed`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "75.20ba96a4",
+  "note": "75",
+  "line": 331,
+  "section": "Method and synopsis (cross-cutting; §1, §8.1, §9.1)",
+  "kind": "verbatim",
+  "text": "When a new phase starts the whole embryo enters a new morphodynamic process.",
+  "sourceKey": "VDB",
+  "source": "75/VDB",
+  "locator": "§9.1 \"Phases of development\"; `biokinetic`, `claimed`",
+  "attribution": "VDB, §9.1 \"Phases of development\"; `biokinetic`, `claimed`",
+  "register": [
+   "biokinetic"
+  ],
+  "warrant": [
+   "claimed"
+  ],
+  "tagsFrom": "line",
+  "moments": []
+ },
+ {
+  "id": "75.25790430",
+  "note": "75",
+  "line": 365,
+  "section": "Corrections and confirmations against earlier notes",
+  "kind": "verbatim",
+  "text": "Thus, most moles arise from fertilization of an oocyte lacking a nucleus",
+  "sourceKey": "SAD",
+  "source": "75/SAD",
+  "locator": "pdf p. 80 (printed 58); `morphological`, `measured`",
+  "attribution": "SAD, pdf p. 80 (printed 58); `morphological`, `measured`",
+  "register": [
+   "morphological"
+  ],
+  "warrant": [
+   "measured"
+  ],
+  "tagsFrom": "line",
+  "moments": []
  }
 ]
