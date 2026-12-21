@@ -18,6 +18,8 @@ catalog/MOMENTS.md   shared ids for the developmental moments
 catalog/WANTED.md    what is missing or unreadable, by priority
 notes/README.md      the reading protocol: locators, quotation rules, registers, warrants
 notes/NN-*.md        one reading report per source cluster
+data/*.json          the same notes as typed records, generated (see "The data")
+tools/               extract.mjs (notes -> data/), validate.mjs (the checks)
 ```
 
 ## The notes
@@ -63,10 +65,60 @@ planning documents was re-checked afterwards and matched. Known limits:
 
 Before a quotation is shown to a user it is checked again against the source.
 
-## What this is not yet
+## The data
 
-Not data. The earlier prototypes keep their cited records as typed data with
-a validator (`../corpus/`); these notes are prose awaiting that step.
+The notes are the master; `data/` is generated from them and is never edited
+by hand. `node tools/extract.mjs` writes it; `node tools/validate.mjs` checks
+it. Neither needs anything but Node.
+
+```
+data/sources.json      every source a note defines: id "NN/KEY", the citation as
+                       written, author, title and year where they can be read off
+                       it, the library file, and how it was read
+data/quotations.json   every quoted passage: the text, gloss, source id, locator,
+                       register(s), warrant(s), moment ids, and the note and line
+                       it stands on; invented texts (kind "invented") with the
+                       verbatim basis they were made after
+data/moments.json      the ids of catalog/MOMENTS.md
+```
+
+What a note must look like for this to work, beyond the protocol: a quotation
+is a blockquote followed by `— KEY, locator` (or, in the voice notes, by a
+`- locator:` bullet when the note has one source), and every KEY is defined
+in a table whose first column is `id` (or `file`) in the same note or, for
+the same work, in another.
+
+`validate.mjs` fails when `data/` is stale against the notes, when a source
+does not resolve, when a register, warrant or moment id is not one of the
+allowed values, when an invented text has no basis, and, when `../library/`
+(or `LIBRARY_DIR`) is present, when a quotation is not found word for word in
+it: each part between omission marks, of four words or more, after
+normalising case, quotation marks, dashes, line-break hyphens and the time
+stamps and speaker labels of transcripts. Without the library that check is
+skipped and says so.
+
+How far to trust the fields:
+
+- **Text, source and locator** are read off the notes mechanically and the
+  text is checked against the library. As of 2026-12-21: 1,203 quotations,
+  1,198 long enough to check (four words or more), all 1,198 found.
+- **Register and warrant** are read off the notes, which mostly tag a
+  paragraph or a whole note rather than each quotation. `tagsFrom` says
+  where the tags were found: `line` (the attribution or the entry itself),
+  `section` (the nearest tagged paragraph above, in the same section), or
+  `note` (the note's own default). `section` is an approximation: a paragraph
+  that tags several claims gives all its tags to the quotation below it. A
+  default that names several warrants for several kinds of entry is not
+  applied. 631 quotations carry both, 260 have no register and 556 no
+  warrant; `validate.mjs --list` names them. Filling them is reading work on
+  the notes, not on the data.
+- **Author, title and year** are parsed from the citation as written and are
+  missing where the note writes it in another form; the `citation` field is
+  the authority.
+- **Moments** are only those named in a quotation's attribution or its
+  section heading (154 quotations).
+- A source key used in several notes for the same work resolves to the
+  earliest note's record; the others stay in `sources.json` as written.
 
 ## Licence
 

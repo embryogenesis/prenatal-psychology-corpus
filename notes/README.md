@@ -56,6 +56,16 @@ Registers — what kind of claim it is:
 Warrants — how well it stands: `measured`, `inferred`, `reported` (clinical or
 experiential report), `claimed`, `contested`, `refuted`, `invented`.
 
+## Attribution, for the typed layer
+
+`tools/extract.mjs` reads every quotation into `data/`. It needs: a blockquote,
+then a line `— KEY, locator` (or, in a note of one source, a `- locator:`
+bullet); every KEY defined in a table whose first column is `id`; register and
+warrant as backticked values (`` `psychological` ``, `` `reported` ``) on the
+attribution line or in the paragraph above. An invented text says
+`kind: invented (ours)` and gives its `basis:` (or `basis (de):`). Run
+`node tools/validate.mjs` after writing a note.
+
 ## Shape of a note file
 
 ```

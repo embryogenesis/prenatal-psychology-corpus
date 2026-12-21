@@ -26,7 +26,7 @@ Shock", 35 "Psychotherapy with Infants and Children", 36 "Birth Trauma", content
 of them divides birth into stages. What is there, first-hand:
 
 > "The method derives from the fact that all babies have to traverse a major bone in the maternal pelvis, the lumbar sacral promontory (LSP) , and this bone makes continual contact with babies’ craniums as they are born, leaving physical and energetic pathways on the surface of the cranium and face and in underlying tissues."
-— Emerson, Handbook ch. 34, section "Treatment Methods for Babies", `prenatal/handbook_epub.txt` L9721
+— EM-HB (Emerson, Handbook ch. 34), section "Treatment Methods for Babies", `prenatal/handbook_epub.txt` L9721
 
 The same chapter (L9715–9716) has a case of a woman "stuck for 26 hours on the pelvic inlet" and a posture "that some babies encounter near the end of the
 birth canal": the words "inlet" and "near the end of the birth canal" are his, but no stage numbering. His own stage text is the *Emerson Perinatal Stages

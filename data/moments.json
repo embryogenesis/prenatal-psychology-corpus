@@ -1,0 +1,302 @@
+[
+ {
+  "id": "pre.ancestral",
+  "moment": "the field before: parents, lineage, the wish or absence of a wish",
+  "time": "before"
+ },
+ {
+  "id": "pre.egg-origin",
+  "moment": "the egg's own history: formed in the mother while she was in the grandmother",
+  "time": "decades before; shown again where it happens, as `fet.egg-cells`"
+ },
+ {
+  "id": "pre.sperm-origin",
+  "moment": "spermatogenesis, the ~10-week maturation",
+  "time": "PF −64 to −74 d (the textbooks disagree; note 12 §2.1)"
+ },
+ {
+  "id": "pre.ovulation",
+  "moment": "follicle rupture, pickup by the fimbriae",
+  "time": "PF −1 d … 0"
+ },
+ {
+  "id": "con.intercourse",
+  "moment": "intercourse, ejaculation, the emotional field of the parents",
+  "time": "0"
+ },
+ {
+  "id": "con.sperm-journey",
+  "moment": "cervix, uterus, tubal isthmus reservoir, capacitation, attrition",
+  "time": "0 … +hours"
+ },
+ {
+  "id": "con.encounter",
+  "moment": "sperm reach the cumulus; the \"dance\"; rotation of the egg",
+  "time": "hours"
+ },
+ {
+  "id": "con.zona",
+  "moment": "binding to the zona pellucida, acrosome reaction, passage",
+  "time": "minutes"
+ },
+ {
+  "id": "con.fusion",
+  "moment": "membrane fusion, calcium wave, zinc spark, cortical reaction, zona hardening",
+  "time": "seconds–minutes"
+ },
+ {
+  "id": "con.pronuclei",
+  "moment": "completion of meiosis II, two pronuclei, syngamy",
+  "time": "+4 … 24 h"
+ },
+ {
+  "id": "tube.cleavage",
+  "moment": "first divisions inside the zona; tubal journey",
+  "time": "PF d 1–3"
+ },
+ {
+  "id": "tube.morula",
+  "moment": "compaction, morula; **arrival in the uterus** at 8–12 cells",
+  "time": "PO 3rd–4th day for arrival (fixed; note 18 §4 item 13, §5 day 3); dish morula 89–94 hpi (notes 20 §8, 07)"
+ },
+ {
+  "id": "tube.blastocyst",
+  "moment": "cavitation, inner cell mass and trophoblast",
+  "time": "PF d 4–5; dish full blastocyst 103–110 hpi (notes 20 §8, 26 §5c)"
+ },
+ {
+  "id": "imp.hatching",
+  "moment": "hatching from the zona — seen only in a dish; no specimen from the body",
+  "time": "dish d 5–6 (note 20 §9–10); body unobserved (note 18 §5)"
+ },
+ {
+  "id": "imp.implantation",
+  "moment": "attachment; invasion; first maternal plasma; the lacunar blood ring",
+  "time": "attachment PO ≈ 5½–6 d (Hertig's estimate) / ≈ 7 d in a dish; invasion shown by the hormone signal PO 6–12 d, 84 % on days 8–10; first maternal plasma PO ≈ 9 d; blood ring PO 11–12 d (fixed) (notes 18 §4 item 3, §5; 20 §7b; 26 §3b)"
+ },
+ {
+  "id": "imp.hcg",
+  "moment": "the hormone signal from the implanting child first measurable in the mother",
+  "time": "PO 6–12 d, 84 % on days 8–10 (note 26 §3b)"
+ },
+ {
+  "id": "imp.twin-loss",
+  "moment": "vanishing twin",
+  "time": "first trimester"
+ },
+ {
+  "id": "emb.bilaminar",
+  "moment": "amnion, yolk sac, two-layered disc",
+  "time": "PF wk 2"
+ },
+ {
+  "id": "emb.gastrulation",
+  "moment": "primitive streak, notochord, three layers, the midline",
+  "time": "PF wk 3; streak first at d 13 (1987 ages) or 16–18? d (2010 ages) (note 18 §3k, §5)"
+ },
+ {
+  "id": "emb.heart",
+  "moment": "heart tube, first beat",
+  "time": "PF 20–35 d by ultrasound (window); d 22 is the early edge, not a measured onset (note 29 §10–11)"
+ },
+ {
+  "id": "emb.neurulation",
+  "moment": "neural tube closure",
+  "time": "PF wk 3–4 on the 1987 ages; stage 8 21–25 d, stage 10 28–30? d on the 2010 ages (note 18 §3k)"
+ },
+ {
+  "id": "emb.folding",
+  "moment": "folding, body stalk, umbilical cord",
+  "time": "PF wk 4 on the 1987 ages; later on the 2010 ages, as `emb.neurulation` (note 18 §3k)"
+ },
+ {
+  "id": "emb.first-movement",
+  "moment": "the first movement: a small sideways bending of head or rump, about 1 s",
+  "time": "GA 7+2 (IVF-dated; note 27 §3b)"
+ },
+ {
+  "id": "emb.discovery",
+  "moment": "the pregnancy is discovered; the parents' reaction",
+  "time": "wk 4–6 (convention not stated)"
+ },
+ {
+  "id": "emb.limbs-face",
+  "moment": "limb buds, face, the embryo's growth gestures",
+  "time": "PF wk 5–8"
+ },
+ {
+  "id": "emb.yolk-sac-peak",
+  "moment": "the yolk sac at its largest, then fading",
+  "time": "GA 10 wk, nearly 6 mm (cited); ≈ 3 mm at GA 5, just over 4 mm at GA 12 (note 31 §3b)"
+ },
+ {
+  "id": "fet.transition",
+  "moment": "embryo to fetus; placenta takes over",
+  "time": "wk 8–12 (convention not stated in the seed; note 14 §8 reads it as GA)"
+ },
+ {
+  "id": "fet.maternal-inflow",
+  "moment": "the mother's arterial blood first flows freely among the villi, from the edges of the disc",
+  "time": "GA ≈ 10–12 wk; continuous on Doppler in all from 11.7 wk (abstracts only; note 31 §3d, §12 item 1)"
+ },
+ {
+  "id": "fet.movement",
+  "moment": "first movements, touch, the twin as first other",
+  "time": "GA wk 7–16 (seed value; GA 7+2 = PF ≈ 5+2, mine; all patterns seen by GA 15; note 27 §2b, §3b)"
+ },
+ {
+  "id": "fet.twin-contact",
+  "moment": "twins first answer each other's touch",
+  "time": "GA 9–10 in monochorionic pairs, all pairs by 13 (note 14 §2, §4)"
+ },
+ {
+  "id": "fet.quickening",
+  "moment": "the mother first feels the child move",
+  "time": "GA 14–22 wk (cited; note 27 §10 item 12)"
+ },
+ {
+  "id": "fet.amnion-chorion-fusion",
+  "moment": "amnion and chorion fuse; the coelom closes; the membranes are formed",
+  "time": "GA ≈ 14–16 wk; 28 % still separate at 16 wk, all fused at 37–42 (n = 325; note 31 §3c)"
+ },
+ {
+  "id": "fet.senses",
+  "moment": "onset of hearing, taste, the mother's voice",
+  "time": "wk 16–26 (seed; convention not stated)"
+ },
+ {
+  "id": "fet.hearing",
+  "moment": "the first responses to sound",
+  "time": "from 19 wk (one fetus) to 96 % responding to low tones at 27 wk — \"weeks of gestation\", convention not defined in the source (note 27 §5e)"
+ },
+ {
+  "id": "fet.umbilical",
+  "moment": "what comes through the cord: nutrition, stress hormones, toxins",
+  "time": "whole pregnancy"
+ },
+ {
+  "id": "fet.third-trimester",
+  "moment": "growth, crowding, sleep cycles, head-down",
+  "time": "wk 27–38 (seed; convention not stated); no longer lying on the back from GA 22–25 (note 14 §6)"
+ },
+ {
+  "id": "fet.states",
+  "moment": "true behavioural states (sleep and waking) recur together",
+  "time": "GA 36–38 wk (notes 27 §3a; 32 §5)"
+ },
+ {
+  "id": "birth.onset",
+  "moment": "who starts labour; the last days",
+  "time": "wk 38–40 (seed); PF 38 = GA 40; 74.1 % of spontaneous labours begin at GA 39+0–41+6 (England 2019–20; sum of three weeks in note 30 §4 row 3.4)"
+ },
+ {
+  "id": "birth.stage1",
+  "moment": "contractions against a closed cervix (`grof.bpm2`)",
+  "time": "hours"
+ },
+ {
+  "id": "birth.stage2",
+  "moment": "descent and rotation through the pelvis (`grof.bpm3`)",
+  "time": "minutes–hours"
+ },
+ {
+  "id": "birth.emergence",
+  "moment": "head, restitution, shoulders, body (`grof.bpm4`)",
+  "time": "minutes"
+ },
+ {
+  "id": "birth.interventions",
+  "moment": "induction, anaesthesia, forceps, vacuum, caesarean",
+  "time": "—"
+ },
+ {
+  "id": "post.cord",
+  "moment": "first breath, cord pulse, cord clamping",
+  "time": "first breath median 14 s (vaginal) / 19 s (caesarean) (note 32 §9); pulse felt by hand stops at a median 68 s (n = 345); flow on Doppler to ≈ 4½–5 min where present (abstract only); transfer usually complete by 2 min (abstract only); clamping 45 s vs 180 s in one trial (notes 32 §4, 31 §8a, 28 §7b)"
+ },
+ {
+  "id": "post.placenta",
+  "moment": "the placenta and membranes born — the end of the child's periphery",
+  "time": "median 4–6 min (active or unselected management) or 15 min (physiological); 90 % by 14 min at 40 wk (abstracts only; note 31 §8b)"
+ },
+ {
+  "id": "post.self-attachment",
+  "moment": "skin to skin, the breast crawl, first gaze — nine stages",
+  "time": "median minute of onset: birth cry 0, relaxation 2, awakening 2.5 (eyes open 3.5), active 8, resting 18, crawling 36 (21 of 28), familiarisation 43, suckling 62 (15 of 28), sleeping 70 (n = 28, Stockholm; note 28 §5c)"
+ },
+ {
+  "id": "post.first-look",
+  "moment": "the newborn's first look at the mother's face",
+  "time": "median 15.5 min (24 of 28; note 28 §5c)"
+ },
+ {
+  "id": "post.separation",
+  "moment": "separation, incubator, the first days",
+  "time": "hours–days"
+ },
+ {
+  "id": "con.assisted",
+  "moment": "IVF, ICSI, insemination, donor gametes: conception in the laboratory",
+  "time": "04, 05"
+ },
+ {
+  "id": "tube.fall",
+  "moment": "arrival in the uterus as its own threshold",
+  "time": "04"
+ },
+ {
+  "id": "imp.exploration",
+  "moment": "the search for the site before attachment",
+  "time": "04"
+ },
+ {
+  "id": "emb.pre-umbilical",
+  "moment": "days 14–21, before the cord (Terry)",
+  "time": "04"
+ },
+ {
+  "id": "birth.complications",
+  "moment": "cord round the neck, breech, long or precipitate labour",
+  "time": "05"
+ },
+ {
+  "id": "post.reception",
+  "moment": "light, temperature, sound, hands in the first minutes",
+  "time": "05"
+ },
+ {
+  "id": "post.premature",
+  "moment": "early birth, incubator, kangaroo care",
+  "time": "05"
+ },
+ {
+  "id": "post.crying",
+  "moment": "the crying baby held on a parent's body",
+  "time": "02"
+ },
+ {
+  "id": "evo.carrying",
+  "moment": "carrying and body contact as the human norm (frame, not a moment)",
+  "time": "02"
+ },
+ {
+  "id": "grof.bpm1",
+  "moment": "\"Primal Union with the Mother (Intrauterine Experience before the Onset of Delivery)\" / \"BPM I (Primal Union with Mother)\"",
+  "time": "pregnancy up to the onset of labour | `fet.transition` … `fet.third-trimester`, `fet.umbilical` | no boundaries; the sea, space, unspoiled nature — \"the 'amniotic universe'\" (GROF-PF). Disturbed form (\"bad womb\"): threat, a sense of being poisoned | the matrix is itself the resource: what is returned to, and re-found after birth"
+ },
+ {
+  "id": "grof.bpm2",
+  "moment": "\"Antagonism with the Mother (Contractions in a Closed Uterine System)\" / \"BPM II (Cosmic Engulfment and No Exit or Hell)\"",
+  "time": "first stage of labour, cervix closed | `birth.stage1` | being caught, no way out, no end: \"a sense of utter helplessness and hopelessness\" (GROF-PF) | surrender rather than resistance; the state passes when fully accepted"
+ },
+ {
+  "id": "grof.bpm3",
+  "moment": "\"Synergism with the Mother (Propulsion through the Birth Canal)\" / \"BPM III (The Death-Rebirth Struggle)\"",
+  "time": "second stage, cervix open, descent | `birth.stage2` | crushing pressure, now with direction: \"it does not seem hopeless and we do not feel helpless\" (GROF-PF); mother and child work the same way | \"I did not have to fight. The process had its own rhythm\" (GROF-PF, session account)"
+ },
+ {
+  "id": "grof.bpm4",
+  "moment": "\"Separation from the Mother (Termination of the Symbiotic Union and Formation of a New Type of Relationship)\" / \"BPM IV (The Death-Rebirth Experience)\"",
+  "time": "emergence and the time just after | `birth.emergence`, `post.cord`, `post.reception`, `post.self-attachment` | sudden space and light, release; also loss of the continuous womb | how closely it comes to resemble the first matrix \"depends to a great degree on the quality of mothering\" (GROF-R)"
+ }
+]

@@ -459,7 +459,7 @@ weeks — "These reactions are spinal cord reflexes." (20_3-4_Rokyta p4,
 printed 170) — a hormonal stress response to needling at 23 weeks, and:
 > Cortical processes occur only after thalamocortical connections and pathways have been completed at the 26th gestational week.
 
-— p1 (printed 167, abstract); en; `morphological`, `reported`. His table 1
+— 20_3-4_Rokyta p1 (printed 167, abstract); en; `morphological`, `reported`. His table 1
 (p4, printed 170) gives nociceptors 7–20 weeks, functional thalamocortical
 synapses 26–34. Against his own abstract he also writes that "Rudimentary
 pain perception already exists by the 23rd week" (p8, printed 174) —

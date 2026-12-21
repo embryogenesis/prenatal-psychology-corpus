@@ -43,6 +43,10 @@ Sandra Morris (translation, editing), Arnold Crush (final English text) and Eliz
 dates one passage "Today, 1982" (Remarks, L3171). The author's dates, 1919–1987, are not in the book; they are printed in the 1999 article
 (PP_11, below).
 
+| id | author, title, year | file | size | read how |
+| --- | --- | --- | --- | --- |
+| KAF-KW | Athanassios Kafkalides, *The Knowledge of the Womb: Autopsychognosia with Psychedelic Drugs*, transl. Sandra Morris, 1995 (Greek 1980) | `prenatal/kafkalides-knowledge-of-the-womb.txt` | 4,572 lines | as described in this section |
+
 Extract: `library/extracted/prenatal/kafkalides-knowledge-of-the-womb.txt` (EPUB, 4,572 lines; L1–622 table of contents and page list).
 **The EPUB carries no page breaks in the text.** Locator = section heading and case label (with Session number), or the book's own §
 number in Parts II–III, plus `L` line in the extract. Where the book's own cross-references give a print page for a passage ("R12's
@@ -181,7 +185,7 @@ Kafkalides (§ 33 (iv)).
 
 > Except for the painful moments of my mother’s sexual activity, I felt welcome within her womb.
 
-— R12, Part II, ch. IV, "R’s Fixation to the Womb", § 48 (e), L3609
+— KAF-KW, R12, Part II, ch. IV, "R’s Fixation to the Womb", § 48 (e), L3609
 also: "When she was pregnant with R12, her husband insisted on having sex with her and this upset her greatly." (§ 48, note, L3611);
 "R10 relived very strongly the intra-uterine rejection of her existence and sex as well as the stress of her pregnant mother when her
 husband imposed sex upon her." (§ 33 (iv), L3409); and in the definition of the Periodically Unwanted, "the husband’s imposition of the
@@ -218,7 +222,7 @@ me" in many ch. 9 voices; hunger only as emotional starving (11.17). A mother's 
 
 > For example, the reason for my perfectionism is that my mother wanted a boy and so only a boy can be perfect.
 
-— R10, Part I, "R10’s Answers to the History Questionnaire after Autopsychognosia Sessions", L1627
+— KAF-KW, R10, Part I, "R10’s Answers to the History Questionnaire after Autopsychognosia Sessions", L1627
 also: "But I was a girl, so I had no right to suffer because only boys have rights." (R10, Session 13, L1267); "The voice expresses
 intellectual strength which is a male characteristic and which is meant for men’s ears." (R16, questionnaire, L2609); "But as it’s my
 mother’s and father’s wish that I be a boy, I become hard and strong." (R16, realizations after Session 3, L2937); "As if they want to

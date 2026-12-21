@@ -16,6 +16,12 @@ proposed for viewer text, only inside a clearly attributed lineage story, never 
 identifying characteristics of many of the people mentioned in this book have been changed” (extract L302); every first name here is the
 author’s, and may not be the person’s. Quality labels (“quality (mine)”) are ours.
 
+## Sources read
+
+| id | author, title, year | file | size | read how |
+| --- | --- | --- | --- | --- |
+| MAK | Walter Makichen, *Spirit Babies: How to Communicate with the Child You’re Meant to Have*, Delta Trade Paperbacks (Bantam Dell), 2005 | `spirit/makichen-spirit-babies.txt` | — | whole book (see below) |
+
 ## Bibliographic head, as printed
 
 - Title: *SPIRIT BABIES*; subtitle: *How to Communicate with the Child You’re Meant to Have* (title page, L290–L291)

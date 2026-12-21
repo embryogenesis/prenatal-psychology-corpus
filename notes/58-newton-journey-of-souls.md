@@ -6,6 +6,12 @@ Register and warrant for every entry in this note: register `psychological`; **l
 
 Every verbatim quotation below was copied from the extract and checked by script as a whitespace-normalised exact substring (see “Verification”). Trims inside a passage are marked ` … `; the ` ... ` inside quotations is the book’s own pause mark (as printed). Dashes and quotation marks are as the extract has them (straight quotes; a hyphen where the print had a dash; a few line-break artefacts such as “en- soulment” are kept).
 
+## Sources read
+
+| id | author, title, year | file | size | read how |
+| --- | --- | --- | --- | --- |
+| NEW | Michael Newton, *Journey of Souls: Case Studies of Life Between Lives*, Llewellyn (edition and year not printed in the copy read) | `spirit/newton-journey-of-souls.txt` | — | Introduction, chs. 12–15 and Conclusion in full, the rest by search (see "How it was read") |
+
 ## Bibliographic head, as printed
 
 - Title, as on the title and header lines: “Journey of Souls: Case Studies of Life Between Lives by Michael Newton” (L79); cover lines “Case Studies of Life between Lives” (L224) and “Michael Newton, Ph.D.” (L226).
