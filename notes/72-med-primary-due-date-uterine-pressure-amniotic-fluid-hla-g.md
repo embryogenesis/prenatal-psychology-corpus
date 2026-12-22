@@ -539,7 +539,7 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
    as a convention — consistent.
 4. **Adds** to `hard.onset.induction` (hard.js l. 267): "Which date is used
    decides who is called overdue: past 42 weeks, 11.5 % by the last period,
-   3.5 % by an early scan, in the same 31,968 births" (MON Table II, pdf
+   3.5 % by a scan (biparietal diameter, mostly at 13–24 weeks), among about 32,000 term births" (MON Table II, pdf
    p. 2). And the committee's own line that a change of date should be
    "discussed with the patient" (ACO700 pdf p. 1) — the responsibility for
    the date sits with the system that sets it.
@@ -553,8 +553,10 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
 7. **Adds** to the water card's "how" (c11-cards.js l. 143): "How much
    water there is cannot simply be seen: at 15 to 23 weeks, experienced
    examiners and the usual ultrasound measurements recognised normal
-   amounts, but only half of the low ones and one of five high ones (42
-   pregnancies, checked by dye dilution)" (MAG01 pdf p. 3). Does not change
+   amounts, but the examiners found only half of the low ones and the
+   measures about a third (31 % combined), and each found one of five high
+   ones (42 pregnancies, all terminations for fetal anomaly, checked by dye
+   dilution)" (MAG01 pdf p. 3). Does not change
    the volumes shown.
 8. **Adds**, carefully, for implantation (figures-early.js l. 96 names
    uterine NK cells; no card on immunity found): "The child's outer cells
@@ -626,7 +628,7 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - MON96: the scans were biparietal diameters at 13–24 weeks in 95.5 %, not early first-trimester scans.
 - MAG01: the examiners found half of the low-fluid cases (4 of 8); the ultrasound measures fewer (12.5–50 %, 31 % combined).

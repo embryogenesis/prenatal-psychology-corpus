@@ -418,7 +418,8 @@ membrane, clock, mole, van der Wal, Bolk.
 2. **Chapter 6, `tube.blastocyst` — adds.** A fact card on when identical
    twins form: about a third split during cleavage, about two thirds when
    the inner cell mass divides at the end of the first week, and only a few
-   later (textbooks, note 13 lines 313–321; VDB §3.1.8 "nearly 99% … before
+   later (Moore 35 % / 65 %; Sadler and Carlson: most at the inner cell
+   mass; note 13 lines 313–321; VDB §3.1.8 "nearly 99% … before
    or at this stage", in agreement). Nothing on the site says when; the twin
    cards (`fact.11.twins-touch`, `hard.imp.twin-loss`) are later. If a lineage
    line is wanted, set van der Bie (individual from the blastocyst) beside
@@ -437,8 +438,9 @@ membrane, clock, mole, van der Wal, Bolk.
    about every twelve hours) answers it: the conceptus has a clock from its
    first day. Use only as a paired lineage/finding card, or not at all.
 5. **Chapter 10, lineage card — adds.** The embryo curls over its cord, then
-   partly uncurls; the textbooks date the straightening of the trunk to about
-   day 47 (note 36 line 137). Bolk, Verhulst and van der Bie read the
+   partly uncurls; the textbooks put the straightening of the trunk at Carnegie
+   stage 19, the seventh week, about day 48 (Moore; note 36 line 137).
+   Van der Bie, after Verhulst, reads the
    unfolding as the start of human uprightness (§6.1.2), `contested`. The
    site shows no straightening and no reading of it.
 6. **Do not use** (would need correcting if anyone imports them): freezing
@@ -468,7 +470,7 @@ membrane, clock, mole, van der Wal, Bolk.
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - Twins: the 35 % / 65 % is Moore's; Sadler and Carlson give no fractions ("most" at the inner-cell-mass stage).
 - VDB §4.1.1 (not §4.1.3): growth "primarily" at the periphery in week 2.

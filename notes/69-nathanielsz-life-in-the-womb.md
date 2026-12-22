@@ -562,6 +562,6 @@ Checked against `a-beginning/src/data/` (factoids, hard, reflection) and
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - NAT pp. 227–228, 342–343: in primates too he names a fetal route (fetal adrenal androgen, turned into oestrogen by the placenta) and holds that the fetus sets the length of pregnancy.

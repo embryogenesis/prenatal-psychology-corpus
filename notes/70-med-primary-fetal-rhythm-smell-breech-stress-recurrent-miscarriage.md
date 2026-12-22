@@ -444,7 +444,7 @@ seven papers.
    moving time rises from about a fifth to a third, mostly as breathing
    movements, and more of them follow her meals. At 13 weeks no daily pattern
    was found. The swing is about a third of what it will be near term" (DV87
-   pdf pp. 1, 4–5, 13; 10 and 7 fetuses). The picture could then draw a faint
+   pdf pp. 1, 4–5, 13; 10 fetuses at 20–22 weeks, 7 at 13 weeks). The picture could then draw a faint
    rhythm from week 20.
 2. **The same card, "Her sleep: one observer saw no effect of it on the
    child"**: **corrects the strength.** "One group thought her sleep unlikely
@@ -480,8 +480,9 @@ seven papers.
 6. **`hard.stage2.breech`** (`data/hard.js` l. 347): "No measured rate is
    held". **Corrects.** "In Norway's birth registry 2.5 to 3.5% of births were
    breech (1967 to 2004). Women and men who were themselves born breech at
-   term had about twice the chance of a breech first child (8.5% against
-   4.1%), as strongly through fathers as through mothers. Breech among those
+   term had about twice the chance of a breech first child (mothers 8.5%
+   against 4.1%, fathers 8.8% against 4.2%, among parents themselves
+   first-born at term), as strongly through fathers as through mothers. Breech among those
    born early did not run in families. Parents' own birth position accounts
    for about 6% of breech births" (NOR08 pdf pp. 1, 3–5). This also puts a
    measured counterweight beside the `reading` (l. 348, Renggli's "protest",
@@ -492,16 +493,18 @@ seven papers.
    figure for violence. "Among 38 women who were pregnant near the World
    Trade Center on 11 September 2001, those who developed PTSD had babies
    with lower cortisol at about a year, most clearly when the attack came in
-   the last third of pregnancy (about ten babies). The authors leave open
+   the last third of pregnancy (10 to 12 babies: df = 1, 8 in the test, n = 12 in Fig. 2). The authors leave open
    whether this came before birth, after it, or through genes" (YEH05). Does
    not license "the child was traumatised in the womb".
 8. **`hard.pre.previous-loss`** (`data/hard.js` ll. 45–46): "We have no
    figure for this as such". **Adds** a figure and a what-helps. Sentence:
    "Three clinics followed women after three or more unexplained miscarriages
-   into the next pregnancy. With weekly visits to the same people, scans they
-   could watch, and a room to come to on the hard dates, 74 to 86% carried a
-   baby to birth. Without such care, 33 to 49% did. None was a finished
-   randomized trial" (SP84 pdf p. 1; LID91 pp. 2–3; CLI97 p. 1). It
+   into the next pregnancy. With weekly visits to the same small team, scans
+   and support (only Liddell's clinic had scans the women could watch and a
+   room to come to on the hard dates; Stray-Pedersen prescribed rest), 74 to
+   86% did not miscarry again, and in two clinics 86% had a live birth;
+   without such care, 33 to 49%. None randomized women between the two kinds
+   of care (Liddell's control women were assigned at random by clerks)" (SP84 pdf p. 1; LID91 pp. 2–3; CLI97 p. 1). It
    **corrects** note 62's candidate 23 (l. 1087, "30% to over 70%"), which
    must not go on the site as relayed. LID91's list of fears (toilet,
    underwear, checking, the anniversary week) could go to `reading` as a
@@ -541,7 +544,7 @@ seven papers.
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - DV87: 7 fetuses at 13 weeks; 10 at 20–22 weeks, watched three times in the day and with 24-hour heart recordings (pdf pp. 1–2, 8).
 - NOR08 Table 2: 8.5 % against 4.1 % is mothers who were themselves first-born at term; for fathers 8.8 % against 4.2 %.

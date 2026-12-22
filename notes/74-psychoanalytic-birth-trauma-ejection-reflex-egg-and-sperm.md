@@ -94,8 +94,9 @@ cutting the cord too soon may harm. He credits most of it to Francis Mott.
 
 **Newton (1987)** is a physiologist's three pages: her 1966 hypothesis of an
 oxytocin-based fetus ejection reflex, inhibited by disturbance like the milk
-ejection reflex; her mouse experiments; and a proposal to call the sudden
-expulsive reflex Odent describes the "Odent fetus ejection reflex".
+ejection reflex; her mouse experiments; and a proposal to call Ferguson's type 4 reaction in
+anaesthetised animals, which she found similar to what Odent saw in home
+births, the "Odent fetus ejection reflex".
 
 **Martin (1991)** reads 1980s textbooks and papers on fertilisation and
 shows that the egg is written passive and the sperm heroic — and that new
@@ -614,7 +615,7 @@ describes, not a finding about gametes.
    Newton 1966, *Science*) (NEW87 pdf p. 2, printed 107; references 5, 6,
    11). **Also corrected:** Odent's "true" reflex is not Newton's original.
    Newton's 1966 reflex is oxytocin-based (Ferguson's type 2, slowly
-   augmenting); the sudden expulsive reflex Odent describes is the one she
+   augmenting); the reflex she
    proposes to name the "Odent fetus ejection reflex" (Ferguson's type 4,
    which Odent links to catecholamines; pdf p. 3, printed 108). Note 05's
    `morphological`/`inferred` for Odent stands.
@@ -751,15 +752,15 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
 6. **Chapter 12/13 myth card, "the fetus ejection reflex":** story "When
    left alone, a woman's body pushes the baby out by reflex (Odent)."
    display: "The term is Niles Newton's (1966), for an oxytocin-driven reflex
-   she hypothesised from the let-down of milk; the sudden expulsive reflex
-   Odent describes she proposed to call the 'Odent fetus ejection reflex',
-   after one of four reactions seen in anaesthetised animals." NEW87 pdf
+   she hypothesised from the let-down of milk; she proposed to call another,
+   the fourth of four reactions seen in anaesthetised animals and similar to
+   what Odent saw in home births, the 'Odent fetus ejection reflex'." NEW87 pdf
    pp. 1–3. **Adds** (no card names the reflex; note 05 is the only source
    so far).
 7. **Chapter 4, `fact.4.egg-not-passive` and `fact.3.egg-does-not-swim`**
-   (sourceIds `story.passive-egg`): the history of the story — "Textbooks of
-   the 1980s wrote that the egg 'is swept' or 'drifts' while sperm
-   'penetrate'; an anthropologist showed in 1991 how the imagery followed
+   (sourceIds `story.passive-egg`): the history of the story — "Textbooks and
+   popular books of the 1980s wrote that the egg 'is swept' or 'drifts' while sperm
+   'penetrate'; an anthropologist argued in 1991 how the imagery followed
    ideas of male and female (Emily Martin)." MAR91 pdf pp. 6–7. **Adds** a
    documented origin of the story the cards correct.
 8. **Chapter 4, `fact.4.shell-is-crossed`:** "The sperm's forward push is
@@ -874,7 +875,7 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - NEW87 p. 108: the "Odent fetus ejection reflex" is Ferguson's type 4 reaction in anaesthetised animals, which she found similar to Odent's home births; "sudden, overwhelming" is not her description.
 - MAR91 p. 489: "is swept" is from textbooks (Guyton 1984, Mountcastle 1980); "drifts" from a popular book (Miller & Pelham 1984).

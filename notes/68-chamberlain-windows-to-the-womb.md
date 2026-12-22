@@ -743,10 +743,10 @@ here or on a clearly labelled report.
    popular version). Nothing on learning a story or tune is on the site yet.
 2. **Adds** (chapter 11, a fact card with its honest limit): *A tune heard through the
    pregnancy: at 36–37 weeks fetuses moved more when the soap-opera theme their mothers watched
-   was played, at 29–30 weeks not; two to four days after birth it calmed them. At three weeks
+   was played, at 29–30 weeks not; two to four days after birth they moved less, their hearts slowed and they became more alert. At three weeks
    old, with no hearing since birth, the response was gone.* HEP91 pdf pp. 1, 3, 6–8.
 3. **Adds** (chapter 11, hearing card): *The child's heart first answers a recording of the
-   mother's voice at 32–34 weeks (about half the fetuses), 83 % at term.* KH11 pdf p. 1. The
+   mother's voice at 32–34 weeks (about half the fetuses, not shown above chance), 83 % at term.* KH11 pdf p. 1. The
    site's hearing card holds tones only (`c11.js` line 215, from HS94). Not a correction: the
    tone onset stays; the voice onset is later.
 4. **Corrects** `hard.js` line 258 (amniocentesis, "reading"): "Chamberlain, via Renggli, says
@@ -824,6 +824,6 @@ Cited by Chamberlain, not held, and relevant to figures the corpus uses:
 
 ## Fact check against the papers (2026-12-22)
 
-Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 
 - CHW pdf p. 58: two published reports, not one: the 1978 case at 22 weeks and a second, an obstetrician's, of a hand knocking the needle away. Of the batting stories only one (Kelly) is dated, at about 16 weeks.
