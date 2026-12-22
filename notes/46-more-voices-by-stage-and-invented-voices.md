@@ -1504,7 +1504,7 @@ speaker: s (not a regression) · in plain words: a four-year-old boy, as the pra
 
 gloss: That was like a blow right here (she pointed to her navel).
 — HARMS-KPS: R. D. Laing, The Facts of Life (1976), p. 76, as quoted in Matthew Appleton, chapter “Jedes Baby hat eine Geschichte zu erzählen”, in Thomas Harms (ed.), Körperpsychotherapie mit Säuglingen und Eltern. Grundlagen und Praxis (Psychosozial-Verlag, 2016), p. 53 (extract L1657)
-speaker: a (not a regression) · in plain words: a woman who came to R. D. Laing, as Appleton quotes him · setting: a woman client of R. D. Laing whose husband wanted a divorce; not a regression; quoted by Laing (1976, p. 76) and given by Appleton in German translation (translator Marc Rackelmann) · assigned by: Appleton (“Körpererinnerung” of the cord cut too early and separation from the mother); the client only points to her navel · quality (mine): struck, cut off
+speaker: a (not a regression) · in plain words: a woman quoted by R. D. Laing, as Appleton quotes him · setting: a woman quoted by R. D. Laing, who says that he wanted a divorce (Laing labels her only "woman"; Appleton presents her as his client); not a regression; quoted by Laing (1976, p. 76) and given by Appleton in German translation (translator Marc Rackelmann) · assigned by: Appleton (“Körpererinnerung” of the cord cut too early and separation from the mother); the client only points to her navel · quality (mine): struck, cut off
 
 > Ich bin nicht, wie vier meiner Geschwister vor mir schon, im Mutterleib gestorben. Ich hatte es geschafft, ich hatte überlebt und kam auf die Welt. Ich lebe und ich wollte leben.
 

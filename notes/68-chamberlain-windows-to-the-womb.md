@@ -821,3 +821,9 @@ Cited by Chamberlain, not held, and relevant to figures the corpus uses:
 11. Not named by him, worth identifying: the vodka and fetal breathing study (seven women);
     the electrolarynx bladder study; the Arizona breech startle study; the Vanderbilt
     amniotic-fluid crying study (possibly Varendi et al. 1998, already in WANTED).
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- CHW pdf p. 58: two published reports, not one: the 1978 case at 22 weeks and a second, an obstetrician's, of a hand knocking the needle away. Of the batting stories only one (Kelly) is dated, at about 16 weeks.

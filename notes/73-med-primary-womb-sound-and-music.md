@@ -396,3 +396,11 @@ the device; PAR16's "parentification" framing of parents.
 | 2 | Partanen E. et al. 2013b; Granier-Deferre C. et al. 2011 | transnatal memory for melodies (note 34 holds Partanen 2013 *PLoS ONE*; check whether it is the same) |
 | 3 | Lafuente M. J. et al. 1997 (violin sounds 28–40 weeks); Kanenishi K. et al. (4D fetal facial expression) | prenatal music "education"; baseline tongue-expulsion rates |
 | 3 | Snowdon C. T., Teie D., *Biol Lett* 6 (2010) 30–32 | the only empirical test Teie offers (tamarins) |
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- PAR16: "to my knowledge" no study has separated prenatal from postnatal effects (pdf p. 42); synchronising to a beat from the second "or even fourth" year (p. 37); a belly loudspeaker "could disturb" sleep (p. 44); his argument is from evolution and cited noise studies, not from physics. He names books and writers as the source of the claims, not products.
+- LT15 p. 3: before 16 weeks no significant change in mouthing and no tongue thrust.
+- QUE88 p. 6: the 85–90 dB values are "published earlier", not dated to the 1970s; Bench 1968 is among them.

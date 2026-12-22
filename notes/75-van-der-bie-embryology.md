@@ -465,3 +465,11 @@ membrane, clock, mole, van der Wal, Bolk.
 - The sequel the author announces, a companion on organogenesis
   (Acknowledgements), and the series' *Anatomy* volume (GVO 03, van der Bie)
   — the likely place for the later weeks.
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- Twins: the 35 % / 65 % is Moore's; Sadler and Carlson give no fractions ("most" at the inner-cell-mass stage).
+- VDB §4.1.1 (not §4.1.3): growth "primarily" at the periphery in week 2.
+- The straightening of the trunk is Carnegie stage 19, seventh week (Moore: about 48 days); no textbook states day 47. Bolk is not cited by van der Bie for the unfolding; Verhulst is, as the source of figures.

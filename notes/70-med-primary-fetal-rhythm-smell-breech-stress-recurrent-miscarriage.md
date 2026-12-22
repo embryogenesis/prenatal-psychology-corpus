@@ -538,3 +538,12 @@ seven papers.
   help size the spontaneous recovery against which the support effect stands.
 - A **randomised** trial of supportive care after recurrent miscarriage. None
   is held, and the three papers here say it was hard to do.
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- DV87: 7 fetuses at 13 weeks; 10 at 20–22 weeks, watched three times in the day and with 24-hour heart recordings (pdf pp. 1–2, 8).
+- NOR08 Table 2: 8.5 % against 4.1 % is mothers who were themselves first-born at term; for fathers 8.8 % against 4.2 %.
+- YEH05: the third-trimester test has df = 1, 8 (10 babies); Fig. 2 shows 12.
+- SP84, LID91, CLI97: the care differed. Only Liddell had the same doctor and nurse, scans the women could watch and a room on the ward; Stray-Pedersen prescribed rest and weekly examinations; Clifford weekly scans by a team of three. Clifford reports miscarriage only (26 % against 51 %), so its 74 % and 49 % are "did not miscarry", not births. Liddell's control women were assigned at random by clerks.

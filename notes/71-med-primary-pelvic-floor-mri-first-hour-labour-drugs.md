@@ -555,3 +555,11 @@ labour. Name that.
   dimensions in open MRI); Lien et al. 2005 *Am J Obstet Gynecol* 192:1669
   (ref. 23, pudendal nerve stretch model). Levator hiatus dimensions in
   labour remain unmeasured in anything held.
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- MAR18 p. 4: the iliococcygeus and pubococcygeus lengthened; the puborectalis did not; the right–left difference is measured for the iliococcygeus only. The bladder moving above the pubis is not described as clearing the way: the urethra was pressed against the pubis. That these are the women of Ami 2019 is not stated in MAR18.
+- BRI15 p. 4: the authors analysed fentanyl and oxytocin separately and together; the women chose whether to have an epidural, not the oxytocin.
+- CAD18 pdf p. 7: 21 of 34 induced and 22 of 50 non-induced babies were separated immediately after birth.

@@ -871,3 +871,11 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
   Neurologische Bladen*) and *Psychic Energy* (1975), for the conception
   claims notes 02 and 05 attribute to him.
 - F. J. Mott, *The Nature of the Self* (1959), Laing's stated source.
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- NEW87 p. 108: the "Odent fetus ejection reflex" is Ferguson's type 4 reaction in anaesthetised animals, which she found similar to Odent's home births; "sudden, overwhelming" is not her description.
+- MAR91 p. 489: "is swept" is from textbooks (Guyton 1984, Mountcastle 1980); "drifts" from a popular book (Miller & Pelham 1984).
+- LAI76 p. 76: the speaker is labelled only "WOMAN"; that she was Laing's client, and that "he" was her husband, is Appleton's framing.

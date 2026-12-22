@@ -619,3 +619,11 @@ interpretation of the decrease as "attention" (speculative, by the authors' own 
 | 2 | Rubenstein BB et al. 1951 *Fertil Steril* 2:15; Moyer, Rimdusit & Mishell 1970 *Obstet Gynecol* 35:831; Horne & Thibault 1962; Faundes et al. 1971 | the earlier human sperm-transport data cited by SET73 |
 | 3 | DeCasper AJ, Fifer WP, "Of human bonding: newborns prefer their mothers' voices", *Science* 208 (1980) 1174–1176; Fifer 1980 thesis | the maternal-voice preference DS86 builds on |
 | 3 | Spence MJ, DeCasper AJ, 1982 conference (five weeks, cited by QUE88) | explains the "five vs six weeks" difference |
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- KH11: at 32–34 weeks the 6 of 13 (46 %) was not shown to be above chance; only 35–37 weeks and term were (pdf p. 6).
+- SET73: sperm were found in every woman whose tubes were removed later than 2 minutes; two of the eight had tubes taken only at 0–2 minutes (Table 3).
+- HEP91: "calmed" reads the newborns' change (fewer movements, slower heart, more alert) more strongly than Hepper, who calls it attention with behavioural inactivation (pdf p. 11).

@@ -623,3 +623,10 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
   decidual NK cells as a distinct, weakly cytotoxic subset, first
   trimester; the primary behind the "support placentation" direction.
 - Hunt 2000 (*AJOG* 183:682) — soluble HLA-G in maternal blood.
+
+## Fact check against the papers (2026-12-22)
+
+Every figure that went onto the site from this note was checked against the paper itself. Where the wording above goes further than the paper, the paper stands:
+
+- MON96: the scans were biparietal diameters at 13–24 weeks in 95.5 %, not early first-trimester scans.
+- MAG01: the examiners found half of the low-fluid cases (4 of 8); the ultrasound measures fewer (12.5–50 %, 31 % combined).
