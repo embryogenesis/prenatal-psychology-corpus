@@ -1346,10 +1346,10 @@ speaker: a (not a regression) · in plain words: a mother, to her child in labou
 
 36 entries added to the 7 of note 40: 31 verbatim, 5 invented by us.
 
-> I dreamt that I was a small baby and somebody or other was hitting me on my bare back. This gave me a terrible shock. I was very small, no bigger than a doll, and the shock was like flames of light which shot into my brain.
+> I dreamed that I was a little baby and somebody hit me on the bare back, which gave me an awful shock. I was on my “tummy,” not much bigger than a doll, and the shock was like flames of light flaring up in my brain.
 
-— JAN-EE: Ludwig Janus, The Enduring Effects of Prenatal Experience: Echoes from the Womb, transl. Terence Dowling, Mattes Verlag, Heidelberg, 2001, ch. 5
-speaker: a (not a regression) · in plain words: a woman, telling a dream in analysis · setting: A dream, not a regression. A dream on "the fourth consecutive day of her analysis", a young London actress, Nandor Fodor's case "Yvette" (*The Search for the Beloved*, 1949, FOD49 pdf 94; no date given) (The wording above is Janus's, in Dowling's English; Fodor's own English differs, note 77 § 9 item 3; if the voice is kept, quote Fodor's English.) · assigned by: Fodor: the doctor's slap after birth, fused with later memories (he weighed the slap against a later memory; Janus reads it as a reproduction of birth) · quality (mine): shocked, tiny
+— FOD49: Nandor Fodor, The Search for the Beloved: A Clinical Investigation of the Trauma of Birth and Pre-Natal Conditioning, Hermitage Press, New York, 1949, pdf p. 94 [printed p. 78]
+speaker: a (not a regression) · in plain words: a woman, telling a dream in analysis · setting: A dream, not a regression. A dream on "the fourth consecutive day of her analysis", a young London actress, Nandor Fodor's case "Yvette" (*The Search for the Beloved*, 1949, FOD49 pdf 94; no date given) (Janus, ch. 5, retells it in Dowling's English: "I dreamt that I was a small baby …"; note 77 § 9 item 3) · assigned by: Fodor: the doctor's slap after birth, fused with later memories (he weighed the slap against a later memory; Janus reads it as a reproduction of birth) · quality (mine): shocked, tiny
 
 > I was born dead. I did not want to live. Imagine a white bubble that does not want to live. … They pricked that bubble with needles, they plunged it into a pail of water. At last it emitted a feeble whimper.
 
