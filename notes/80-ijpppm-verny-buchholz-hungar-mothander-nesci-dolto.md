@@ -341,11 +341,11 @@ relayed. The other four are single cases or practice descriptions.
 
 — VER96, pdf p. 6 [292]; `psychological`, `inferred` (Verny's causal reading)
 
-### proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)
+### `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)
 
-Proposed id: *prenatal examinations: ultrasound, amniocentesis, monitoring —
-what happens in the room.* No existing id fits; `fet.third-trimester` is by
-time, `birth.interventions` by labour.
+`fet.exam` (catalog/MOMENTS.md): *prenatal examinations — ultrasound,
+amniocentesis, monitoring — what happens in the room.* `fet.third-trimester`
+is by time, `birth.interventions` by labour.
 
 - **NES96.** The setting: a pregnant woman on the bed; a sonographer; observers
   arranged around the mother and the screen; an "elaboration group" of

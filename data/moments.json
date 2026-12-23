@@ -175,6 +175,16 @@
   "time": "whole pregnancy"
  },
  {
+  "id": "fet.exam",
+  "moment": "prenatal examinations as a meeting in a room: the scan, amniocentesis, monitoring",
+  "time": "whenever they happen in the pregnancy (note 80)"
+ },
+ {
+  "id": "fet.parental-intercourse",
+  "moment": "intercourse in pregnancy as the lineage imagines it from the unborn's side",
+  "time": "late pregnancy in Fodor (\"from seven months\"; note 77)"
+ },
+ {
   "id": "fet.third-trimester",
   "moment": "growth, crowding, sleep cycles, head-down",
   "time": "wk 27–38 (seed; convention not stated); no longer lying on the back from GA 22–25 (note 14 §6)"

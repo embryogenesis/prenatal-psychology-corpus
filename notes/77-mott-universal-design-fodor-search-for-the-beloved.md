@@ -302,7 +302,7 @@ experiments (pdf p. 414 [398]) and on his own papers on telepathic dreams
   the spot (pdf pp. 345–347 [329–331]). `psychological`, `claimed`;
   `refuted` for maternal impression as a cause of birth-marks.
 
-### `fet.third-trimester` (proposed `fet.parental-intercourse`) — "Raids against the unborn": parental intercourse in late pregnancy (FOD49 ch. 28, 30)
+### `fet.parental-intercourse` — "Raids against the unborn": parental intercourse in late pregnancy (FOD49 ch. 28, 30)
 
 - **What happens, as Fodor claims it.** Human sexual activity is not
   seasonal, so the unborn in "the advanced stages of gestation" is exposed
@@ -955,7 +955,7 @@ as valid as the vapor trails in a Wilson Cloud Chamber", pdf p. 80 [58]).
   as the lineage imagines it from the unborn's side (Fodor 1949 ch. 28, 30;
   Mott's analyst, pdf p. 528; Peerbolte 1951, note 74). Physiology for the
   same moment belongs in the med notes (uterine contractions with orgasm;
-  not yet in the corpus).
+  not in the corpus).
 - **Term table, note 04** ("umbilical affect … Mott; Lake;
   Terry"): add a row "umbilical flow / umbilical feeling(s) — Mott 1964:
   feeling as the direction of blood movement in the cord; not maternal

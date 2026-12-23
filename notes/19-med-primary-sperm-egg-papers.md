@@ -158,6 +158,7 @@ data are from other mammals (§ Oviductal effects).
 | navigation strategy | trial and error: smooth runs, occasional hyperactivation events and turns; up-gradient suppresses turns, down-gradient increases them; speed rises up-gradient | human capacitated sperm, in vitro | `cited` (refs 40, 79, 86, 91) | § Behavioral mechanism; Fig. 3 |
 | sensing mode | temporal, not spatial ("over successive temporal intervals rather than across spatial distances") | human, in vitro | `cited` (ref. 86) | § Behavioral mechanism |
 | hyperactivation, operational | "curvilinear velocity exceeding 70 µm/s and a fractal dimension greater than 1.4" | human, in vitro (2D tracking) | `cited` (the lab's criterion) | Fig. 3 legend |
+| hyperactivation in a woman's tube | of 4 sperm found in native ampullary fluid (one woman of six to ten sampled), 3 motile ones show "the qualitative characteristics of hyperactivation"; no velocity measured | human, ampullary fluid ex vivo | `measured` (n = 4 sperm, 1 woman) | WIL93 pdf p. 4 (note 25 §4a) |
 
 **Passive transport and rheotaxis (all non-human)**
 

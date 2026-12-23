@@ -66,6 +66,8 @@ Sections: 1 sources · rotation verdict · 2 master timeline · 3 screen-time pr
 | SC29 | R. E. Scammon, L. A. Calkins, *The Development and Growth of the External Dimensions of the Human Body in the Fetal Period*, Univ. of Minnesota Press 1929 | `fetal/scammons-and-calkins-growth-in-the-fetal-period.txt` | searched only. Ages are **menstrual age in lunar months** (Mall's data). OCR is poor; not used for numbers |
 | ENG | M. A. England, *Colour Atlas of Life before Birth* (1983/1990) and *Life before Birth* | `morph/england1990.txt`, `lifebeforebirth.txt` | not read (picture atlases; useful for visual reference) |
 
+Keys used below but defined elsewhere: YOU24 (Young et al. 2024), MUS18 (Muschol et al. 2018), SCH20 (Schiffer et al. 2020) and HIN25 (Hino 2025) are in note 22 §1.
+
 ## The rotation verdict (placed first because the opening scene depends on it)
 
 What is documented, by setting:
@@ -260,6 +262,7 @@ median ÷ or × 2.57.
 | — | fourth stage (recovery) | ~2 h (MOO) | [R] |
 | `post.cord` | cord | 1–2 cm diameter, 50–60 cm long at birth (SAD p. 121, a textbook figure; measured median at 40 weeks 57.5–62 cm by sex and birth order, 5th–95th percentile about 40–85 cm: Linde 2018 S1 table, note 23; Georgiadis 2014 agrees to 40 weeks, note 27); arterial flow continues ~20–25 s, venous up to ~3 min; placental transfusion up to ~25 mL/kg within 3 min (Farrar mean 81 mL, range 50–163) | SAD [R]; PT [HV] `measured` (via review summary) |
 | `post.cord` | first breath | inspiratory pressure mean −52 ± 26 cmH₂O, expiratory +71 ± 33 cmH₂O, inspired volume 38 ± 18 mL, residual FRC 15 ± 8 mL (vaginal term births; NeoReviews pooled); Karlberg 1962: 40–100 cmH₂O; Milner: opening pressures > 10 cmH₂O "rarely seen"; ~35 mL lung fluid squeezed out in vaginal birth | MIL [HV] `measured`, magnitudes `contested` between studies |
+| `post.self-attachment` | skin to skin, the breast crawl, first look, first suckling | median minute of onset (n = 28, on the mother's chest): birth cry 0, relaxation 2, active 8, first look at the mother 15.5, rooting 17, crawling 36, familiarisation 43, suckling 62, sleep 70; crawling seen in 21 of 28, unaided suckling in 15 of 28 (Widström 2011, Table 4); on the abdomen, breast taken by own efforts at a mean of 49.0 (SD 22.2) min (Righard & Alade 1990) | W11; RIG (note 28 §5c, note 24 §7a); `measured` |
 
 ## 3. The screen-time problem
 

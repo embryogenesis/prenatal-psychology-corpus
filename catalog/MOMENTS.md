@@ -49,6 +49,8 @@ named in each cell.
 | `fet.senses` | onset of hearing, taste, the mother's voice | wk 16–26 (seed; convention not stated) |
 | `fet.hearing` | the first responses to sound | from 19 wk (one fetus) to 96 % responding to low tones at 27 wk — "weeks of gestation", convention not defined in the source (note 27 §5e) |
 | `fet.umbilical` | what comes through the cord: nutrition, stress hormones, toxins | whole pregnancy |
+| `fet.exam` | prenatal examinations as a meeting in a room: the scan, amniocentesis, monitoring | whenever they happen in the pregnancy (note 80) |
+| `fet.parental-intercourse` | intercourse in pregnancy as the lineage imagines it from the unborn's side | late pregnancy in Fodor ("from seven months"; note 77) |
 | `fet.third-trimester` | growth, crowding, sleep cycles, head-down | wk 27–38 (seed; convention not stated); no longer lying on the back from GA 22–25 (note 14 §6) |
 | `fet.states` | true behavioural states (sleep and waking) recur together | GA 36–38 wk (notes 27 §3a; 32 §5) |
 | `birth.onset` | who starts labour; the last days | wk 38–40 (seed); PF 38 = GA 40; 74.1 % of spontaneous labours begin at GA 39+0–41+6 (England 2019–20; sum of three weeks in note 30 §4 row 3.4) |

@@ -705,7 +705,7 @@ average" abnormal cells.
 | fragmentation degrees | < 10 / 10–25 / > 25 % | < 10 / ≤ 25 / > 25 % — same |
 | unequal cells | binary "stage appropriate" | defined as 25 % difference in mean diameter |
 | multinucleation | day-2 binary | TLT: 29–43 % at 2 cells, falling by 4 cells |
-| early compaction | "on Day 3 is atypical" | compaction "on day 2 atypical" (note 20 §3); the evidence table reads "Negative correlation with Day 3 development (atypical early compaction)" — **day 2 or day 3 is not settled**; compaction usually starts at 8–16 cells |
+| early compaction | "on Day 3 is atypical" | the line moves a day earlier: "compaction on Day 2 is atypical and of unknown biological significance", while "beginning compaction on Day 3 can be a positive feature" (2025 update, §4 "Compaction"; note 20 §3); the evidence table's "(atypical early compaction)" labels the day-3 studies; compaction usually starts at 8–16 cells |
 | morula | Table VII, 3 grades | Table 7 (morula ranking, image; content not recorded in note 20 §3); partly compacted morula, exclusion vs extrusion |
 | blastocyst stage scale | 4 steps (early, blastocyst, expanded, hatched/hatching), grades 1–3 | Gardner 6 stages (1 early < ½, 2 ≥ ½, 3 full, 4 expanded, 5 hatching, 6 hatched), grades A–C (Table 9) |
 | collapse | "regular cycles of collapse and re-expansion … is normal" | ≈1 in 4 blastocysts collapse (Marcos 2015), collapsing ones more often aneuploid — not simply "normal" |
@@ -815,7 +815,6 @@ observable in human embryos by these methods.
 - Blastocyst diameters by expansion stage, hatching duration and site —
   none of the five papers; COT only gives the 160/180 µm vitrification
   cut-offs.
-- IST 2025 wording on early compaction (day 2 vs day 3 "atypical").
 - Jarvis's 28.1 % "sub-fertile Wilcox".
 
 ## 11. Cautions
@@ -861,6 +860,9 @@ or delayed until Day 6 (131.6 ± 0.1 hpi) or Day 7 (151.2 ± 0.5 hpi)". In
 Coticchio 2023 these are times to the expanded blastocyst for all frozen
 blastocysts. Note 20 §3 and its synthesis table carry the corrected labels.
 
-On early compaction: the 2025 update's evidence table has "Negative
-correlation with Day 3 development (atypical early compaction)"; the
-wording about day 2 in note 20 was not re-checked beyond this line.
+On early compaction: the 2011 consensus calls compaction on day 3
+atypical; the 2025 update calls compaction on day 2 atypical and lists
+studies in which beginning compaction on day 3 is a positive feature
+(§4 "Compaction"). Its evidence table's "Negative correlation with Day 3
+development (atypical early compaction)" is the row label for those
+day-3 studies.

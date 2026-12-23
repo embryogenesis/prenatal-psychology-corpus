@@ -31721,7 +31721,7 @@
   "id": "77.8ed503a1",
   "note": "77",
   "line": 319,
-  "section": "`fet.third-trimester` (proposed `fet.parental-intercourse`) — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
+  "section": "`fet.parental-intercourse` — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
   "kind": "verbatim",
   "text": "A dream of my own was the starting point of my investigation of pre-natal traumata.",
   "sourceKey": "FOD49",
@@ -31736,14 +31736,14 @@
   ],
   "tagsFrom": "line",
   "moments": [
-   "fet.third-trimester"
+   "fet.parental-intercourse"
   ]
  },
  {
   "id": "77.fce624d4",
   "note": "77",
   "line": 323,
-  "section": "`fet.third-trimester` (proposed `fet.parental-intercourse`) — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
+  "section": "`fet.parental-intercourse` — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
   "kind": "verbatim",
   "text": "the fear of death, as indicated by this dream, does not originate in birth alone, it antedates it and is caused by coitus shocks to which the unborn child is exposed",
   "sourceKey": "FOD49",
@@ -31758,14 +31758,14 @@
   ],
   "tagsFrom": "line",
   "moments": [
-   "fet.third-trimester"
+   "fet.parental-intercourse"
   ]
  },
  {
   "id": "77.e797a606",
   "note": "77",
   "line": 337,
-  "section": "`fet.third-trimester` (proposed `fet.parental-intercourse`) — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
+  "section": "`fet.parental-intercourse` — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
   "kind": "verbatim",
   "text": "He stated that his sexual behavior was very gentle when his wife was big with child.",
   "sourceKey": "FOD49",
@@ -31780,14 +31780,14 @@
   ],
   "tagsFrom": "line",
   "moments": [
-   "fet.third-trimester"
+   "fet.parental-intercourse"
   ]
  },
  {
   "id": "77.97135c16",
   "note": "77",
   "line": 341,
-  "section": "`fet.third-trimester` (proposed `fet.parental-intercourse`) — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
+  "section": "`fet.parental-intercourse` — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
   "kind": "verbatim",
   "text": "The intensity of the fear is apparently dependent on the violence and frequency of intercourse.",
   "sourceKey": "FOD49",
@@ -31802,14 +31802,14 @@
   ],
   "tagsFrom": "line",
   "moments": [
-   "fet.third-trimester"
+   "fet.parental-intercourse"
   ]
  },
  {
   "id": "77.ace276b6",
   "note": "77",
   "line": 349,
-  "section": "`fet.third-trimester` (proposed `fet.parental-intercourse`) — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
+  "section": "`fet.parental-intercourse` — \"Raids against the unborn\": parental intercourse in late pregnancy (FOD49 ch. 28, 30)",
   "kind": "verbatim",
   "text": "Basing an opinion on the study of pre-natal nightmares, this closed period should cover at least the last two months of gestation.",
   "sourceKey": "FOD49",
@@ -31824,7 +31824,7 @@
   ],
   "tagsFrom": "line",
   "moments": [
-   "fet.third-trimester"
+   "fet.parental-intercourse"
   ]
  },
  {
@@ -33718,7 +33718,7 @@
   "id": "80.cd9e94e2",
   "note": "80",
   "line": 362,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "Changing our usual protocol, we began with the ultrasound session",
   "sourceKey": "NES96",
@@ -33732,13 +33732,15 @@
    "reported"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.f10e3bf9",
   "note": "80",
   "line": 379,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "I wait a bit before putting the ultrasound gel on her, so that I can make it warm by holding it in my own hands.",
   "sourceKey": "NES96",
@@ -33752,13 +33754,15 @@
    "reported"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.2643e637",
   "note": "80",
   "line": 383,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "Suddenly, he catches the cord in his hands and squeezes it. I feel panic- stricken and I think: ‘What is he doing? Is he killing himself?’",
   "sourceKey": "NES96",
@@ -33772,13 +33776,15 @@
    "reported"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.07510ee3",
   "note": "80",
   "line": 387,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "He does not want to be seen, he does not want to be disturbed",
   "sourceKey": "NES96",
@@ -33792,13 +33798,15 @@
    "reported"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.ca297dcf",
   "note": "80",
   "line": 405,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "All these elements confirm, a posteriori, the countertransference nature of the observer’s fanatasies.",
   "sourceKey": "NES96",
@@ -33812,13 +33820,15 @@
    "inferred"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.62f5c5b2",
   "note": "80",
   "line": 420,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "However, if she remains in contact with her child during the examination, or if the parents reform the affective envelope around the child as soon as the examination is completed, the child feels reassured",
   "sourceKey": "DOL97",
@@ -33832,13 +33842,15 @@
    "claimed"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.2cba53a9",
   "note": "80",
   "line": 424,
-  "section": "proposed `fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
+  "section": "`fet.exam` — the scan and the other examinations as a meeting (NES96, DOL97, VER96)",
   "kind": "verbatim",
   "text": "We have recently begun research with an ultrasound practitioner that has shown that as soon as parents are in contact with the child, its movements change perceptibly",
   "sourceKey": "DOL97",
@@ -33852,7 +33864,9 @@
    "reported"
   ],
   "tagsFrom": "line",
-  "moments": []
+  "moments": [
+   "fet.exam"
+  ]
  },
  {
   "id": "80.288313d0",
