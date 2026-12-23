@@ -2,9 +2,8 @@
 
 # Primary papers: the fetal day at 20–22 weeks, the smell of the waters, breech in families, maternal PTSD and infant cortisol, care after recurrent miscarriage — de Vries 1987; Varendi 1996; Yehuda 2005; Nordtveit 2008; Stray-Pedersen 1984; Liddell 1991; Clifford 1997
 
-Read 2026-12-21. Seven primary papers that earlier notes cited only second-hand
-(note 27 for de Vries 1987; note 62 for the other six, relayed by IJPPPM authors;
-all listed in `catalog/WANTED.md` ll. 56, 58–60, 83). Every quotation was copied
+Seven primary papers (cited second-hand in note 27 for de Vries 1987 and in
+note 62 for the other six, relayed by IJPPPM authors). Every quotation was copied
 from `../../library/extracted/` and confirmed with `flatgrep.py` against the
 matching file in `../../library/flat/`. Locators: `pdf p. N` = 1 + form feeds
 before the passage; the printed journal page follows where it is visible.
@@ -403,31 +402,29 @@ pre.previous-loss.
   separated from the support itself. LID91 and CLI97 did without these and
   saw the same direction.
 
-## Corrections and confirmations against earlier notes
+## Bearing on other notes
 
-Grep for each author (de Vries, Varendi, Yehuda, Nordtveit, Stray-Pedersen,
-Liddell, Clifford), plus "diurnal", "breech", "amniotic fluid odour", "23 of
-30" and "11 September", across `notes/`. Notes 21, 24 and 33 do not cite these
-papers. Note 21 l. 249 is another diurnal study (Kido 2006) that does not
-depend on DV87.
+The seven authors (de Vries, Varendi, Yehuda, Nordtveit, Stray-Pedersen, Liddell, Clifford) and the topics "diurnal",
+"breech", "amniotic fluid odour", "23 of 30" and "11 September" occur in the other notes only as second-hand citations.
+Notes 21, 24 and 33 do not cite these papers. Note 21 l. 249 is another diurnal study (Kido 2006) that does not depend
+on DV87.
 
-| note, line | what it says | what the primary says | verdict |
-| --- | --- | --- | --- |
-| 27, l. 70 (DV85, citing de Vries 1987 forward) | 08.00 / 13.00 / 22.00 h at 13 and 20 wk: GM % "no significant differences" | DV87: no diurnal variation at 13 wk (n = 7). At 20–22 wk total activity, breathing and general-movement **incidence** rise significantly from morning to evening (GM evening vs morning P < 0.05) | **confirms at 13 wk; says something else at 20–22 wk**: the forward citation in DV85 rests on a different measure (GM % of time) and is overtaken by DV87's own result |
-| 27, l. 299 (DVF06) | "de Vries 1987: 10 % (5–21 %)" GM at 20 wk | DV87 gives the GM range 5–21 % (Results; 5–22 % in the Discussion). No median GM % is printed in the text | **range confirmed** (with DV87's own 21/22 inconsistency); the 10 % median is DVF06's figure, not readable from DV87's text |
-| 27, l. 303; 54, l. 73; 69, l. 491 (DVF06) | diurnal rhythm of breathing and GMs "as early as 20 weeks"; GM rhythm "inverse to maternal adrenal hormonal activity" | DV87: rhythm at 20–22 wk, not at 13; adrenal origin `inferred` from a steroid study and monkey data ("seem to be influenced") | **confirms** the week; the adrenal mechanism stays an inference |
-| 27, l. 304 (DVF06) | more breathing in the 2nd hour after a meal, "later seen from 20 wk" | DV87: 60–120 min > 120–180 min after breakfast and lunch at 20–22 wk | **confirms** |
-| 27, l. 381; 27, l. 239 | triamcinolone abolishes the fetal rhythm (Arduini 1986, cited) | DV87: "can temporarily abolish" (cited) | **confirms, with "temporarily"** |
-| 27, ll. 1082–1083 | DV87 "not held; the diurnal claims rest on them" | now held and read | **closed** |
-| 34, ll. 257, 264; site c11 card | Piontelli citing de Vries 1987: maternal sleep has "no influence at all" | DV87: "unlikely to be of importance as the changes occur before the onset of the mother's sleep", reasoned from cited near-term studies | **corrects the strength**: Piontelli's paraphrase hardens a hedged inference |
-| 54, l. 105 | "Piontelli 1992: no circadian rhythm" set against "as early as 20 weeks" (`contested`) | DV87 measured a rhythm at 20–22 wk at about one third of term amplitude; none at 13 wk | **narrows the contest**: both can be true if Piontelli looked earlier or with smaller windows; not resolved here |
-| 62, l. 794; WANTED l. 60 | "Varendi 1986 (23 of 30 newborns chose the breast treated with amniotic fluid; via Adamson-Macedo)" | VAR96 is 1996 (*Acta Paediatr* 85, received 1995). 23 of 30 confirmed. Adamson-Macedo writes "1986" in PP_12_1, "1996" in PP_10_4 | **year corrected to 1996; figure confirmed**. The relay omits that the babies were washed and born without analgesia |
-| 68, ll. 274–276, 823 | Chamberlain's "Vanderbilt" amniotic-fluid crying study, "possibly Varendi et al. 1998" | VAR96 has no crying measure | **not this paper**; Varendi 1998 (crying) still wanted |
-| 62, ll. 403–405 (House 2009) | children in the third trimester on 11 September "were more stressed than those exposed earlier" | YEH05: lower salivary cortisol in infants of mothers **with PTSD**; trimester effect only within that comparison (≈ 10 infants); no measure of "stress" in the child | **corrects**: not "more stressed", not all exposed children; a lower hormone level in a small subgroup |
-| 04 l. 170 (Menzam-Sills, cited: Holocaust-survivor offspring) | epigenetic studies concern health outcomes | YEH05 intro: lower 24-h urinary cortisol in adult offspring of Holocaust survivors with PTSD (Yehuda 2002, cited), r = −0.46 with parental PTSD | **confirms** a measured hormonal (not memory) finding behind the citation |
-| 62, ll. 568–572; l. 1095 (Blazy 2008 via the press) | Norwegian registry of "about 400,000 people born 1967–2004"; breech risk "the double if one of the parents has been born that way" | NOR08: 232,704 + 154,851 parent–child units; parents born 1967–86, children 1987–2004; OR 2.2 for parents born breech **at term and first-born**, 1.9 / 1.8 overall; **no** recurrence for parents born preterm; both parents OR 3.3 | **confirms "double" with two qualifiers** (at term; through either parent); "people born 1967–2004" conflates the two generations |
-| 05, l. 449 (Assel) | about 5 % of German births are breech | NOR08: 3–4 % in most studies; Norway 2.5 % → 3.5 % over 1967–2004 | **says something else**: Assel's 5 % may be Germany-specific or counted differently; not confirmed by NOR08 |
-| 62, ll. 282–286; l. 1087 (Linder 2009 via Dr Zeeb) | support raises carrying to term "from 30% to over 70%" (Stray-Pedersen 1984; Liddell 1991; Clifford 1997) | SP84 33 % → 86 %; LID91 33 % → 86 %; CLI97 about 49 % → 74 % (miscarriage 51 % vs 26 %); none a completed randomised trial | **confirms the direction, understates two of the three**; the relay drops that allocation was by distance (SP84), randomisation was abandoned at n = 10 (LID91), and attendance was self-chosen (CLI97) |
+| note, topic | what the primary says |
+| --- | --- |
+| 27 (DV85, citing de Vries 1987 forward): GM % at 08.00 / 13.00 / 22.00 h at 13 and 20 wk, "no significant differences" | DV87: no diurnal variation at 13 wk (n = 7). At 20–22 wk total activity, breathing and general-movement **incidence** rise significantly from morning to evening (GM evening vs morning P < 0.05). DV85's measure (GM % of time) differs; DV87's own result is the later one |
+| 27 (DVF06): "de Vries 1987: 10 % (5–21 %)" GM at 20 wk | DV87 gives the GM range 5–21 % (Results; 5–22 % in the Discussion). No median GM % is printed in the text; the 10 % median is DVF06's figure |
+| 27, 54, 69 (DVF06): diurnal rhythm of breathing and GMs "as early as 20 weeks"; GM rhythm "inverse to maternal adrenal hormonal activity" | rhythm at 20–22 wk, not at 13; the adrenal origin is `inferred` from a steroid study and monkey data ("seem to be influenced") |
+| 27 (DVF06): more breathing in the 2nd hour after a meal, "later seen from 20 wk" | DV87: 60–120 min > 120–180 min after breakfast and lunch at 20–22 wk |
+| 27: triamcinolone abolishes the fetal rhythm (Arduini 1986, cited) | DV87: "can temporarily abolish" (cited) |
+| 34 and site c11 card: Piontelli citing de Vries 1987, maternal sleep has "no influence at all" | DV87: "unlikely to be of importance as the changes occur before the onset of the mother's sleep", reasoned from cited near-term studies; a hedged inference |
+| 54: "Piontelli 1992: no circadian rhythm" against "as early as 20 weeks" (`contested`) | DV87 measured a rhythm at 20–22 wk at about one third of term amplitude; none at 13 wk. Both can be true if Piontelli looked earlier or with smaller windows; not resolved here |
+| 62; "Varendi 1986 (23 of 30 newborns chose the breast treated with amniotic fluid; via Adamson-Macedo)" | VAR96 is 1996 (*Acta Paediatr* 85, received 1995); 23 of 30 as stated. Adamson-Macedo writes "1986" in PP_12_1 and "1996" in PP_10_4. The babies were washed and born without analgesia |
+| 68: Chamberlain's "Vanderbilt" amniotic-fluid crying study, "possibly Varendi et al. 1998" | VAR96 has no crying measure; Varendi 1998 (crying) is a separate paper, not held |
+| 62 (House 2009): children in the third trimester on 11 September "were more stressed than those exposed earlier" | YEH05: lower salivary cortisol in infants of mothers **with PTSD**; the trimester effect only within that comparison (≈ 10 infants); no measure of "stress" in the child. A lower hormone level in a small subgroup |
+| 04 (Menzam-Sills, cited): Holocaust-survivor offspring, epigenetic studies | YEH05 intro: lower 24-h urinary cortisol in adult offspring of Holocaust survivors with PTSD (Yehuda 2002, cited), r = −0.46 with parental PTSD; a measured hormonal, not memory, finding |
+| 62 (Blazy 2008 via the press): Norwegian registry of "about 400,000 people born 1967–2004"; breech risk "the double if one of the parents has been born that way" | NOR08: 232,704 + 154,851 parent–child units; parents born 1967–86, children 1987–2004; OR 2.2 for parents born breech **at term and first-born**, 1.9 / 1.8 overall; **no** recurrence for parents born preterm; both parents OR 3.3. "Double" holds with two qualifiers (at term; through either parent); the two generations are not "people born 1967–2004" |
+| 05 (Assel): about 5 % of German births are breech | NOR08: 3–4 % in most studies; Norway 2.5 % → 3.5 % over 1967–2004. Assel's 5 % may be Germany-specific or counted differently |
+| 62 (Linder 2009 via Dr Zeeb): support raises carrying to term "from 30% to over 70%" (Stray-Pedersen 1984; Liddell 1991; Clifford 1997) | SP84 33 % → 86 %; LID91 33 % → 86 %; CLI97 about 49 % → 74 % (miscarriage 51 % vs 26 %); none a completed randomised trial. Allocation was by distance (SP84), randomisation was abandoned at n = 10 (LID91), attendance was self-chosen (CLI97) |
 
 ## What the piece can use
 
@@ -461,8 +458,8 @@ seven papers.
    23 crawled to that breast." How: VAR96, 30 term babies, unmedicated vaginal
    births, observer blind to side, measured, one study; the authors suggest
    prenatal learning "tentatively". notKnown: whether unwashed babies with the
-   waters on their own hands do the same. The earlier study suggests so but
-   was not held.
+   waters on their own hands do the same. The earlier study suggests so;
+   it is not held.
 4. **Fact card or `fact.13.breast-before-face` how-line**, chapter 13:
    **adds**. "Washed babies seldom brought their hands to their mouths (12 of
    30), against 27 of 30 unwashed babies in the same group's earlier study"
@@ -542,9 +539,9 @@ seven papers.
 - A **randomised** trial of supportive care after recurrent miscarriage. None
   is held, and the three papers here say it was hard to do.
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that goes onto the site from this note is checked against the paper itself. The wording above follows the paper; this list records the points where the paper's wording limits the claim:
 
 - DV87: 7 fetuses at 13 weeks; 10 at 20–22 weeks, watched three times in the day and with 24-hour heart recordings (pdf pp. 1–2, 8).
 - NOR08 Table 2: 8.5 % against 4.1 % is mothers who were themselves first-born at term; for fathers 8.8 % against 4.2 %.

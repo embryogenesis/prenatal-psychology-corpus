@@ -1,9 +1,8 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 
-# New books, December 2026: Verny, Carman, Leboyer, the Magli atlas, Muntinga
+# Verny, Carman, Leboyer, the Magli atlas, Muntinga
 
-Read 2026-12-21. The books arrived in `~/incoming/ebooks` and were extracted
-and flattened the same day into `../../library/extracted/` and
+The books are extracted and flattened in `../../library/extracted/` and
 `../../library/flat/` (`womb`, `anat`, `cranio`). Every quotation below was
 confirmed against the flat file named in the table; locators are PDF pages
 (1 + form feeds before the passage) or `@@FILE` items for EPUBs.
@@ -13,9 +12,12 @@ supplement; `pdftotext -layout` keeps the columns side by side, so its flat
 file interleaves the two columns line by line. A sentence that wraps inside a
 column is therefore usually *not* contiguous in the flat file. The atlas
 quotations below are the short runs that are contiguous in flat; everything
-else from MAG is paraphrase with a page. A second, non-layout extraction would
-make MAG searchable sentence by sentence (not made: the library convention is
-`-layout`).
+else from MAG is paraphrase with a page. A plain re-extraction,
+`anat/magli-jones-atlas-oocytes-preimplantation-embryos_reextract.txt`
+(plain `pdftotext` with the ligatures fi/ff/fl expanded, same 93 PDF pages and
+form feeds), is searchable sentence by sentence: sentences that wrap inside a
+column are contiguous there. The quotations below are checked against the
+`-layout` file.
 
 ## Sources read
 
@@ -26,20 +28,22 @@ make MAG searchable sentence by sentence (not made: the library convention is
 | LEBp | the same revised edition as an Internet Archive scan | `womb/leboyer-birth-without-violence-pdf.txt` (150 PDF pp.) | 102 kB | used only for PDF page numbers beside LEB |
 | VSL | Thomas Verny with John Kelly, *The Secret Life of the Unborn Child*, 1981 (Internet Archive scan, OCR text layer) | `womb/verny-secret-life-of-the-unborn-child.txt` (260 PDF pp.; printed page ≈ PDF page − 2) | 438 kB | chapter 1 full; chapters 3 (around "Intrauterine Bonding"), 5 ("The Birth Experience", pp. 103–107) and 10 ("Retrieving Early Memories", pp. 184–192) read closely; rest searched (memory, womb, birth, breast, Sontag, Reinold, Spelt) |
 | VNU | Thomas Verny and Pamela Weintraub, *Nurturing the Unborn Child: A Nine-Month Program for Soothing, Stimulating, and Communicating with Your Baby*, 1991 | `womb/verny-nurturing-the-unborn-child.txt` (EPUB) | 326 kB | front matter, Introduction and "Why the Program Works" full; month chapters searched (conception, implant, fertiliz, heart, cord) |
-| CAR | Elizabeth Carman and Neil Carman, *Cosmic Cradle: Spiritual Dimensions of Life before Birth*, revised edition 2013 (first 2000) | `womb/carman-cosmic-cradle.txt` (451 PDF pp.; calibre PDF) | 682 kB | contents; ch. 2 (one adult's womb and birth account, PDF pp. 74–76), ch. 11 "Cosmic Conception" (PDF pp. 246–253) and ch. 12 opening read closely; rest searched (womb, cord, birth, tummy, miscarri, twin) |
+| CAR | Elizabeth Carman and Neil Carman, *Cosmic Cradle: Spiritual Dimensions of Life before Birth*, revised edition 2013 (first 2000) | `womb/carman-cosmic-cradle.txt` (451 PDF pp.; calibre PDF); repaired text `womb/carman-cosmic-cradle_OCR.txt` (ligatures restored, page-exact) | 682 kB | contents; ch. 2 (one adult's womb and birth account, PDF pp. 74–76), ch. 11 "Cosmic Conception" (PDF pp. 246–253) and ch. 12 opening read closely; rest searched (womb, cord, birth, tummy, miscarri, twin) |
 | MUN | Edward Muntinga, *Die weibliche Brust. Theoretische und praktische Ansätze in der Osteopathie*, 2nd ed., 2015 | `anat/muntinga-die-weibliche-brust.txt` (99 PDF pp.) | 183 kB | searched (Stillen, Milch, Neugeboren, Säugling, Oxytocin, Warzenhof, Schwangerschaft) and every hit read |
 | BAR | Jean-Pierre Barral, *The Thorax* (Eastland Press; year not in the extracted front matter) | `cranio/barral-the-thorax.txt` (170 PDF pp.) | 462 kB | triage only: searched pregnan, labor, fetus, birth, newborn, infant, umbilic |
 | CLA | Marion Edward Clark, *Applied Anatomy: Designed for the Use of Osteopathic Students and Practitioners…* (1906 by catalogue knowledge, unverified here) | `cranio/clark-applied-anatomy.txt` (697 PDF pp.) | 1,569 kB | triage only: same terms plus parturition |
 
-Two pairs are the same book: LEB/LEBp, and VSL is the 1981 book the corpus
-long listed as "not held" (note 06 §"Not held"; note 48 §911 item 6).
+Two pairs are the same book: LEB/LEBp, and VSL is the 1981 book that note 06
+§"Not held" and note 48 §911 item 6 refer to.
 
 ## Not read / failed
 
 - Nothing failed; all nine files carry full text (smallest 88 kB).
-- **CAR has lost its ligatures** in extraction: "fi" and "ff" vanish ("rst"
-  for *first*, "ve" for *five*, "o" for *off*). Phrase searches containing
-  those letter pairs fail; quotations below avoid them.
+- **CAR** (`carman-cosmic-cradle.txt`) has lost its ligatures in extraction:
+  "fi" and "ff" vanish ("rst" for *first*, "ve" for *five*, "o" for *off*), so
+  phrase searches containing those letter pairs fail there; quotations below
+  avoid them. The repaired text `carman-cosmic-cradle_OCR.txt` has the ligatures
+  restored, is page-exact, and phrase search works.
 - **VSL** is an OCR layer with scattered errors ("Chery]", page numbers read
   as "2)"); none affects the quotations below.
 - **BAR, one line:** one paragraph (PDF p. 12, "OBSTETRIC") says sustained
@@ -73,8 +77,8 @@ diameters for embryos; its value is the range of what living embryos look like
 and which variations were followed by a pregnancy. It predates the Istanbul
 update of 2025 already read in note 20 and agrees with it where they overlap.
 
-**LEB** is the founding text of gentle birth, read here for the first time at
-first hand; until now the corpus knew Leboyer through Janov, Renggli and the
+**LEB** is the founding text of gentle birth, read here at
+first hand; other notes know Leboyer through Janov, Renggli and the
 Nelson trial (notes 02, 05, 28). It is a prose poem: birth as terror for the
 child, then the remedy — dim light, silence, hands that move slowly, the baby
 prone on the mother's belly, the cord left until it stops, a warm bath, back

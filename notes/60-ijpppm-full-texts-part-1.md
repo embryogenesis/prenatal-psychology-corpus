@@ -5,7 +5,7 @@
 The first 173 of the 518 papers of the *International Journal of Prenatal
 and Perinatal Studies* (vols. 3–4, 1991–1992) and its continuation, the
 *International Journal of Prenatal and Perinatal Psychology and Medicine*
-(vols. 5–7/1, 1993–1995), read now from the publisher's full texts. Note 06
+(vols. 5–7/1, 1993–1995), read from the publisher's full texts. Note 06
 covered the journal from 5–7 kB abstract stubs (14 papers opened); note 02
 covers Renggli's papers (none falls in this part). This note records only
 what the full texts add: measured findings with numbers and setting, case
@@ -494,7 +494,7 @@ parents after a baby's death).
 ## Candidates for A Beginning
 
 Checked against `a-beginning/src/data/{voices,factoids,hard,reflection,forces}.js`,
-the scene header comments and the corpus notes on 2026-12-21. None of the
+the scene header comments and the corpus notes. None of the
 texts below occurs there.
 
 1. **Chapter 11, `fet.hearing` — correction.** `a-beginning/src/scenes/c11.js`

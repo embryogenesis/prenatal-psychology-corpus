@@ -930,11 +930,6 @@ speaker: c (Sheila Fabricant Linn) · setting: guided meditation with healing pr
 - Franz Renggli, *Das goldene Tor zum Leben, wie unser Trauma aus Geburt und
   Schwangerschaft ausheilen kann* (Arkana 2013), which he says describes how
   he takes adults and babies back into pregnancy and birth (R-K1 p. 1).
-- Ute Auhagen-Stephanos, *Der Mutter-Embryo-Dialog*, body chapters (held only
-  in the OCR version used in note 15; not searched here for regression).
-- Athanassios Kafkalides' book on LSD regression to pregnancy (R-K1 p. 24:
-  "das Buch des Griechen Athanassios Kafkalides", no title given) — not held
-  beyond the four-page IJPPPM paper.
 
 ## Verification
 
@@ -942,8 +937,8 @@ All 99 quotation lines in this note were checked by a script that
 normalises whitespace and Unicode (NFC, soft hyphens removed) and requires
 an exact substring match in the source's `flat/` file; trimmed quotations
 were checked segment by segment on the ` … ` marks. Result: 99 of 99 found
-(after correcting two: Paul's quotation in HB-34, whose closing quotation
-mark falls later in the source, and the J2 caesarean line, see Cautions 7).
+(Paul's quotation in HB-34 has its closing quotation mark later in the
+source; the J2 caesarean line is trimmed, see Cautions 7).
 The method sentences quoted in "How the statements were made" and
 "Cautions" were checked the same way (13 of 13 found); the HB-2 and Evertz
 sentences are cited from note 06, where they were checked.

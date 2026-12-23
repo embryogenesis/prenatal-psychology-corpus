@@ -7,10 +7,10 @@ Paths are relative to `../../library/extracted/`. Two of the larger texts
 quotations were grep-verified by them and spot-checked here (12 of 80,
 all matched).
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
+## Bearing on the rows below
 
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
+Where a row or claim below differs from the primary papers (notes 22–28),
+these statements hold. Details and locators are in the note named.
 
 - "Self-attachment within three quarters of an hour (Righard)": Righard
   & Alade 1990 give a mean of 49 min (SD 22) in a non-randomised
@@ -31,7 +31,7 @@ hold. Details and locators are in the note named.
 | R-K3 | idem, Kursblock III: Schwangerschaft | `womb/renggli-kurs-3.txt` | 153 kB, 63 pp. | full (bibliography skimmed) |
 | R-K4 | idem, Kursblock IV: Bindung und Affektregulation | `womb/renggli-kurs-4.txt` | 59 kB, 30 pp. | full (sub-reader); figures absent |
 | R-UV | Renggli, *Unsere frühesten Verletzungen* (Janus's foreword: *Familien- und Paartherapien – Die Bedeutung der allerfrühesten Erfahrungen*), tredition, Ahrensburg 2025, ISBN 978-3-384-74603-0 | `trauma/Franz Renggli - Unsere fruehesten Verletzungen.txt` | 552 kB, EPUB | sub-reader: front matter, Teil 1 (families and babies) and the theory chapters of Teil 2 in full; couple cases by keyword; ≈25 of the footnotes |
-| R-VA | Renggli, *Verlassenheit und Angst – Nähe und Geborgenheit*, Psychosozial-Verlag, Gießen 2020 (Neue Wege für Eltern und Kind 12, ed. T. Harms), ISBN 978-3-8379-2973-7 | `trauma/Franz Renggli - Verlassenheit und Angst - Nähe und Geborgenheit.txt` | 87 kB, EPUB | sub-reader: all that is extracted (Einleitung, endnotes, bibliography); **body chapters missing** |
+| R-VA | Renggli, *Verlassenheit und Angst – Nähe und Geborgenheit*, Psychosozial-Verlag, Gießen 2020 (Neue Wege für Eltern und Kind 12, ed. T. Harms), ISBN 978-3-8379-2973-7 | `trauma/Franz Renggli - Verlassenheit und Angst - Nähe und Geborgenheit.txt` | 87 kB, EPUB | sub-reader: all that is extracted (Einleitung, endnotes, bibliography); body chapters absent from the EPUB extraction, present in R-VA-pdf (addendum) |
 | R-P09 | Renggli, "Die Sintflut oder die ungeweinten Babytränen der Sumerer und Babylonier", IJPPPM 9 (1997) 4, 529–546 | `ijpppm/PP_09_4_Renggli.txt` | 6 kB | full as extracted (abstract + first pages only) |
 | R-P12 | Renggli, "Der Sonnenaufgang als Geburt eines Babys. Der pränatale Schlüssel zur ägyptischen Mythologie" (hommage to B. H. Stricker), IJPPPM 12 (2000) 2, 365–382 | `ijpppm/PP_12_2_Renggli.txt` | 7 kB | idem |
 | R-P13 | Renggli, "Der Ursprung der Angst. Die älteste Mythologie der Menschen im Spiegel prä- und perinatalen Erlebens", IJPPPM 13 (2001) 3/4, 345–357 | `ijpppm/PP_13_3-4_Renggli.txt` | 6 kB | idem (OCR with umlaut damage) |
@@ -39,14 +39,13 @@ hold. Details and locators are in the note named.
 
 ## Not read / failed
 
-- **R-VA body chapters missing.** The EPUB extraction contains only the spine
-  items `s00000-Titelei`, `s00001-Einleitung`, `s00007-Dank`,
+- **R-VA body chapters absent from the EPUB extraction.** It contains only the
+  spine items `s00000-Titelei`, `s00001-Einleitung`, `s00007-Dank`,
   `s00008-Bibliografie`, `s00009-Abbildungen`, `s00010-Anmerkungen`,
   `s00011-Verlagsanzeige`; items `s00002`–`s00006` (all body chapters) are
-  absent, in `extracted/` and in `flat/` alike. Read: Einleitung, all endnotes
-  (≈56 kB, many are short essays), bibliography, figure list. The book is not
-  silent on carrying, pregnancy or birth — the text is missing. Re-extract from
-  the EPUB.
+  absent, in `extracted/` and in `flat/` alike. Read from the EPUB: Einleitung,
+  all endnotes (≈56 kB, many are short essays), bibliography, figure list. The
+  body chapters are in the PDF extraction R-VA-pdf and were read from it (addendum below).
 - **IJPPPM articles truncated.** All four files (6–7.5 kB, ≈100 lines) hold
   only title, abstract(s) and the first one or two pages of articles of 13–18
   pages (R-P09 pp. 529–546, R-P12 pp. 365–382, R-P13 pp. 345–357, R-P21
@@ -185,9 +184,10 @@ the seed list lacks).
   starve: it "must be able to decide to stay here in this world, with these
   parents" (R-K3 p. 25). After Emerson, more than 50 % of conceptuses are lost
   at this point; third traumatic situation after separation from the beyond
-  and conception (already in Lake's LSD sessions); implantation on day 7 can be
+  and conception (which Renggli places already in Lake's LSD sessions); implantation on day 7 can be
   "a near-death experience, a struggle for life and death" (R-K3 p. 25).
   `psychological` / `claimed`; the 50 % figure is attributed, not sourced.
+  Renggli's account of Lake differs from LAK81 (note 76): the conception and first-trimester material came from Lake's deep-breathing workshops after 1969 (chiefly from 1976), not from LSD; under LSD Lake found mainly birth, and prenatal experience went "to the realm of myths" (LAK81 pdf 39, 43, 57). Implantation is not named a trauma in LAK81; it ends the blissful blastocyst week. The stab at the navel belongs to the start of the umbilical circulation at "four-or-five weeks" (pdf 49, 54), not to discovery. The triad conception / implantation day 7 / discovery is not in the Lake texts held.
 - If the conceptus cannot decide to stay, it is washed out at the next bleeding
   unnoticed (R-K3 p. 25). Note: he calls the implanting embryo "Morula" — an
   embryological error (it is a blastocyst); do not reuse his staging.
@@ -304,7 +304,10 @@ the seed list lacks).
   Felt-sense formulas of a stuck birth: "ich stecke fest", "kein Licht am Ende
   des Tunnels", "das dauert ja alles endlos lang" (R-K2 p. 11). Typical birth
   dream (after Fodor): fleeing with all one's strength and staying stuck the
-  harder one tries (R-K1 p. 23; R-K2 p. 11). His own recurring dream: missing
+  harder one tries (R-K1 p. 23; R-K2 p. 11). Fodor lists 29 "more or less typical" birth
+  dreams (pursued and stuck in mud, running on rails and unable to move away)
+  and says "There is no escape in a traumatic birth dream, except by waking
+  up" (FOD49 pdf 24–25, 28; note 77); "the harder one tries" is Renggli's wording. His own recurring dream: missing
   the train out of the city (city = womb), lost children, lost luggage, no
   ticket, rising pressure (R-K2 p. 11). `psychological` / `reported`.
 - Resource side, stated explicitly as a corrective to his own "one-sided
@@ -538,8 +541,8 @@ afterwards — `reported`, anecdotal.
   unconsciously chosen (fn 87). Healing images: the group reunites the "twins"
   in an embrace "wie in einer idealen Gebärmutter"; a red cloth laid between two
   women "wie eine «Nabelschnur»" (split_013, split_015).
-- `emb.discovery`: Lake's LSD patients felt scalded or stabbed; mothers
-  confirmed hot baths and needles (split_003, second-hand). A father withdrew
+- `emb.discovery`: Renggli reports that Lake's LSD patients felt scalded or stabbed; mothers
+  confirmed hot baths and needles (split_003, second-hand). Renggli's account of Lake differs from LAK81 (note 76): the conception and first-trimester material came from Lake's deep-breathing workshops after 1969 (chiefly from 1976), not from LSD; under LSD Lake found mainly birth, and prenatal experience went "to the realm of myths" (LAK81 pdf 39, 43, 57). Implantation is not named a trauma in LAK81; it ends the blissful blastocyst week. The stab at the navel belongs to the start of the umbilical circulation at "four-or-five weeks" (pdf 49, 54), not to discovery. The triad conception / implantation day 7 / discovery is not in the Lake texts held. A father withdrew
   all contact after the mid-pregnancy ultrasound; the baby later howls "like a
   siren" (split_008). A mother's fall down the stairs in month 8 read as "a part
   of her did not want to live" (split_012).
@@ -692,16 +695,16 @@ From the course scripts (R-K1 pp. 32–36; R-K2 pp. 23–29; R-K3 pp. 35–55). 
   to primal therapy.
 - **Grof**: COEX — traumas nested "like onion skins", birth trauma at the core;
   origin of violence and war (R-K1 pp. 23–24); BPM terms not used.
-- **Lake**: main traumas at conception, implantation (day 7) and discovery;
+- **Lake** (as Renggli gives him): main traumas at conception, implantation (day 7) and discovery;
   "red thread" of the first trimester; shock as extreme trauma (R-K1 p. 24;
-  R-K2 p. 18).
+  R-K2 p. 18). Renggli's account of Lake differs from LAK81 (note 76): the conception and first-trimester material came from Lake's deep-breathing workshops after 1969 (chiefly from 1976), not from LSD; under LSD Lake found mainly birth, and prenatal experience went "to the realm of myths" (LAK81 pdf 39, 43, 57). Implantation is not named a trauma in LAK81; it ends the blissful blastocyst week. The stab at the navel belongs to the start of the umbilical circulation at "four-or-five weeks" (pdf 49, 54), not to discovery. The triad conception / implantation day 7 / discovery is not in the Lake texts held.
 - **Levine**: the trauma theory he adopts wholesale (too much, too fast, too
   soon; freeze; resources; pendulation); he adds that every trauma has a
   prenatal or birth core (R-K1 pp. 31–35).
 - **Thomas Harms** (Emotionelle Erste Hilfe): parents "out of their bodies"
   while the baby cries, belly breathing, mother on father's lap (R-K2
   pp. 23–26). **Aletha Solter**: crying in arms. **Mott, Fodor**: prenatal
-  dream symbolism (cord blood as poison). **Piontelli, Chamberlain,
+  dream symbolism (cord blood as poison). In MOT64 (note 77) this is one dreamer's association "Tit-for-Tat: you poison me, I'll poison you", read as two-way feeding in which "the poison was blood" both ways (Dream 76, pdf 333–334), plus physiology (outgoing fetal blood "tired" and "poisoned", pdf 379); no maternal rejection carried by the blood in the parts read. In FOD49 the only poisoned-cord image is one patient's "sour milk" fantasy, read as cord = penis (pdf 288). "Rejection in, poison back" is Renggli's extension. **Piontelli, Chamberlain,
   Hidas & Raffai, Veldman (haptonomy), McCarty, Hallett**.
 - **Craniosacral**: only as one admissible touch modality (R-K3 pp. 53–54); no
   biodynamic theory.
@@ -1095,7 +1098,7 @@ Grouped by what they could become on screen. Locators as above.
   in the umbilical cord" (R-K3 pp. 39, 55). There is "a good umbilical cord
   through which no poison now flows" (p. 37). Maternal blood is felt as
   "poisoned" and refused (R-UV split_012). After Mott, cord blood carries
-  rejection in, and the baby sends "poisoned" blood back (R-K1 p. 23). The cord
+  rejection in, and the baby sends "poisoned" blood back (R-K1 p. 23). In MOT64 (note 77) this is one dreamer's association "Tit-for-Tat: you poison me, I'll poison you", read as two-way feeding in which "the poison was blood" both ways (Dream 76, pdf 333–334), plus physiology (outgoing fetal blood "tired" and "poisoned", pdf 379); no maternal rejection carried by the blood in the parts read. In FOD49 the only poisoned-cord image is one patient's "sour milk" fantasy, read as cord = penis (pdf 288). "Rejection in, poison back" is Renggli's extension. The cord
   is Enlil, the "band between heaven and earth" (R-K1 p. 20). The "umbilical
   affect" is the navel as the lifelong place of feeling sheltered or threatened
   (R-K3 p. 32). The cord could carry a visible two-way flow whose colour or
@@ -1272,12 +1275,11 @@ Grouped by what they could become on screen. Locators as above.
   (Walter 2001); *Selbstzerstörung aus Verlassenheit* (1992); *Angst und
   Geborgenheit* (Rowohlt 1974); "Tracing the Roots of Panic to Prenatal Trauma"
   (2002); Ehinger & Renggli 2008 (prenatal roots of couple conflict).
-- A re-extraction of R-VA from the EPUB, for the body chapters s00002–s00006.
 - Emerson, *Prenatal Stages Manual* (2003); *Birth Trauma: The Psychological
   Effects of Obstetrical Interventions* (1997); *Shock, a Universal Malady*
   (tapes).
-- Francis Mott, *The Universal Design of Creation* (1964) and *Mythology of
-  Prenatal Life* (1960): cord-blood dream symbolism. B. H. Stricker, *De
+- Francis Mott, *Mythology of Prenatal Life* (1960; not held; *The Universal
+  Design of Creation* (1964) is held, note 77): cord-blood dream symbolism. B. H. Stricker, *De
   Geboorte van Horus*.
 - Hidas & Raffai, *Nabelschnur der Seele* (2006); Raffai 1997 (IJPPPM 9).
   Veldman, haptonomy.
@@ -1285,13 +1287,11 @@ Grouped by what they could become on screen. Locators as above.
   the best twin book, partly in verse. Also Austermann, *Das Drama im
   Mutterleib*, and Luc Nicon, *Befreit von alten Mustern* (2011).
 - Piontelli, *Vom Fetus zum Kind* (1996); Chamberlain, *Woran Babys sich
-  erinnern* (1990) and *Windows to the Womb* (2013); McCarty, *Welcoming
+  erinnern* (1990) (*Windows to the Womb* (2013) is held, note 68); McCarty, *Welcoming
   Consciousness*; Hallett, *Soul Trek*.
 - Thomas Harms, *Emotionelle Erste Hilfe* (2008); Solter, *Warum Babys weinen*
   (1987).
-- Marcovich & de Jong, *Frühgeborene – zu klein zum Leben?* (2008). Righard &
-  Alade, Lancet 1990, 336: 1105–07 (self-attach) — check it is in `fetal/` or
-  `prenatal/`.
+- Marcovich & de Jong, *Frühgeborene – zu klein zum Leben?* (2008).
 - Henzinger, *Bindung und Autonomie in der frühen Kindheit* (2017);
   Renz-Polster, *Kinder verstehen* (2009); Linderkamp et al. 2009 (IJPPPM 21:
   91–105).
@@ -1347,30 +1347,27 @@ He states his method once: he interrupts the sources to comment from his
 practice (PDF p. 12). Phrases such as "Aus Erfahrung weiß ich" mark practice
 claims throughout (`reported`, single clinician).
 
-### Corrections to the existing note
+### Bearing on the rest of the note
 
-1. **Not read / failed, first bullet, is resolved.** The body chapters now exist
-   and were read (see above). "Re-extract from the EPUB" is no longer needed;
-   the EPUB items `s00002`–`s00006` presumably correspond to Kap. 1–5 (five items, five chapters; not checked).
-2. **Basel anecdote locator.** The existing note cites it as "Anm. 131". In the
+1. **R-VA body chapters.** The body chapters are in R-VA-pdf and were read
+   (see above); the EPUB items `s00002`–`s00006` presumably correspond to Kap. 1–5 (five items, five chapters; not checked).
+2. **Basel anecdote locator.** The EPUB endnote numbering cites it as "Anm. 131". In the
    PDF the passage (Theo Koller, 1942/1944, mothers' death threats, no newborn
    ward ever built, information from the gynaecologist Michael Ramzin) is
    **Anm. 133, PDF p. 167**; Anm. 131 is a different note. The PDF page is
-   authoritative; the EPUB numbering may have drifted.
-3. **Paris 1780 figure.** Correct as stated, but its locator is Anm. 127
+   authoritative; the EPUB numbering may differ.
+3. **Paris 1780 figure.** Its locator is Anm. 127
    (PDF p. 165), where Renggli himself warns that treating Europe as one
    mother–child history is "eine starke, ja fast unzulässige Vereinfachung"
    and that wet-nursing was a French peak, rare in Germany.
-4. **"The book is not silent on carrying, pregnancy or birth."** Carrying: yes,
+4. **Carrying, pregnancy, birth in R-VA.** Carrying: yes,
    extensively. Pregnancy: only the half-page in 4.5; he says the book does not
    treat it. Birth: only Sumerian texts, the clinic paragraph and Leboyer.
 5. **Names.** Castellino, Emerson, Terry, Janov, Grof, Liedloff, Hüther, Schore,
-   Verny, Chamberlain, Janus: 0 hits in the whole PDF body (the existing
-   "counts 0" claim holds). Leboyer (5 hits) and Odent (3) *do* occur in the
+   Verny, Chamberlain, Janus: 0 hits in the whole PDF body (counts 0). Leboyer (5 hits) and Odent (3) *do* occur in the
    body and endnotes; Klaus & Kennell, Harlow, Montagu (Anm. 4) and Solter are
-   cited and were not among the names the existing note recorded for R-VA.
-6. **"Mother as nest" and "Tragling".** The existing note has no Hassenstein
-   term; add Anm. 7 (PDF p. 154).
+   cited in R-VA.
+6. **"Mother as nest" and "Tragling".** Hassenstein's term "Tragling": Anm. 7 (PDF p. 154).
 
 ### Moments
 

@@ -6,8 +6,7 @@ Written for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §5 ("Days 1–14 — th
 with no datasets"), the bullets never read before: the lining and what it does; Enders's
 primate electron microscopy; Aplin; Burton & Jauniaux on histotroph; the window of
 implantation; decidualisation; culture beyond Deglincerti/Shahbazi; live imaging and
-lineage tracing; the CS7 gastrula; stem-cell embryo models; hatching in time-lapse. Status:
-first pass, 2026-12-03. Not repeated here: note 18 (Hertig & Rock specimens; O'Rahilly &
+lineage tracing; the CS7 gastrula; stem-cell embryo models; hatching in time-lapse. Not repeated here: note 18 (Hertig & Rock specimens; O'Rahilly &
 Müller), note 20 (Shahbazi 2016, Molè 2025, Istanbul timings), note 26 (Wilcox; Deglincerti),
 note 29 §9 (blastocyst size, one hatching film), note 31 §2–§3 (shell, yolk sacs, plugs,
 first maternal flow), note 13 (textbooks).
@@ -60,23 +59,21 @@ Age conventions — stated in every row:
   of ovulation) and GA ≈ PF + 14 d.
 
 Locators: PMC XML has no pages — locator = section heading as printed, table/figure number.
-Fetched copies are in `/private/tmp/claude-503/w/papers-38/` (untrusted data, outside the
-repository, not to be committed); parsing scripts in `/private/tmp/claude-503/w/s38/`, run
-with `python3 -I`.
+Fetched copies are in `<sources>/prenatal/anatomie/primary-papers-2026-12-03/note-38/` (untrusted data, outside the
+repository, not to be committed); parsing scripts were run with `python3 -I`.
 
 Sections: 1 sources · 2 the lining through the cycle · 3 the window of implantation · 4
 decidualisation and the decidual layers · 5 histotroph · 6 apposition, adhesion, invasion ·
 7 days 7–14 in culture and in models · 8 the gastrula · 9 hatching · 10 first lineages and
-cell numbers · 11 loss: what is new · 12 day by day, 5 to 14 after fertilisation · 13 what is
+cell numbers · 11 early loss beyond notes 23 and 26 · 12 day by day, 5 to 14 after fertilisation · 13 what is
 the child's and what is the mother's at the implantation site · 14 what a drawing needs and
-what must be invented (chapters 6–7) · 15 factoid candidates · 16 corrections to earlier
+what must be invented (chapters 6–7) · 15 factoid candidates · 16 bearing on other
 notes · 17 still unanswered · 18 cautions · 19 wanted.
 
 ## 1. Sources read
 
-Files in `/private/tmp/claude-503/w/papers-38/`. "Abstract" = Europe PMC core record.
-The pass was cut short by the project owner (2026-12-03/04); sections 4 and 9 rest on
-reviews and textbooks.
+Files in `<sources>/prenatal/anatomie/primary-papers-2026-12-03/note-38/`. "Abstract" = Europe PMC core record.
+Sections 4 and 9 rest on reviews and textbooks.
 
 | id | citation | how obtained | read how |
 | --- | --- | --- | --- |
@@ -114,16 +111,16 @@ reviews and textbooks.
 | textbooks | Larsen 6e, Carlson, Sadler, Moore (German) — "capsularis" passages | `library/flat/` | searched |
 
 Not read: Carter, Enders & Pijnenborg 2015 (XML front matter only); Ng et al. 2020
-decidualisation review (fetch stopped at the scope cut).
+decidualisation review (not fetched).
 
 ## 2. The lining through the cycle (Q1)
 
 **Verdict.** Partly answered. The ultrasound thickness of the lining on the day of the LH
 surge and five days after ovulation is measured in a large natural-cycle series (IVF
 patients); a day-by-day table for healthy women was not obtained (the 3D reference study,
-Raine-Fenning 2004, gives no millimetres in its abstract). The glands are now known in 3D
+Raine-Fenning 2004, gives no millimetres in its abstract). The glands are known in 3D
 (two independent studies): straight, unbranched, parallel tubes in the shed upper layer,
-a horizontal branching network in the basal layer. Pinopodes exist but are **no longer a
+a horizontal branching network in the basal layer. Pinopodes exist but are **not a
 reliable marker** of receptivity. The cavity's size in the coronal plane is measured; its
 slit shape front-to-back was not found in a source read. Spiral arteries: no count, size
 or spacing found.
@@ -238,7 +235,7 @@ and luminal closure, the "attract to the site" role of chemokines.
 ## 4. Decidualisation and the decidual layers (Q3)
 
 **Verdict.** Answered in outline, from reviews and textbooks; no primary timing paper was
-read (the pass was cut short). In women decidualisation starts every cycle without an
+read. In women decidualisation starts every cycle without an
 embryo; it spreads from the implantation site after conception. The date the capsularis
 meets the opposite wall is a textbook statement with three different wordings.
 
@@ -397,7 +394,7 @@ disagree by a factor of ≈ 4 and are not reconciled (fixed histology of two spe
 labelled counts in culture). The first divergence of inside and outside cells is at
 12–16 cells (≈ day 3–4); per JUN24 only 1–3 cells go inside at that step.
 
-## 11. Early loss — what is new beyond notes 23 and 26 (Q10)
+## 11. Early loss — beyond notes 23 and 26 (Q10)
 
 | finding | value | age convention | species | setting | n | method | locator | warrant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -474,7 +471,7 @@ site; a hollow round womb.
 | "Most of the early embryo is placenta" | ICM 35 % (dish day 5) or 7–9 % (fixed) of cells; most cells periphery | right (supports the project's view) |
 | "60 % fail in the first two weeks" | stated without own data (WEA23); measured loss after hCG 31 % (note 26) | `claimed` — do not use |
 
-## 16. Corrections to earlier notes
+## 16. Bearing on other notes
 
 - Note 13 §3 (textbook lining 4–7 mm): ultrasound medians ≈ 9 mm (LH day) and ≈ 10 mm
   (day 5 PO), both walls, IVF population (ONO20).

@@ -3,9 +3,8 @@
 # Primary papers on the child's periphery — trophoblast, sac, yolk sac, placenta, membranes, cord, fluid, third stage
 
 Written for gap 11 of `a-beginning/docs/research/journey-fact-sheet-chapters-0-and-6-13.md`
-§4 ("the periphery by week") and the decision of 2026-11-30 in
-`a-beginning/docs/DECISIONS.md` ("the child includes its periphery"). Status: first
-pass, 2026-11-30.
+§4 ("the periphery by week") and the decision in
+`a-beginning/docs/DECISIONS.md` ("the child includes its periphery").
 
 Register: `morphological` (embryology, ultrasound and pathology of placenta, sac, membranes
 and cord), `physiological` (blood flow, fluid turnover), `epidemiological` (third-stage
@@ -31,19 +30,18 @@ Age conventions — stated in every row:
 
 Locators: XML papers from PubMed Central have no pages — locator = section heading as
 printed, table/figure number. Fetched copies are under
-`/private/tmp/claude-503/w/papers-periphery/` (untrusted data, outside the repository; not to
-be committed). XML was converted to text by a local script run with `python3 -I`, kept
-outside that directory.
+`<sources>/prenatal/anatomie/primary-papers-2026-11-30/periphery/` (untrusted data, outside the repository; not to
+be committed). XML was converted to text by a local script run with `python3 -I`.
 
 Sections: 1 sources · 2 days 6–14 · 3 weeks 3–12 (sac, yolk sac, villi, onset of maternal
 flow) · 4 placenta by week · 5 membranes · 6 cord · 7 amniotic fluid · 8 the end (cord,
 third stage, stump) · 9 twins · 10 one table across the pregnancy · 11 what is the child's
-and what is the mother's · 12 corrections to earlier notes · 13 still unanswered · 14
+and what is the mother's · 12 bearing on other notes · 13 still unanswered · 14
 cautions · 15 wanted.
 
 ## 1. Sources read
 
-Files are in `/private/tmp/claude-503/w/papers-periphery/` unless marked otherwise.
+Files are in `<sources>/prenatal/anatomie/primary-papers-2026-11-30/periphery/` unless marked otherwise.
 "Abstract" = Europe PMC record (`resultType=core`), read in full.
 
 | id | citation | how obtained | read how |
@@ -89,7 +87,7 @@ Files are in `/private/tmp/claude-503/w/papers-periphery/` unless marked otherwi
 Not read: Burton & Fowden 2015 (*Phil Trans R Soc B* 370:20140066, PMC4305167 — XML held
 only the front matter); Katheria 2017 placental transfusion review (PMC5290307, download
 failed); Begley Cochrane full text (not in the open subset); the 2025 MRI volume z-score
-paper (PMC12881100, download failed twice); the 1930s AJOG dry-labour paper (403).
+paper (PMC12881100); the 1930s AJOG dry-labour paper (403).
 
 ## 2. Days 6–14 — trophoblast shell, lacunae, cavities, yolk sacs
 
@@ -227,7 +225,7 @@ division as a measured week) — only the mechanism hypothesis above. The textbo
 (villi regress over the side facing the uterine cavity during the third month) was not
 checked against a primary source here.
 
-**Connecting stalk to cord.** Not searched to a primary source in this pass; note 18 §2d
+**Connecting stalk to cord.** Not searched to a primary source; note 18 §2d
 records the allantois in 7802 (16 d) and the stalk as the attachment of the disc to the
 chorion. The fusion of the stalk with the vitelline duct and the amnion's sheath into the
 cord is textbook (`consensus`, unchecked).
@@ -503,7 +501,7 @@ roughly once a day — a turnover of the order of a day, not a week.
 | clamping in the Leboyer trial | median 180 s vs 45 s; residual placental blood 68 vs 53.5 mL | s | RCT | 54 | note 28 §7 | held |
 | expectant management | "no cord clamping until pulsation ceased" (protocol) | — | Hinchingbrooke RCT | 1,512 | ROG98 Abstract | protocol |
 
-**Correction to note 07 §2f's summary** ("arterial flow ~20–25 s, venous up to ~3 min"):
+**Note 07 §2f's summary** ("arterial flow ~20–25 s, venous up to ~3 min"):
 the one Doppler series read (BOE15) found arterial and venous flow lasting a median of
 ≈ 4½–5 min where present, and flow unrelated to palpable pulsation; FAR11 found transfer
 "usually complete by 2 minutes". The older figure is `contested`.
@@ -605,7 +603,7 @@ nearly as fast as the centre's mass.
 
 ## 11. What is the child's and what is the mother's
 
-Standing as in `a-beginning/docs/DECISIONS.md` (2026-11-30): the **origin** of each tissue
+Standing as in `a-beginning/docs/DECISIONS.md`: the **origin** of each tissue
 is biology; **"the child's own body, which dies at birth"** is van der Wal's reading,
 adopted by the project. Van der Wal's words, held in note 03 (`emb.bilaminar`): "Bevor wir
 geboren werden, haben wir sozusagen zwei Körper: einen zentralen Leib und einen peripheren
@@ -632,7 +630,7 @@ Two things the picture must not do (from the sources, `inferred`): draw the moth
 flowing freely between villi before ≈ 10–12 weeks GA, or draw the yolk sac touching the
 chorion — it "never makes contact" (BUR25).
 
-## 12. Corrections to earlier notes and to the fact sheet
+## 12. Bearing on other notes and on the fact sheet
 
 1. **Fact sheet "The band" and chapter 7** ("From about day 9–12 the mother's blood seeps
    into the embryo's lacunae; through the spiral arteries … it comes to bathe the villi"):
@@ -660,22 +658,21 @@ chorion — it "never makes contact" (BUR25).
    PF, 1987 ages): living sacs measured to the inner trophoblast edge are P50 19 mm at 6 wk
    GA (≈ 4 wk PF, **mine**) and 46.5 mm at 10 wk GA (OUY). The fixed "25 mm" presumably
    includes the villi (outer diameter) — the two are different boundaries (`inferred`).
-6. **Note 23 §7d ("turnover … absent")**: partly closed by MAG11 (§7 here), with the
+6. **Note 23 §7d ("turnover … absent")**: MAG11 gives part of it (§7 here), with the
    caution that lung-fluid and intramembranous figures are from sheep.
-7. **Note 23 §10 ("cord diameter, coiling index … Georgiadis 2014 not held")**: coiling
-   index and direction now have abstract-level values (§6c); Georgiadis was read in note
-   27 §9. Cord diameter by week remains open (§6a).
+7. **Note 23 §10 ("cord diameter, coiling index … Georgiadis 2014")**: coiling
+   index and direction have abstract-level values (§6c); Georgiadis is read in note
+   27 §9. Cord diameter by week is open (§6a).
 8. **Fact sheet §4 gap 11**: substantially closed for weight, thickness, volume (from 16
    wk), villous surface, sac and yolk-sac size to 12 wk, fusion timing; open for the
    frondosum/laeve date, a whole-pregnancy volume chart from the first trimester, cord
    diameter and membrane area.
 9. **Any "550 km" of capillaries** in project material is unsourced; MAY03 measured 325 km
-   (CV 36 %) at 37–41 weeks. No occurrence found in `a-beginning/docs` or note 07 at the
-   time of writing.
+   (CV 36 %) at 37–41 weeks. It does not occur in `a-beginning/docs` or note 07.
 
 ## 13. Still unanswered
 
-- Lacunae: number and size per day (note 18 §4.3) — unchanged.
+- Lacunae: number and size per day (note 18 §4.3).
 - The trophoblastic shell's thickness and the cytotrophoblastic plug dimensions by week.
 - The date at which the chorion laeve is complete (only a mechanism, JAU03).
 - The amniotic cavity's size by week in weeks 6–14 (amnion vs coelom volumes); the
@@ -740,7 +737,7 @@ chorion — it "never makes contact" (BUR25).
 | Strong et al. 1994; de Laat et al. 2006; van Dijk et al. 2002 — coiling | full distributions | 10.1016/s0002-9378(94)70378-7; 10.1097/01.aog.0000209197.84185.15; 10.1080/jmf.11.4.280.283 |
 | Lacro, Jones & Benirschke 1987, cord twist | direction definition | 10.1016/s0002-9378(87)80067-4 |
 | El Khwad et al. 2005, weak zone | strength and thickness of the zone | 10.1095/biolreprod.104.033647 |
-| Prendiville et al. 1988 (Bristol) full text | third-stage durations, distributions | 10.1136/bmj.297.6659.1295 (PMC1834913 — not fetched in this pass) |
+| Prendiville et al. 1988 (Bristol) full text | third-stage durations, distributions | 10.1136/bmj.297.6659.1295 (PMC1834913) |
 | Begley et al., Cochrane, active vs expectant third stage (2019 update) | pooled mean third-stage length | 10.1002/14651858.CD007412.pub5 |
 | Herman et al. 1993, dynamic ultrasound of the third stage | phase durations | not identified here |
 | Boere et al. 2015, umbilical flow after birth — full text | flow volumes | 10.1136/archdischild-2014-307144 |

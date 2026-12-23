@@ -4,7 +4,7 @@
 
 Scope: 172 files of the *International Journal of Prenatal and Perinatal
 Psychology and Medicine*, vols. 11/3 (1999) to 14/3-4 (2002) and 20/1-2
-(2008) to 21/3-4 (2009), in the part-3 list of 2026-12-21. Full texts from
+(2008) to 21/3-4 (2009), in the part-3 list. Full texts from
 the publisher's free PDFs, in `../../library/extracted/ijpppm/` and
 `../../library/flat/ijpppm/`. Note 06 had this journal only as abstract stubs;
 this note reports what the full texts add. Parts 1 and 2 are notes 60 and 61.
@@ -60,7 +60,7 @@ page.
 | 12_2_Reron, 14_3-4_Reron | hypothyroidism hearing; infection and premature labour | 18 / 18 kB | triage |
 | 12_4_Negri | Negri, Foetal Life and the Cerebral Palsied Child (twins on ultrasound), 12/4 557–568 | 38 kB | sections |
 | 20_1-2_Moscow2007 | House (ed.), Moscow 2007 congress summaries | 128 kB | searched |
-| 20_3-4_CongressReport | ISPPM congress report 2008 | 37 kB | **failed** (font-garbled) |
+| 20_3-4_CongressReport | ISPPM congress report 2008 | 37 kB | font-garbled; read from the OCR copies in note 81 |
 | 11_3_Raffai, 13_1-2_Hidas, 21_3-4_Schroth | Bindungsanalyse: Raffai 1999, Hidas 2001, Schroth 2009 | 41 / 22 / 16 kB | sections / sections / full |
 | 12_3_Righetti | Righetti, prenatal ego states (slides, fetal heart rate), 12/3 431–442 | 29 kB | full |
 | 12_3_Teichman | Teichman & Koren, unmarried pregnant adolescents, 12/3 467–478 | 37 kB | sections |
@@ -131,13 +131,14 @@ Already covered elsewhere, not re-read: Renggli 12/2, 13/3-4, 21/3-4 (note
 and DE (note 46).
 
 Count: 172 files; about 105 read in some depth (full, sections or
-searched), about 45 triaged, 14 skipped as German or English twins of a
-paper read in the other language or as covered by another note, 1 failed.
+searched), about 45 triaged (the congress report is read in note 81), 14 skipped as German or English twins of a
+paper read in the other language or as covered by another note.
 
 ## Not read / failed
 
-- **PP_20_3-4_CongressReport** — font-garbled extraction, about 43 readable
-  words in 35 kB. Needs OCR before anything can be said about it.
+- **PP_20_3-4_CongressReport** and its German twin — font-garbled
+  extractions; the OCR copies `ijpppm/PP_20_3-4_CongressReport_OCR.txt` and
+  `ijpppm/PP_20_3-4_KongressBericht_OCR.txt` are read in note 81.
 - **Scrambled tables** whose cell values cannot be assigned without the
   PDF: Wegener 12/4 table 1 (numbers taken from the running text instead);
   Eichenberger's intake table; Demetrovics tables 1–4; Lazarev's results
@@ -282,7 +283,7 @@ the laboratory conception in this part of the corpus. `psychological`,
   miscarriage clinic finding that "the chances of a woman carrying the child
   to term increase by more intensive accompaniment/supportive care from 30%
   to over 70%" (21_1-2_Linder1 p3, printed 57; Stray-Pedersen 1984, Liddell
-  1991, Clifford 1997 — not held, check the primary). `empirical-psych`,
+  1991, Clifford 1997 — the primaries are held, note 70). `empirical-psych`,
   `reported`.
 - Raffai 1999 tells of a mother whose identical twin died "in der Zeit der
   fünften bis sechsten Woche" (11_3_Raffai p6, printed 358) — the author's
@@ -402,7 +403,7 @@ the authors' own papers "in press" and are kept out.
   not used).
 - House 2009 relays Yehuda et al. 2005: children who were in the third
   trimester on 11 September 2001 were more stressed than those exposed
-  earlier (21_3-4_House p6, printed 167) — cite the original, not House.
+  earlier (21_3-4_House p6, printed 167) — cite the original (held, note 70), not House.
 - Stulz-Koller 2002 (child psychiatrist, Zürich; play therapy with a
   craniosacral co-therapist). Leo, three, born to a mother using hard drugs,
   treated for withdrawal after birth, in a children's home from nine
@@ -568,7 +569,7 @@ gestational weeks.
 - Blazy 2008 relays a Norwegian registry (about 400,000 people born
   1967–2004): "the risk of a birth in breech presentation is the double if
   one of the parents has been born that way" (20_1-2_Blazy_E p6, printed 17;
-  = Nordtveit et al., BMJ 2008, not held). `empirical-psych`, `reported`
+  = Nordtveit et al., BMJ 2008, held, note 70). `empirical-psych`, `reported`
   second-hand.
 - Plothe 2009 (osteopath's hypothesis paper): only the borrowed facts hold
   — e.g. maternal oxytocin is raised in the hour after a vaginal birth with
@@ -789,21 +790,14 @@ you probably want to be closer to your mama, to the voice, right? Another,
   hypothesis; Lake used recorded scripts; Unfried's T. may have known his
   birth mode; PAM questions name the stage (note 60). Voices from these
   settings are statements about inner images.
-- **Second-hand facts to check before use:** Nordtveit 2008 (breech in
-  families), Markert (HLA-G), Stray-Pedersen 1984 (supportive care after
-  recurrent miscarriage), Yehuda 2005, Varendi 1986 (23 of 30 newborns
+- **Second-hand facts to check before use:** Markert (HLA-G), Varendi 1986 (23 of 30 newborns
   chose the breast treated with amniotic fluid; via Adamson-Macedo p10,
   printed 24), Klaus 1975 eye-contact figures (via Demetrovics).
 
 ## Leads (cited there, not held)
 
-- Nordtveit TI et al. 2008, breech presentation across generations (BMJ).
-- Stray-Pedersen B & S 1984; Liddell 1991; Clifford 1997 — supportive care
-  in recurrent miscarriage.
-- Yehuda R et al. 2005, maternal PTSD after 11 September and infant cortisol.
 - Kisilevsky BS et al. 1992, vibroacoustic responses 26–36 weeks.
 - Freeman 1987 (the father's kicking game; via Chamberlain).
-- Varendi H, Porter RH, Winberg J 1996 (amniotic-fluid odour and the breast).
 - Tessier R et al. 1998 (kangaroo mothers: competent and isolated).
 - Giannakoulopoulos X et al. 1994 (fetal hormonal response to needling).
 - Condon JT 1985 (minimal prenatal attachment in 10–15 %).
@@ -814,7 +808,7 @@ you probably want to be closer to your mama, to the voice, right? Another,
 
 ## Candidates for A Beginning
 
-Checked on 2026-12-21 against `a-beginning/src/data/{voices,factoids,hard,
+Checked against `a-beginning/src/data/{voices,factoids,hard,
 reflection,forces}.js`, the scene files, and notes 01–61 (searches for the
 author names, for Ammensprache, Christmas/Weihnacht, Prestige, retrieval,
 Höhle, Fühler, verreist, Schatzi, killer, HLA, Stray, recurrent, scent,
@@ -1088,15 +1082,15 @@ them.
 
     — 21_1-2_Linder1, p3 (printed 57); en; `empirical-psych`, `reported`
     (relayed from Stray-Pedersen 1984, Liddell 1991, Clifford 1997, women
-    after recurrent miscarriage; not held). Adds: a number for what support
-    does after repeated loss. Check the primary before showing it.
+    after recurrent miscarriage; primaries held, note 70). Adds: a number for what support
+    does after repeated loss. Check the primary (note 70) before showing it.
 
 24. **Chapter 12 · `birth.complications` (hard.stage2.breech) · fact (second-hand).**
     > They found out that the risk of a birth in breech presentation is the double if one of the parents has been born that way.
 
     — 20_1-2_Blazy_E, p6 (printed 17); en; `empirical-psych`, `reported`
     (a Norwegian registry of about 400,000 people born 1967–2004, relayed
-    from the press; = Nordtveit et al. 2008, not held). Adds: the breech
+    from the press; = Nordtveit et al. 2008, held, note 70). Adds: the breech
     entry says "No measured rate is held"; this is a measured family pattern.
     Check the primary before showing it.
 

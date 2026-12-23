@@ -2,9 +2,8 @@
 
 # Höppner, *Life as a Verb* (2025): what the journey can use, by chapter, against note 45
 
-Written for the owner's request of 2026-12-06: "mine for anatomy details/forces; note that we're not an anatomy
-atlas, so if you don't find anything relevant to the journey, that's fine." Reading pass, 2026-12-06. Nothing in
-the prototype was changed.
+Written for the owner's request: "mine for anatomy details/forces; note that we're not an anatomy
+atlas, so if you don't find anything relevant to the journey, that's fine."
 
 ## Register and warrant (read this first)
 
@@ -392,10 +391,16 @@ to note 45** (repeats / adds / own / contradicts) · **proposal**.
   — Fig. 11.7 legend, PDF p. 124 / printed p. 125, L7071–7072
 - **Relation:** **adds** a visible detail under A34 (brain grows against dural bands, drawn as `force.A34`). It
   repeats A25 (vessels restrain the brain) at a finer scale. The source is a Blechschmidt reconstruction of a
-  fixed specimen, held here only as Höppner's redrawing.
+  fixed specimen (plate 26 of Blechschmidt 1963, note 79).
 - **Proposal:** c10, head in side view, later stages. Optionally, a few fine vessels drawn **in the creases
-  between the brain bulges** rather than over them. No arrow. Check against a held atlas (England, Gasser) before
-  drawing; Höppner's figure was not viewed.
+  between the brain bulges** rather than over them. No arrow. Check against plate 26 of Blechschmidt 1963 (note 79)
+  and a held atlas (England, Gasser) before drawing; Höppner's figure was not viewed.
+- **Source plate (note 79):** printed p. 53 of Blechschmidt 1963 is plate 26 (pdf p. 71): a 10 mm
+  embryo ("Mitte des 2. Monats"), left lateral view, with vessels over head and
+  trunk (legend, pdf p. 70: Plexus venosus mesencephalicus, A. chorioidea, V.
+  praeotica, V. capitis, A. cerebri anterior — vessels on the brain
+  vesicles). The word "dura" does not occur in BLE63 (0 hits): "before the dura
+  girdles develop" is Höppner's comment, not the plate's. 
 
 ### H11 — Arm and leg turn in opposite senses around their vessels (c10)
 

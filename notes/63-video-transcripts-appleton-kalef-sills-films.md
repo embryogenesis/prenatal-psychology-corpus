@@ -1,12 +1,11 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 
-# Video talks and films, transcribed December 2026
+# Video talks and films: speech-to-text transcripts (Appleton, Kalef, Sills, Harms, Verny and others)
 
-Reading pass of 2026-12-21 over the speech-to-text transcripts `library/extracted/doku/stt_*.txt` made on 2026-12-19
-(`CATALOG.md` §9, row "Transcribed 2026-12-19 … not yet read"). Only this file was changed. The ids below belong to this
-note.
+Reading of the speech-to-text transcripts `library/extracted/doku/stt_*.txt` (`CATALOG.md` §9). The ids below belong to
+this note.
 
-**About the quotations.** Every quotation is from a machine transcript (STT). The 2026-12-19 set labels each turn
+**About the quotations.** Every quotation is from a machine transcript (STT). The set labels each turn
 "Speaker N:", and the labels also sit inside the flat files. A phrase that crosses a turn or a line therefore cannot be
 found as one string with `flatgrep.py`. Each quotation below was checked line by line against the extracted file, and
 its segments against `library/flat/doku/<name>.flat.txt`; all 46 flat copies are present. Where a quotation joins lines
@@ -14,7 +13,7 @@ or drops a label, it says so. Locator `L<n>` is the line in the extracted file w
 have no timestamps.
 
 **Method.** Six reading sub-agents (Sonnet), working to one binding brief, divided the 31 files. Every quotation used
-here was checked again in this session against the extracted files.
+here was checked against the extracted files.
 
 ## Sources read
 
@@ -60,13 +59,13 @@ is therefore very probably Harms. Quotations from that footage are cited to CBC 
 
 ## Not read / failed
 
-- **Already covered (not read again):** the fifteen transcripts of 2026-11-29: White 01–03, Terry ×4, Käppeli ×4,
+- **Already covered (not read again):** the fifteen earlier transcripts: White 01–03, Terry ×4, Käppeli ×4,
   Castellino *Two Layers of Support*, the Mary Jackson interview, and Sills 3–4. All are in note 10, and some are used
   again in notes 44, 46 and 48. The Hidas memorial (HD) was read as subtitles in note 09. It was read here again because
   this STT is a separate transcription; see HD.
-- **Count.** `CATALOG.md` §9 speaks of 35 videos transcribed on 2026-12-19. Only 31 `stt_` files carry that date (46 in
-  all, less 15 from 2026-11-29). The other four were not found under `doku/`. They may be the Petruk film (no sound),
-  Terry's 2026 series (which came with subtitles, `video_0N_-_*`), or files not yet copied.
+- **Count.** `CATALOG.md` §9 counts 35 videos. Of the 46 `stt_` files under `doku/`, 31 belong to this set (the other 15 are
+  the earlier transcripts above). The other four are not under `doku/`. They may be the Petruk film (no sound),
+  Terry's 2026 series (which has subtitles, `video_0N_-_*`), or files not copied.
 - **OG failed.** The audio is mostly Japanese, and the STT ran as English, giving romanised nonsense (L9–220). Only two
   short English clip lines (L1–8) are legible, and they cannot be attributed. The film needs a new transcription with
   the language set to Japanese.
@@ -311,7 +310,7 @@ Neither figure has a source.
 
 ### AP: Matthew Appleton, "Every Baby Has a Story to Tell"
 
-Appleton speaks first-hand here; until now he was in the corpus only through note 48 (via Harms 2016) and podcast 049
+Appleton speaks first-hand here; elsewhere in the corpus he appears only through note 48 (via Harms 2016) and podcast 049
 (note 46). Register `psychological`; `reported` for clips and clients, `claimed` for readings.
 
 **`post.crying`.** He names three kinds of crying: present-moment needs, memory crying, and "dissonance crying"
@@ -668,7 +667,6 @@ caught and brought up into eye contact, L890–908), creative opposition, and pr
 - Appleton, *Transitions to Wholeness* (AP L787).
 - The films themselves, to be watched: *All My Babies* (1953), *Cry Baby Cry* (2017), *The Healing of Birth*,
   *Birth As We Know It* (2006), *Babies* (2010); *Smiles from the Womb* needs a Japanese transcription.
-- Verny, *The Embodied Mind* (VE).
 
 ## Candidates for A Beginning
 

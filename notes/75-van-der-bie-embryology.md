@@ -2,7 +2,7 @@
 
 # Van der Bie, *Embryology* (Louis Bolk Institute 2001) — the four phases of the first month, read phenomenologically
 
-Read 2026-12-22. The book is a 60-page module, converted from an ebook into
+The book is a 60-page module, converted from an ebook; the text is in
 `../../library/extracted/steiner/` and `flat/steiner/`. The text layer has no
 form feeds, so there are no pdf pages: the locator is the section number and
 heading of the book (e.g. `§3.1.8 "The development of twins"`), as listed in
@@ -16,7 +16,7 @@ contiguous in the flat file. Every quotation was confirmed with `flatgrep.py`.
 | id | author, title, year | file | size | read how |
 | --- | --- | --- | --- | --- |
 | VDB | Guus van der Bie, *Embryology: Early development from a phenomenological point of view*, Bolk's Companions for the Study of Medicine, publication GVO 01, Louis Bolk Instituut, Driebergen 2001 (reprint 2011), tr. Christa van Tellingen and Sherry Wildfeuer, ISBN 90-74021-29-8 | `steiner/vanderbie-2001-embryology.txt` | 78 kB | **full**, every section from the preface to the literature list and the back-cover blurbs |
-| SAD | T. W. Sadler, *Langman's Medical Embryology*, 15th ed., Wolters Kluwer 2023 (as in notes 13 and 36) | `morph/sadler.txt` | — | searched: "hydatidiform mole" (one passage, pdf p. 80, printed p. 58), for the correction in §"Corrections" |
+| SAD | T. W. Sadler, *Langman's Medical Embryology*, 15th ed., Wolters Kluwer 2023 (as in notes 13 and 36) | `morph/sadler.txt` | — | searched: "hydatidiform mole" (one passage, pdf p. 80, printed p. 58), for the hydatidiform-mole finding in "Bearing on other notes" |
 
 ## Not read / failed
 
@@ -115,7 +115,7 @@ week, the centre–periphery rhythm and uprightness are already here in 2001.
   substances"; the zona then becomes "impermeable", sealing the zygote off.
   Sex is determined at fertilisation. `morphological`; the membrane point is
   `measured`, the nuclear fusion `refuted` for humans, the impermeable zona
-  `contested` (see Corrections).
+  `contested` (see Bearing on other notes).
 - Reading: the zygote is "a self contained organism", where the oocyte was
   open to its surroundings (§3.2.1). `biokinetic` / `claimed`.
 
@@ -138,7 +138,7 @@ week, the centre–periphery rhythm and uprightness are already here in 2001.
   reaches the 16-cell stage"; the overall size does not change (§3.1.4).
   Compaction "About four days after fertilization"; peripheral cells become
   trophoblast, inner cells embryoblast (§3.1.5). `morphological` /
-  `measured` (size; compaction timing slightly late, see Corrections).
+  `measured` (size; compaction timing slightly late, see Bearing on other notes).
 - Says, comparative: embryopause (deer, kangaroo) — "In humans this
   phenomenon has not been observed" (§3.1.6). The fertilisation-to-
   implantation phase lasts "about one week (4 – 7 days)" in all viviparous
@@ -179,7 +179,7 @@ week, the centre–periphery rhythm and uprightness are already here in 2001.
   "nearly 99%" of twins form by then (Fig. 3.4, after Langman 1973); later
   splitting carries a very high risk of fatal development. `morphological` /
   `measured` for the twin timing (consistent with the textbooks, see
-  Corrections); "cloning only at this stage" `refuted`.
+  Bearing on other notes); "cloning only at this stage" `refuted`.
 - Reading: the morula, even one morula cell, has "the capacity for
   determining the physical development of an individual organism"; after the
   blastula "the phase during which the basis for autonomous biological
@@ -214,7 +214,7 @@ week, the centre–periphery rhythm and uprightness are already here in 2001.
   "tendency to be limitless"; the week-2 conceptus is alive as a germinating
   plant is alive (§4.1.3, §4.2). `biokinetic` / `claimed`. If the
   trophoblast's outward growth does not stop, the result is a hydatidiform
-  mole (§8.2.3) — `refuted` as a cause (see Corrections).
+  mole (§8.2.3) — `refuted` as a cause (see Bearing on other notes).
 - No crisis, no loss figure, no "two bodies": van der Wal's "Nidation …
   Bruch", "Krise", "30–40 %" and "zwei Körper" (note 03 lines 353–410) have no
   counterpart here (0 hits for "crisis", "two bodies", "peripheral body").
@@ -332,35 +332,34 @@ week, the centre–periphery rhythm and uprightness are already here in 2001.
 
 — VDB, §9.1 "Phases of development"; `biokinetic`, `claimed`
 
-## Corrections and confirmations against earlier notes
+## Bearing on other notes
 
 Seam first: VDB's §x.1 "Morphology" sections relay Langman (1973/1995);
 checking them against the 2020s textbooks held (notes 12, 13, 36) checks
 Langman as he read it, not his phenomenology.
 
-| claim (VDB) | earlier note, line | verdict |
+| claim (VDB) | other note, line | finding |
 | --- | --- | --- |
-| The book itself is listed as not held | note 03, line 803 (Leads); `catalog/WANTED.md` line 66 | **resolved**: now held and read in full |
-| First phase "about one week (4 – 7 days)" in all viviparous animals, mice to elephants (§3.1.7) | note 03, lines 311–315 and 754–755 (van der Wal: 4–10 days; "always one week" called "internally strained") | **confirms the provenance**: the "one week in all mammals" law is already in VDB 2001, before the joint texts W11/W13; VDB's span (4–7 d) is narrower than van der Wal's (4–10 d). The same strain holds: he "corrects for embryopause" to keep the law. |
-| Twinning ends at the blastula, "nearly 99%" by then (§3.1.8) | note 13, lines 313–321 (MOO: ≈35 % of monozygotic twins split during cleavage, ≈65 % at the inner cell mass "am Ende der ersten Entwicklungswoche"; later splits give mono-amniotic and conjoined twins) | **confirms** the textbook timing. Against **note 03, lines 289, 409, 443, 751–752** (van der Wal: "noch nicht individualisiert" until the end of week 3 because it can still twin): the co-authors disagree; the textbooks side with VDB for almost all twins and with van der Wal only for the rare late splits. |
-| "Cloning … can take place only at this stage" (§3.1.8) | no note | **refuted** by somatic-cell nuclear transfer from adult cells (Dolly, 1996–97). General knowledge; no source for it is held in the library — flag before use. |
-| Freezing is possible only at the morula stage (§3.2.2) | note 33, lines 409 (ESHRE: vitrification recommended for oocytes, pronuclear and cleavage embryos, blastocysts) and 357 (Europe 2019: 79.1 % of frozen transfers at the blastocyst stage) | **refuted** as a statement of practice; his "artificial embryopause" reading (note 03, line 310: van der Wal's "a morula can be frozen where an egg could not") rests on it — and eggs are now routinely frozen too. |
-| Fusion of "the nucleotic substances" / "of the cytoplasm and nuclei" (§3.1.2, §3.2.1) | note 07, line 443; note 12, line 170 (pronuclei do not fuse; envelopes break down, chromosomes meet on the first spindle) | **corrected** by both notes; VDB is a further instance of the old story (and a later one than the site cites, see Candidates 1). |
-| Oocyte membrane never broken (§3.1.2, after Langman) | note 07, line 442; note 03, lines 143 and 740–745 | **confirms** for the oolemma; same caveat as for van der Wal: says nothing about the zona, which is penetrated. VDB is a source of van der Wal's "Die Kontinuität der Eizellemembran ist niemals unterbrochen" (W09 2002–05, later). |
-| Zona becomes "impermeable", separating the zygote "physically and physiologically" (§3.1.3) | note 12, §2.9 (zona) and note 07, line 437 (the zona reaction bars further sperm) | **overstated**: the textbooks describe a block to sperm, not an impermeable wall; embryos in a dish take up nutrients from the medium through the zona (`inferred`). |
-| Both gametes live "one or two more days" (§2.1.2) | note 12, lines 141 (egg: ~12–24 h; MOO "nach 24 Stunden kann eine Eizelle nicht mehr befruchtet werden") and 164 (sperm: 1–3 d LAR, ~80 h CAR, up to 4 d SIN) | **corrected** both ways: too long for the egg, too short for sperm. |
-| Compaction "About four days after fertilization" (§3.1.5) | note 13, line 108 (from the 8-cell stage, day 3); note 07, line 289 (dish: start of compaction 80.2 h) | **slightly late**: about day 3–3½. |
-| Lacunae meet maternal blood "from about the twelfth day" (§4.1.3) | note 13, lines 115–117 (SAD, LAR: days 10–12; MOO: day 9) | **confirms** (within the textbooks' spread). |
-| Primitive streak shown at the "16th day" (Fig. 5.1) | note 13, lines 120–121 (LAR day 15; SAD 15–16) | **confirms** within a day. |
-| Heart first, angiogenic clusters "on day 17 or 18"; CNS 18 (§5.1.4) | note 13, lines 122–123 (LAR hemangioblasts "about day 17"; neural plate "on day 18"; SAD heart field ≈18 d) | **confirms**. |
-| Somites from day 20 (table: 20–30) | note 13, line 125 (first pair ≈day 20) | **confirms**. |
-| Thyroid begins on day 33 (table) | note 36, line 332 (MOO "Etwa 24 Tage nach der Befruchtung"; ENG day 24–27; LAR/CAR week 4) | **corrected**: about day 24, not 33. Lungs 25, gonads 23, pancreas 30 not checked (note 36 has no rows for them, lines 389–390). |
-| Human unfolding "From the 4th and 5th week" (§6.1.2); the ape/human comparison | note 03, line 510 ("follows Bolk/Verhulst and is `contested`"); note 36, line 137 (LAR, stage 19 ≈day 47: "trunk elongates and straightens") | **confirms the provenance** (VDB Figs. 6.2, 6.3, 7.1 are all "from Verhulst, 1999"); the textbooks put the straightening of the trunk at week 7, two to three weeks later than VDB's start. |
-| Hydatidiform mole = trophoblast growth that "does not come to an end" (§8.2.3) | no note | **refuted** as a cause: SAD p. 58 (pdf p. 80): moles are diploid with an "entire genome" paternal, "most moles arise from fertilization of an oocyte lacking a nucleus" — the fault is genetic and present from fertilisation, not a failure of week-2 dynamics. |
-| Heart arises where blood flow comes to rest (van der Wal) | note 03, lines 430–445 | **not in VDB**: the co-author's 2001 text keeps Langman's heart. The inversion is van der Wal's own (with Steiner, W12 p. 47). |
-| Implantation as crisis, 30–40 % loss, two bodies (van der Wal) | note 03, lines 353–410, 756 | **not in VDB** (0 hits); none of these can be attributed to the 2001 module or to "van der Wal and van der Bie" as a pair. |
+| First phase "about one week (4 – 7 days)" in all viviparous animals, mice to elephants (§3.1.7) | note 03, lines 311–315 and 754–755 (van der Wal: 4–10 days; "always one week" called "internally strained") | The provenance: the "one week in all mammals" law is already in VDB 2001, before the joint texts W11/W13; VDB's span (4–7 d) is narrower than van der Wal's (4–10 d). The same strain holds: he "corrects for embryopause" to keep the law. |
+| Twinning ends at the blastula, "nearly 99%" by then (§3.1.8) | note 13, lines 313–321 (MOO: ≈35 % of monozygotic twins split during cleavage, ≈65 % at the inner cell mass "am Ende der ersten Entwicklungswoche"; later splits give mono-amniotic and conjoined twins) | The textbook timing agrees. Against **note 03, lines 289, 409, 443, 751–752** (van der Wal: "noch nicht individualisiert" until the end of week 3 because it can still twin): the co-authors disagree; the textbooks side with VDB for almost all twins and with van der Wal only for the rare late splits. |
+| "Cloning … can take place only at this stage" (§3.1.8) | no note | Refuted by somatic-cell nuclear transfer from adult cells (Dolly, 1996–97). General knowledge; no source for it is held in the library — flag before use. |
+| Freezing is possible only at the morula stage (§3.2.2) | note 33, lines 409 (ESHRE: vitrification recommended for oocytes, pronuclear and cleavage embryos, blastocysts) and 357 (Europe 2019: 79.1 % of frozen transfers at the blastocyst stage) | Not true as a statement of practice; his "artificial embryopause" reading (note 03, line 310: van der Wal's "a morula can be frozen where an egg could not") rests on it — and eggs are routinely frozen too. |
+| Fusion of "the nucleotic substances" / "of the cytoplasm and nuclei" (§3.1.2, §3.2.1) | note 07, line 443; note 12, line 170 (pronuclei do not fuse; envelopes break down, chromosomes meet on the first spindle) | Both notes give the current account; VDB is a further instance of the old story (and a later one than the site cites, see Candidates 1). |
+| Oocyte membrane never broken (§3.1.2, after Langman) | note 07, line 442; note 03, lines 143 and 740–745 | Holds for the oolemma; same caveat as for van der Wal: says nothing about the zona, which is penetrated. VDB is a source of van der Wal's "Die Kontinuität der Eizellemembran ist niemals unterbrochen" (W09 2002–05, later). |
+| Zona becomes "impermeable", separating the zygote "physically and physiologically" (§3.1.3) | note 12, §2.9 (zona) and note 07, line 437 (the zona reaction bars further sperm) | Overstated: the textbooks describe a block to sperm, not an impermeable wall; embryos in a dish take up nutrients from the medium through the zona (`inferred`). |
+| Both gametes live "one or two more days" (§2.1.2) | note 12, lines 141 (egg: ~12–24 h; MOO "nach 24 Stunden kann eine Eizelle nicht mehr befruchtet werden") and 164 (sperm: 1–3 d LAR, ~80 h CAR, up to 4 d SIN) | Too long for the egg, too short for sperm. |
+| Compaction "About four days after fertilization" (§3.1.5) | note 13, line 108 (from the 8-cell stage, day 3); note 07, line 289 (dish: start of compaction 80.2 h) | Slightly late: compaction is about day 3–3½. |
+| Lacunae meet maternal blood "from about the twelfth day" (§4.1.3) | note 13, lines 115–117 (SAD, LAR: days 10–12; MOO: day 9) | Within the textbooks' spread. |
+| Primitive streak shown at the "16th day" (Fig. 5.1) | note 13, lines 120–121 (LAR day 15; SAD 15–16) | Within a day. |
+| Heart first, angiogenic clusters "on day 17 or 18"; CNS 18 (§5.1.4) | note 13, lines 122–123 (LAR hemangioblasts "about day 17"; neural plate "on day 18"; SAD heart field ≈18 d) | Agrees. |
+| Somites from day 20 (table: 20–30) | note 13, line 125 (first pair ≈day 20) | Agrees. |
+| Thyroid begins on day 33 (table) | note 36, line 332 (MOO "Etwa 24 Tage nach der Befruchtung"; ENG day 24–27; LAR/CAR week 4) | The textbooks give about day 24, not 33. Lungs 25, gonads 23, pancreas 30 not checked (note 36 has no rows for them, lines 389–390). |
+| Human unfolding "From the 4th and 5th week" (§6.1.2); the ape/human comparison | note 03, line 510 ("follows Bolk/Verhulst and is `contested`"); note 36, line 137 (LAR, stage 19 ≈day 47: "trunk elongates and straightens") | The provenance: VDB Figs. 6.2, 6.3, 7.1 are all "from Verhulst, 1999"; the textbooks put the straightening of the trunk at week 7, two to three weeks later than VDB's start. |
+| Hydatidiform mole = trophoblast growth that "does not come to an end" (§8.2.3) | no note | Refuted as a cause: SAD p. 58 (pdf p. 80): moles are diploid with an "entire genome" paternal, "most moles arise from fertilization of an oocyte lacking a nucleus" — the fault is genetic and present from fertilisation, not a failure of week-2 dynamics. |
+| Heart arises where blood flow comes to rest (van der Wal) | note 03, lines 430–445 | Not in VDB: the co-author's 2001 text keeps Langman's heart. The inversion is van der Wal's own (with Steiner, W12 p. 47). |
+| Implantation as crisis, 30–40 % loss, two bodies (van der Wal) | note 03, lines 353–410, 756 | Not in VDB (0 hits); none of these can be attributed to the 2001 module or to "van der Wal and van der Bie" as a pair. |
 
-Quotation for the mole correction:
+Quotation for the mole finding:
 
 > Thus, most moles arise from fertilization of an oocyte lacking a nucleus
 
@@ -468,7 +467,7 @@ membrane, clock, mole, van der Wal, Bolk.
   (Acknowledgements), and the series' *Anatomy* volume (GVO 03, van der Bie)
   — the likely place for the later weeks.
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
 Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 

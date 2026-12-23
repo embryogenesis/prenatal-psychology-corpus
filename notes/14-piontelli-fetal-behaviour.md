@@ -10,37 +10,6 @@ statements, her own notes) or `inferred`, as marked. Statements about what a
 fetus feels are not observations in any of her books; she says so herself
 (section 5).
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
-
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
-
-- The de Vries papers (1982, 1985, 1988) are now read (note 27). Against
-  this note: startles are **not** tied to general movements ("no special
-  relationship"; 807 before, 864 after, 539 during); general movements
-  plateau at 11.5–15.5 % of the time from 10 to 19 weeks rather than
-  peaking and declining; startles are most frequent at 9 weeks, not 13;
-  swallowing first at 12 + 4, yawn at 11 + 3; before 20 weeks the fetus
-  never rests longer than about 13 min.
-- The very first movement: sideways bending of head or rump at 7 weeks +
-  2 days from the last period (Lüchinger 2008, IVF-dated, n = 18).
-- "No heart-rate coupling to 20–22 weeks" should read: weak coupling of
-  movement and heart rate from 20 weeks (r 0.098), rising to 0.267 at 38
-  weeks (DiPietro 2006, n = 195).
-- Lu 2016 (note 23) disagrees with de Vries on hiccups (22 % of fetuses
-  against all).
-
-## Later corrections (2026-11-29, from the primary papers in notes 19–21)
-
-The rows below this section are left as written; where they differ, these
-statements hold. Details and locators are in the note named.
-
-- Cord winding from fetal movement: the link between movement and cord
-  length is cited by Ebbing 2025 both as shown and as "disputed"; mark
-  `cited`, `contested` (note 21).
-- Hearing onset: a further secondary figure, 16–24 weeks (via Parga
-  2018); still open (note 21).
-
 ## Sources read
 
 | id | author, title, year | file | size | read how |
@@ -89,16 +58,16 @@ Earlier work she builds on: the de Vries, Visser and Prechtl papers (1982, 1984,
 
 | movement | first appearance and course (GA weeks) | n / design | locator (pdf p.) | where she differs from earlier work | warrant |
 | --- | --- | --- | --- | --- | --- |
-| general movements (whole-body bursts) | start 7-8 weeks (transvaginal and 4D put it "about 1 week earlier" than de Vries et al. 8-9). Before 10 weeks barely perceptible, oscillatory, swimming-like ("little fish"): head and trunk coil to one side, spine arches, limbs hardly take part. 10-13 weeks driven by head and trunk, head used as a pin. They prevail over everything except heartbeat and startles to week 13, peak 10-11, decline to 15, then steady to term. Bouts before 10 weeks rarely over 6 s; prevalent duration 60-90 s after 15 weeks. After 14-15 weeks legs become the drivers; from 18-20 arms join | 30 per week | ch. 1 intro, 1.1-1.4: p. 18-19, 24, 27 | de Vries et al. say slow and limited at 8-9, forceful 10-12, 1-4 min after 12; she moves onset back a week | measured |
-| startles | most conspicuous movement at 8-9 weeks; frequency rises 10-13, peak 13, falls 13-14, gradual to about 20, then even to term. Whole-body jerk of about 1 s, upward thrust of the body to week 13. Up to 13 weeks each general movement is preceded within 1-2 s by a startle; dependence significant to 16, crossover at 16-17, only rare by 19 | 30 per week | ch. 2.1: p. 31-32 | she treats them as pacemakers for general movements, not as vestigial; "not reflexive" | measured; pacemaker role inferred |
+| general movements (whole-body bursts) | start 7-8 weeks (transvaginal and 4D put it "about 1 week earlier" than de Vries et al. 8-9). Before 10 weeks barely perceptible, oscillatory, swimming-like ("little fish"): head and trunk coil to one side, spine arches, limbs hardly take part. 10-13 weeks driven by head and trunk, head used as a pin. They prevail over everything except heartbeat and startles to week 13, peak 10-11, decline to 15, then steady to term. Bouts before 10 weeks rarely over 6 s; prevalent duration 60-90 s after 15 weeks. After 14-15 weeks legs become the drivers; from 18-20 arms join | 30 per week | ch. 1 intro, 1.1-1.4: p. 18-19, 24, 27 | de Vries et al. say slow and limited at 8-9, forceful 10-12, 1-4 min after 12; she moves onset back a week; de Vries papers (note 27): general movements plateau at 11.5–15.5 % of the time from 10 to 19 weeks rather than peaking and declining, and before 20 weeks the fetus never rests longer than about 13 min; the very first movement is a sideways bending of head or rump at 7 weeks + 2 days from the last period (Lüchinger 2008, IVF-dated, n = 18; note 27) | measured |
+| startles | most conspicuous movement at 8-9 weeks; frequency rises 10-13, peak 13, falls 13-14, gradual to about 20, then even to term. Whole-body jerk of about 1 s, upward thrust of the body to week 13. Up to 13 weeks each general movement is preceded within 1-2 s by a startle; dependence significant to 16, crossover at 16-17, only rare by 19 | 30 per week | ch. 2.1: p. 31-32 | she treats them as pacemakers for general movements, not as vestigial; "not reflexive"; de Vries papers (note 27): startles are not tied to general movements ("no special relationship"; 807 before, 864 after, 539 during) and are most frequent at 9 weeks, not 13 | measured; pacemaker role inferred |
 | startle with arm raising and "fear" look | at 24-25 weeks a startle can raise the arms with an expression "which in life after birth we would interpret as fear"; arm spreading (Moro) otherwise rare to 25; premature Moro incomplete from 28, complete (with crying) from 34 | one figured case, 24.5 weeks | ch. 2.1: p. 34 | contradicts "Moro from the start" | measured (appearance); emotion withheld |
 | twitches | 10-12 weeks, infrequent; sharp rise 13-15; face, head, limbs, thorax, diaphragm; no twitches of eyelid, lip, single finger or nose seen to 25 weeks (possibly equipment) | 30 per week | ch. 2.2: p. 36 | doubts twitch = REM marker (spinal origin, Blumberg) | measured |
 | clonuses | ankle clonus occasionally 16-18 weeks; one wrist clonus at 24 weeks; 20 seen, all under 5-6 beats; no neurological condition at 6 months, 1 and 2 years | 20 events | ch. 2.3: p. 38 | frequent clonus noted by others in cocaine/alcohol exposure | measured |
-| hiccups | start at 9 weeks; conspicuous to 12, peak 11; then bouts continue to 25 and beyond; up to 60 per minute; upward thrust of whole body to 12-13 weeks, then 4-6 mm; no mouth opening, no sound; 63% in activity cycles vs 37% in rest; never simultaneous with breathing or swallowing | 30 per week | ch. 3.1: p. 41-43 | agrees with de Vries et al. (9 weeks); function open | measured |
-| yawning | first yawns not before 15 weeks; 2D yawns at 18 and 20 weeks; "mature" form about 25 (mouth wide, eyebrows raised, forehead wrinkled, tongue retroverted, blink); lasts 8-10 s; series of 5-6 in three cases (20, 21, 25 weeks); the fetus stops all other activity during a yawn; most yawns come before a rest cycle | 30 per week | ch. 3.2: p. 44-47 | de Vries et al. (and EV25) say 12 weeks; she did not see it before 15 | measured |
+| hiccups | start at 9 weeks; conspicuous to 12, peak 11; then bouts continue to 25 and beyond; up to 60 per minute; upward thrust of whole body to 12-13 weeks, then 4-6 mm; no mouth opening, no sound; 63% in activity cycles vs 37% in rest; never simultaneous with breathing or swallowing | 30 per week | ch. 3.1: p. 41-43 | agrees with de Vries et al. (9 weeks); function open; Lu 2016 differs from de Vries on hiccups (22 % of fetuses against all; note 23) | measured |
+| yawning | first yawns not before 15 weeks; 2D yawns at 18 and 20 weeks; "mature" form about 25 (mouth wide, eyebrows raised, forehead wrinkled, tongue retroverted, blink); lasts 8-10 s; series of 5-6 in three cases (20, 21, 25 weeks); the fetus stops all other activity during a yawn; most yawns come before a rest cycle | 30 per week | ch. 3.2: p. 44-47 | de Vries et al. (and EV25) say 12 weeks; she did not see it before 15; de Vries papers: yawn at 11 + 3 (note 27) | measured |
 | gasping | seen in 3 fetuses, at 15, 16 and 20 weeks; one with cord around the neck; back to normal in under 15 s; no ill effects at birth, 6 months, 1-2 years | 3 events | ch. 3.3: p. 48-49 | - | measured |
 | breathing movements | sporadic from 10 weeks, "paradoxical" (diaphragm down, thorax in 2-5 mm, abdomen out 3-8 mm); steep rise from 11-12; mouth closed before 21 weeks; bouts; regular non-paradoxical breathing from 15-18 weeks, only in rest cycles; overlap with general movements only from about 21 weeks and only 3-9 s | 30 per week, targeted | ch. 4: p. 51-56 | agrees with de Vries et al. (10 weeks) | measured |
-| swallowing | first at 11-12 weeks (cites de Vries et al. for 11; own chart starts at 12); bouts of 4-6 s; not every fetus seen to swallow before 15-16 weeks; consistent from 18-20; mouth opens "in a sequence similar to some fishes" to 15 weeks; lip sealing not before 22-24; tongue cupping from 15-16, protrusion from 16, strong from 20; licks hands from 20, licks placenta and cord from 23-25 | targeted | ch. 5.1-5.2: p. 59-62 | 11 vs 12 within her own text | measured |
+| swallowing | first at 11-12 weeks (cites de Vries et al. for 11; own chart starts at 12); bouts of 4-6 s; not every fetus seen to swallow before 15-16 weeks; consistent from 18-20; mouth opens "in a sequence similar to some fishes" to 15 weeks; lip sealing not before 22-24; tongue cupping from 15-16, protrusion from 16, strong from 20; licks hands from 20, licks placenta and cord from 23-25 | targeted | ch. 5.1-5.2: p. 59-62 | 11 vs 12 within her own text; de Vries papers: first at 12 + 4 (note 27) | measured |
 | sucking, thumb-sucking | coordinated sucking not seen to 25 weeks; emerges "between 30 to 40 weeks" (premature suck-swallow 32-34, integrated 34-36); thumb touches open lips, is in the mouth 1-2 s, the mouth does not close, the thumb slips out, no attempt to recapture; sustained thumb-sucking "is not frequent" | targeted | ch. 5.1, 5.5: p. 59-60, 64-66 | rejects Hepper et al. (handedness from thumb-sucking at 10 weeks): no left/right criterion given, and the sucking is doubtful | measured; objection is argument |
 | localized (isolated) movements | first about 10 weeks, rare to 12; outnumber general movements from 13-14 (crossover 13); 3-10 s; targeted (rubbing eyelids, scratching) without cortical control | 30 per week | ch. 6 intro: p. 68-70 | - | measured |
 | hand and finger movement | before 10 weeks hands hardly move on their own; to 12 weeks fingers semi-flexed ("simian"), thumb opposed; 13-14 fingers spread; separate finger movements from 15-16, slow, "athetoid" ("tentacles of an octopus"), mostly in rest; both hands independent to 20-22; hands touch each other seemingly purposefully only after 23; no grasping, prehension, holding to 25 | targeted | ch. 6.1: p. 70-71 | popular claims of fetal "play", V-signs: "neither gesture has a meaning" | measured |
@@ -111,7 +80,7 @@ Earlier work she builds on: the de Vries, Visser and Prechtl papers (1982, 1984,
 | facial expression | face "impassively blank" before 14-16 weeks; first smile 15-16 weeks occasionally, more consistent 18-20, mostly in rest; tongue protrusion from 18-20; negative-looking expressions consistent from mid-pregnancy; all six "basic emotion" looks classified by 25 weeks; each lasts 1-3 s; mouth shapes like neonatal vowels 24-25 | 10 women, weeks 10-25, 3D/4D | ch. 7: p. 86-92 | adult coding (Ekman, Duchenne) applied while withholding the emotional meaning | measured (appearance); preparatory reading inferred |
 | rotation, turning round | complete turning round driven by legs and spine to 20 weeks, rarer after; somersaults (20 weeks), sliding along the wall (17), "locust" jump from a crouch (16 weeks); trotting and crawling on bumps 18-22 | figures at 16-22 weeks | ch. 1.1-1.3: p. 20-26 | - | measured |
 | stretches | spine stretches important from the start; extreme lordosis at 14 weeks; stretching as part of a yawn only 24-25, "barely perceptible" | - | ch. 1.1, 3.2: p. 20, 46 | - | measured |
-| heart-rate coupling | to 20-22 weeks movement is not accompanied by heart-rate acceleration | - | ch. 8.3: p. 97 | note 06 has 22-24 weeks | measured |
+| heart-rate coupling | to 20-22 weeks movement is not accompanied by heart-rate acceleration | - | ch. 8.3: p. 97 | note 06 has 22-24 weeks; DiPietro 2006 (n = 195) measured weak coupling of movement and heart rate from 20 weeks (r 0.098), rising to 0.267 at 38 weeks (note 27) | measured |
 | behavioural states | none before 34-36 weeks; first wakefulness not before 36; before that "rest-activity cycles", not sleep | - | ch. 4.3, 8.2-8.3: p. 54, 96-101 | see section 3 | measured |
 
 Overall shape she gives: the repertoire is "almost completed" by 15-16 weeks (PIO92 ch. 1 quoting Prechtl, pdf p. 39; PIO02 ch. 3) but she objects that movements named alike are executed differently at 10 and 25 weeks (PIO10 Introduction, pdf p. 12-13). Hiccups and breathing reach their peak at different weeks than PIO92 ch. 1 reports for the literature (PIO92: hiccups maximum at 13 weeks, citing Trudinger; PIO10 own data: peak 11).
@@ -166,7 +135,7 @@ What touch does, in her account (all `inferred`): touch and proprioception build
 
 ### Hearing (what she offers)
 
-PIO10 does not give an onset week for hearing. It says "Audition and, especially, vision begin to function late in the fetus, and vocalizations only start after birth" (ch. 7.1: p. 86) and treats vestibular input as "most likely to be functional" (ch. 6.2: p. 83-84). PIO92 (1992) reports hearing as operative from the second trimester and sound responses from 22-24 weeks (above). For the atlas: PIO10 is silent on onset; PIO92 gives 22-24 (post-menstrual); the 24-25 week figure in note 06 comes from PIO22 and is not found in PIO10 or PIO92.
+PIO10 does not give an onset week for hearing. It says "Audition and, especially, vision begin to function late in the fetus, and vocalizations only start after birth" (ch. 7.1: p. 86) and treats vestibular input as "most likely to be functional" (ch. 6.2: p. 83-84). PIO92 (1992) reports hearing as operative from the second trimester and sound responses from 22-24 weeks (above). For the atlas: PIO10 is silent on onset; PIO92 gives 22-24 (post-menstrual); the 24-25 week figure in note 06 comes from PIO22 and is not found in PIO10 or PIO92. A further secondary figure for hearing onset, 16–24 weeks (via Parga 2018), is open (note 21).
 
 ### Pain (what she says and does not say)
 
@@ -453,7 +422,7 @@ Do not use her book as a source for toxins; she does not treat them.
 - PIO92: ultrasound transcripts for Gianni, Pina, Delia/Marco, Alice/Luca, Marisa/Beatrice, Giorgio/Fabrizio (only Giulia's scans 5 and 6 read verbatim); post-natal home transcripts; child-analysis cases (read through the concluding chapter's summaries); bibliography. The summaries and the concluding chapter state her interpretation fully but I did not check each summary against its transcript.
 - PIO02: ch. 5 to ch. 12 (birth, home, twinning, changes), tables 10-17 and their notes, bibliography. The part of the twin-loss material in ch. 12 was read only around the passage quoted.
 - PIO22: searched, not read; the quoted passages are located by chapter title only; no pages.
-- The de Vries, Visser and Prechtl papers and Hepper's lateralisation papers are not in the library: all statements about them are her reports of them.
+- The de Vries, Visser and Prechtl papers are read in note 27; statements about them here are her reports of them. Hepper's lateralisation papers are not in the library: all statements about them are her reports of them.
 - Flat/extracted lag: not found. All three files have flat copies; quoted phrases were found exactly once in the flat files, except where noted below.
 - Verification shortfalls: in PIO10 the phrase "Human communication is foreign and nonfunctional to the usually solitary 9 months of gestation" (ch. 9.6) matched the flat file only with hyphenation differences; not used as a quote. The PIO92 sentence "In a sense my research findings about the continuity between pre- and post-natal life are obvious" is present in the flat file ("preand post-natal") but not matched in the extracted file due to a line-break artefact; it is paraphrased, not quoted.
 - Tooling note: the printed-page-to-pdf-page offset in PIO10 and PIO92 is not constant (6 to 11); only pdf page numbers are given, and a few multi-page cells (marked by ranges) give the first verified page and the next page.
@@ -469,7 +438,7 @@ Do not use her book as a source for toxins; she does not treat them.
 7. Single-observer bias in PIO92 is named by her and by the series editor (Spillius); the parents saw and discussed the scans.
 8. The 2022 text drops the week-convention statement and keeps the arguments: cite 2010 for dates and 2022 for her rhetorical position only.
 
-## Corrections to note 06 (table "Fetal capacities by week")
+## Bearing on note 06 (table "Fetal capacities by week")
 
 1. Convention: rows citing "PIO ch. 9/10" (Citizen Fetus) carry "convention not stated". The 2010 book that holds the underlying data states GA explicitly (PIO10 Introduction, pdf p. 16). Citizen Fetus itself states none. Suggested label for those rows: "GA (stated in the 2010 source; not in the 2022 text)".
 2. Yawning: the row "Fetuses yawn from 12 weeks" is her report of de Vries et al.; her own first observation is 15 weeks (PIO10 ch. 3.2: p. 44).
@@ -483,10 +452,13 @@ Do not use her book as a source for toxins; she does not treat them.
 10. Hearing: note 06 gives sound response "24-25 weeks (PIO)". Not found in PIO10; PIO92 (1992) gives 22-24 weeks (ch. 1: p. 46, citing Birnholz and Benacerraf); the 24-25 figure should be traced to Citizen Fetus ch. 8-10 only.
 11. Touch regions: PIO10 (2010) has hand contact with placenta, wall and cord from 16-18 weeks exceptional and 24-25 for cord grasp; note 06's "after 26-28 weeks other body areas; from about 30 weeks reaching for cord, placenta, uterine wall" comes from the 2022 text; the two sources differ by about 10 weeks for placenta/wall touching (16-22 in PIO10 figures, consistent contact later). Flag as conflicting between 2010 and 2022.
 12. Pain: add the 1992 statement ("same timing" as touch, 7.5 weeks, PIO92 p. 46) to the pain debate as her earlier position, superseded in 2010.
+13. Cord winding from fetal movement: the link between movement and cord length is cited by Ebbing 2025 both as shown and as "disputed"; mark `cited`, `contested` (note 21).
 
-## Leads (cited there, not held)
+## Leads (cited in the books)
 
-- de Vries JIP, Visser GHA, Prechtl HFR (1982) "The emergence of fetal behaviour. 1: Qualitative aspects", Early Hum Dev 7:301-322; (1984) "Fetal motility in the first half of pregnancy"; (1988) Part 3 "Individual differences and consistencies", Early Hum Dev 16:85-103. The primary dating source she and EV25 both rely on.
+Held items carry their note; the rest are not held.
+
+- de Vries JIP, Visser GHA, Prechtl HFR (1982) "The emergence of fetal behaviour. 1: Qualitative aspects", Early Hum Dev 7:301-322; (1984) "Fetal motility in the first half of pregnancy"; (1988) Part 3 "Individual differences and consistencies", Early Hum Dev 16:85-103. The primary dating source she and EV25 both rely on. The 1982 and 1988 papers are held and read (DV82, DV88; note 27), as is Part 2 (1985, DV85); the 1984 paper is not held.
 - Piontelli A, Bocconi L, Kustermann A et al (1997) "Patterns of evoked behaviour in twin pregnancies during the first 22 weeks of gestation", Early Hum Dev 50:39-46; and Piontelli et al (1999) on twin similarity and difference (cited in PIO02 and PIO10). The primary data for the evoked-movement table.
 - Piontelli A (2006) "On the onset of human fetal behavior" in Mancia (ed) Psychoanalysis and Neuroscience, ch. 15: the cluster and state analysis (PIO10 ch. 8 cites it as its source).
 - Hepper PG et al (1991, 1998), McCartney and Hepper (1999): fetal lateralisation.

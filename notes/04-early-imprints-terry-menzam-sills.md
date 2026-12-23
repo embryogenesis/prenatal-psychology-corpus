@@ -14,10 +14,9 @@ register `psychological` (Terry, Kalef, Austermann) or `biodynamic`
 report) or `claimed` (theory built on such reports). Nothing in it is `measured`
 by the authors themselves.
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
+## Bearing of notes 22–28 on this note
 
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
+Where the rows below differ, these statements hold. Details and locators are in the note named.
 
 - The breast crawl and the "golden hour": crawling was seen in 21 of 28
   babies, unaided suckling in 15, at a median of 62 min; the sequence is
@@ -528,11 +527,31 @@ No pathology inside the stations; the imprint claims come only in the coda.
   taught by Emerson; systematised by Terry. Appleton's preface (T-UA) gives the
   history: Peerbolte 1951 (placental symbolism), Fodor 1949, Mott 1960/1964,
   Lake 1950s–70s, Laing 1976/1982.
+  - The attribution of the term to Mott is Lake's ("the 'negative umbilical
+    affect' as Mott called it", LAK81 pdf 72 [50]; note 77). "Umbilical
+    affect" does not occur in the Mott book held (MOT64, 0 hits in 860 pp.);
+    Mott's terms are "umbilical flow" and "umbilical feeling(s)", the latter
+    called a misnomer because the cord is not innervated (MOT64 pdf 755,
+    329 fn). The term may come from *Mythology of the Prenatal Life* (1960),
+    which is not held. Moss 1987 (via MAR97 pdf 22 [14]) says the term was
+    "first used centuries earlier", naming no user. "Coined by Mott" is
+    Lake's attribution. Fodor 1949 and Mott 1964 are held (note 77); Mott's
+    1960 title is not named in MOT64 and is unsettled (the Leads list has
+    *Mythology and the Prenatal Life*; notes 02, 11 and WANTED have
+    *Mythology of the Prenatal Life*). Lake's prenatal phase is 1976–82; his
+    1950s–60s work was LSD and birth (LAK81 pdf 43 [21], "ample earlier
+    evidence in the work of Fodor, Peerbolte and F. J. Mott").
   - Lake's grades: **positive / negative / strongly negative** umbilical affect
     (the last = "Maternal-Foetal Distress Syndrome").
   - Lake's hierarchy of response: **Ideal → Coping → Oppositional →
     Transmarginal Stress**; three coping strategies (tolerate; displace into
     the body; become the "foetal therapist").
+  - The grades and the hierarchy are Lake's, as set out in MAR97 pp. 25–30
+    (note 76). The source is Lake's CTA typescripts *Studies in Constricted
+    Confusion* (1979 / 1981d) and *Mutual Caring* (1982b), not *Tight
+    Corners*, which gives only a three-way foetal response (take to heart /
+    oppose / split off, LAK81 pdf 43 [21]). Maret's word for level 3 is
+    "Opposition"; "Oppositional" is Sills's.
 - **What is said happens (Terry, T-UA §§3–8).** The cord brings "the mother"
   and through her the household and world; the younger the prenate the more
   exposed (cord huge relative to body). Named phenomena:
@@ -588,7 +607,10 @@ No pathology inside the stations; the imprint claims come only in the coda.
   resulted in psychological patterns, especially belief systems and behavior
   patterns." Mott's, as quoted by both Appleton and Menzam-Sills: the "feeling
   state of the foetus as brought about by blood reaching him through the
-  umbilical vein."
+  umbilical vein." Neither the term "umbilical affect" nor this definition
+  ("feeling state" 0 hits) is in MOT64; Mott writes "umbilical flow" /
+  "umbilical feeling(s)" (note 77; see above). Term and definition are
+  Lake's and Terry's reading of Mott.
 - **Visual cues.** Two-way flow in the cord; the cord as "kitchen and bathroom
   and lungs" and "a giant toy" (P071); the verb list "absorb, suck, yearn,
   slurp, lick, defend, block, reject, deflect, spit" (T-UA §11) as cord
@@ -785,7 +807,7 @@ rates) and psychosocial outcomes of caesarean for mothers.
 
 | term | meaning here | origin as given |
 | --- | --- | --- |
-| umbilical affect | feeling state arriving by the cord; by extension all cord-related patterning | Mott; Lake; Terry |
+| umbilical affect | feeling state arriving by the cord; by extension all cord-related patterning | Lake ("as Mott called it"); Terry — term and definition not found in MOT64 (notes 76, 77) |
 | fetal / prenatal therapist | the prenate who diminishes its needs to bolster the mother | Lake |
 | blastocyst bliss | the free-floating state before hatching/implantation | Lake |
 | discovery | confirmation of the pregnancy as a developmental stage for the embryo | Emerson |
@@ -908,7 +930,7 @@ self-attachment); "sequencing" as a defined term.
   essentially every" workshop. The sources do not address suggestion or
   false-memory risk except to criticise the False Memory Syndrome Foundation.
 - **Attribution.** S-F2 ch. 2–3 are by Menzam-Sills. Much is "Emerson, personal
-  communication" or oral teaching; Emerson's primary texts are not held.
+  communication" or oral teaching; the held Emerson papers carry no stage text (note 44).
   P071/P062 are transcripts with uncertain speaker labels.
 - **Copyright.** T-TL forbids reproduction; T-UA reserves "all of the defined
   terms". Use short quotation and paraphrase only.
@@ -917,12 +939,13 @@ self-attachment); "sequencing" as a defined term.
 
 - William R. Emerson — the common source for discovery, twin loss, birth-stage
   psychology, recapitulation styles, conjunct pathways, "Shock: The Universal
-  Malady", "Somatic Therapy"; none held as primary text.
+  Malady", "Somatic Therapy"; held first-hand are only two papers
+  ("The Vulnerable Prenate"; IJPPPM 10/1), neither with the stage text (note 44).
 - Graham Farrant — sperm and egg journey memories (named in T-BT).
-- Frank Lake — *Tight Corners in Pastoral Counselling*; research reports 1978–79;
-  Moss 1987 on the Maternal-Foetal Distress Syndrome; Maret, *The Prenatal
-  Person*; Francis Mott, *The Universal Design of Creation*, *Mythology and the
-  Prenatal Life*; Peerbolte 1951; Fodor 1949; Dowling 1988; Laing 1976, 1982.
+- Frank Lake — research reports 1978–79 and the CTA typescripts (not held;
+  *Tight Corners* 1981 and Maret, *The Prenatal Person*, are held, notes
+  76–77); Moss 1987 on the Maternal-Foetal Distress Syndrome; Francis Mott,
+  *Mythology of the Prenatal Life* (1960, not held); Dowling 1988; Laing 1982.
 - Ray Castellino — papers 1995–2000; Castellino, Takikawa & Wood on
   self-attachment; Righard & Alade, *Delivery Self-Attachment* (film).
 - Full texts of T-P14 and T-P21.

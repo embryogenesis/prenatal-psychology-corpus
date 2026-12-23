@@ -8,13 +8,13 @@ Purpose: fact base for redrawing chapter 11 "Womb" of *A Beginning* (c11.js). Ad
 
 Register per datum (column "register"): `measured` (living women or fetuses, method named), `specimen` (preserved, aborted or exteriorised fetuses, or a postmortem), `newborn` (inferred back from tests after birth), `textbook` (a textbook states it, source not given or not checked), `claimed` (stated without data, or an author's reading beyond data), `cited` (the paper repeats another study's number), `modelled` (formula, simulation or fitted curve), `inferred` (my arithmetic or reading). `contested` is added where studies disagree.
 
-Read-class tag at the end of the register cell: `[N]` = row read from a corpus note (the note states how it read the paper: mostly full text; where the note says abstract only, I say so in the row); `[L]` = library text opened in this session; `[A]` = abstract only, Europe PMC record read 2026-12-10 (REST record of the PubMed abstract; no full text opened; all `[A]` figures come from the abstract and nothing else).
+Read-class tag at the end of the register cell: `[N]` = row read from a corpus note (the note states how it read the paper: mostly full text; where the note says abstract only, I say so in the row); `[L]` = library text opened; `[A]` = abstract only, Europe PMC record (REST record of the PubMed abstract; no full text opened; all `[A]` figures come from the abstract and nothing else).
 
 **Week convention.** Weeks counted from the last menstrual period (GA) unless marked. Moore (German edition, `morph/moorede.txt`) and Sadler count from fertilisation: Moore l. 3945, "Die Fetalperiode beginnt am Anfang der neunten Woche nach der Befruchtung (also in der elften Woche nach der letzten Menstruation)"; captions such as l. 3627 "18 Wochen alt (Gestationsalter 20 Wochen)". Where I move a Moore or Sadler week to GA I add 2 weeks and write "GA (my +2)"; that is `inferred` (the books state the 2-week gap at l. 343 and l. 3291). Larsen's "12th week of development" is treated the same way (convention not re-checked; l. 6680). Where a paper says only "weeks of gestation" the convention is as printed in the corpus note.
 
 ## 1. Sources read
 
-Ids reused from notes 14, 27, 31, 32, 34, 37 keep their meaning there. New ids are marked **new**.
+Ids reused from notes 14, 27, 31, 32, 34, 37 keep their meaning there. Other ids are defined in section 1.
 
 | id | source | where read | how much |
 | --- | --- | --- | --- |
@@ -30,26 +30,26 @@ Ids reused from notes 14, 27, 31, 32, 34, 37 keep their meaning there. New ids a
 | MOO | Moore, *Embryologie* (German ed.), `library/extracted/morph/moorede.txt`, chapter 6 (fetal period), by line | opened here | `[L]` text of the chapter |
 | SAD | Sadler, *Langman's Medical Embryology*, `library/extracted/morph/sadler.txt` (Table 8.1 and chapter 8; integumentary and respiratory chapters) | opened here | `[L]` |
 | LAR | Larsen, *Human Embryology* 6e, `library/extracted/anat/larsen-human-embryology-6e-2021.txt` | opened here | `[L]` |
-| HEP91 **new** | Hepper, Shahidullah, White, "Handedness in the human fetus", *Neuropsychologia* 29 (1991), PMID 1775228 | Europe PMC record, 2026-12-10 | `[A]` abstract only |
-| HEP05 **new** | Hepper, Wells, Lynch, "Prenatal thumb sucking is related to postnatal handedness", *Neuropsychologia* (2005), PMID 15707608 | same | `[A]` |
-| ZOI07 **new** | Zoia et al., "Evidence of early development of action planning in the human foetus: a kinematic study", *Exp Brain Res* (2007), PMID 16858598 | same | `[A]` |
-| CAS10a **new** | Castiello et al. 2010, PLoS ONE, PMID 20949058 (the same paper as CAS10 in note 34; here the abstract text itself) | same (OA paper, only abstract read) | `[A]` |
-| REI11 **new** | Reissland, Francis, Mason, Lincoln, "Do facial expressions develop before birth?", *PLoS ONE* (2011), PMID 21904607 | same | `[A]` |
-| REI14 **new** | Reissland, Francis, Aydin, Mason, Schaal, "The development of anticipation in the fetus…", *Dev Psychobiol* (2014), PMID 24752616 | same | `[A]` |
-| KUR03 **new** | Kurjak et al., "Fetal hand movements and facial expression in normal pregnancy studied by four-dimensional sonography", *J Perinat Med* (2003), PMID 14711106 | same | `[A]` |
-| KAN26 **new** | Andonotopo et al. (Kurjak group), "Revisiting KANET in the context of fetal connectomics…", *J Perinat Med* (2026), PMID 41285677 | same | `[A]` narrative review |
-| NIJ82 **new** | Nijhuis, Prechtl, Martin, Bots, "Are there behavioural states in the human fetus?", *Early Hum Dev* (1982), PMID 7094856 | same | `[A]` |
-| PAT80, PAT81, PAT82 **new** | Patrick et al., *Am J Obstet Gynecol* 1980 (PMID 7383483), 1981 (7468703), 1982 (7058842); McLeod 1983 (6849360) | same | `[A]` |
-| HIL90 **new** | Hill, "Prevalence of breech presentation by gestational age", *Am J Perinatol* (1990), PMID 2403797 | same | `[A]` |
-| HAN15 **new** | Hantoushzadeh et al., "Maternal perception of fetal movement type", *J Matern Fetal Neonatal Med* (2015), PMID 24871458 | same | `[A]` |
-| HES94 **new** | Hepper & Shahidullah, "Development of fetal hearing", *Arch Dis Child* (1994), PMID 7979483 | same | `[A]` |
-| MAG14, PEI11 **new** | Maged et al. 2014 (PMID 24433111); Peixoto-Filho et al. 2011 (PMID 20191282), fetal urine production by 3D ultrasound | same | `[A]` |
-| ROS97 **new** | Ross & Nijland, "Fetal swallowing: relation to amniotic fluid regulation", *Clin Obstet Gynecol* (1997), PMID 9199846 | same | `[A]` review |
-| DAS02 **new** | Dashe et al., "Persistence of placenta previa according to gestational age at ultrasound detection", *Obstet Gynecol* (2002), PMID 11978274 | same | `[A]` |
-| RAI23, LAV22, ABA22 **new** | StatPearls "Braxton Hicks contractions" (PMID 29262073); La Verde 2022 (PMID 34396910); Abaci Turk 2022 (PMID 36087451) | same | `[A]` |
-| LEE05, DER20 **new** | Lee et al., "Fetal pain: a systematic multidisciplinary review", *JAMA* (2005), PMID 16118385; Derbyshire & Bockmann, "Reconsidering fetal pain", *J Med Ethics* (2020), PMID 31937669 | same | `[A]` |
-| MEN01, MOO13, GON06 **new** | Mennella et al. 2001 (PMID 11389286); Moon et al. 2013 (PMID 23173548); Gonzalez-Gonzalez et al. 2006 (PMID 17068673) | same | `[A]` |
-| RAY80, NEL80 **new** | Rayburn & McKean 1980 (PMID 7393504); Neldam 1980 (PMID 6104039); Navot 1983 (PMID 6875790) | same | `[A]` (clinical counting studies; no per-week figures in the abstracts) |
+| HEP91 | Hepper, Shahidullah, White, "Handedness in the human fetus", *Neuropsychologia* 29 (1991), PMID 1775228 | Europe PMC record, 2026-12-10 | `[A]` abstract only |
+| HEP05 | Hepper, Wells, Lynch, "Prenatal thumb sucking is related to postnatal handedness", *Neuropsychologia* (2005), PMID 15707608 | same | `[A]` |
+| ZOI07 | Zoia et al., "Evidence of early development of action planning in the human foetus: a kinematic study", *Exp Brain Res* (2007), PMID 16858598 | same | `[A]` |
+| CAS10a | Castiello et al. 2010, PLoS ONE, PMID 20949058 (the same paper as CAS10 in note 34; here the abstract text itself) | same (OA paper, only abstract read) | `[A]` |
+| REI11 | Reissland, Francis, Mason, Lincoln, "Do facial expressions develop before birth?", *PLoS ONE* (2011), PMID 21904607 | same | `[A]` |
+| REI14 | Reissland, Francis, Aydin, Mason, Schaal, "The development of anticipation in the fetus…", *Dev Psychobiol* (2014), PMID 24752616 | same | `[A]` |
+| KUR03 | Kurjak et al., "Fetal hand movements and facial expression in normal pregnancy studied by four-dimensional sonography", *J Perinat Med* (2003), PMID 14711106 | same | `[A]` |
+| KAN26 | Andonotopo et al. (Kurjak group), "Revisiting KANET in the context of fetal connectomics…", *J Perinat Med* (2026), PMID 41285677 | same | `[A]` narrative review |
+| NIJ82 | Nijhuis, Prechtl, Martin, Bots, "Are there behavioural states in the human fetus?", *Early Hum Dev* (1982), PMID 7094856 | same | `[A]` |
+| PAT80, PAT81, PAT82 | Patrick et al., *Am J Obstet Gynecol* 1980 (PMID 7383483), 1981 (7468703), 1982 (7058842); McLeod 1983 (6849360) | same | `[A]` |
+| HIL90 | Hill, "Prevalence of breech presentation by gestational age", *Am J Perinatol* (1990), PMID 2403797 | same | `[A]` |
+| HAN15 | Hantoushzadeh et al., "Maternal perception of fetal movement type", *J Matern Fetal Neonatal Med* (2015), PMID 24871458 | same | `[A]` |
+| HES94 | Hepper & Shahidullah, "Development of fetal hearing", *Arch Dis Child* (1994), PMID 7979483 | same | `[A]` |
+| MAG14, PEI11 | Maged et al. 2014 (PMID 24433111); Peixoto-Filho et al. 2011 (PMID 20191282), fetal urine production by 3D ultrasound | same | `[A]` |
+| ROS97 | Ross & Nijland, "Fetal swallowing: relation to amniotic fluid regulation", *Clin Obstet Gynecol* (1997), PMID 9199846 | same | `[A]` review |
+| DAS02 | Dashe et al., "Persistence of placenta previa according to gestational age at ultrasound detection", *Obstet Gynecol* (2002), PMID 11978274 | same | `[A]` |
+| RAI23, LAV22, ABA22 | StatPearls "Braxton Hicks contractions" (PMID 29262073); La Verde 2022 (PMID 34396910); Abaci Turk 2022 (PMID 36087451) | same | `[A]` |
+| LEE05, DER20 | Lee et al., "Fetal pain: a systematic multidisciplinary review", *JAMA* (2005), PMID 16118385; Derbyshire & Bockmann, "Reconsidering fetal pain", *J Med Ethics* (2020), PMID 31937669 | same | `[A]` |
+| MEN01, MOO13, GON06 | Mennella et al. 2001 (PMID 11389286); Moon et al. 2013 (PMID 23173548); Gonzalez-Gonzalez et al. 2006 (PMID 17068673) | same | `[A]` |
+| RAY80, NEL80 | Rayburn & McKean 1980 (PMID 7393504); Neldam 1980 (PMID 6104039); Navot 1983 (PMID 6875790) | same | `[A]` (clinical counting studies; no per-week figures in the abstracts) |
 
 Europe PMC pages: `https://europepmc.org/article/MED/<PMID>`. Records fetched by the Europe PMC REST endpoint and parsed with `python3 -I` as data only; none was opened beyond the abstract.
 
@@ -294,6 +294,6 @@ Counts are table rows in sections 2–4 carrying each class tag (a row can carry
 | B interaction | 36 | 30 | 2 | 6 |
 | C body and surround | 22 | 9 | 14 | 5 |
 
-No row rests on a paper's full text opened in this session; full-text reading is the corpus notes' (27, 14, 34, 31, 37) as stated in their source tables. Rows from those notes whose papers were abstract-only there (e.g. KIH11, UST22, DIP03, DIP08, STO17, MOO94) are marked in the row. New abstract-only records (section 1): about 31 distinct papers.
+No row rests on a paper's full text opened for this note; full-text reading is the corpus notes' (27, 14, 34, 31, 37) as stated in their source tables. Rows from those notes whose papers were abstract-only there (e.g. KIH11, UST22, DIP03, DIP08, STO17, MOO94) are marked in the row. New abstract-only records (section 1): about 31 distinct papers.
 
-Quotes: German library quotes are verbatim; English quotes from abstracts verbatim from the record; "as quoted" means the quote is in the same row's figure cell. Locators by file and line were checked against the files at the time of writing; week conversions are mine and marked.
+Quotes: German library quotes are verbatim; English quotes from abstracts verbatim from the record; "as quoted" means the quote is in the same row's figure cell. Locators by file and line were checked against the files; week conversions are mine and marked.

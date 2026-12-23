@@ -18,7 +18,7 @@ Jarvis's glossary).
 Sections: 1 sources · 2 Kiserud 2017 (WHO fetal growth charts) · 3 Linde 2018 (cord length,
 knots, entanglement) · 4 Jarvis (embryo loss) · 5 Domingo-Muelas 2023 (live imaging of human
 blastocysts) · 6 Lu 2016 (fetal movements, 4D ultrasound) · 7 Magann 2021 (amniotic fluid) ·
-8 corrections to earlier notes · 9 populations, consent, ethics · 10 still unanswered · 11
+8 bearing on other notes · 9 populations, consent, ethics · 10 still unanswered · 11
 cautions.
 
 Locators: PDFs (Kiserud, Linde, Jarvis) are cited by PDF page = the journal's own "N / 36",
@@ -412,14 +412,14 @@ Birth Registry of Norway (MBRN). This is the reference-range paper that note 21 
 | GA | "based on ultrasound dating in the first half of pregnancy when available (in 97.0% of the cases) or the mother's last menstrual period" — weeks are GA, ultrasound-dated | §Methods, pdf p. 3 | stated |
 | percentiles | empirical, by GA week, sex and parity (0, 1+); below 29 wk sex and parity had no significant effect, so percentiles are sex- and parity-specific only "for gestational age above 28 weeks"; Kernel-smoothed (SigmaPlot 13) | §Statistics, pdf p. 4 | stated |
 | short / long | **short = < 10th percentile; long = > 90th percentile** (GA-, sex- and parity-specific) | Abstract; §Methods, pdf pp. 1, 3 | definition |
-| cut-off in cm | **not printed** in text or tables; only via Fig 3 and S1 Table (not held) | — | gap |
+| cut-off in cm | **not printed** in text or tables; only via Fig 3 and S1 Table (S1 Table: addendum below) | — | see addendum |
 | validity | the authors' own validation of midwives' placenta and cord recording "suggest these data are valid" (ref. 16) | §Discussion, pdf p. 16 | `cited` |
 | bias stated | at caesarean the cord may be clamped by the surgeon and cut by the midwife, so "a small part of the cord may be lost to measure" — a possible bias toward shorter cords at caesarean; separate analyses did not differ | §Discussion, pdf p. 16 | stated |
 
 ### 3b. Cord length by gestational week and sex — read off LIN Fig 3 (pdf p. 11)
 
 **Values below are my readings of a plotted figure (± ≈ 2 cm), not the paper's tabulated
-numbers** (those are in S1 Table, not held). The plot shows smoothed P10, P50, P90 for boys
+numbers** (those are in S1 Table, tabulated in the addendum at the end of this note). The plot shows smoothed P10, P50, P90 for boys
 and girls. Warrant: `measured` (registry), values `inferred` by reading the figure. GA by
 ultrasound.
 
@@ -814,16 +814,15 @@ MAG says nothing about fetal swallowing, fetal urine production, lung fluid, int
 flow or turnover times. Note 14's swallowing ages and note 06's taste claims remain without
 a production/clearance figure.
 
-## 8. Corrections to earlier notes
+## 8. Bearing on other notes
 
-None of the earlier rows is overturned outright except the WHO-chart age convention in note
-07; the rest are re-warranted or sharpened. Earlier notes are left unedited; these
-statements hold where they differ.
+None of the rows in the other notes is overturned outright except the WHO-chart age
+convention in note 07; the rest are re-warranted or sharpened.
 
 1. **07 §2e, last paragraph** ("WHO fetal growth charts — these use **GA by ultrasound**,
-   not PF. Not fetched in this pass"). Wrong for WHO: KIS uses **LMP-based GA**, admitted
+   not PF"). For the WHO chart that is wrong: KIS uses **LMP-based GA**, admitted
    only if CRL at 8+0–12+6 wk agreed within 7 days; "The LMP-based age was used for the
-   analyses" (KIS pdf p. 6). The chart is now read (§2 here). Intergrowth-21st was not read.
+   analyses" (KIS pdf p. 6). The chart is read in §2 here. Intergrowth-21st is read in note 27 (IG14).
 2. **07 §2e weight column** (SAD Table 8.1, 4-week PF bins). Placed on the WHO GA axis (PF +
    2), SAD's ranges sit **below the WHO EFW medians** throughout and near WHO's 10th–25th
    percentile in late pregnancy (`inferred` comparison of a textbook round series with a
@@ -849,14 +848,15 @@ statements hold where they differ.
 4. **07 `post.cord`** ("1–2 cm diameter, 50–60 cm long at birth", SAD p. 121 [R]) and **note
    21 §8 item 2**. LIN Fig 3 (registry, n = 797,096 lengths, midwife-measured): at 40 wk GA
    the median is ≈ 59 cm (girls) to ≈ 61 cm (boys), P10 ≈ 44–47, P90 ≈ 77–80 cm (read off
-   the figure, ± 2 cm). "50–60 cm" is the lower half of normal, not the normal range.
+   the figure, ± 2 cm; S1 Table in the addendum gives a median of 57.5–62.1 cm by sex and
+   parity). "50–60 cm" is the lower half of normal, not the normal range.
    Diameter: not in LIN.
-5. **Note 21 §6a / §8 item 2** said short/long cords are defined "< 5th / ≥ 95th" percentile
+5. **Note 21 §6a / §8 item 2** state short/long cords as defined "< 5th / ≥ 95th" percentile
    — that is EBB 2025's definition. **LIN 2018, the reference-range paper, uses < 10th / >
    90th** (GA-, sex- and parity-specific). The two papers by the same group use different
    cut-offs. LIN's percentiles are sex- and parity-specific only above 28 wk (no sex effect
    below 29 wk), which bears on the Table 1 vs §Exposures discrepancy noted for EBB.
-6. **14 "Later corrections", cord winding from movement** — LIN repeats the stretch
+6. **14, cord winding from movement** — LIN repeats the stretch
    hypothesis as `cited` and "disputed" (pdf p. 17) and adds only indirect support (breech:
    fewer long cords, knots, entanglements). Status unchanged: `cited`, contested.
    Entanglement (neck **or** body, not separated) is found in 20.7 % of births, rising from
@@ -881,19 +881,19 @@ statements hold where they differ.
    MOO's and CAR's ">50 %"/"45 %" sit inside or at the top of JAR's range; the 70 %+ figures
    in the lineage sources are excessive per JAR.
 9. **18 §7** — "any percentage of conceptions lost needs Wilcox 1988/1999 or Jarvis 2016
-   (not read)": JAR now read. It confirms note 18's attribution: the textbook chain comes
+   (not read)": JAR is read here. It confirms note 18's attribution: the textbook chain comes
    from Hertig et al. 1959 (*Pediatrics*, JAR ref. 100, its Fig 4 → JAR Table 4) and Hertig
    1967 ("The Overall Problem in Man", Fig 9: 16 % not fertilised, 42 % die, 42 % survive),
    not from HRA 1956. JAR also confirms the 211/210 women and the 24/10 vs 21/13
    normal/abnormal split (three re-classified specimens: C-8299, C-8000, C-8290 — the first
    two appear in note 18's abnormal list for stage 5c, the third for stage 6). JAR adds that
    Hertig's analysis omits the 47 cases at cycle days 20–24 (44 % of the data). Note 18 §4
-   item 12 ("Wilcox/Jarvis still not read"): Jarvis read; Wilcox 1988 itself still not read
-   (only via JAR Table 3).
+   item 12 ("Wilcox/Jarvis still not read"): Jarvis is read here; Wilcox 1988 and 1999 are
+   read in note 26.
 10. **The project SAFETY doc** (`a-beginning/docs/SAFETY-AND-ETHICS.md`, line 73: loss
     figures in the sources "uncited and contradictory"). JAR explains the contradiction
     (four source types, one of them speculative, one statistically empty) and gives
-    defensible ranges (item 8). Not edited here; the doc's rule (no statistic thrown at the
+    defensible ranges (item 8). The doc's rule (no statistic thrown at the
     viewer) is unaffected.
 11. **20, 21** — no row in note 20 is contradicted by DOM. DOM adds for note 20's dish
     embryos (all `measured`, in vitro, N = 3–6): compaction begins at 12–14 cells, lasts
@@ -934,22 +934,21 @@ statements hold where they differ.
 
 ## 10. Still unanswered
 
-- **Amniotic fluid volume in mL by gestational week** (P5/P50/P95): Brace & Wolf 1989,
-  Magann et al. 1997, Ounpraseuth et al. 2017 — none held; MAG's Figure 1 not seen.
+- **Amniotic fluid volume in mL by gestational week** (P5/P50/P95): MAG's Figure 1 not seen. Brace & Wolf 1989 is held (note 27); Magann 1997 and Ounpraseuth 2017 are not.
 - **Fluid turnover**: fetal swallowing (mL/day), fetal urine production, lung fluid,
   intramembranous absorption by week — no source read.
-- **Cord length percentiles as numbers** (LIN S1 Table, DOCX) and in-utero cord length by
-  ultrasound; cord diameter, coiling index. Georgiadis 2014 not held.
+- **In-utero cord length by ultrasound**; cord diameter, coiling index. LIN S1 Table is
+  tabulated in the addendum; Georgiadis 2014 is read in note 27.
 - **CRL and crown–heel length by week** in a modern standard; nothing before GA 14 in KIS
   (Intergrowth-21st CRL/dating papers not held).
 - **Hadlock 1985 formula 3** text, and its error at 14–20 wk; KIS S1 File (CSV of all
   charts) and S2–S4 Tables (country-specific percentiles).
-- **Wilcox et al. 1988** (*NEJM*) and Jarvis's own "Estimating limits" paper (F1000Res
-  5:2083) — the numerical basis of the 10–40 % / 40–60 % ranges.
+- Jarvis's own "Estimating limits" paper (F1000Res 5:2083) — the numerical basis of the
+  10–40 % / 40–60 % ranges. Wilcox 1988 is read in note 26.
 - **Human blastocyst in 3D**: cell numbers, diameter in µm, hatching timing, site of zona
   breach and cell loss at hatching, from a live human series — DOM gives none.
 - **Movement rates in hourly windows across 7–20 wk** with stated week convention (de Vries,
-  Visser & Prechtl 1982/1985 — cited by LU and PIO10, not held). LU's 2017 correction notice
+  Visser & Prechtl 1982/1985 — cited by LU and PIO10; read in note 27). LU's 2017 correction notice
   not read.
 
 ## 11. Cautions
@@ -960,7 +959,7 @@ statements hold where they differ.
 - **Week labels**: KIS, LIN, LU and MAG all count weeks from the last menstrual period (KIS
   and LIN say so; LU and MAG do not define). Subtract ≈ 2 weeks for the atlas's
   post-fertilisation axis. KIS does not say whether "week 20" is 20+0 or 20+0–20+6.
-- **LIN values are read off a figure** (± 2 cm) and describe babies **born** at that week;
+- **LIN values in §3b are read off a figure** (± 2 cm; the addendum tabulates S1 Table) and describe babies **born** at that week;
   the curve below 22 wk is not explained.
 - **Knots and entanglement are counted at birth**; the cord can wind and unwind during
   labour (LIN pdf p. 16). Do not depict 20 % of fetuses as carrying a cord round the neck
@@ -981,13 +980,12 @@ statements hold where they differ.
   other six tables were checked only for row count, week range and monotonic percentiles,
   not cell by cell against images.
 
-## Addendum, 2026-11-29: Linde 2018, S1 Table read as numbers
+## Addendum: Linde 2018, S1 Table read as numbers
 
-Added by the main session. The supplementary table was fetched from the
+The supplementary table was fetched from the
 publisher (doi:10.1371/journal.pone.0194814.s001; kept beside the paper as
 `supp_10.1371_journal.pone.0194814.s001.docx`) and read as text. It
-replaces the values read off Fig 3 in the section on Linde above
-(those were good to about ± 2 cm). Title as printed: "Gestational age
+supersedes the values read off Fig 3 in §3b (good to about ± 2 cm). Title as printed: "Gestational age
 (weeks), parity (0. 1+) and gender specific empirical umbilical cord
 length (cm) percentiles". Warrant `measured` by the source (empirical
 percentiles, Norwegian birth registry, cords measured after birth);

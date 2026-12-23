@@ -3,11 +3,11 @@
 # Ray Castellino in his own words — the 2020 teaching series, its 2024 continuation, course papers and slide decks
 
 Reading report against `library/extracted/doku/` (flat copies in
-`library/flat/doku/`). Supersedes note 01 where the primary material says more
-or says otherwise; note 01 is left unchanged. Section order: Sources read; Not read;
+`library/flat/doku/`). Settles points that note 01's web-sourced material leaves open or gets wrong;
+note 01 states the settled points with "(note 08)". Section order: Sources read; Not read;
 Summary; 1 (the process in his words); 3 (the Stress Matrix); Moments (item 2);
-4 (quotable sentences); Design implications (item 5); Cautions; 6 (corrections
-to note 01); Leads.
+4 (quotable sentences); Design implications (item 5); Cautions; 6 (bearing on
+other notes); Leads.
 
 ## Sources read
 
@@ -273,7 +273,7 @@ that. That is out of my scope of practice." (ET-3, p. 20).
 ### 1.5 The principles as he words them in 2020
 
 The slide wording (SL20-2) is the school's current wording almost verbatim
-(compare W-CT-P in note 01); what he *says* about each in ET-2 is the new
+(compare W-CT-P in note 01); what he *says* about each in ET-2 is a further
 layer.
 
 1. **Welcome** — slide: "To be welcomed and received for who we are is a
@@ -591,7 +591,7 @@ What the primary material in this cluster establishes:
   1995, for the first time, all three of us got together" (RC-95, p. 3, n. 3).
   RC-BwN (1996) presents the newborn treatment model as "We (Emerson, Sills, &
   Castellino)" (pp. 3–5). Neither text mentions a group format.
-- **CV-17's new sentence**: "Dr. Castellino developed the Womb Surround Process
+- **CV-17's sentence on the workshop**: "Dr. Castellino developed the Womb Surround Process
   Workshop for small groups of adults." (CV-17, PDF p. 1; absent from CV-13).
   WS-17 (co-authored with White): "a form developed by Ray Castellino"; Emerson
   appears only among general "Influences". OB-21's "co-founded … the Womb
@@ -1574,102 +1574,86 @@ point to people.
   (RC-95 p. 46). Note 01's recommendation to ask Castellino Training before
   using the name stands.
 
-## 6. Corrections to note 01
+## 6. Bearing on other notes
 
-Claim in note 01 → what the primary material shows.
+Findings of the primary material on points in note 01 (the numbered items
+below).
 
-1. "No Castellino book or paper is held in `library/`" → now held: RC-95, RC-BwN,
-   SM-00, BF-04, SUP-08, KW-13, EI-14, WS-17, KM-20, CW-10, CVs 2013/2017, the
-   2020 series (edited transcripts, slides, subtitles) and the 2024
-   continuation.
-2. Stress Matrix "not read … not to be used until read"; search summaries
-   mention "four states (quiet presence, active alert, fight/flight, leading
-   edge)" → the paper has **five states plus a transition**: quiet presence
-   (ideal/ether), active alert (coping/air), fight or flight
-   (oppositional/fire), shock (transmarginal/water), death (earth), with the
-   **leading edge as the transition between fight/flight and shock**
-   (Emerson's premarginal, Sills's perturbation, Levine's warble), not a fourth
-   state (SM-00, PQ pp. 6–8).
-3. Origin, "no document read here is itself from 1992–95" and "no source read
-   here dates the first use" → Castellino himself dates his first workshops to
-   1992 (CW-10, p. 9) and describes the origin (a family session c. 1990 done
-   alone, without a form). Who coined the term remains unestablished; no
-   primary text links Emerson to the term or format, while CV-17 shows
-   Castellino co-leading Emerson's workshops 1991–93.
-4. KW-13 "Kate White puts it to him that 'from 1992-1993 …' and he does not
-   correct it" → correct as stated, but the 1992 date is now his own (CW-10);
-   KW-13's editorial note dates BEBA to 1993 and the workshops
-   "Simultaneously".
-5. Eye contact: "KW-13 … 'every 2.5 minutes' … W-CT-P says 'about every
-   minute'", presented as an inconsistency → his own 2020 slide says "(about
-   every 2.5 minutes)" (SL20-2, slide 11) and he coaches couples "every two and
-   a half minutes" (ET-2, p. 4); PP-21 (2021) says "about every couple of
-   minutes". The "about every minute" on the current website is the outlier,
-   not Castellino's figure.
-6. "Seven principles in 2013, eight today … 'Welcome' was added later (date not
-   established)" → eight with Welcome first were in use by August 2020 (SL20-2;
+1. Castellino's own texts are held: RC-95, RC-BwN, SM-00, BF-04, SUP-08, KW-13,
+   EI-14, WS-17, KM-20, CW-10, CVs 2013/2017, the 2020 series (edited
+   transcripts, slides, subtitles) and the 2024 continuation.
+2. The Stress Matrix has **five states plus a transition**, not four: quiet
+   presence (ideal/ether), active alert (coping/air), fight or flight
+   (oppositional/fire), shock (transmarginal/water), death (earth); the
+   **leading edge is the transition between fight/flight and shock**
+   (Emerson's premarginal, Sills's perturbation, Levine's warble) (SM-00, PQ
+   pp. 6–8).
+3. Origin: Castellino dates his first workshops to 1992 (CW-10, p. 9) and
+   describes the origin (a family session c. 1990 done alone, without a form).
+   Who coined the term remains unestablished; no primary text links Emerson to
+   the term or format, while CV-17 shows Castellino co-leading Emerson's
+   workshops 1991–93.
+4. KW-13: Kate White puts it to him that "from 1992-1993 …" and he does not
+   correct it; the 1992 date is his own (CW-10); KW-13's editorial note dates
+   BEBA to 1993 and the workshops "Simultaneously".
+5. Eye contact: his own 2020 slide says "(about every 2.5 minutes)" (SL20-2,
+   slide 11) and he coaches couples "every two and a half minutes" (ET-2,
+   p. 4), as in KW-13; PP-21 (2021) says "about every couple of minutes". The
+   "about every minute" on the current website is the outlier, not
+   Castellino's figure.
+6. Principles: eight with Welcome first were in use by August 2020 (SL20-2;
    ET-2); Welcome was added at the suggestion of Klaus Käppeli (ET-2, p. 7) and
-   Regina Bücher (V24-1, [00:26]); Welcome is still absent in 2015 (KM-20) and
-   2017 (WS-17, CV-17 "7 guiding Principles"). So it was added between 2017 and
-   2020.
-7. Principle 4 "Self Regulation — The Pause" → in 2020 he says the slide
+   Regina Bücher (V24-1, [00:26]); it is absent in 2015 (KM-20) and 2017
+   (WS-17, CV-17 "7 guiding Principles"). It entered between 2017 and 2020.
+7. Principle 4 "Self Regulation — The Pause": in 2020 he says the slide
    "should read co-regulation. Self-regulation is a consequence of
    co-regulating" (V20-2, [00:58]); PP-21 renames it "Co-Regulation/The Pause".
-8. Group size "Typically there are 4-6 participants" (website) vs KW-13
-   "seven" → a time series: seven over four days (CW-10, 2010; EI-14, 2014,
-   with the reason "enough to reproduce family dynamics"), 5–7 (WS-17, 2017),
-   4–6 over 4–6 days (ET-2, 2020), six in person / four online (V20-4, 2020).
-   Turns 2–3 hours (CW-10; V24-4), not only the website's 1.5–3.5.
-9. "Mary Jackson … 'layers of support' … a phrase midwife Mary Jackson coined"
-   (MS-PS) → Castellino says the two-layers rule was learned in BEBA with Mary
-   Jackson preparing home births (V20-4, [00:03]); CV-17 credits it as
-   developed with Jackson. Joint, not hers alone.
-10. "RC-95's author biography (p. 46) … may come from a later reissue" →
-    confirmed by internal evidence: BEBA is "Birthing Evolution, Birthing
-    Awareness" on pp. 9 and 39 but "Building and Enhancing Bonding and
-    Attachment" on p. 46; the main text is "August 1995, revised March 1996",
-    the appendix "February 17, 1995, revised, June, 1995".
+8. Group size is a time series: seven over four days (CW-10, 2010; EI-14,
+   2014, with the reason "enough to reproduce family dynamics"), 5–7 (WS-17,
+   2017), 4–6 over 4–6 days (ET-2, 2020), six in person / four online (V20-4,
+   2020). Turns run 2–3 hours (CW-10; V24-4), not only the website's 1.5–3.5.
+9. "Layers of support": Castellino says the two-layers rule was learned in BEBA
+   with Mary Jackson preparing home births (V20-4, [00:03]); CV-17 credits it
+   as developed with Jackson. Joint; MS-PS's "a phrase midwife Mary Jackson
+   coined" is the narrower claim.
+10. RC-95's author biography (p. 46) comes from a later reissue: BEBA is
+    "Birthing Evolution, Birthing Awareness" on pp. 9 and 39 but "Building and
+    Enhancing Bonding and Attachment" on p. 46; the main text is "August 1995,
+    revised March 1996", the appendix "February 17, 1995, revised, June, 1995".
 11. Kalef's recapitulation map (onset ↔ conception, intense stage ↔
-    implantation, emergence ↔ discovery) is presented as the lineage's,
-    alongside RC-95 p. 19, and design implication 2 builds on it → RC-95 does
-    not contain that birth-stage mapping. It recapitulates the triad through the
-    three trimesters and compresses it at birth (pp. 20, 36); its only
-    birth-phase mapping is pelvic inlet (flexion, "shame based") and outlet
-    (extension, "blame based") (p. 36). The three-thread design should cite
-    Kalef and Myrna Martin, not Castellino.
-12. Stone's "Energy threads wove forth and back" at "RC-95 appendix p. 52" →
-    p. 53.
-13. RC-BwN betrayal list "p. 16 ff." → p. 17.
-14. KM-20 "Kindred Media, December 2020 (edited excerpt from his video *Two
-    Layers of Support*)" and Leads "Two Layers of Support (Castellino, c. 2019)"
-    → the interview was first published May 2015 and republished 13 Dec 2020;
-    the excerpt claim rests only on a footer line; the video is 2014 (CV-17:
-    interview by Susan Lange; KM-20: "out about a year now").
-15. "Emerson's style was regressive … Castellino 'picked up a more modulated
-    way'" (P062, Kate White) → confirmed in his own words: intention as "another
+    implantation, emergence ↔ discovery) is not in RC-95. RC-95 recapitulates the triad through the three
+    trimesters and compresses it at birth (pp. 20, 36); its only birth-phase
+    mapping is pelvic inlet (flexion, "shame based") and outlet (extension,
+    "blame based") (p. 36). A three-thread design cites Kalef and Myrna
+    Martin, not Castellino.
+12. Stone's "Energy threads wove forth and back" is at RC-95 appendix p. 53.
+13. RC-BwN's betrayal list begins p. 17.
+14. KM-20 was first published May 2015 and republished 13 Dec 2020; the
+    excerpt claim rests only on a footer line; the video *Two Layers of
+    Support* is 2014 (CV-17: interview by Susan Lange; KM-20: "out about a
+    year now").
+15. Emerson's regressive style against Castellino's "more modulated way" (P062,
+    Kate White) is confirmed in his own words: intention as "another
     contribution that I made" against evoking memory "by using some external
     means like continuous breathing or by putting a person into a position"
     (CW-10, p. 8); "In earlier generations of the pre and perinatal work, the
     emphasis was placed on going into large, uh, emotional expression,
     cathartic expressions." (V20-5, [01:10]).
-16. Note 01's "Moments" credit Castellino with the triad only and Emerson with
-    the sperm/egg journey → confirmed: no Castellino text here contains a sperm
-    journey or an egg journey.
-17. "Resourcing before activation … the current school puts the resource
-    first" → this is Castellino's own 2020 teaching ("Blueprint First", SL20-6,
-    slide 4; Anna Chitty's "go right to the Blueprint", ET-1, p. 12), not only
-    the successor school's.
-18. "Slowness is a feature" (design implication 4) needs a lower bound → the
-    2024 teaching names a failure mode of too slow: "collapse, dissociation,
-    shock, numbness" (V24-2, [00:18]); in 2020 he answers drowsiness with "more
-    tone" (ET-3, pp. 1–2).
-19. BEBA expansion "Building and Enhancing Bonding and Attachment" → confirmed
-    by Castellino in 2020 (ET-1, p. 11).
-20. "Mother Earth, Father Sky" not covered in note 01 → his own exercise, "developed
-    probably 35 years ago" (ET-1, p. 4), named by Clare Dolby DO (BF-04).
-21. KW-13 citation "JPPPH 27(3), Spring 2013, pp. 263–275" → confirmed by the
-    held copy; the 2020 slide credits it as "Vol. 27, No. 4 Summer 2013, p. 260"
-    (SL20-2, slide 4) and CV-17 as "July 2013" — the slide is wrong.
+16. No Castellino text here contains a sperm journey or an egg journey; the
+    triad is Castellino's, the journey Emerson's.
+17. Resourcing before activation is Castellino's own 2020 teaching ("Blueprint
+    First", SL20-6, slide 4; Anna Chitty's "go right to the Blueprint", ET-1,
+    p. 12), not only the successor school's.
+18. Slowness has a lower bound: the 2024 teaching names too slow as a failure
+    mode: "collapse, dissociation, shock, numbness" (V24-2, [00:18]); in 2020
+    he answers drowsiness with "more tone" (ET-3, pp. 1–2).
+19. BEBA expands to "Building and Enhancing Bonding and Attachment" (ET-1,
+    p. 11, Castellino in 2020).
+20. "Mother Earth, Father Sky" is his own exercise, "developed probably 35
+    years ago" (ET-1, p. 4), named by Clare Dolby DO (BF-04).
+21. KW-13 is *JPPPH* 27(3), Spring 2013, pp. 263–275 by the held copy; the
+    2020 slide credits it as "Vol. 27, No. 4 Summer 2013, p. 260" (SL20-2,
+    slide 4) and CV-17 as "July 2013"; the slide is wrong.
 
 ## Leads
 

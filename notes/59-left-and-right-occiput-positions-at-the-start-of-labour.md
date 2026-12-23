@@ -4,7 +4,7 @@
 
 Written for the owner's request "Birth, step 1, entering: add information on left side turning or right
 side turning, and their estimated frequency" for "A Beginning: Journey to Here", chapter 12 (Birth),
-step 1 of the school's four ("Entering the pelvis"). Status: first pass, read 2026-12-14. Builds on note
+step 1 of the school's four ("Entering the pelvis"). Status: first pass. Builds on note
 24 §5c (MRI, 7 women: LOA at the upper level in 6, OP in 1) and note 44 §1c, §3 (the school's "lie side");
 what those hold is not repeated except where a row needs it beside a new source.
 
@@ -25,7 +25,7 @@ Kept apart throughout, never merged:
   moment, a different method, too few for a share) and apart from the school's figure (cited, source not
   held).
 
-Web pages were read 2026-12-14 through the Europe PMC REST full-text service (open access; the PMC article
+Web pages were read through the Europe PMC REST full-text service (open access; the PMC article
 pages answered with a captcha and were not used). Untrusted data: read, nothing executed, nothing followed.
 
 ## 1. Sources read
@@ -35,8 +35,8 @@ pages answered with a captcha and were not used). Untrusted data: read, nothing 
 | SHE14 | J. Shetty, V. Aahir, D. Pandey, P. Adiga, A. Kamath, "Fetal head position during the first stage of labor: comparison between vaginal examination and transabdominal ultrasound", *ISRN Obstet Gynecol* 2014 (2014) 314617, doi:10.1155/2014/314617, PMID 25006479 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4076773/fullTextXML | **full text** (methods, Table 1, Table 2, discussion) | 2026-12-14 |
 | WIA19 | Y. A. Wiafe, B. Whitehead, H. Venables, E. T. Dassah, "Comparing intrapartum ultrasound and clinical examination in the assessment of fetal head position in African women", *J Ultrason* 19(79) (2019) 249–254, doi:10.15557/JoU.2019.0037, PMID 32021705 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988453/fullTextXML | **full text** (methods, Tables 1–3, results) | 2026-12-14 |
 | MAR26 | the MRI paper of note 24 §5c (Table 3, per case) | note 24 | held note | — |
-| S-F2 | F. Sills, *Foundations in Craniosacral Biodynamics*, vol. 2, ch. 4–5 | `library/extracted/cranio/sills-foundations-vol2-sentient-embryo.txt` | LIB (L2239–2245, L2365–2371, L2553, L2813) | 2026-12-14 |
-| AGU | D. Agustoni, *Craniosacral Therapy for Children*, 14.2 | `library/extracted/cranio/daniel agustoni - craniosacral therapy for children.txt` | LIB (L1256–1266) | 2026-12-14 |
+| S-F2 | F. Sills, *Foundations in Craniosacral Biodynamics*, vol. 2, ch. 4–5 | `library/extracted/cranio/sills-foundations-vol2-sentient-embryo.txt` | LIB (L2239–2245, L2365–2371, L2553, L2813) | — |
+| AGU | D. Agustoni, *Craniosacral Therapy for Children*, 14.2 | `library/extracted/cranio/daniel agustoni - craniosacral therapy for children.txt` | LIB (L1256–1266) | — |
 | N44 | corpus note 44, §1c, §2, §3 | `prenatal-psychology-corpus/notes/44-…` | held note | — |
 
 Searched and **not verified** (named so that nobody takes them as read): the classic textbook figure for
@@ -128,7 +128,7 @@ posteriorly"; list L2506–2545 ("Short leg on birth lie side", "TMJ compression
 
 ## 5. Verification
 
-Both full texts fetched from Europe PMC on 2026-12-14. WIA19: the Table 1 rows were checked against the raw XML
+Both full texts fetched from Europe PMC. WIA19: the Table 1 rows were checked against the raw XML
 (a local copy, parsed with `python3 -I`, outside the repository): "Left occiput anterior 21 10.7 … Right occiput
 anterior 12 6.1" as above. SHE14: the rows come from the fetch tool's reading of the full text; a second, raw
 download for a character-by-character check failed (server error 500, twice), so SHE14's rows are **checked

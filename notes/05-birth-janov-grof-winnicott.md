@@ -7,10 +7,9 @@ are chapter and section headings, not page numbers. The IJPPPM items are PDF
 extractions and carry journal page numbers. Every quotation below was confirmed
 by exact-string search against the corresponding `flat/` file.
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
+## Bearing of notes 22–28 on this note
 
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
+Where the rows below differ, these statements hold. Details and locators are in the note named.
 
 - The controlled trial of Leboyer's method (Nelson 1980) is read (note
   28): no difference in the infant outcomes measured, against a
@@ -47,12 +46,14 @@ hold. Details and locators are in the note named.
 
 ## Not read / failed
 
-- **Winnicott's 1949 birth paper is held only as a two-page stub.** `PP_04_1-2_Winnicott.txt`
+- **Winnicott's 1949 birth paper is held in full in *Through Paediatrics to
+  Psycho-Analysis* (WIN-TP ch. XIV; note 16).** `PP_04_1-2_Winnicott.txt`
   is the IJPPPM reprint (abstract added by L. Janus) of "Birth Memories, Birth
-  Trauma, and Anxiety", but the extraction stops after p. 18 of 17–33. The body
-  of the paper — the clinical examples, the three grades of birth experience,
-  the head-pressure and breathing material — is **not held**. No other file
-  with "Winnicott" in the name exists in `library/`.
+  Trauma, and Anxiety"; the extraction stops after p. 18 of 17–33 (WIN-49 pp.
+  17–18 = WIN-TP pp. 174–175). The three quotations taken from the stub are
+  verbatim in WIN-TP (note 16). The body of the paper (the clinical examples,
+  the grades of birth experience, the head-pressure and breathing material) is
+  in WIN-TP.
 - **All IJPPPM files in this cluster are two-page stubs** (5–7 kB). Rank's 1927
   chapter and every Janus paper break off after the opening. Janus's paper on
   Rank's object-relations psychology (PP_09_3) is abstract only.
@@ -65,12 +66,14 @@ hold. Details and locators are in the note named.
   Child-rearing", and nothing else on prenatal life.
 - *Playing and Reality*: zero hits for "going on being", "impinge…", "primary
   maternal preoccupation", "prenatal", "womb", "foetus", "intra-uterine". Those
-  concepts live in Winnicott papers that are **not held** (1949 birth paper,
-  1956 "Primary Maternal Preoccupation", 1960 "The Theory of the Parent-Infant
-  Relationship").
-- Not held at all: Rank, *Das Trauma der Geburt* (1924); Graber; Fodor; Mott;
-  Lake; Peerbolte; Laing, *The Facts of Life*. They are known here only through
-  Ployé's review and Grof's and Janov's mentions.
+  concepts live in Winnicott papers that are held in other volumes (1949 birth
+  paper and 1956 "Primary Maternal Preoccupation" in WIN-TP; 1960 "The Theory of
+  the Parent-Infant Relationship" in WIN-MP; note 16).
+- Held and read elsewhere: Rank, *Das Trauma der Geburt* (1924; note 17);
+  Fodor 1949 and Mott 1964 (note 77); Lake, *Tight Corners* 1981 (note 76);
+  Peerbolte 1951 and Laing, *The Facts of Life* (note 74). Not held: Graber.
+  Rank 1924 is therefore known here at first hand; Ployé's review and Grof's
+  and Janov's mentions are secondary.
 - Janov's five other books were sampled by search only. Grof's case histories
   in GROF-R and the whole of GROF-HB beyond ch. 2 were not read. Odent's
   *Primal Health* was not read chapter by chapter. Liedloff and Adzema are
@@ -88,7 +91,18 @@ psychoanalytic side-branch: Ferenczi (1913), Rank, Graber (publishing from 1924,
 founder in 1971 of the group that became ISPPM), Greenacre's "pre-anxiety",
 Winnicott (1949), Fodor ("conception shock", prenatal dreams), Lietaert
 Peerbolte and Mott (placental symbolism), Lake (the "language" of prenatality),
-Laing (1976, by his own footnote derived from Mott). Ployé reports the standard
+Laing (1976, by his own footnote derived from Mott).
+Four points are settled by the primary texts (notes 76–78). (a) "Pre-anxiety"
+is Greenacre's 1941 term; GRE45 never uses it (0 hits) and writes "the
+forerunner of anxiety" (note 78). (b) "Conception shock" is not in FOD49 (0
+hits); Fodor's conception material is sex determination as a struggle (pdf
+293–294) and one dream called "a conception fantasy, may even be a
+pre-maternal one" (pdf 312); the 1951 attribution is unconfirmed (note 77).
+(c) Mott's placental symbolism is in MOT64 ch. XXVII; Peerbolte's placenta as
+"double" is his own and FOD49 has no placental symbolism (it has the cut cord
+as possible "foundation of a castration fantasy", pdf 120). (d) Lake's
+lineage "Fodor, Peerbolte and F. J. Mott" is Lake's own (LAK81 pdf 43 [21]);
+his prenatal phase is 1976–82, his earlier work LSD and birth. Ployé reports the standard
 objection to Rank: he made one trauma the centre of technique and left no room
 for birth as liberation from a bad womb.
 
@@ -151,6 +165,8 @@ gloss: After conception these happy and privileged children grow in a womb full 
 - Ployé records that a "conception shock" was proposed by Marie Bonaparte
   (1930s), named by Fodor (1951), taken up by Peerbolte and Graber
   ("Trauma der Zeugung"). `psychological` / `claimed`.
+  "Conception shock" and "shock of conception" do not occur in FOD49; the 1951
+  date is unconfirmed (note 77; see the summary above).
 - Ruppert's volume treats conception as a possible origin of trauma through
   its circumstances (rape, replacement child, § 2.5–2.7 — headings only read).
 - **Visual cues.** Vibrating flagellum, propulsion "through space and time",
@@ -629,7 +645,7 @@ gloss: But the newborn can bear these and all other sensations of a natural birt
 gloss: the infant who is not constantly carried, by contrast, [lives] in a state of unfulfilled longing in the desolation of an empty universe
 — LIED, ch. 3 "Der Beginn des Lebens"
 
-### What Winnicott's 1949 paper says, as far as held (pp. 17–18)
+### What Winnicott's 1949 paper says, from the IJPPPM reprint (pp. 17–18; full text in WIN-TP ch. XIV, note 16)
 
 He sets out to present "fantasies and possible memories of the birth
 experience", leaves open whether birth memories are individual or "racial" and
@@ -639,7 +655,7 @@ not a separation, and answers that this creature is exactly what interests him.
 Janus's added abstract says the paper treats traumatic birth as a basic pattern,
 links it to headache, breathing disturbance and chest constriction, and requires
 reliving in analysis where persecutory anxiety is present — that is the
-abstractor's summary, not verified against the unheld body.
+abstractor's summary; the body is WIN-TP ch. XIV (note 16).
 
 > It is not clear whether birth memories are individual or racial, whether birth can be normal or whether trauma is an inherent part of birth or a variable and chance accompaniment.
 
@@ -774,9 +790,9 @@ source before the atlas prints them.
   "about 90 per cent" of deliveries; a drug dose "several hundred times" too
   strong for the child; birth injury as fifth commonest cause of death; EFM
   false-positive percentages. Do not carry any of these into the atlas.
-  His Leboyer evidence is one uncontrolled study plus impressions; a randomised
-  trial of the period (not held) is recalled as showing no advantage — verify
-  before saying anything about Leboyer outcomes.
+  His Leboyer evidence is one uncontrolled study plus impressions; the
+  controlled trial of the period (Nelson 1980, note 28) shows no difference in
+  the infant outcomes measured; say nothing stronger about Leboyer outcomes.
 - **Pathology lists.** Janov derives migraine, asthma, colitis, psychosis,
   cancer, epilepsy, suicide and homosexuality from birth trauma (TOC headings).
   The homosexuality claim is refuted and offensive; none of the list is usable.
@@ -802,26 +818,19 @@ source before the atlas prints them.
 - **Winnicott must not be over-quoted on birth.** The held book does not
   contain "going-on-being", "impingement" or "primary maternal preoccupation";
   attributing those terms to *Playing and Reality* would be an invented
-  locator.
+  locator; those terms are in WIN-MP and WIN-TP (note 16).
 
-## Leads (sources cited there that we do not hold)
+## Leads (works cited here, not read for this note)
 
-- D. W. Winnicott, "Birth Memories, Birth Trauma, and Anxiety" (1949), full
-  text: *Collected Papers / Through Paediatrics to Psycho-Analysis* (1958),
-  ch. XIV; or IJPPS 4 (1992) 17–33 complete. Also "Primary Maternal
-  Preoccupation" (1956) and "The Theory of the Parent-Infant Relationship"
-  (1960) for going-on-being and impingement.
-- Otto Rank, *Das Trauma der Geburt* (1924); *Grundzüge einer genetischen
-  Psychologie* (1927) — complete text of the chapter stubbed in PP_14_3-4.
-- Phyllis Greenacre, "The predisposition to anxiety" (1941), "The biological
-  economy of birth" (1945).
-- Nandor Fodor, *The Search for the Beloved* (1949) and 1951 dream paper;
-  M. Lietaert Peerbolte, *Psychic Energy* (1975); F. J. Mott (1948, 1959,
-  1960, 1964); Frank Lake (1973); R. D. Laing, *The Facts of Life* (1976);
-  G. H. Graber (1924, 1972); Lloyd deMause, *Foundations of Psychohistory*
-  (1982).
+- Otto Rank, *Grundzüge einer genetischen Psychologie* (1927) — complete text
+  of the chapter stubbed in PP_14_3-4. (*Das Trauma der Geburt* is note 17.)
+- Nandor Fodor, 1951 dream paper (not held; Fodor 1949 is note 77);
+  M. Lietaert Peerbolte, *Psychic Energy* (1975; not held; Peerbolte 1951 is
+  note 74); F. J. Mott (1948, 1959, 1960; not held; Mott 1964 is note 77);
+  Frank Lake (1973; not held; Lake 1981 is note 76); G. H. Graber (1924,
+  1972; not held); Lloyd deMause, *Foundations of Psychohistory* (1982).
 - Frédérick Leboyer, *Pour une naissance sans violence* (1974); the Rapaport
-  follow-up study Janov cites; a controlled trial of the Leboyer method.
+  follow-up study Janov cites.
 - Niles Newton's papers on the fetus ejection reflex (1960s); Uvnäs-Moberg on
   oxytocin after delivery (Odent's note 14).
 - Haverkamp et al., Denver trial of electronic fetal monitoring; Blomberg on

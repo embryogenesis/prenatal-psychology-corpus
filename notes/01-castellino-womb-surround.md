@@ -2,9 +2,12 @@
 
 # Ray Castellino and the womb-surround lineage — Castellino, Emerson, Stone, BEBA, White, Blasco, Jackson, Chitty
 
-Reading report. No Castellino book or paper is held in `library/`; this
-cluster is (a) web pages fetched on 2026-11-29 and (b) second-hand mentions in
-local books. Every local quotation was matched against the flat file
+Reading report. Castellino's own texts are held and read in note 08 (RC-95,
+RC-BwN, SM-00, BF-04, SUP-08, KW-13, EI-14, WS-17, KM-20, CW-10, CVs 2013/2017,
+the 2020 series with slides and subtitles, the 2024 continuation); where note 08
+settles a point, this note states the settled point with "(note 08)". The rest
+of this cluster is (a) web pages fetched on 2026-11-29 and (b) second-hand
+mentions in local books. Every local quotation was matched against the flat file
 (`atlas/tools/library/flatgrep.py`). Every web quotation was copied from the
 fetched page text; web pages change, so the access date is part of the locator.
 
@@ -26,13 +29,13 @@ craniosacral readers); warrant `reported` (clinical/workshop report) or
 | W-CT-A | Castellino Training®, "We Are Castellino Training®" (trainers Jackson, Blasco) | https://castellinotraining.com/about-us/ (accessed 2026-11-29) | 6 kB | full |
 | W-SEQ | Castellino Training online, "Sequencing Imprints – 2027" (Blasco & Jackson) | https://online.castellinotraining.com/course/sequencing-imprints-2027 (accessed 2026-11-29) | 16 kB | full |
 | W-BEBA | BEBA home page | https://beba.org/ (accessed 2026-11-29) | — | full |
-| KW-13 | Kate White, "Interview with Ray Castellino, DC, RPP, RCST© 'The Principles'", *JPPPH* 27(3), Spring 2013, pp. 263–275 (PDF hosted by BEBA) | https://beba.org/wp-content/uploads/2013/11/PrinciplesAPPPAHArticleRay.pdf (accessed 2026-11-29) | 335 kB PDF, 30 kB text | full. **The only primary text of Castellino's own words obtained.** Page numbers from the PDF's printed running heads. |
+| KW-13 | Kate White, "Interview with Ray Castellino, DC, RPP, RCST© 'The Principles'", *JPPPH* 27(3), Spring 2013, pp. 263–275 (PDF hosted by BEBA; the 2020 slide SL20-2 slide 4 cites it wrongly as "Vol. 27, No. 4 Summer 2013, p. 260" and CV-17 as "July 2013"; the held copy settles 27(3), Spring 2013 — note 08) | https://beba.org/wp-content/uploads/2013/11/PrinciplesAPPPAHArticleRay.pdf (accessed 2026-11-29) | 335 kB PDF, 30 kB text | full. Primary text of Castellino's own words (further primary texts in note 08). Page numbers from the PDF's printed running heads. |
 | LE-ROH | Sheila Fabricant Linn, William Emerson, Dennis Linn, Matthew Linn, *Remembering Our Home: Healing Hurts & Receiving Gifts from Conception to Birth*, Paulist Press, © 1999 (Imprimi potest dated February 25, 1999; LoC CIP 99-37726) | `womb/linn-emerson-remembering-our-home` | 246 kB | OCR of an Internet Archive scan (digitised 2021). Read in full: front matter, ch. 1 opening, ch. 3 opening, ch. 4 *Conception* entire, chapter openers, epilogue, appendix "Process for Group Sharing". Other chapters by heading. Printed page = PDF page − 8 (running heads at page top); locators below are printed pages. |
 | E-VP | William R. Emerson, "The Vulnerable Prenate", *Int. J. Prenatal and Perinatal Psychology and Medicine* 10 (1998) No. 2, 5–17 (edited version of a paper at the 1995 San Francisco APPPAH congress) | `ijpppm/PP_10_1_Emerson` (6 kB, first pages only) and `janus/en-05Emerson` (40 kB, full text of the same paper) | — | janus text: sections *Conception*, *Implantation*, twin loss, discovery, shock/bonding read in full. Note: the ijpppm file is named `10_1` but its header says No. 2. The janus extraction drops `%` signs ("between 30are multiple"). |
 | RC-95 | Raymond Castellino, "The Polarity Therapy Paradigm Regarding Pre-Conception, Prenatal and Birth Imprinting", presented to APTA, Ann Arbor, June 1995; Stone Prize paper; footer "©Copyright August 1995, revised March 1996"; appendix index footer "©Copyright February 17, 1995, revised, June, 1995" | http://www.aipro.info/drive/File/The%20Polarity%20Therapy%20paradigm%20regarding%20preconception,%20prenatal%20and%20birth%20imprinting.%20R.%20Castellino%2030%2012%2013.pdf (third-party host, accessed 2026-11-29) | 2.1 MB PDF, 62 pp., 157 kB text | pp. 1–7, 13, 15, 17–22, 25–26, 29, 39, 45–47 read; appendix of Stone quotations (pp. 47–61) sampled. Every page carries "This document may not be reproduced for any reason." Page = printed page (footer). |
 | RC-BwN | Ray Castellino, "Being with Newborns: An Introduction to Somatotropic Therapy® / Attention to the Newborn: Healing Betrayal, New Hope for Prevention of Violence", written 1996, published posthumously *JPPPH* 35(3), Fall 2021 | https://www.birthpsychology.com/wp-content/uploads/journal/published_paper/volume-35/issue-3/DZUa735H.pdf (accessed 2026-11-29) | 252 kB PDF, 26 pp. | pp. 1, 6, 13–14, 16, 23 read; rest keyword-searched |
 | OB-21 | Lynn Korst, Regina Buecher, Antonia Stulz-Koller, Klaus Käppeli-Valaulta, "Obituary for Dr. Raymond Castellino", *JPPPH* 35(1), Spring 2021 | https://birthpsychology.com/wp-content/uploads/2024/09/KAToIkWG-1.pdf (accessed 2026-11-29) | 79 kB | full |
-| KM-20 | Lisa Reagan (ed.), "Creating Harmonic Family Resonance With Birth Psychology: An Interview With Baby Whisperer, Ray Castellino", Kindred Media, December 2020 (edited excerpt from his video *Two Layers of Support*) | https://kindredmedia.org/2020/12/creating-harmonic-family-resonance-with-birth-psychology-an-interview-with-baby-whisperer-ray-castellino/ (accessed 2026-11-29) | — | keyword-searched (tempo, slow, Emerson, conception) |
+| KM-20 | Lisa Reagan (ed.), "Creating Harmonic Family Resonance With Birth Psychology: An Interview With Baby Whisperer, Ray Castellino", Kindred Media, first published May 2015, republished 13 December 2020 (the claim that it is an excerpt from his video *Two Layers of Support* rests only on a footer line; the video is from 2014 — note 08) | https://kindredmedia.org/2020/12/creating-harmonic-family-resonance-with-birth-psychology-an-interview-with-baby-whisperer-ray-castellino/ (accessed 2026-11-29) | — | keyword-searched (tempo, slow, Emerson, conception) |
 | R-UFV | Franz Renggli, *Unsere frühesten Verletzungen* | `trauma/Franz Renggli - Unsere fruehesten Verletzungen` | — | all 8 Castellino hits with context; locators are EPUB spine items (`index_split_NNN`) and section headings |
 | R-K | Franz Renggli, course scripts 1–3 | `womb/renggli-kurs-1..3` | — | all 6 Castellino hits |
 | MS-PS | Cherionna Menzam-Sills, *The Prenatal Shadow* | `trauma/Cherionna Menzam-Sills - The Prenatal Shadow` | 477 kB | all 8 Castellino and 6 "womb surround" hits (the book itself is covered in note 04) |
@@ -71,18 +74,25 @@ What the dates say.
 - LE-ROH is © 1999. The events it reports are earlier: the Linns met Emerson's
   work "Two years ago" while preparing to adopt (ch. 1), so roughly 1997.
 - Castellino Training dates the "Womb Surround Process Workshop" to Castellino
-  "beginning in 1992" (W-CT-WS). In KW-13 (2013, p. 271) Kate White puts it to
-  him that "from 1992-1993 you started doing BEBA and that is when you also
-  started doing Womb Surrounds", and he does not correct it. KW-13 also says
+  "beginning in 1992" (W-CT-WS). Castellino himself dates his first workshops
+  to 1992 (CW-10, p. 9) and describes the origin as a family session c. 1990
+  done alone, without a form (note 08). In KW-13 (2013, p. 271) Kate White puts
+  it to him that "from 1992-1993 you started doing BEBA and that is when you
+  also started doing Womb Surrounds"; the 1992 date is his own, and KW-13's
+  editorial note dates BEBA to 1993 and the workshops "Simultaneously"
+  (note 08). KW-13 also says
   that in the late 1980s and early 1990s Castellino "studied with William
   Emerson" and that Emerson, Castellino and Sills "following Emerson’s lead"
   explored the baby's experience (p. 263).
 - RC-95's author biography (p. 46) says he "offers three-day “Womb Surround
   Therapy”sm Process Workshops for adults" — the name with a service-mark
   claim. The copy obtained is dated "August 1995, revised March 1996" in every
-  footer, but the biography's internal details (Santa Barbara Graduate
-  Institute faculty, "more than three decades of experience") may come from a
-  later reissue; the file name carries "30 12 13". So this copy shows the
+  footer (the appendix "February 17, 1995, revised, June, 1995"), but the
+  biography comes from a later reissue (Santa Barbara Graduate Institute
+  faculty, "more than three decades of experience"; BEBA is "Birthing
+  Evolution, Birthing Awareness" on pp. 9 and 39 but "Building and Enhancing
+  Bonding and Attachment" on p. 46 — note 08); the file name carries
+  "30 12 13". So this copy shows the
   term in Castellino's own documents by some date between 1996 and 2013, not
   firmly in 1995. The atlc.org biography (fetched 2026-11-29, via the fetch
   tool's summary only, not quoted) also carries "Womb Surround Process
@@ -90,11 +100,13 @@ What the dates say.
 - RC-95 p. 3 gives his own chronology with Emerson: "I met Dr. Emerson in
   1987." and that by 1989 they collaborated on the theory and treatment model.
 - So by the time LE-ROH was written, Castellino had used the name for his
-  group workshops for some six to seven years by his school's own account
-  (W-CT-WS, KW-13), though no document read here is itself from 1992–95.
+  group workshops for some six to seven years by his own and his school's
+  account (CW-10 p. 9, note 08; W-CT-WS; KW-13).
 
 What LE-ROH does *not* establish. It does not say Emerson coined the term; it
-says the Linns made one at his suggestion. It is equally consistent with (a)
+says the Linns made one at his suggestion. No primary text links Emerson to
+the term or the format, while CV-17 shows Castellino co-leading Emerson's
+workshops 1991–93 (note 08). It is equally consistent with (a)
 Emerson coining it and Castellino adopting it from his teacher, (b) the term
 being shared vocabulary of the Emerson–Castellino–Sills circle of c. 1988–93,
 or (c) Emerson borrowing it from Castellino's workshops. LE-ROH's sense also
@@ -102,8 +114,7 @@ differs from Castellino's: an object or a gathering that encloses one person
 like a womb (sling, box, people) versus a multi-day small-group process with
 turns, facilitator, principles and debrief. The epilogue's "a group of people
 can form a womb surround by gathering around a child or an adult" is the point
-where the two senses touch. No source read here dates the first use of the
-phrase. **Unestablished: who used "womb surround" first.** Needed to settle it:
+where the two senses touch. No source dates the first use of the phrase. **Unestablished: who used "womb surround" first.** Needed to settle it:
 Emerson's own seminar materials or recordings from before 1992 (Emerson
 Seminars, Petaluma), and the earliest Castellino workshop flyers or his 1995
 paper.
@@ -115,10 +126,12 @@ paper.
   (*Supporting Families to Integrate their Birth Experiences*, coordinated by
   Tara Blasco, per W-CT-A) is not held.
 - **"The Stress Matrix: Implications for Prenatal and Birth Therapy"**, *JPPPH*
-  15(1) 2000, 31–62 (citation from S-F2 bibliography): no free full text
-  found; sold by Castellino Training. Search-result summaries mention four
-  states (quiet presence, active alert, fight/flight, leading edge) for a
-  companion 2001 DVD — not fetched, not quoted, not to be used until read.
+  15(1) 2000, 31–62 (SM-00) is held and read (note 08). It has five states plus
+  a transition: quiet presence (ideal/ether), active alert (coping/air), fight
+  or flight (oppositional/fire), shock (transmarginal/water), death (earth);
+  the leading edge is the transition between fight/flight and shock (Emerson's
+  premarginal, Sills's perturbation, Levine's warble), not a fourth state
+  (SM-00, PQ pp. 6–8; note 08). The companion 2001 DVD is not held.
 - **"The Caregiver's Role in Birth and Newborn Self-Attachment Needs"**
   (Castellino, Takikawa & Wood, 1997; cited in MS-PS) — not found.
 - **"How Babies Heal" (1995)** and **"Somatotropic Facilitation of Prenatal and
@@ -158,10 +171,14 @@ William Emerson at the 1987 APPPAH congress (RC-95 p. 3; KM-20) and from
 shared evaluation-and-treatment model for babies ("ESC" in RC-95). Emerson's
 style was regressive and, in Kate White's words, "cathartic"; Castellino
 "picked up a more modulated way of working with birth, and that's the womb
-surround birth process groups" (P062). The core of what he added is
+surround birth process groups" (P062). His own words agree: intention as
+"another contribution that I made" against evoking memory "by using some
+external means like continuous breathing or by putting a person into a
+position" (CW-10, p. 8), and earlier work that emphasised "cathartic
+expressions" (V20-5, [01:10]; note 08). The core of what he added is
 procedural, not theoretical: a small group, one turn-person at a time, a
 facilitator, consent at every step, very slow tempo, touch separated from
-attention, and a set of principles (seven in 2013, eight today) that the
+attention, and a set of principles (seven in 2013 and 2017, eight with Welcome first from 2020; note 08) that the
 group agrees to before anything else happens. The same skills were applied
 to families with babies in the BEBA clinic (from 1992/93, co-founded with
 Wendy Anne McCarty; in RC-95 the acronym still reads "Birthing Evolution,
@@ -176,8 +193,11 @@ manifestation, which later became the "Somatic Blueprint" or "Blueprint
 Energies", an original state of health that the work orients to before and
 while touching imprints (W-CT-RC, W-SEQ, OB-21). "To be with it, not to be
 it" (OB-21) summarises the stance. Mary Jackson (midwife; "layers of
-support", at least two for mother and baby), Tara Blasco (BEBA director),
-and Anna Chitty co-developed the later teaching. After his death Jackson and
+support", at least two for mother and baby, developed jointly with Castellino
+— note 08), Tara Blasco (BEBA director),
+and Anna Chitty co-developed the later teaching. "Mother Earth, Father Sky"
+is his own exercise, "developed probably 35 years ago" (ET-1, p. 4; named by
+Clare Dolby DO in BF-04; note 08). After his death Jackson and
 Blasco continue the Foundation Training (T15 completed, T17 in Ojai, T18 near
 Barcelona) under the name Castellino Training®, and approve womb-surround
 facilitators. Kate White organised the published wording of the principles.
@@ -185,7 +205,8 @@ facilitators. Kate White organised the published wording of the principles.
 Emerson's own contribution in this cluster is the content of the early
 journey: sperm journey, egg journey, conception, implantation, discovery, as
 psychological experiences with typical hurts and typical "gifts" (LE-ROH ch.
-4; E-VP). LE-ROH is the published precedent for pairing each hurt with a gift
+4; E-VP); no Castellino text contains a sperm journey or an egg journey
+(note 08). LE-ROH is the published precedent for pairing each hurt with a gift
 and a healing process — inside an explicitly Christian frame.
 
 ## The principles — exact wording and history
@@ -223,8 +244,14 @@ W-CT-P credits "Kate White and Ellie Schmeltekopf for helping to organize
 the overview of the Principles."
 
 History. KW-13 (2013) lists **seven**, without Welcome, and names the last
-"Sacred Confidence – Confidentiality" (p. 265). "Welcome" was added later
-(date not established). Castellino names as influences Stone, the Adlerian
+"Sacred Confidence – Confidentiality" (p. 265). Eight, with Welcome first, were
+in use by August 2020 (SL20-2; ET-2); Welcome was added at the suggestion of
+Klaus Käppeli (ET-2, p. 7) and Regina Bücher (V24-1, [00:26]) and is still
+absent in 2015 (KM-20) and 2017 (WS-17; CV-17 "7 guiding Principles"), so it
+entered between 2017 and 2020 (note 08). Principle 4, "Self Regulation — The
+Pause", reads differently in his own 2020 teaching: the slide "should read
+co-regulation. Self-regulation is a consequence of co-regulating" (V20-2,
+[00:58]); PP-21 renames it "Co-Regulation/The Pause" (note 08). Castellino names as influences Stone, the Adlerian
 psychologist Henry Stein, and Peter Levine (p. 264). In his own words:
 
 > If we are going too fast we realize that we don’t have any choice at all. That is why tempo is so important.
@@ -239,11 +266,14 @@ psychologist Henry Stein, and Peter Levine (p. 264). In his own words:
 > Just naming them and talking about them is an intervention in itself.
 — KW-13, p. 264 (Kate White, of the principles)
 
-Inconsistency to keep visible: eye-contact interval. KW-13 (p. 273) has him
-telling a couple to look at each other "every 2.5 minutes", which he calls
-"the long tide cycle when there is a family system", with "50 seconds" for
-practitioner and client; W-CT-P says "about every minute". The osteopathic
-tide numbers are biodynamic-register claims, `claimed`.
+Eye-contact interval. KW-13 (p. 273) has him telling a couple to look at each
+other "every 2.5 minutes", which he calls "the long tide cycle when there is a
+family system", with "50 seconds" for practitioner and client. His own 2020
+slide says "(about every 2.5 minutes)" (SL20-2, slide 11), he coaches couples
+"every two and a half minutes" (ET-2, p. 4), and PP-21 (2021) says "about
+every couple of minutes"; the "about every minute" of W-CT-P is the outlier,
+not Castellino's figure (note 08). The osteopathic tide numbers are
+biodynamic-register claims, `claimed`.
 
 The "double bind" occurs in KW-13 only in passing: a child asking for help
 and being sent away "sets up a classic double bind in the child’s nervous
@@ -254,7 +284,10 @@ the implantation double bind in note 04 is Terry's, not Castellino's.
 layers of support for the baby, and make room for mom to get her needs met"
 (KW-13, p. 272). MS-PS attributes the phrase to Mary Jackson: "a phrase
 midwife Mary Jackson coined" (MS-PS, ch. 4 "The Experience of Being Born in Modern Society", endnote 6). W-CT-RC
-credits the system to Castellino "Together with Mary Jackson".
+credits the system to Castellino "Together with Mary Jackson". Castellino says
+he learned the two-layers rule in BEBA with Jackson preparing home births
+(V20-4, [00:03]); CV-17 credits it as developed with Jackson. It is joint, not
+hers alone (note 08).
 
 Caution, misattribution: EV-PPD (ch. 7) prints "eight principles for
 conscious parenting" as Castellino's ("Principle 1 : All behaviour is a
@@ -272,9 +305,12 @@ From W-CT-WS (accessed 2026-11-29) unless noted:
   Raymond Castellino beginning in 1992". "for one person at a time to explore
   early imprinting from their preverbal life".
 - **Size**: "Typically there are 4-6 participants in a workshop." KW-13
-  (2013, p. 264): "seven people come together, each taking a turn". RC-95
-  (p. 46) and atlc.org: three days. Current listings run 3–5 days; some are
-  on Zoom for 4–5 participants.
+  (2013, p. 264): "seven people come together, each taking a turn". Over time
+  (note 08): seven over four days (CW-10, 2010; EI-14, 2014, "enough to
+  reproduce family dynamics"), 5–7 (WS-17, 2017), 4–6 over 4–6 days (ET-2,
+  2020), six in person / four online (V20-4, 2020). RC-95 (p. 46) and atlc.org:
+  three days. Current listings run 3–5 days; some are on Zoom for 4–5
+  participants.
 - **Staff**: a lead facilitator, "often assisted by other graduates from the
   Castellino Foundation Training"; approved facilitators and
   facilitators-in-training ("with …").
@@ -289,7 +325,8 @@ From W-CT-WS (accessed 2026-11-29) unless noted:
   turn-person and the group". Group members are to use "the same kind of
   attention with the turn-person that they would use when holding a newborn
   baby".
-- **Length**: "Each participant receives a 1.5 – 3.5 hour session".
+- **Length**: "Each participant receives a 1.5 – 3.5 hour session"; turns run
+  2–3 hours (CW-10; V24-4; note 08).
 - **Tempo**: "all members of the group are guided to interact at a very slow
   tempo to allow each person, especially the turn-person, to integrate and
   make sense of the early body memories."
@@ -306,7 +343,9 @@ From W-CT-WS (accessed 2026-11-29) unless noted:
 - Testimonial on the same page names the structure: "His structure for
   checking in, negotiating turns, and sharing after each turn".
 
-Resourcing before activation. The current school puts the resource first:
+Resourcing before activation. The school puts the resource first, and so did
+Castellino's own 2020 teaching ("Blueprint First", SL20-6, slide 4; Anna
+Chitty's "go right to the Blueprint", ET-1, p. 12; note 08):
 the "Blueprint Energies", described as "a universal resourced state of
 being", "provide a basis for gently and safely discovering early imprints …
 through intention, a co-regulated tempo, movement in highly cooperative
@@ -325,19 +364,25 @@ person’s pause is complete" (W-CT-P); (3) co-regulation — families need
 the family to actually slow down and connect" (KM-20). With newborns: "Slow
 the pace down by relaxing, slowing your own energetic, autonomic responses
 and voice." (RC-BwN, p. 13). Castellino also slowed *observation*: video at
-one frame in ten to see a baby's micro-movements (RC-95, p. 9).
+one frame in ten to see a baby's micro-movements (RC-95, p. 9). Slowness has a
+lower bound: the 2024 teaching names too slow as a failure mode ("collapse,
+dissociation, shock, numbness", V24-2, [00:18]); in 2020 he answers
+drowsiness with "more tone" (ET-3, pp. 1–2; note 08).
 
 ## Moments
 
 Castellino's own sequencing is a developmental triad — "conception,
 implantation and discovery" — followed by the trimesters and birth (RC-95 p.
-19). Kalef (K-NTL ch. 4, notes 7–10 citing RC-95 and Myrna Martin) gives the
-recapitulation map that the lineage uses: preparation for birth echoes the
+19). Kalef (K-NTL ch. 4, notes 7–10 citing RC-95 and Myrna Martin) gives a
+recapitulation map of her own and Martin's, not Castellino's: preparation for birth echoes the
 parents' preparation for conception; onset of labour recapitulates
 conception; the "more intense" stage recapitulates implantation; emergence
 recapitulates discovery; and "How the parents integrated the news of a baby
-on the way will shape what happens just after birth". RC-95 p. 20 states the
-general form:
+on the way will shape what happens just after birth". RC-95 does not contain
+this birth-stage mapping. It recapitulates the triad through the three
+trimesters and compresses it at birth (pp. 20, 36); its only birth-phase
+mapping is pelvic inlet (flexion, "shame based") and outlet (extension, "blame
+based") (p. 36; note 08). RC-95 p. 20 states the general form:
 
 > These primary imprint patterns get recapitulated during the three trimesters of pregnancy. These patterns then get imbedded into structure during the compressive process of birth.
 — RC-95, p. 20 (`biodynamic`, `claimed`)
@@ -459,7 +504,7 @@ general form:
   see).
 - Visual cue: Emerson's "biochemical explosion of light" (LE-ROH p. 47:
   "At its best, conception is a joyful union of egg and sperm in a biochemical
-  explosion of light."); Stone (in RC-95 appendix p. 52) "Energy threads wove
+  explosion of light."); Stone (in RC-95 appendix p. 53) "Energy threads wove
   forth and back".
 
 ### tube.cleavage … tube.blastocyst
@@ -559,7 +604,7 @@ general form:
   that all incisions are complete to the time that babies are completely
   born, averages less than 1 minute." Source is an unpublished Castellino
   paper; `reported`, not `measured`.
-- RC-BwN (p. 16 ff.) lists sources of "betrayal" feelings including "scalp
+- RC-BwN (p. 17 ff.) lists sources of "betrayal" feelings including "scalp
   fetal heart monitors at birth", abortion ideation and attempts, and drug or
   alcohol use at conception.
 
@@ -763,17 +808,20 @@ not be reproduced for any reason" on every page; short quotations only.
    announced transitions, resource first) come from Castellino. Keep the two
    visibly separate in the register.
 2. **The timeline should carry Castellino's triad** "conception —
-   implantation — discovery" as a named first-month unit (RC-95 p. 19; K-NTL
-   ch. 4), with the recapitulation links to birth stages drawn as faint
-   threads that the user can reveal (onset ↔ conception, intense stage ↔
-   implantation, emergence ↔ discovery). Mark as `claimed`.
+   implantation — discovery" as a named first-month unit (RC-95 p. 19), with
+   the recapitulation links to birth stages drawn as faint threads that the
+   user can reveal (onset ↔ conception, intense stage ↔ implantation,
+   emergence ↔ discovery). The links are Kalef's and Myrna Martin's (K-NTL
+   ch. 4), not Castellino's; cite them, not Castellino (note 08). Mark as
+   `claimed`.
 3. **Pair every hurt with a gift on the same card.** LE-ROH is a published
    precedent (sperm gifts p. 56, egg gifts p. 57); Castellino's
    blueprint/imprint gives the visual version: the blueprint is the default
    rendering, the imprint an overlay.
-4. **Slowness is a feature with stated reasons.** Default slow camera, a
-   slower-still mode, a visible pause that freezes everything, transitions
-   that announce themselves. RC-95's frame-by-frame video (1 in 10) suggests
+4. **Slowness is a feature with stated reasons, and a lower bound.** Default
+   slow camera, a slower-still mode, a visible pause that freezes everything,
+   transitions that announce themselves; too slow tips into collapse and
+   numbness (V24-2, note 08). RC-95's frame-by-frame video (1 in 10) suggests
    a "slow-motion" view of micro-movements as an honest visual idiom from the
    lineage itself.
 5. **Visual cues the sources give**: falling into vast space, then upward
@@ -792,10 +840,12 @@ not be reproduced for any reason" on every page; short quotations only.
 
 - **Seven or eight principles; seven or four-to-six people.** KW-13 (2013):
   seven principles, seven participants. W-CT-P/W-CT-WS (2026): eight
-  principles with Welcome, 4–6 participants. Cite with date.
+  principles with Welcome, 4–6 participants. Eight were in use from 2020
+  (note 08). Cite with the source's year.
 - **BEBA's acronym changed**: RC-95 p. 39: "BEBA, Birthing Evolution, Birthing
   Awareness is a non-profit research clinic developed by Dr. Wendy McCarty and
-  myself in 1992"; later "Building and Enhancing Bonding and Attachment". KW-13
+  myself in 1992"; later "Building and Enhancing Bonding and Attachment" (confirmed by Castellino
+  in 2020, ET-1, p. 11; note 08). KW-13
   p. 264 dates BEBA's start to 1993 with McCarty; W-CT-RC dates prenatal
   practice from 1990; RC-BwN's bio says "prenatal and birth therapy since
   1993". Use "1992/93".
@@ -818,13 +868,11 @@ not be reproduced for any reason" on every page; short quotations only.
 - **LE-ROH healing processes count back to the conception date** and invite
   imaginative re-experience; these are regression-adjacent and unsuitable as
   unattended prompts.
-- **Origin of "womb surround"**: unresolved (see above). Do not write
+- **Origin of "womb surround"**: unresolved (see above; note 08). Do not write
   "coined by Castellino" or "coined by Emerson".
 
 ## Leads
 
-- Castellino, "The Stress Matrix: Implications for Prenatal and Birth
-  Therapy", *JPPPH* 15(1) 2000, 31–62 — APPPAH archive or Castellino Training.
 - Castellino, Takikawa & Wood, *The Caregiver's Role in Birth and Newborn
   Self-Attachment Needs* (1997).
 - Castellino, "Somatotropic Facilitation of Prenatal and Birth Trauma"
@@ -834,7 +882,8 @@ not be reproduced for any reason" on every page; short quotations only.
   the BEBA approach) — fetch next.
 - BEBA, *Supporting Families to Integrate their Birth Experiences* (book,
   Blasco coordinator).
-- Video *Two Layers of Support* (Castellino, c. 2019, 88 min); Castellino
+- Video *Two Layers of Support* (Castellino, 2014, 88 min, interview by Susan
+  Lange — note 08); Castellino
   Training YouTube channel; companion DVD to the Stress Matrix (2001).
 - APPPAH education page "Attuning to Our Core Essence: Foundational
   Teachings from Ray Castellino" (apppaheducation.birthpsychology.com).

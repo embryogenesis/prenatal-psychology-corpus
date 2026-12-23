@@ -10,7 +10,7 @@
   "file": "`cranio/sills-foundations-vol2-sentient-embryo`",
   "size": "1.26 MB",
   "read": "all 26 Castellino hits with context; bibliography entries",
-  "definedAt": 20
+  "definedAt": 23
  },
  {
   "id": "01/K-NTL",
@@ -23,7 +23,7 @@
   "file": "`trauma/Mia Kalef - It's Never Too Late`",
   "size": "290 kB",
   "read": "all 10 Castellino hits; ch. 4 opening (\"Early Pregnancy Shapes Birth\") whose notes 7–10 cite Castellino 1995",
-  "definedAt": 21
+  "definedAt": 24
  },
  {
   "id": "01/W-CT-P",
@@ -36,7 +36,7 @@
   "file": "https://castellinotraining.com/principles/ (accessed 2026-11-29)",
   "size": "3.5 kB text",
   "read": "full",
-  "definedAt": 22
+  "definedAt": 25
  },
  {
   "id": "01/W-CT-H",
@@ -49,7 +49,7 @@
   "file": "https://castellinotraining.com/ (accessed 2026-11-29)",
   "size": "—",
   "read": "full",
-  "definedAt": 23
+  "definedAt": 26
  },
  {
   "id": "01/W-CT-WS",
@@ -62,7 +62,7 @@
   "file": "https://castellinotraining.com/a-beginning/ (accessed 2026-11-29)",
   "size": "16 kB text",
   "read": "full",
-  "definedAt": 24
+  "definedAt": 27
  },
  {
   "id": "01/W-CT-RC",
@@ -75,7 +75,7 @@
   "file": "https://castellinotraining.com/raymond-castellino/ (accessed 2026-11-29)",
   "size": "5.6 kB",
   "read": "full",
-  "definedAt": 25
+  "definedAt": 28
  },
  {
   "id": "01/W-CT-A",
@@ -88,7 +88,7 @@
   "file": "https://castellinotraining.com/about-us/ (accessed 2026-11-29)",
   "size": "6 kB",
   "read": "full",
-  "definedAt": 26
+  "definedAt": 29
  },
  {
   "id": "01/W-SEQ",
@@ -101,7 +101,7 @@
   "file": "https://online.castellinotraining.com/course/sequencing-imprints-2027 (accessed 2026-11-29)",
   "size": "16 kB",
   "read": "full",
-  "definedAt": 27
+  "definedAt": 30
  },
  {
   "id": "01/W-BEBA",
@@ -114,20 +114,20 @@
   "file": "https://beba.org/ (accessed 2026-11-29)",
   "size": "—",
   "read": "full",
-  "definedAt": 28
+  "definedAt": 31
  },
  {
   "id": "01/KW-13",
   "note": "01",
   "key": "KW-13",
-  "citation": "Kate White, \"Interview with Ray Castellino, DC, RPP, RCST© 'The Principles'\", *JPPPH* 27(3), Spring 2013, pp. 263–275 (PDF hosted by BEBA)",
+  "citation": "Kate White, \"Interview with Ray Castellino, DC, RPP, RCST© 'The Principles'\", *JPPPH* 27(3), Spring 2013, pp. 263–275 (PDF hosted by BEBA; the 2020 slide SL20-2 slide 4 cites it wrongly as \"Vol. 27, No. 4 Summer 2013, p. 260\" and CV-17 as \"July 2013\"; the held copy settles 27(3), Spring 2013 — note 08)",
   "author": "Kate White",
   "title": "Interview with Ray Castellino, DC, RPP, RCST© 'The Principles'",
   "year": 2013,
   "file": "https://beba.org/wp-content/uploads/2013/11/PrinciplesAPPPAHArticleRay.pdf (accessed 2026-11-29)",
   "size": "335 kB PDF, 30 kB text",
-  "read": "full. **The only primary text of Castellino's own words obtained.** Page numbers from the PDF's printed running heads.",
-  "definedAt": 29
+  "read": "full. Primary text of Castellino's own words (further primary texts in note 08). Page numbers from the PDF's printed running heads.",
+  "definedAt": 32
  },
  {
   "id": "01/LE-ROH",
@@ -140,7 +140,7 @@
   "file": "`womb/linn-emerson-remembering-our-home`",
   "size": "246 kB",
   "read": "OCR of an Internet Archive scan (digitised 2021). Read in full: front matter, ch. 1 opening, ch. 3 opening, ch. 4 *Conception* entire, chapter openers, epilogue, appendix \"Process for Group Sharing\". Other chapters by heading. Printed page = PDF page − 8 (running heads at page top); locators below are printed pages.",
-  "definedAt": 30
+  "definedAt": 33
  },
  {
   "id": "01/E-VP",
@@ -153,7 +153,7 @@
   "file": "`ijpppm/PP_10_1_Emerson` (6 kB, first pages only) and `janus/en-05Emerson` (40 kB, full text of the same paper)",
   "size": "—",
   "read": "janus text: sections *Conception*, *Implantation*, twin loss, discovery, shock/bonding read in full. Note: the ijpppm file is named `10_1` but its header says No. 2. The janus extraction drops `%` signs (\"between 30are multiple\").",
-  "definedAt": 31
+  "definedAt": 34
  },
  {
   "id": "01/RC-95",
@@ -166,7 +166,7 @@
   "file": "http://www.aipro.info/drive/File/The%20Polarity%20Therapy%20paradigm%20regarding%20preconception,%20prenatal%20and%20birth%20imprinting.%20R.%20Castellino%2030%2012%2013.pdf (third-party host, accessed 2026-11-29)",
   "size": "2.1 MB PDF, 62 pp., 157 kB text",
   "read": "pp. 1–7, 13, 15, 17–22, 25–26, 29, 39, 45–47 read; appendix of Stone quotations (pp. 47–61) sampled. Every page carries \"This document may not be reproduced for any reason.\" Page = printed page (footer).",
-  "definedAt": 32
+  "definedAt": 35
  },
  {
   "id": "01/RC-BwN",
@@ -179,7 +179,7 @@
   "file": "https://www.birthpsychology.com/wp-content/uploads/journal/published_paper/volume-35/issue-3/DZUa735H.pdf (accessed 2026-11-29)",
   "size": "252 kB PDF, 26 pp.",
   "read": "pp. 1, 6, 13–14, 16, 23 read; rest keyword-searched",
-  "definedAt": 33
+  "definedAt": 36
  },
  {
   "id": "01/OB-21",
@@ -192,20 +192,20 @@
   "file": "https://birthpsychology.com/wp-content/uploads/2024/09/KAToIkWG-1.pdf (accessed 2026-11-29)",
   "size": "79 kB",
   "read": "full",
-  "definedAt": 34
+  "definedAt": 37
  },
  {
   "id": "01/KM-20",
   "note": "01",
   "key": "KM-20",
-  "citation": "Lisa Reagan (ed.), \"Creating Harmonic Family Resonance With Birth Psychology: An Interview With Baby Whisperer, Ray Castellino\", Kindred Media, December 2020 (edited excerpt from his video *Two Layers of Support*)",
+  "citation": "Lisa Reagan (ed.), \"Creating Harmonic Family Resonance With Birth Psychology: An Interview With Baby Whisperer, Ray Castellino\", Kindred Media, first published May 2015, republished 13 December 2020 (the claim that it is an excerpt from his video *Two Layers of Support* rests only on a footer line; the video is from 2014 — note 08)",
   "author": "Lisa Reagan (ed.)",
   "title": "Creating Harmonic Family Resonance With Birth Psychology: An Interview With Baby Whisperer, Ray Castellino",
-  "year": 2020,
+  "year": 2014,
   "file": "https://kindredmedia.org/2020/12/creating-harmonic-family-resonance-with-birth-psychology-an-interview-with-baby-whisperer-ray-castellino/ (accessed 2026-11-29)",
   "size": "—",
   "read": "keyword-searched (tempo, slow, Emerson, conception)",
-  "definedAt": 35
+  "definedAt": 38
  },
  {
   "id": "01/R-UFV",
@@ -218,7 +218,7 @@
   "file": "`trauma/Franz Renggli - Unsere fruehesten Verletzungen`",
   "size": "—",
   "read": "all 8 Castellino hits with context; locators are EPUB spine items (`index_split_NNN`) and section headings",
-  "definedAt": 36
+  "definedAt": 39
  },
  {
   "id": "01/R-K",
@@ -231,7 +231,7 @@
   "file": "`womb/renggli-kurs-1..3`",
   "size": "—",
   "read": "all 6 Castellino hits",
-  "definedAt": 37
+  "definedAt": 40
  },
  {
   "id": "01/MS-PS",
@@ -244,7 +244,7 @@
   "file": "`trauma/Cherionna Menzam-Sills - The Prenatal Shadow`",
   "size": "477 kB",
   "read": "all 8 Castellino and 6 \"womb surround\" hits (the book itself is covered in note 04)",
-  "definedAt": 38
+  "definedAt": 41
  },
  {
   "id": "01/P062",
@@ -257,7 +257,7 @@
   "file": "`cranio/cranio-podcast-062-…`",
   "size": "73 kB",
   "read": "all Castellino and \"surround\" hits, plus the passage on audiences being \"stirred\" (auto-transcript; speaker labels unreliable)",
-  "definedAt": 39
+  "definedAt": 42
  },
  {
   "id": "01/P002",
@@ -270,7 +270,7 @@
   "file": "`cranio/cranio-podcast-002-…`",
   "size": "—",
   "read": "both Castellino hits",
-  "definedAt": 40
+  "definedAt": 43
  },
  {
   "id": "01/EV-PPD",
@@ -283,7 +283,7 @@
   "file": "`prenatal/evertz_psych_prenatal_dev`",
   "size": "—",
   "read": "all 5 Castellino hits; ch. 7 \"Emotional development in the womb\" passage on \"eight principles\"",
-  "definedAt": 41
+  "definedAt": 44
  },
  {
   "id": "01/HB",
@@ -296,7 +296,7 @@
   "file": "`prenatal/handbook_epub`",
   "size": "—",
   "read": "all 4 Castellino hits (reference-list level)",
-  "definedAt": 42
+  "definedAt": 45
  },
  {
   "id": "01/RS-PT",
@@ -309,7 +309,7 @@
   "file": "`spirit/randolph stone - polarity therapy the co`",
   "size": "736 kB",
   "read": "Castellino hit (photo credit) and \"blueprint\" hits only; OCR is column-scrambled",
-  "definedAt": 43
+  "definedAt": 46
  },
  {
   "id": "02/R-K1",
@@ -386,7 +386,7 @@
   "year": 2020,
   "file": "`trauma/Franz Renggli - Verlassenheit und Angst - Nähe und Geborgenheit.txt`",
   "size": "87 kB, EPUB",
-  "read": "sub-reader: all that is extracted (Einleitung, endnotes, bibliography); **body chapters missing**",
+  "read": "sub-reader: all that is extracted (Einleitung, endnotes, bibliography); body chapters absent from the EPUB extraction, present in R-VA-pdf (addendum)",
   "definedAt": 34
  },
  {
@@ -676,7 +676,7 @@
   "file": "`womb/terry-embryological-timeline.txt`",
   "size": "8 kB",
   "read": "full, every word",
-  "definedAt": 35
+  "definedAt": 34
  },
  {
   "id": "04/T-IJ",
@@ -689,7 +689,7 @@
   "file": "`womb/terry-implantation-journey.txt`",
   "size": "100 kB",
   "read": "full",
-  "definedAt": 36
+  "definedAt": 35
  },
  {
   "id": "04/T-UA",
@@ -702,7 +702,7 @@
   "file": "`womb/terry-umbilical-affect.txt`",
   "size": "62 kB",
   "read": "full",
-  "definedAt": 37
+  "definedAt": 36
  },
  {
   "id": "04/T-BT",
@@ -715,7 +715,7 @@
   "file": "`womb/terry-baby-therapy.txt`",
   "size": "120 kB",
   "read": "full (delegated reader)",
-  "definedAt": 38
+  "definedAt": 37
  },
  {
   "id": "04/T-NP",
@@ -728,7 +728,7 @@
   "file": "`womb/terry-new-parenting.txt`",
   "size": "428 kB",
   "read": "prologue, intro, ch. 1, parts of ch. 3, 5, 6, ch. 8–9, epilogue, references; rest keyword-swept (delegated reader)",
-  "definedAt": 39
+  "definedAt": 38
  },
  {
   "id": "04/T-P14",
@@ -741,7 +741,7 @@
   "file": "`ijpppm/PP_14_3-4_Terry.txt`",
   "size": "6 kB",
   "read": "full — but the extraction holds only the first two pages",
-  "definedAt": 40
+  "definedAt": 39
  },
  {
   "id": "04/T-P21",
@@ -754,7 +754,7 @@
   "file": "`ijpppm/PP_21_1-2_Terry.txt`",
   "size": "7 kB",
   "read": "full — extraction holds only pp. 42–43",
-  "definedAt": 41
+  "definedAt": 40
  },
  {
   "id": "04/MS-PS",
@@ -767,7 +767,7 @@
   "file": "`trauma/Cherionna Menzam-Sills - The Prenatal Shadow.txt`",
   "size": "482 kB",
   "read": "full: foreword, intro, ch. 1–2 by me; ch. 3–6 by delegated reader; endnotes consulted, bibliography not read",
-  "definedAt": 42
+  "definedAt": 41
  },
  {
   "id": "04/MS-BoL",
@@ -780,7 +780,7 @@
   "file": "`cranio/cherionna menzam-sills - the breath of life _ an intro.txt`",
   "size": "580 kB",
   "read": "ch. 6 \"Formative Forces\" full; ch. 1–5, 7, 8 by keyword passage (delegated). The book has no dedicated pre/perinatal chapter",
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "04/S-F2",
@@ -793,7 +793,7 @@
   "file": "`cranio/sills-foundations-vol2-sentient-embryo.txt`",
   "size": "1.26 MB",
   "read": "ch. 2, 3, 4, 5 full; ch. 1, 6, 17 in part; ch. 7–16, 18–22 and reference list not read (delegated)",
-  "definedAt": 44
+  "definedAt": 43
  },
  {
   "id": "04/K-NTL",
@@ -806,7 +806,7 @@
   "file": "`trauma/Mia Kalef - It's Never Too Late.txt`",
   "size": "293 kB",
   "read": "see \"Kalef\" block below",
-  "definedAt": 45
+  "definedAt": 44
  },
  {
   "id": "04/A-DM",
@@ -819,7 +819,7 @@
   "file": "`trauma/Alfred Austermann, Bettina Austermann - Das Drama im Mutterleib - Der verlorene Zwilling.txt`",
   "size": "563 kB",
   "read": "see \"Austermann\" block below",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "04/P036",
@@ -832,7 +832,7 @@
   "file": "`cranio/cranio-podcast-036-…txt`",
   "size": "63 kB",
   "read": "full (delegated)",
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "04/P071",
@@ -845,7 +845,7 @@
   "file": "`cranio/cranio-podcast-071-…txt`",
   "size": "142 kB",
   "read": "full (delegated, second-hand); speaker attribution unreliable after L268",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "04/P062",
@@ -858,7 +858,7 @@
   "file": "`cranio/cranio-podcast-062-…txt`",
   "size": "73 kB",
   "read": "full (delegated, second-hand)",
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "05/JAN-FP",
@@ -871,7 +871,7 @@
   "file": "`trauma/Arthur Janov - Frühe Prägungen.txt`",
   "size": "861 kB",
   "read": "ch. 3 (birth) in full; ch. 2 (womb) opening sections, \"Unerwünschte Schwangerschaft\", conclusions (about 20 % of the chapter; the stressor-by-stressor research survey was not read); ch. 5 \"Trauma-Zug\", \"Persönlichkeitstheorie\", openings of \"Sympath\"/\"Parasympath\"; ch. 12 opening and \"Das Wiedererleben der Geburtssequenz\" opening; TOC",
-  "definedAt": 26
+  "definedAt": 25
  },
  {
   "id": "05/JAN-PH",
@@ -884,7 +884,7 @@
   "file": "`trauma/Arthur Janov - Primal Healing.txt`",
   "size": "673 kB",
   "read": "searched (anaesthesia, cord, caesarean, incubator, critical period); 10 contexts read",
-  "definedAt": 27
+  "definedAt": 26
  },
  {
   "id": "05/JAN-NU",
@@ -897,7 +897,7 @@
   "file": "`trauma/Arthur Janov - Der neue Urschrei.txt`",
   "size": "1.0 MB",
   "read": "TOC and 2 contexts only",
-  "definedAt": 28
+  "definedAt": 27
  },
  {
   "id": "05/JAN-BK",
@@ -910,7 +910,7 @@
   "file": "`trauma/Arthur Janov - Das befreite Kind.txt`",
   "size": "780 kB",
   "read": "TOC and 3 contexts only",
-  "definedAt": 29
+  "definedAt": 28
  },
  {
   "id": "05/JAN-NB",
@@ -923,7 +923,7 @@
   "file": "`trauma/Arthur Janov - Das neue Bewusstsein.txt`",
   "size": "1.3 MB",
   "read": "2 contexts only",
-  "definedAt": 30
+  "definedAt": 29
  },
  {
   "id": "05/JAN-BB",
@@ -936,7 +936,7 @@
   "file": "`trauma/Arthur Janov - Beyond belief.txt`",
   "size": "816 kB",
   "read": "2 contexts only",
-  "definedAt": 31
+  "definedAt": 30
  },
  {
   "id": "05/GROF-PF",
@@ -949,7 +949,7 @@
   "file": "`trauma/Stanislav Grof - Psychology of the Future_….txt`",
   "size": "817 kB",
   "read": "ch. 2, perinatal section (introduction, BPM I–IV with session accounts) in full; searched for anaesthesia, myelin, memory",
-  "definedAt": 32
+  "definedAt": 31
  },
  {
   "id": "05/GROF-R",
@@ -962,7 +962,7 @@
   "file": "`trauma/Stanislav Grof - Realms of the Human Unconscious_….txt`",
   "size": "577 kB",
   "read": "ch. 4: opening paragraph(s) of each of the four matrices and the \"Rankian\" passage; ch. 5: the sperm/conception session account; case material not read",
-  "definedAt": 33
+  "definedAt": 32
  },
  {
   "id": "05/GROF-HB",
@@ -975,7 +975,7 @@
   "file": "`trauma/Stanislav Grof, Christina Grof - Holotropic Breathwork, Second Edition.txt`",
   "size": "649 kB",
   "read": "ch. 2 BPM summary paragraph; 4 contexts",
-  "definedAt": 34
+  "definedAt": 33
  },
  {
   "id": "05/WIN-PR",
@@ -988,7 +988,7 @@
   "file": "`trauma/Donald Winnicott - Playing and Reality.txt`",
   "size": "364 kB",
   "read": "searched (birth, prenatal, womb, foetus, holding, impingement, going-on-being, continuity); 5 passages read in context",
-  "definedAt": 35
+  "definedAt": 34
  },
  {
   "id": "05/WIN-49",
@@ -1001,7 +1001,7 @@
   "file": "`ijpppm/PP_04_1-2_Winnicott.txt`",
   "size": "6 kB",
   "read": "the whole extraction = pp. 17–18 only",
-  "definedAt": 36
+  "definedAt": 35
  },
  {
   "id": "05/BOWLBY-50",
@@ -1014,7 +1014,7 @@
   "file": "`trauma/Donald Winnicott, John Bowlby - Fifty Years of Attachment Theory.txt`",
   "size": "88 kB",
   "read": "searched only; no hits",
-  "definedAt": 37
+  "definedAt": 36
  },
  {
   "id": "05/KARNAC",
@@ -1027,7 +1027,7 @@
   "file": "`trauma/Harry Karnac - After Winnicott.txt`",
   "size": "316 kB",
   "read": "searched only; it is a bibliography",
-  "definedAt": 38
+  "definedAt": 37
  },
  {
   "id": "05/PLOYE",
@@ -1040,7 +1040,7 @@
   "file": "`trauma/Philippe Ploye - The Prenatal Theme in Psychotherapy.txt`",
   "size": "400 kB",
   "read": "Introduction in full; ch. 1 (literature review) searched by name and about 6 kB read; openings of ch. 2 and ch. 3",
-  "definedAt": 39
+  "definedAt": 38
  },
  {
   "id": "05/RUP-FT",
@@ -1053,7 +1053,7 @@
   "file": "`trauma/Franz Ruppert - Frühes Trauma.txt`",
   "size": "671 kB",
   "read": "TOC; Vorwort opening; §§ 1.9, 1.10, 1.16, 2.1, 7.12, 7.13 (start) in full; openings of §§ 5.8, 8.2, 9.1, 9.4",
-  "definedAt": 40
+  "definedAt": 39
  },
  {
   "id": "05/OD-NO",
@@ -1066,7 +1066,7 @@
   "file": "`womb/odent-natur-des-orgasmus.txt`",
   "size": "277 kB",
   "read": "ch. 2 \"Die obersten Sprossen der Geburtsleiter\": about two thirds read",
-  "definedAt": 41
+  "definedAt": 40
  },
  {
   "id": "05/OD-PH",
@@ -1079,7 +1079,7 @@
   "file": "`womb/odent-primal-health.txt`",
   "size": "339 kB",
   "read": "searched; introduction and ch. 5 passages on the first hour read",
-  "definedAt": 42
+  "definedAt": 41
  },
  {
   "id": "05/LIED",
@@ -1092,7 +1092,7 @@
   "file": "`womb/liedloff-verlorenes-glueck.txt`",
   "size": "448 kB",
   "read": "ch. 3 \"Der Beginn des Lebens\": about 8 kB sampled",
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "05/ADZ",
@@ -1105,7 +1105,7 @@
   "file": "`womb/adzema-seven-veils-2.txt`",
   "size": "1.5 MB",
   "read": "7 contexts sampled",
-  "definedAt": 44
+  "definedAt": 43
  },
  {
   "id": "05/RANK-27",
@@ -1118,7 +1118,7 @@
   "file": "`ijpppm/PP_14_3-4_Rank.txt`",
   "size": "7 kB",
   "read": "whole extraction = first two pages; OCR damaged (ß→B, ü→ii)",
-  "definedAt": 45
+  "definedAt": 44
  },
  {
   "id": "05/JANUS-",
@@ -1131,7 +1131,7 @@
   "file": "`ijpppm/PP_*_Janus*.txt` (9 files)",
   "size": "5–7 kB each",
   "read": "titles and abstracts; PP_03 (prematurity), PP_08_S, PP_09_3 (Rank) first two pages",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "06/HB",
@@ -1144,7 +1144,7 @@
   "file": "`prenatal/handbook_epub.txt` (+ `handbook_pdf.txt`, a PDF twin not used)",
   "size": "2.8 MB",
   "read": "contents list in full; read largely: ch. 2 (methodological levels), 32, 33, 46 (acoustic experience); read by section: ch. 3 (brain development), 24 (preterm care, sensory table, movement timeline), 48 (images in art and therapy); in parts: ch. 1, 5, 7, 9, 11, 13, 16, 19, 26, 27, 31, 32, 33, 34, 36, 40 (see Not read for the exact extent)",
-  "definedAt": 48
+  "definedAt": 17
  },
  {
   "id": "06/EV25",
@@ -1157,7 +1157,7 @@
   "file": "`prenatal/evertz_psych_prenatal_dev.txt`",
   "size": "415 kB",
   "read": "TOC; ch. 5 (chronology, conception section) and ch. 6 (perception and senses) in full; remaining chapters searched",
-  "definedAt": 49
+  "definedAt": 18
  },
  {
   "id": "06/EV-DE",
@@ -1170,7 +1170,7 @@
   "file": "`prenatal/evertz_de.txt`",
   "size": "444 kB",
   "read": "front matter, TOC, searched for chapter 6; see \"same book?\" below",
-  "definedAt": 50
+  "definedAt": 19
  },
  {
   "id": "06/PIO",
@@ -1183,7 +1183,7 @@
   "file": "`womb/piontelli-citizen-fetus.txt`",
   "size": "660 kB",
   "read": "ch. 8, 9, 10 (studying fetuses; movements; facial expressions, twins) in full; rest searched",
-  "definedAt": 51
+  "definedAt": 20
  },
  {
   "id": "06/HW",
@@ -1196,7 +1196,7 @@
   "file": "`womb/huether-weser-neun-monate.txt`",
   "size": "404 kB",
   "read": "ch. 5–7 (embryo, nervous system, senses) read; rest searched",
-  "definedAt": 52
+  "definedAt": 21
  },
  {
   "id": "06/VER",
@@ -1209,7 +1209,7 @@
   "file": "`womb/verny-embodied-mind.txt`",
   "size": "629 kB",
   "read": "preface; all 39 prenatal/womb/fetus hits",
-  "definedAt": 53
+  "definedAt": 22
  },
  {
   "id": "06/BRI",
@@ -1222,7 +1222,7 @@
   "file": "`womb/brisch-schwangerschaft-geburt.txt`",
   "size": "412 kB",
   "read": "introduction and four passages on conception complications, unplanned pregnancy and altered bonding; case chapters not read",
-  "definedAt": 54
+  "definedAt": 23
  },
  {
   "id": "06/AUH",
@@ -1232,10 +1232,10 @@
   "author": "Ute Auhagen-Stephanos",
   "title": "Der Mutter-Embryo-Dialog",
   "year": 2017,
-  "file": "`womb/auhagen-mutter-embryo-dialog.txt`",
-  "size": "33 kB",
-  "read": "**partial**: title pages, Vorwort, Nachwort, bibliography only; body chapters absent. Substituted by her Handbook chapter 13",
-  "definedAt": 55
+  "file": "`womb/auhagen-mutter-embryo-dialog-pdf.txt` (OCR of the full book; the 33 kB `womb/auhagen-mutter-embryo-dialog.txt` holds only title pages, Vorwort, Nachwort and bibliography)",
+  "size": "421 kB, 173 pp",
+  "read": "full text read in note 15 (mostly read: p. 45–52, 65–111, 119–123, 143–145, 147, 151–153, 156, 163–164; chapter 1 and p. 53–64 by keyword); her Handbook chapter 13 is cited separately",
+  "definedAt": 24
  },
  {
   "id": "06/KNO",
@@ -1248,7 +1248,7 @@
   "file": "`womb/knoebl-geburtsbonding.txt`",
   "size": "132 kB",
   "read": "contents, the \"Gebärverhalten\" chapter, first birth report; coaching manual",
-  "definedAt": 56
+  "definedAt": 25
  },
  {
   "id": "06/HID",
@@ -1261,7 +1261,7 @@
   "file": "`prenatal/hidas.txt`",
   "size": "544 kB",
   "read": "contents; ch. 1 (behaviour, senses) and ch. 2 opening in full; searched by week for dated claims; method chapter and interviews sampled",
-  "definedAt": 57
+  "definedAt": 26
  },
  {
   "id": "06/CH",
@@ -1274,7 +1274,7 @@
   "file": "`prenatal/chap*.txt`",
   "size": "10–43 kB",
   "read": "HB-2 (read in the Handbook copy), 32, 33, 40 read; 39 not read",
-  "definedAt": 58
+  "definedAt": 27
  },
  {
   "id": "06/IJ",
@@ -1287,7 +1287,7 @@
   "file": "`ijpppm/PP_*.txt`",
   "size": "5–7 kB (stubs); Niederhofer 30–36 kB",
   "read": "abstracts and openings only, except Niederhofer (full text skimmed); see Not read",
-  "definedAt": 59
+  "definedAt": 28
  },
  {
   "id": "06/JAN",
@@ -1300,7 +1300,7 @@
   "file": "`janus/*.txt`",
   "size": "126 files; 6 used",
   "read": "JAN-SW sections I–III read; JAN-ZU abstract and opening; JAN-AB Einleitung to Grundgedanken; JAN-BA first page; others see Not read",
-  "definedAt": 60
+  "definedAt": 29
  },
  {
   "id": "06/HB-n",
@@ -1313,7 +1313,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 96
+  "definedAt": 65
  },
  {
   "id": "07/SAD",
@@ -1326,7 +1326,7 @@
   "file": "`morph/sadler.txt`",
   "size": null,
   "read": "ch. 3 (pp. 38–45), Table 6.4 (p. 96), ch. 4 days 8–13 (pp. 51–54), ch. 8 (pp. 108–129) read; rest searched",
-  "definedAt": 143
+  "definedAt": 24
  },
  {
   "id": "07/MOO",
@@ -1339,7 +1339,7 @@
   "file": "`morph/moorede.txt`",
   "size": null,
   "read": "§7.2.1 \"Phasen der Entbindung\" read; rest searched",
-  "definedAt": 144
+  "definedAt": 25
  },
  {
   "id": "07/NIL",
@@ -1352,7 +1352,7 @@
   "file": "`morph/nilsson1986.txt`, `morph/nilsson.txt`",
   "size": null,
   "read": "searched for the fertilisation passages and for any rotation of the ovum",
-  "definedAt": 145
+  "definedAt": 26
  },
  {
   "id": "07/ISH",
@@ -1365,7 +1365,7 @@
   "file": "doi:10.1038/srep43456, PMC5335560",
   "size": null,
   "read": "full text (PMC)",
-  "definedAt": 146
+  "definedAt": 27
  },
  {
   "id": "07/NIR",
@@ -1377,8 +1377,8 @@
   "year": 2002,
   "file": "doi:10.1006/jtbi.2001.2464",
   "size": null,
-  "read": "abstract only (Europe PMC); full text paywalled",
-  "definedAt": 147
+  "read": "full text read (note 25 §1); mechanical model, no observation",
+  "definedAt": 28
  },
  {
   "id": "07/CHA",
@@ -1391,7 +1391,7 @@
   "file": "doi:10.3109/01485019108987623",
   "size": null,
   "read": "abstract only",
-  "definedAt": 148
+  "definedAt": 29
  },
  {
   "id": "07/MOL",
@@ -1404,7 +1404,7 @@
   "file": "archive.org/details/NOVATheMiracleOfLifeS10E12; description: I. Maayan, \"The Miracle of Life (1983), by NOVA\", Embryo Project Encyclopedia, 19 Nov 2010, embryo.asu.edu/pages/miracle-life-1983-nova",
   "size": null,
   "read": "film **not viewed**; known only through ISH ref. 13 and the ASU entry (read). ASU: \"The motion of the crowd of sperm attempting to penetrate the egg appears to set the egg in a circular motion, likened to the rotating motion of a mysterious celestial body.\" and \"At this point, the sperm count has been reduced to below one hundred.\" The entry does not say whether the footage is in vitro",
-  "definedAt": 149
+  "definedAt": 30
  },
  {
   "id": "07/WL21",
@@ -1416,8 +1416,8 @@
   "year": 2021,
   "file": "doi:10.1016/j.celrep.2021.109382, PMC8344084",
   "size": null,
-  "read": "full text (first 100 k chars)",
-  "definedAt": 150
+  "read": "full text read (note 22)",
+  "definedAt": 31
  },
  {
   "id": "07/SCU25",
@@ -1429,8 +1429,8 @@
   "year": 2025,
   "file": "doi:10.1093/biolre/ioaf005",
   "size": null,
-  "read": "abstract",
-  "definedAt": 151
+  "read": "full text read (note 25)",
+  "definedAt": 32
  },
  {
   "id": "07/GAD",
@@ -1443,7 +1443,7 @@
   "file": "doi:10.1126/sciadv.aba5168; retraction doi:10.1126/sciadv.aau9116",
   "size": null,
   "read": "abstract + retraction notice",
-  "definedAt": 152
+  "definedAt": 33
  },
  {
   "id": "07/COR",
@@ -1455,8 +1455,8 @@
   "year": 2023,
   "file": "doi:10.1242/jcs.261306, PMC10729817",
   "size": null,
-  "read": "abstract + methods",
-  "definedAt": 153
+  "read": "full text read (note 19)",
+  "definedAt": 34
  },
  {
   "id": "07/GAF",
@@ -1469,7 +1469,7 @@
   "file": "doi:10.1146/annurev-fluid-121108-145442",
   "size": null,
   "read": "figures via search snippet (Oxford ORA copy)",
-  "definedAt": 154
+  "definedAt": 35
  },
  {
   "id": "07/SP06",
@@ -1482,7 +1482,7 @@
   "file": "doi:10.1093/humupd/dmi047",
   "size": null,
   "read": "abstract",
-  "definedAt": 155
+  "definedAt": 36
  },
  {
   "id": "07/JIN",
@@ -1495,7 +1495,7 @@
   "file": "doi:10.1073/pnas.1018202108",
   "size": null,
   "read": "abstract",
-  "definedAt": 156
+  "definedAt": 37
  },
  {
   "id": "07/DUN",
@@ -1508,7 +1508,7 @@
   "file": "doi:10.1038/srep24737",
   "size": null,
   "read": "abstract",
-  "definedAt": 157
+  "definedAt": 38
  },
  {
   "id": "07/SCH",
@@ -1521,7 +1521,7 @@
   "file": "doi:10.1136/bmj.319.7225.1596, PMC28302",
   "size": null,
   "read": "abstract",
-  "definedAt": 158
+  "definedAt": 39
  },
  {
   "id": "07/WIL",
@@ -1533,8 +1533,8 @@
   "year": 1796,
   "file": "doi:10.1056/NEJM199906103402304",
   "size": null,
-  "read": "abstract",
-  "definedAt": 159
+  "read": "full text read (note 26)",
+  "definedAt": 40
  },
  {
   "id": "07/WIL93",
@@ -1546,8 +1546,8 @@
   "year": 1993,
   "file": "doi:10.1093/oxfordjournals.humrep.a137975",
   "size": null,
-  "read": "abstract",
-  "definedAt": 160
+  "read": "full text read (note 25 §3)",
+  "definedAt": 41
  },
  {
   "id": "07/KUN",
@@ -1559,8 +1559,8 @@
   "year": 1996,
   "file": "doi:10.1093/humrep/11.3.627",
   "size": null,
-  "read": "abstract",
-  "definedAt": 161
+  "read": "full text read (note 25 §2)",
+  "definedAt": 42
  },
  {
   "id": "07/TRE",
@@ -1573,7 +1573,7 @@
   "file": "doi:10.1016/0002-9378(75)90497-4",
   "size": null,
   "read": "abstract",
-  "definedAt": 162
+  "definedAt": 43
  },
  {
   "id": "07/CRO",
@@ -1586,7 +1586,7 @@
   "file": "doi:10.1016/s1472-6483(10)61935-9",
   "size": null,
   "read": "abstract",
-  "definedAt": 163
+  "definedAt": 44
  },
  {
   "id": "07/COO",
@@ -1598,8 +1598,8 @@
   "year": 2010,
   "file": "doi:10.1093/humupd/dmp048",
   "size": null,
-  "read": "abstract (lower reference limits only; medians not read)",
-  "definedAt": 164
+  "read": "abstract (lower reference limits only; medians not read in any later note)",
+  "definedAt": 45
  },
  {
   "id": "07/CHG",
@@ -1612,7 +1612,7 @@
   "file": "doi:10.1093/humupd/dmag008, PMC13319360",
   "size": null,
   "read": "first 200 k characters, extracted for numbers",
-  "definedAt": 165
+  "definedAt": 46
  },
  {
   "id": "07/YAN22",
@@ -1625,7 +1625,7 @@
   "file": "doi:10.1093/biolre/ioac037, PMC9040664",
   "size": null,
   "read": "sections 1–21 (first 100 k characters)",
-  "definedAt": 166
+  "definedAt": 47
  },
  {
   "id": "07/YAN66",
@@ -1638,7 +1638,7 @@
   "file": "doi:10.1530/jrf.0.0110359",
   "size": null,
   "read": "via search summary only",
-  "definedAt": 167
+  "definedAt": 48
  },
  {
   "id": "07/DUB",
@@ -1651,7 +1651,7 @@
   "file": "doi:10.1038/s44319-025-00670-8, PMC12894720",
   "size": null,
   "read": "abstract + search summary of results",
-  "definedAt": 168
+  "definedAt": 49
  },
  {
   "id": "07/BIA",
@@ -1663,8 +1663,8 @@
   "year": 2014,
   "file": "doi:10.1038/nature13203, PMC3998876",
   "size": null,
-  "read": "abstract + search summary of results",
-  "definedAt": 169
+  "read": "full text read (note 19)",
+  "definedAt": 50
  },
  {
   "id": "07/TAY",
@@ -1677,7 +1677,7 @@
   "file": "doi:10.1093/oxfordjournals.humrep.a137999",
   "size": null,
   "read": "numbers via search summary of the abstract",
-  "definedAt": 170
+  "definedAt": 51
  },
  {
   "id": "07/COH",
@@ -1690,7 +1690,7 @@
   "file": "doi:10.1073/pnas.92.24.11039",
   "size": null,
   "read": "abstract",
-  "definedAt": 171
+  "definedAt": 52
  },
  {
   "id": "07/MIK",
@@ -1703,7 +1703,7 @@
   "file": "doi:10.1016/j.cub.2013.02.007",
   "size": null,
   "read": "abstract",
-  "definedAt": 172
+  "definedAt": 53
  },
  {
   "id": "07/BAH",
@@ -1715,8 +1715,8 @@
   "year": 2003,
   "file": "doi:10.1038/nm0203-149",
   "size": null,
-  "read": "title only",
-  "definedAt": 173
+  "read": "title only; the 2006 review BAH06 (Bahat & Eisenbach) is read in full in note 19",
+  "definedAt": 54
  },
  {
   "id": "07/FIT",
@@ -1729,7 +1729,7 @@
   "file": "doi:10.1098/rspb.2020.0805",
   "size": null,
   "read": "abstract",
-  "definedAt": 174
+  "definedAt": 55
  },
  {
   "id": "07/BAY",
@@ -1742,7 +1742,7 @@
   "file": "doi:10.1093/hropen/hoae059",
   "size": null,
   "read": "reference table (340 euploid ICSI embryos)",
-  "definedAt": 175
+  "definedAt": 56
  },
  {
   "id": "07/IST",
@@ -1754,8 +1754,8 @@
   "year": 2011,
   "file": "doi:10.1093/humrep/der037",
   "size": null,
-  "read": "2011 Table IV via search summary; 2025 text read, its timing table is an image and was not read",
-  "definedAt": 176
+  "read": "2011 Table IV via search summary; 2025 text and timing table read (note 20 §3; no hatching row); 2011 text read (note 26 §6)",
+  "definedAt": 57
  },
  {
   "id": "07/WON",
@@ -1768,7 +1768,7 @@
   "file": "doi:10.1038/nbt.1686",
   "size": null,
   "read": "abstract + secondary summaries of the three timing parameters",
-  "definedAt": 177
+  "definedAt": 58
  },
  {
   "id": "07/HAR",
@@ -1781,7 +1781,7 @@
   "file": "doi:10.1242/dev.107.3.597",
   "size": null,
   "read": "abstract",
-  "definedAt": 178
+  "definedAt": 59
  },
  {
   "id": "07/OOC",
@@ -1794,7 +1794,7 @@
   "file": "—",
   "size": null,
   "read": "secondary only; treat as `inferred`",
-  "definedAt": 179
+  "definedAt": 60
  },
  {
   "id": "07/UNSW",
@@ -1807,7 +1807,7 @@
   "file": "embryology.med.unsw.edu.au/embryology/index.php/Embryonic_Development",
   "size": null,
   "read": "table read",
-  "definedAt": 180
+  "definedAt": 61
  },
  {
   "id": "07/ORM",
@@ -1820,7 +1820,7 @@
   "file": "doi:10.1159/000289817",
   "size": null,
   "read": "abstract only",
-  "definedAt": 181
+  "definedAt": 62
  },
  {
   "id": "07/UCA",
@@ -1833,7 +1833,7 @@
   "file": "glowm.com; ajog.org",
   "size": null,
   "read": "via search summaries",
-  "definedAt": 182
+  "definedAt": 63
  },
  {
   "id": "07/MIL",
@@ -1846,7 +1846,7 @@
   "file": "doi:10.1136/adc.52.12.918, PMC1545011",
   "size": null,
   "read": "via search summaries",
-  "definedAt": 183
+  "definedAt": 64
  },
  {
   "id": "07/PT",
@@ -1859,7 +1859,7 @@
   "file": "nature.com/articles/jp2016151",
   "size": null,
   "read": "via search summary",
-  "definedAt": 184
+  "definedAt": 65
  },
  {
   "id": "07/SC29",
@@ -1872,7 +1872,7 @@
   "file": "`fetal/scammons-and-calkins-growth-in-the-fetal-period.txt`",
   "size": null,
   "read": "searched only. Ages are **menstrual age in lunar months** (Mall's data). OCR is poor; not used for numbers",
-  "definedAt": 185
+  "definedAt": 66
  },
  {
   "id": "07/ENG",
@@ -1884,8 +1884,8 @@
   "year": 1983,
   "file": "`morph/england1990.txt`, `lifebeforebirth.txt`",
   "size": null,
-  "read": "not read in this pass (picture atlases; useful for visual reference)",
-  "definedAt": 186
+  "read": "not read (picture atlases; useful for visual reference)",
+  "definedAt": 67
  },
  {
   "id": "08/ET-1",
@@ -3054,7 +3054,7 @@
   "file": "`anat/larsen-human-embryology-6e-2021.txt` (EPUB)",
   "size": null,
   "read": "ch. 1 \"Gametogenesis, Fertilization, and First Week\" read in full (lines 1484–2516, incl. clinic and research boxes); ch. 16 searched for adult duct and gland anatomy (it has only developmental material). Reading list cites reviews and Ohto et al. 2016 (IZUMO1–JUNO structure); no in-line citations",
-  "definedAt": 58
+  "definedAt": 31
  },
  {
   "id": "12/CAR",
@@ -3067,7 +3067,7 @@
   "file": "`anat/carlson-human-embryology-developmental-biology.txt` (EPUB)",
   "size": null,
   "read": "ch. 1 \"Getting Ready for Pregnancy\" (lines 357–899) and ch. 2 \"Transport of Gametes and Fertilization\" (901–1433) in full; ch. 3 to the first cleavage (1435–1467). Tables 1.1/1.2 bodies and the sperm numbers inside Fig. 2.3 are images, not extracted. Chapter reference lists name primary works (Baker 1970, Clermont 1963, Wassarman 1988, Schuh & Ellenberg 2008, Veeck) but rarely at the statement",
-  "definedAt": 59
+  "definedAt": 32
  },
  {
   "id": "12/SAD",
@@ -3080,7 +3080,7 @@
   "file": "`morph/sadler.txt` (PDF)",
   "size": null,
   "read": "ch. 2 \"Gametogenesis\" pp. 14–34 in full except the chromosome-abnormality pages (captions only); ch. 3 pp. 35–44 in full to the first cleavage. No citations",
-  "definedAt": 60
+  "definedAt": 33
  },
  {
   "id": "12/MOO",
@@ -3093,7 +3093,7 @@
   "file": "`morph/moorede.txt` (PDF)",
   "size": null,
   "read": "Kap. 1 \"Einführung\" (incl. §1.1.1 Begriffsdefinitionen) and Kap. 2 \"Erste Woche\" to §2.8 Furchung in full (pdf pp. 11–49, summary p. 52). Image credits only; no citations in the text",
-  "definedAt": 61
+  "definedAt": 34
  },
  {
   "id": "12/SIN",
@@ -3106,7 +3106,7 @@
   "file": "`anat/singh-human-embryology.txt` (PDF)",
   "size": null,
   "read": "ch. 3 \"Reproductive System, Gametogenesis, Ovarian and Menstrual Cycles\" (pp. 22–44) and ch. 4 \"Fertilization…\" to the end of cleavage (pp. 45–54) in full; Table 4.2 (p. 58). No citations",
-  "definedAt": 62
+  "definedAt": 35
  },
  {
   "id": "12/WIL",
@@ -3119,7 +3119,7 @@
   "file": "`anat/williams-basic-human-embryology-1966.txt`",
   "size": null,
   "read": "sections Spermatogenesis → Cleavage (pdf pp. 28–42) read; OCR of two-column plates, sentences interleaved in the female-tract column — some passages unquotable",
-  "definedAt": 63
+  "definedAt": 36
  },
  {
   "id": "12/WEB",
@@ -3132,7 +3132,7 @@
   "file": "`anat/webster-embryology-at-a-glance-2016.txt`",
   "size": null,
   "read": "chs. 8–11 (pp. 16–22) read",
-  "definedAt": 64
+  "definedAt": 37
  },
  {
   "id": "12/GUR",
@@ -3145,7 +3145,7 @@
   "file": "`anat/gurwitsch-atlas-embryologie-1907.txt`",
   "size": null,
   "read": "sampled: egg coats (p. 20), sperm (pdf p. 54), fertilisation (pp. 33–36)",
-  "definedAt": 65
+  "definedAt": 38
  },
  {
   "id": "12/LEH",
@@ -3158,7 +3158,7 @@
   "file": "`anat/lehmann-physiologische-embryologie-1945.txt`",
   "size": null,
   "read": "sampled: sea-urchin cortex (p. 83), amphibian rotation and grey crescent (pp. 161–165)",
-  "definedAt": 66
+  "definedAt": 39
  },
  {
   "id": "13/LAR",
@@ -3171,7 +3171,7 @@
   "file": "`anat/larsen-human-embryology-6e-2021.txt`",
   "size": null,
   "read": "ch. 1 from \"Hormones of Female Cycle\" to the end (cycle, ovulation, fertilisation, cleavage, compaction, blastocyst, hatching, first adhesion, loss, ART) read in full; ch. 2 \"Second Week\" read in full; ch. 3 \"Third Week\" read in full except the molecular \"In the Research Lab\" boxes (skimmed); Intro Table Intro.1 (weeks 1–8); ch. 6 \"Twinning\"; ch. 12 and ch. 13 opening sections on cardiac crescent and first blood islands",
-  "definedAt": 58
+  "definedAt": 27
  },
  {
   "id": "13/CAR",
@@ -3184,7 +3184,7 @@
   "file": "`anat/carlson-human-embryology-developmental-biology.txt`",
   "size": null,
   "read": "ch. 1 endometrium and cycle paragraphs; ch. 2 \"Egg Transport\"; ch. 3 \"Cleavage and Implantation\" read in full (incl. Clinical Correlations 3.2 Twinning, 3.3 Ectopic Pregnancy, \"Embryo Failure and Spontaneous Abortion\"); ch. 5 \"Two-Germ-Layer Stage\" and \"Gastrulation\" read, molecular boxes skimmed; ch. 6 \"Early Stages in the Formation of the Circulatory System\" opening; ch. 7 \"Formation of Chorionic Villi\" and yolk-sac paragraph. Edition: 5th by internal evidence (Saunders/Elsevier); not checked against a title page",
-  "definedAt": 59
+  "definedAt": 28
  },
  {
   "id": "13/SAD",
@@ -3197,7 +3197,7 @@
   "file": "`morph/sadler.txt`",
   "size": null,
   "read": "ch. 3 from \"Cleavage\" (pp. 43–50), ch. 4 \"Second Week\" (pp. 51–59) and ch. 5 \"Third Week\" (pp. 60–72) read in full; ch. 6 somites and blood islands (pp. 81–87), ch. 8 \"Fetal Membranes in Twins\" (pp. 122–125), ch. 13 primary heart field (p. 181)",
-  "definedAt": 60
+  "definedAt": 29
  },
  {
   "id": "13/MOO",
@@ -3210,7 +3210,7 @@
   "file": "`morph/moorede.txt`",
   "size": null,
   "read": "pdf pp. 31–32 (uterus, tube), 47–52 (§2.8 Furchung, §2.9 Blastozyste, Spontanaborte), 54–67 (Kap. 3 \"Zweite Woche\" in full), 68–79 (Kap. 4 \"Dritte Woche\", read for days, structures and terms; molecular passages skimmed), 146–152 (twins, filtered for timing and frequencies)",
-  "definedAt": 61
+  "definedAt": 30
  },
  {
   "id": "13/SIN",
@@ -3223,7 +3223,7 @@
   "file": "`anat/singh-human-embryology.txt`",
   "size": null,
   "read": "pdf pp. 54–55 (endometrial thickness), 62–90 searched sentence by sentence for days, counts, sizes",
-  "definedAt": 62
+  "definedAt": 31
  },
  {
   "id": "13/WIL",
@@ -3236,7 +3236,7 @@
   "file": "`anat/williams-basic-human-embryology-1966.txt`",
   "size": null,
   "read": "pdf p. 36 (menstrual cycle, \"uterine milk\") and p. 50 (\"Nutrition\") read; rest not read",
-  "definedAt": 63
+  "definedAt": 32
  },
  {
   "id": "13/WEB",
@@ -3249,7 +3249,7 @@
   "file": "`anat/webster-embryology-at-a-glance-2016.txt`",
   "size": null,
   "read": "pdf pp. 38–41 (ch. 12 Implantation, ch. 13 Placenta) read",
-  "definedAt": 64
+  "definedAt": 33
  },
  {
   "id": "13/BLB",
@@ -3262,7 +3262,7 @@
   "file": "`blech/beginnings.txt`",
   "size": null,
   "read": "ch. 3 \"The Initial Development of the Ovum\" read; glossary entries",
-  "definedAt": 65
+  "definedAt": 34
  },
  {
   "id": "13/BLO",
@@ -3275,7 +3275,7 @@
   "file": "`blech/ontogenetic.txt`",
   "size": null,
   "read": "searched (blastocyst, implant, zona); captions of Figs. 2.1–2.5 read",
-  "definedAt": 66
+  "definedAt": 35
  },
  {
   "id": "13/ENG",
@@ -3288,7 +3288,7 @@
   "file": "`morph/england1990.txt`",
   "size": null,
   "read": "pdf pp. 18, 39–41, 44–49 (normal series, early development, early embryo, membranes) read",
-  "definedAt": 67
+  "definedAt": 36
  },
  {
   "id": "13/NIL",
@@ -3301,7 +3301,7 @@
   "file": "`morph/nilsson1986.txt`",
   "size": null,
   "read": "pdf pp. 20–27, 40–46 read (OCR scrambled in places)",
-  "definedAt": 68
+  "definedAt": 37
  },
  {
   "id": "14/PIO10",
@@ -3314,7 +3314,7 @@
   "file": "`library/extracted/anat/piontelli-development-of-normal-fetal-movements.txt`",
   "size": "435 kB, 139 pdf pages",
   "read": "full main text in sequence: preface, introduction, ch. 1-10. Reference lists and glossary skimmed, not read word by word",
-  "definedAt": 48
+  "definedAt": 17
  },
  {
   "id": "14/PIO92",
@@ -3327,7 +3327,7 @@
   "file": "`.../piontelli-from-fetus-to-child.txt`",
   "size": "684 kB, 270 pdf pages",
   "read": "introduction, ch. 1 and ch. 5 (concluding remarks) and postscript in full; Giulia scans 5 and 6 verbatim; for every other child and twin pair the background, the prenatal summaries and the case summaries; twins ch. introduction and twin conclusions. Verbatim ultrasound transcripts of Gianni, Pina and the twins, the post-natal home observations and the child-analysis chapter (ch. 4) not read word by word (see Not read)",
-  "definedAt": 49
+  "definedAt": 18
  },
  {
   "id": "14/PIO02",
@@ -3340,7 +3340,7 @@
   "file": "`.../piontelli-twins-from-fetus-to-child.txt`",
   "size": "636 kB",
   "read": "introduction, \"Studying twins\", ch. 1 (twinning, loss) in part, ch. 2 and 3 in full, ch. 4 in full, conclusion, table notes 1-9. Ch. 5-12 (birth, post-natal life) not read",
-  "definedAt": 50
+  "definedAt": 19
  },
  {
   "id": "14/PIO22",
@@ -3353,7 +3353,7 @@
   "file": "`library/extracted/womb/piontelli-citizen-fetus.txt`",
   "size": "-",
   "read": "searched only (phrase search in flat file): limits-of-inference passages, week convention, vanishing twin",
-  "definedAt": 51
+  "definedAt": 20
  },
  {
   "id": "15/J1",
@@ -3522,7 +3522,7 @@
   "file": "`anat/hertig-rock-adams-1956-34-human-ova.txt` (101 kB, 59 pdf pp.)",
   "size": null,
   "read": "read in full, every page (text, tables 1–6, literature, plate captions 1–17)",
-  "definedAt": 49
+  "definedAt": 21
  },
  {
   "id": "18/ORM87",
@@ -3535,7 +3535,7 @@
   "file": "`anat/orahilly-mueller-developmental-stages-1987.txt` (843 kB, 328 pp.)",
   "size": null,
   "read": "intro (pdf pp. 15–22), stages 1–10 in full (pdf pp. 23–118) by me; stages 11–23 summary, size/age and external form by a sub-reader, spot-checked",
-  "definedAt": 50
+  "definedAt": 22
  },
  {
   "id": "18/ORM10",
@@ -3548,7 +3548,7 @@
   "file": "`anat/orahilly-mueller-revised-2010.txt` (42 kB, 12 pp.)",
   "size": null,
   "read": "read in full by a sub-reader; Table 1 rows for stages 5–10 checked by me in the extracted text",
-  "definedAt": 51
+  "definedAt": 23
  },
  {
   "id": "18/GAS",
@@ -3561,7 +3561,7 @@
   "file": "`anat/gasser-atlas-of-human-embryos-1975_OCR.txt` (19 132 lines, 328 pp.)",
   "size": null,
   "read": "chapters I–IV (pdf pp. 1–55) in full, later chapters by headers — by a sub-reader; captions verified",
-  "definedAt": 52
+  "definedAt": 24
  },
  {
   "id": "19/BAH06",
@@ -3781,8 +3781,8 @@
   "year": 2019,
   "file": "`Ami_O_et_al_2019_...PMC6519794.xml`",
   "size": null,
-  "read": "full text read in full: abstract, introduction, methods, results, tables 1–2, figure captions 1–5, discussion, limitations; supporting XLSX not held; per-patient demographics are in the companion paper (Maran et al. 2018, ref. 6), not held",
-  "definedAt": 51
+  "read": "full text read in full: abstract, introduction, methods, results, tables 1–2, figure captions 1–5, discussion, limitations; supporting XLSX not held; per-patient demographics are in the companion paper (Maran et al. 2018, ref. 6; held, note 71)",
+  "definedAt": 50
  },
  {
   "id": "21/VID",
@@ -3795,7 +3795,7 @@
   "file": "`Vidal_A_et_al_2025_...PMC11818271.xml`",
   "size": null,
   "read": "read in full: all sections, tables 1–3, figure captions 1–3; supplementary search strategy (S1) and cine video (S2) not held; none of the 13 included primary studies held",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "21/TUN",
@@ -3808,7 +3808,7 @@
   "file": "`Tun_WM_et_al_2021_...PMC8169212.xml`",
   "size": null,
   "read": "read in full: results, discussion, methods, ethics, table 1, figure captions 1–4; electronic supplementary material (table S1 of specimens, figures S1–S9, notes S8–S9) not held — several numbers the text points to live there",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "21/KAI",
@@ -3821,7 +3821,7 @@
   "file": "`Kaiser_M_et_al_2024_...PMC11176318.xml`",
   "size": null,
   "read": "read in full (short data descriptor: background, methods, table 1, data records, technical validation, figure captions 1–3); the 3D models themselves (BioStudies S-BSST1227) and the interactive 3D PDF not opened",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "21/EBB",
@@ -3834,7 +3834,7 @@
   "file": "`Ebbing_C_et_al_2025_...PMC12017576.xml`",
   "size": null,
   "read": "read in full: methods, results, tables 1–3, figure captions 1–4, discussion, limitations; supplements S1 (ICD codes), S1–S2 tables not held. Figures 3–4 (prevalence by percentile, forest plots) are images, not read",
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "21/PAR",
@@ -3847,7 +3847,7 @@
   "file": "`Parga_JJ_et_al_2018_...pdf` (14 pdf pp., text layer, extracted with `pdftotext -layout`)",
   "size": null,
   "read": "read in full, every page (pdf pp. 1–14: text, Table 1, figure captions and axis labels of Figs 1–6, limitations, references); figures are vector plots whose data points survive only as scattered glyphs — values read off them are approximate; S1 Fig (photo) and S1 File (MP3) not held",
-  "definedAt": 56
+  "definedAt": 55
  },
  {
   "id": "22/WL21",
@@ -4029,7 +4029,7 @@
   "file": "`Zhang_2010_...PMC3660040.xml` (NIH author manuscript)",
   "size": null,
   "read": "read in full: abstract, introduction, methods, results, discussion, limitations, Tables 1–3 (JATS rows), figure captions 1–4. Figure 1 (selection flow chart, i.e. the exclusion counts and the definition of \"normal neonatal outcome\") and Figures 2–4 (curves, partogram) are images — not seen",
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "24/AMI22",
@@ -4042,7 +4042,7 @@
   "file": "`Ami_2022_...PMC9752457.xml`",
   "size": null,
   "read": "read in full: abstract, introduction, methods (protocol, safety, imaging, post-processing), results, discussion, limitations, figure captions 1–6; no tables in the paper. The JATS author list also carries A. Mavragani and R. Dewey (journal editors), not listed here",
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "24/AMA23",
@@ -4055,7 +4055,7 @@
   "file": "`Ami_Maran_2023_...PMC9859818.xml`",
   "size": null,
   "read": "read in full: abstract, introduction, methods, results, Tables 1–4 (JATS rows), figure captions 1–2, discussion, limitations, competing interests. Supplement `data.xlsx` (per-patient data) not held; Figs 1–2 (probability and ROC plots) not seen",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "24/MAR26",
@@ -4068,7 +4068,7 @@
   "file": "`Maran_Ami_2026_...PMC13569799.xml`",
   "size": null,
   "read": "read in full: abstract, key points, background, methods, results, Tables 1–4 (JATS rows), figure captions 1–6, discussion, limitations, declarations. Fig S1 not held; figures not seen",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "24/WID",
@@ -4081,7 +4081,7 @@
   "file": "`Widstrom_2019_...PMC6949952.xml`",
   "size": null,
   "read": "read in full: abstract, key notes, introduction, method, results (before labour, stages 1–9, long-term), conclusion, Tables 1–2 (JATS rows), figure captions 1–3, reference list. Fig 1 (photos of the 9 stages) not seen. Article type in JATS: \"Review Article\"",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "24/BUS",
@@ -4094,7 +4094,7 @@
   "file": "`Buss_2010_...PMC2795128.xml` (NIH author manuscript)",
   "size": null,
   "read": "read in full: summary, introduction, methods, results, discussion, Tables 1–4 (JATS rows), figure captions 1–2; reference list scanned",
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "24/DIP",
@@ -4107,7 +4107,7 @@
   "file": "`DiPietro_2012_...PMC3402207.xml` (NIH author manuscript)",
   "size": null,
   "read": "read in full (short review: abstract, all four sections); reference list scanned (refs 1–22 read, rest skimmed). No tables or figures",
-  "definedAt": 56
+  "definedAt": 55
  },
  {
   "id": "25/NIR",
@@ -4377,7 +4377,7 @@
   "author": "P. G. Hepper",
   "title": "Fetal memory: does it exist? What does it do?",
   "year": 1996,
-  "file": "`hepper1996.pdf` (5 pdf pp.); library text `fetal/hepper-1996-fetal-memory` (added 2026-12-21, `pdftotext` without `-layout`: same pdf pages)",
+  "file": "`hepper1996.pdf` (5 pdf pp.); library text `fetal/hepper-1996-fetal-memory` (`pdftotext` without `-layout`: same pdf pages)",
   "size": null,
   "read": null,
   "definedAt": 38
@@ -4977,7 +4977,7 @@
   "year": 2000,
   "file": null,
   "size": null,
-  "read": "**abstract only**; contents known otherwise only via LOY and EBB (secondary)",
+  "read": "**abstract only** here; full text read in note 72",
   "definedAt": 38
  },
  {
@@ -4990,7 +4990,7 @@
   "year": 2016,
   "file": null,
   "size": null,
-  "read": "**abstract only**",
+  "read": "**abstract only** here; full text read in note 72",
   "definedAt": 39
  },
  {
@@ -5120,7 +5120,7 @@
   "year": 2013,
   "file": null,
   "size": null,
-  "read": "**abstract only**",
+  "read": "**abstract only** here; full text read in note 72",
   "definedAt": 49
  },
  {
@@ -5133,7 +5133,7 @@
   "year": 1996,
   "file": null,
   "size": null,
-  "read": "**abstract only**",
+  "read": "**abstract only** here; full text read in note 72",
   "definedAt": 50
  },
  {
@@ -5224,7 +5224,7 @@
   "year": 2017,
   "file": null,
   "size": null,
-  "read": "**abstract only**; one sentence on CRL accuracy known only from a search-engine excerpt — marked",
+  "read": "**abstract only** here; full text read in note 72 (the CRL-accuracy sentence is at pdf p. 2, printed e151)",
   "definedAt": 57
  },
  {
@@ -5237,7 +5237,7 @@
   "year": 2013,
   "file": null,
   "size": null,
-  "read": "**abstract only**",
+  "read": "**abstract only** here; full text read in note 72",
   "definedAt": 58
  },
  {
@@ -5250,7 +5250,7 @@
   "year": 2013,
   "file": null,
   "size": null,
-  "read": "**not read** — content known only through ACO579",
+  "read": "**full text read in note 78**; confirms ACO579's labels, with the details at § 5.3 below",
   "definedAt": 59
  },
  {
@@ -5472,7 +5472,7 @@
   "file": null,
   "size": null,
   "read": "**full text**; Tables 1–4 parsed; figures not seen",
-  "definedAt": 51
+  "definedAt": 49
  },
  {
   "id": "31/BUR25",
@@ -5485,7 +5485,7 @@
   "file": null,
   "size": null,
   "read": "**full text** §1–1.5, Table 1, figure legends 1–4; organoid methods skimmed",
-  "definedAt": 52
+  "definedAt": 50
  },
  {
   "id": "31/ROS20",
@@ -5498,7 +5498,7 @@
   "file": null,
   "size": null,
   "read": "introduction, yolk-sac formation, Fig. 2 legend, nutrition section read; haematopoiesis and germ-cell sections skimmed",
-  "definedAt": 53
+  "definedAt": 51
  },
  {
   "id": "31/LIN25",
@@ -5511,7 +5511,7 @@
   "file": null,
   "size": null,
   "read": "**full text** (abstract, introduction, methods, results; tables skimmed)",
-  "definedAt": 54
+  "definedAt": 52
  },
  {
   "id": "31/JAU00",
@@ -5524,7 +5524,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**; two discussion sentences via a WebFetch summary (unverified)",
-  "definedAt": 55
+  "definedAt": 53
  },
  {
   "id": "31/JAU03",
@@ -5537,7 +5537,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 56
+  "definedAt": 54
  },
  {
   "id": "31/BUR99",
@@ -5550,7 +5550,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 57
+  "definedAt": 55
  },
  {
   "id": "31/MEU95",
@@ -5563,7 +5563,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 58
+  "definedAt": 56
  },
  {
   "id": "31/PAP10",
@@ -5576,7 +5576,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 59
+  "definedAt": 57
  },
  {
   "id": "31/VIC",
@@ -5589,7 +5589,7 @@
   "file": null,
   "size": null,
   "read": "**full text**; Table 1 (all placentas) read row by row; hypertensive/diabetic tables skimmed",
-  "definedAt": 60
+  "definedAt": 58
  },
  {
   "id": "31/MAC",
@@ -5602,7 +5602,7 @@
   "file": null,
   "size": null,
   "read": "methods, results text, discussion; percentile values only in figures/supplement (not seen)",
-  "definedAt": 61
+  "definedAt": 59
  },
  {
   "id": "31/HAY",
@@ -5615,7 +5615,7 @@
   "file": null,
   "size": null,
   "read": "review sections on BW:PW ratio and figure legends read; transporter sections skimmed",
-  "definedAt": 62
+  "definedAt": 60
  },
  {
   "id": "31/MOL78",
@@ -5628,7 +5628,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 63
+  "definedAt": 61
  },
  {
   "id": "31/HUT12",
@@ -5641,7 +5641,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only** (n = 87,600; no values used)",
-  "definedAt": 64
+  "definedAt": 62
  },
  {
   "id": "31/AND21",
@@ -5654,7 +5654,7 @@
   "file": null,
   "size": null,
   "read": "**full text** (results, figure legends); Supplemental Table 1 not held",
-  "definedAt": 65
+  "definedAt": 63
  },
  {
   "id": "31/ALI26",
@@ -5667,7 +5667,7 @@
   "file": null,
   "size": null,
   "read": "abstract, methods summary, Tables 2–4 and supplementary weighted-mean tables read",
-  "definedAt": 66
+  "definedAt": 64
  },
  {
   "id": "31/MAY03",
@@ -5680,7 +5680,7 @@
   "file": null,
   "size": null,
   "read": "**full text** pp. 49–52 incl. Table 1; Tables 2–3 skimmed",
-  "definedAt": 67
+  "definedAt": 65
  },
  {
   "id": "31/KIS06",
@@ -5693,7 +5693,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 68
+  "definedAt": 66
  },
  {
   "id": "31/BAR99",
@@ -5706,7 +5706,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 69
+  "definedAt": 67
  },
  {
   "id": "31/ACH05",
@@ -5719,7 +5719,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 70
+  "definedAt": 68
  },
  {
   "id": "31/VER17",
@@ -5732,7 +5732,7 @@
   "file": null,
   "size": null,
   "read": "introduction and methods values via the extract; quotations as returned, **not checked against the XML**",
-  "definedAt": 71
+  "definedAt": 69
  },
  {
   "id": "31/EKH05",
@@ -5745,7 +5745,7 @@
   "file": null,
   "size": null,
   "read": "**secondary** — no direct read",
-  "definedAt": 72
+  "definedAt": 70
  },
  {
   "id": "31/LEE10",
@@ -5758,7 +5758,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 73
+  "definedAt": 71
  },
  {
   "id": "31/ABO99",
@@ -5771,7 +5771,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 74
+  "definedAt": 72
  },
  {
   "id": "31/LIN10",
@@ -5784,7 +5784,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 74
+  "definedAt": 72
  },
  {
   "id": "31/BAR11",
@@ -5797,7 +5797,7 @@
   "file": null,
   "size": null,
   "read": "**full text** (abstract, methods, Tables 1–2)",
-  "definedAt": 75
+  "definedAt": 73
  },
  {
   "id": "31/SHE21",
@@ -5810,7 +5810,7 @@
   "file": null,
   "size": null,
   "read": "introduction, cord-diameter, Wharton's-jelly, vessel-anomaly paragraphs read; rest skimmed",
-  "definedAt": 76
+  "definedAt": 74
  },
  {
   "id": "31/RAI99",
@@ -5823,7 +5823,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 77
+  "definedAt": 75
  },
  {
   "id": "31/STR94",
@@ -5836,7 +5836,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/VDI02",
@@ -5849,7 +5849,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/DEL06",
@@ -5862,7 +5862,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/LAC87",
@@ -5875,7 +5875,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/PAT10",
@@ -5888,7 +5888,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/ERN13",
@@ -5901,7 +5901,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 78
+  "definedAt": 76
  },
  {
   "id": "31/MAG11",
@@ -5914,7 +5914,7 @@
   "file": null,
   "size": null,
   "read": "pp. 1573–1575 (physiology) read in full; clinical sections not read",
-  "definedAt": 79
+  "definedAt": 77
  },
  {
   "id": "31/BOE15",
@@ -5927,7 +5927,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 80
+  "definedAt": 78
  },
  {
   "id": "31/FAR11",
@@ -5940,7 +5940,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 81
+  "definedAt": 79
  },
  {
   "id": "31/COM91",
@@ -5953,7 +5953,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 82
+  "definedAt": 80
  },
  {
   "id": "31/MAG05",
@@ -5966,7 +5966,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 82
+  "definedAt": 80
  },
  {
   "id": "31/DOM95",
@@ -5979,7 +5979,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 82
+  "definedAt": 80
  },
  {
   "id": "31/FRO16",
@@ -5992,7 +5992,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 82
+  "definedAt": 80
  },
  {
   "id": "31/PRE88",
@@ -6005,7 +6005,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 83
+  "definedAt": 81
  },
  {
   "id": "31/ROG98",
@@ -6018,7 +6018,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 83
+  "definedAt": 81
  },
  {
   "id": "31/BEG11",
@@ -6031,7 +6031,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 83
+  "definedAt": 81
  },
  {
   "id": "31/KRA00",
@@ -6044,7 +6044,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 84
+  "definedAt": 82
  },
  {
   "id": "31/MUL13",
@@ -6057,7 +6057,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 85
+  "definedAt": 83
  },
  {
   "id": "31/MAR16",
@@ -6070,7 +6070,7 @@
   "file": null,
   "size": null,
   "read": "introduction read; study tables skimmed",
-  "definedAt": 86
+  "definedAt": 84
  },
  {
   "id": "31/DUB02",
@@ -6083,7 +6083,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 87
+  "definedAt": 85
  },
  {
   "id": "32/OUY20",
@@ -6330,7 +6330,7 @@
   "file": null,
   "size": null,
   "read": "sections: General andrology; Oocyte retrieval; Insemination (IVF, ICSI); Scoring for fertilization; Embryo culture; Embryo transfer; Cryopreservation; equipment and handling lists",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "33/OS25",
@@ -6343,7 +6343,7 @@
   "file": null,
   "size": null,
   "read": "searched (monitoring, trigger, OHSS recommendations); not read in full",
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "33/OPU19",
@@ -6356,7 +6356,7 @@
   "file": null,
   "size": null,
   "read": "sections: Needle; Suction pump; Ovarian stimulation; Sedation; Technique; Flushing; Oocyte recovery; End of procedure; Complications",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "33/VIE17",
@@ -6369,7 +6369,7 @@
   "file": null,
   "size": null,
   "read": "workshop report sections on stimulation, oocytes, sperm, fertilisation, blastocyst; Tables II–IV",
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "33/KOC25",
@@ -6382,7 +6382,7 @@
   "file": null,
   "size": null,
   "read": "full (ICSI equipment, procedure, immobilisation, injection; preface; sperm factor)",
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "33/PAL17",
@@ -6395,7 +6395,7 @@
   "file": null,
   "size": null,
   "read": "sections: Background; 25 years of ICSI (Tables 1–3); PLCz; searched elsewhere",
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "33/INO17",
@@ -6408,7 +6408,7 @@
   "file": null,
   "size": null,
   "read": "methods",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "33/FUR19",
@@ -6421,7 +6421,7 @@
   "file": null,
   "size": null,
   "read": "methods",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "33/HAT26",
@@ -6434,7 +6434,7 @@
   "file": null,
   "size": null,
   "read": "sperm preparation steps; ASFI steps; expected outcomes (used for sperm preparation and as a contrast to ICSI)",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "33/HEN03",
@@ -6447,7 +6447,7 @@
   "file": null,
   "size": null,
   "read": "sections: Swim-up; Density gradient; Improvement of sperm concentration; Reduction of visco-elasticity",
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "33/TL20",
@@ -6460,7 +6460,7 @@
   "file": null,
   "size": null,
   "read": "searched (introduction, light, dishes, Table IV, evidence)",
-  "definedAt": 56
+  "definedAt": 55
  },
  {
   "id": "33/SCI24",
@@ -6473,7 +6473,7 @@
   "file": null,
   "size": null,
   "read": "sections: History; Efficiency; Vitrification protocols; Ultra-fast warming; Shrinkage; neonatal outcomes (storage)",
-  "definedAt": 57
+  "definedAt": 56
  },
  {
   "id": "33/RIE17",
@@ -6486,7 +6486,7 @@
   "file": null,
   "size": null,
   "read": "introduction only (protocol composition)",
-  "definedAt": 58
+  "definedAt": 57
  },
  {
   "id": "33/DAN22",
@@ -6499,7 +6499,7 @@
   "file": null,
   "size": null,
   "read": "sections: Operating room; Full bladder; The ET procedure (loading, technique, pressure, duration, end)",
-  "definedAt": 59
+  "definedAt": 58
  },
  {
   "id": "33/EIM19",
@@ -6512,7 +6512,7 @@
   "file": null,
   "size": null,
   "read": "Results sections and Tables 2–4; abstract",
-  "definedAt": 60
+  "definedAt": 59
  },
  {
   "id": "33/EIM23",
@@ -6525,7 +6525,7 @@
   "file": null,
   "size": null,
   "read": "read (via fetch tool)",
-  "definedAt": 61
+  "definedAt": 60
  },
  {
   "id": "33/HFEA23",
@@ -6538,7 +6538,7 @@
   "file": null,
   "size": null,
   "read": "read (via fetch tool); figures and dataset not opened",
-  "definedAt": 62
+  "definedAt": 61
  },
  {
   "id": "33/SART22",
@@ -6551,7 +6551,7 @@
   "file": null,
   "size": null,
   "read": "read (via fetch tool), own-egg and donor tables",
-  "definedAt": 63
+  "definedAt": 62
  },
  {
   "id": "33/VIT",
@@ -6564,7 +6564,7 @@
   "file": null,
   "size": null,
   "read": "dimensions table",
-  "definedAt": 64
+  "definedAt": 63
  },
  {
   "id": "33/SUN11",
@@ -6577,7 +6577,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 65
+  "definedAt": 64
  },
  {
   "id": "33/TOU02",
@@ -6590,7 +6590,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 66
+  "definedAt": 65
  },
  {
   "id": "33/NEM25",
@@ -6603,7 +6603,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 67
+  "definedAt": 66
  },
  {
   "id": "33/TES94",
@@ -6616,7 +6616,7 @@
   "file": null,
   "size": null,
   "read": "abstract (as in note 29)",
-  "definedAt": 68
+  "definedAt": 67
  },
  {
   "id": "33/GHE98",
@@ -6629,7 +6629,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 69
+  "definedAt": 68
  },
  {
   "id": "33/SUT96",
@@ -6642,7 +6642,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 70
+  "definedAt": 69
  },
  {
   "id": "33/PAL92",
@@ -6655,7 +6655,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 71
+  "definedAt": 70
  },
  {
   "id": "33/COB15",
@@ -6668,7 +6668,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 72
+  "definedAt": 71
  },
  {
   "id": "33/CON07",
@@ -6681,7 +6681,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 73
+  "definedAt": 72
  },
  {
   "id": "33/WOO97",
@@ -6694,7 +6694,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 74
+  "definedAt": 73
  },
  {
   "id": "33/ZHU14",
@@ -6707,7 +6707,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 75
+  "definedAt": 74
  },
  {
   "id": "33/LES98",
@@ -6720,7 +6720,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 76
+  "definedAt": 75
  },
  {
   "id": "33/BER92",
@@ -6733,7 +6733,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 77
+  "definedAt": 76
  },
  {
   "id": "33/HSU00",
@@ -6746,7 +6746,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 78
+  "definedAt": 77
  },
  {
   "id": "33/ADA25",
@@ -6759,7 +6759,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 79
+  "definedAt": 78
  },
  {
   "id": "34/MN15",
@@ -6772,7 +6772,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "34/VOE13",
@@ -6785,7 +6785,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "34/KRU19",
@@ -6798,7 +6798,7 @@
   "file": null,
   "size": null,
   "read": "full (subjects, Table 2, discussion)",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "34/GD11",
@@ -6811,7 +6811,7 @@
   "file": null,
   "size": null,
   "read": "full (introduction review, methods, results)",
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "34/PAR13b",
@@ -6824,7 +6824,7 @@
   "file": null,
   "size": null,
   "read": "methods only",
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "34/DIP10",
@@ -6837,7 +6837,7 @@
   "file": null,
   "size": null,
   "read": "sections \"Fetal responsivity …\", \"Potential mechanisms …\", \"Maternal responsivity …\"",
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "34/ISA25",
@@ -6850,7 +6850,7 @@
   "file": null,
   "size": null,
   "read": "full (Tables, results, discussion; references 1–16)",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "34/DON20",
@@ -6863,7 +6863,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "34/RON25",
@@ -6876,7 +6876,7 @@
   "file": null,
   "size": null,
   "read": "full (methods, results, limitations)",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "34/CAS10",
@@ -6889,7 +6889,7 @@
   "file": null,
   "size": null,
   "read": "abstract, participants, methods, results opening",
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "34/UST23",
@@ -6902,7 +6902,7 @@
   "file": null,
   "size": null,
   "read": "abstract, results, limitations as extracted by the fetch tool — **not saved**",
-  "definedAt": 56
+  "definedAt": 55
  },
  {
   "id": "34/WUL21",
@@ -6915,7 +6915,7 @@
   "file": null,
   "size": null,
   "read": "design, results, limitations as extracted — **not saved**",
-  "definedAt": 57
+  "definedAt": 56
  },
  {
   "id": "35/SEI20",
@@ -6928,7 +6928,7 @@
   "file": null,
   "size": null,
   "read": "full (Abstract, Table 3)",
-  "definedAt": 63
+  "definedAt": 62
  },
  {
   "id": "35/NVSR25",
@@ -6941,7 +6941,7 @@
   "file": null,
   "size": null,
   "read": "text pp. 1, 6, 7; table p. 70",
-  "definedAt": 64
+  "definedAt": 63
  },
  {
   "id": "35/DEV23",
@@ -6954,7 +6954,7 @@
   "file": null,
   "size": null,
   "read": "full (Abstract, SoF 1–3, Background)",
-  "definedAt": 65
+  "definedAt": 64
  },
  {
   "id": "35/FIN20",
@@ -6967,7 +6967,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 66
+  "definedAt": 65
  },
  {
   "id": "35/RAT26",
@@ -6980,7 +6980,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 67
+  "definedAt": 66
  },
  {
   "id": "35/SMY13",
@@ -6993,7 +6993,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 68
+  "definedAt": 67
  },
  {
   "id": "35/SIM08",
@@ -7006,7 +7006,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 69
+  "definedAt": 68
  },
  {
   "id": "35/ANI18",
@@ -7019,7 +7019,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 70
+  "definedAt": 69
  },
  {
   "id": "35/SMI18",
@@ -7032,7 +7032,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 71
+  "definedAt": 70
  },
  {
   "id": "35/SAN26",
@@ -7045,7 +7045,7 @@
   "file": null,
   "size": null,
   "read": "Abstract, Results",
-  "definedAt": 72
+  "definedAt": 71
  },
  {
   "id": "35/RAN01",
@@ -7058,7 +7058,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 73
+  "definedAt": 72
  },
  {
   "id": "35/BRI19",
@@ -7071,7 +7071,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 74
+  "definedAt": 73
  },
  {
   "id": "35/TAK21",
@@ -7084,7 +7084,7 @@
   "file": null,
   "size": null,
   "read": "Abstract",
-  "definedAt": 75
+  "definedAt": 74
  },
  {
   "id": "35/BRO20",
@@ -7097,7 +7097,7 @@
   "file": null,
   "size": null,
   "read": "History; Maternal and fetal safety",
-  "definedAt": 76
+  "definedAt": 75
  },
  {
   "id": "35/LIK14",
@@ -7110,7 +7110,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 77
+  "definedAt": 76
  },
  {
   "id": "35/IRE82",
@@ -7123,7 +7123,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 78
+  "definedAt": 77
  },
  {
   "id": "35/HAG84",
@@ -7136,7 +7136,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 79
+  "definedAt": 78
  },
  {
   "id": "35/McC21",
@@ -7149,7 +7149,7 @@
   "file": null,
   "size": null,
   "read": "Results",
-  "definedAt": 80
+  "definedAt": 79
  },
  {
   "id": "35/ALF17",
@@ -7162,7 +7162,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 81
+  "definedAt": 80
  },
  {
   "id": "35/JIA17",
@@ -7175,7 +7175,7 @@
   "file": null,
   "size": null,
   "read": "full (Abstract, Description of the intervention)",
-  "definedAt": 82
+  "definedAt": 81
  },
  {
   "id": "35/HOF17",
@@ -7188,7 +7188,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 83
+  "definedAt": 82
  },
  {
   "id": "35/FAR21",
@@ -7201,7 +7201,7 @@
   "file": null,
   "size": null,
   "read": "Abstract",
-  "definedAt": 84
+  "definedAt": 83
  },
  {
   "id": "35/PIE26",
@@ -7214,7 +7214,7 @@
   "file": null,
   "size": null,
   "read": "Abstract, Introduction, Table 1",
-  "definedAt": 85
+  "definedAt": 84
  },
  {
   "id": "35/BET21",
@@ -7227,7 +7227,7 @@
   "file": null,
   "size": null,
   "read": "Abstract",
-  "definedAt": 86
+  "definedAt": 85
  },
  {
   "id": "35/TIT09",
@@ -7240,7 +7240,7 @@
   "file": null,
   "size": null,
   "read": "Methods, Table 2",
-  "definedAt": 87
+  "definedAt": 86
  },
  {
   "id": "35/HAN08",
@@ -7253,7 +7253,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 88
+  "definedAt": 87
  },
  {
   "id": "35/PEE17",
@@ -7266,7 +7266,7 @@
   "file": null,
   "size": null,
   "read": "Introduction",
-  "definedAt": 89
+  "definedAt": 88
  },
  {
   "id": "35/HOF15",
@@ -7279,7 +7279,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 90
+  "definedAt": 89
  },
  {
   "id": "35/McD13",
@@ -7292,7 +7292,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 91
+  "definedAt": 90
  },
  {
   "id": "35/SHA12",
@@ -7305,7 +7305,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 92
+  "definedAt": 91
  },
  {
   "id": "35/STE16",
@@ -7318,7 +7318,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 93
+  "definedAt": 92
  },
  {
   "id": "35/JOH17",
@@ -7331,7 +7331,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 94
+  "definedAt": 93
  },
  {
   "id": "35/CHA19",
@@ -7344,7 +7344,7 @@
   "file": null,
   "size": null,
   "read": "Results, Table 2/4",
-  "definedAt": 95
+  "definedAt": 94
  },
  {
   "id": "35/OHU23",
@@ -7357,7 +7357,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 96
+  "definedAt": 95
  },
  {
   "id": "35/CAR08",
@@ -7370,7 +7370,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 97
+  "definedAt": 96
  },
  {
   "id": "35/CON16",
@@ -7383,7 +7383,7 @@
   "file": null,
   "size": null,
   "read": "abstract-level",
-  "definedAt": 98
+  "definedAt": 97
  },
  {
   "id": "35/IKMC21",
@@ -7396,7 +7396,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 99
+  "definedAt": 98
  },
  {
   "id": "35/EPI15",
@@ -7409,7 +7409,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 100
+  "definedAt": 99
  },
  {
   "id": "35/SAL19",
@@ -7422,7 +7422,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 101
+  "definedAt": 100
  },
  {
   "id": "35/HAS09",
@@ -7435,7 +7435,7 @@
   "file": null,
   "size": null,
   "read": "Results",
-  "definedAt": 102
+  "definedAt": 101
  },
  {
   "id": "35/KHA25",
@@ -7448,7 +7448,7 @@
   "file": null,
   "size": null,
   "read": "sections searched",
-  "definedAt": 103
+  "definedAt": 102
  },
  {
   "id": "35/MAG17",
@@ -7461,7 +7461,7 @@
   "file": null,
   "size": null,
   "read": "Introduction, Methods, Results",
-  "definedAt": 104
+  "definedAt": 103
  },
  {
   "id": "35/PIN05",
@@ -7474,7 +7474,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 105
+  "definedAt": 104
  },
  {
   "id": "35/DIC02",
@@ -7487,7 +7487,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 106
+  "definedAt": 105
  },
  {
   "id": "35/MAR16",
@@ -7500,7 +7500,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 107
+  "definedAt": 106
  },
  {
   "id": "35/BEA20",
@@ -7513,7 +7513,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 108
+  "definedAt": 107
  },
  {
   "id": "35/BEA22",
@@ -7526,7 +7526,7 @@
   "file": null,
   "size": null,
   "read": "Abstract, Results",
-  "definedAt": 109
+  "definedAt": 108
  },
  {
   "id": "35/UPA24",
@@ -7539,7 +7539,7 @@
   "file": null,
   "size": null,
   "read": "Results, Table 3",
-  "definedAt": 110
+  "definedAt": 109
  },
  {
   "id": "35/BER13",
@@ -7552,7 +7552,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 111
+  "definedAt": 110
  },
  {
   "id": "35/HUI24",
@@ -7565,7 +7565,7 @@
   "file": null,
   "size": null,
   "read": "sections",
-  "definedAt": 112
+  "definedAt": 111
  },
  {
   "id": "35/TAY23",
@@ -7578,7 +7578,7 @@
   "file": null,
   "size": null,
   "read": "sections",
-  "definedAt": 112
+  "definedAt": 111
  },
  {
   "id": "36/LAR",
@@ -7591,7 +7591,7 @@
   "file": "`anat/larsen-human-embryology-6e-2021.txt`",
   "size": null,
   "read": "Introduction (periods, Table Intro.1 \"Timing of Human Development (Weeks 1 Through 8)\", L1052–1248); ch. 3 Third week, ch. 4 Fourth week, ch. 7 Skin, ch. 8 Musculoskeletal, ch. 9 CNS, ch. 10 PNS, ch. 11 Respiratory system and body cavities, ch. 12 Heart: read in full, in order. Ch. 13–20 (vasculature, GI tract, urinary, reproductive, pharyngeal apparatus and face, ears, eyes, limbs): read in order through a filtered copy",
-  "definedAt": 74
+  "definedAt": 73
  },
  {
   "id": "36/CAR",
@@ -7604,7 +7604,7 @@
   "file": "`anat/carlson-human-embryology-developmental-biology.txt`",
   "size": null,
   "read": "ch. 5 Germ layers, ch. 6 Body plan, ch. 9 Integument/skeleton/muscle, ch. 10 Limbs, ch. 11 Nervous system, ch. 12 Neural crest, ch. 13 Sense organs, ch. 14 Head and neck, ch. 15 Digestive and respiratory systems and body cavities, ch. 16 Urogenital, ch. 17 Cardiovascular: read in full. Ch. 7 (extraembryonic) read for the weeks 3–8 periphery; ch. 18 (fetal period) read for function onsets only",
-  "definedAt": 75
+  "definedAt": 74
  },
  {
   "id": "36/SAD",
@@ -7617,7 +7617,7 @@
   "file": "`morph/sadler.txt`",
   "size": null,
   "read": "ch. 5 Third week, ch. 6 Third to eighth weeks (Tables 6.2–6.4), ch. 7 Gut tube and body cavities, ch. 10–12 Axial skeleton, Muscle, Limbs, ch. 13 Cardiovascular, ch. 14 Respiratory, ch. 15 Digestive, ch. 16 Urogenital, ch. 17 Head and neck, ch. 18 CNS, ch. 19 Ear, ch. 20 Eye, ch. 21 Integument: read in full. Ch. 8 read for amnion, yolk sac, cord and function onsets",
-  "definedAt": 76
+  "definedAt": 75
  },
  {
   "id": "36/MOO",
@@ -7630,7 +7630,7 @@
   "file": "`morph/moorede.txt`",
   "size": null,
   "read": "Kap. 4 Dritte Woche, Kap. 5 Vierte bis achte Woche, Kap. 9 Leibeshöhlen und Zwerchfell, Kap. 10 Hals und Gesicht, Kap. 11 Atmungsorgane, Kap. 12 Verdauungstrakt, Kap. 13 Urogenitalsystem, Kap. 14 Herz-Kreislauf, Kap. 15 Skelett, Kap. 16 Muskulatur, Kap. 17 Extremitäten, Kap. 18 Nervensystem, Kap. 19 Auge und Ohr, Kap. 20 Haut: read in full, with clinical-malformation blocks skimmed. Kap. 7 read for the periphery; Kap. 1 and 6 read for the age convention",
-  "definedAt": 77
+  "definedAt": 76
  },
  {
   "id": "36/ENG",
@@ -7643,7 +7643,7 @@
   "file": "`morph/england1983.txt` (`england1990.txt` is byte-identical)",
   "size": null,
   "read": "whole book, captions included, read in order; the normal-series table of Streeter's horizons copied row by row",
-  "definedAt": 78
+  "definedAt": 77
  },
  {
   "id": "37/BUL19",
@@ -7890,7 +7890,7 @@
   "file": null,
   "size": null,
   "read": "**full text**",
-  "definedAt": 83
+  "definedAt": 80
  },
  {
   "id": "38/BUR02",
@@ -7903,7 +7903,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 84
+  "definedAt": 81
  },
  {
   "id": "38/OCH20",
@@ -7916,7 +7916,7 @@
   "file": null,
   "size": null,
   "read": "**full text**",
-  "definedAt": 85
+  "definedAt": 82
  },
  {
   "id": "38/QUI20",
@@ -7929,7 +7929,7 @@
   "file": null,
   "size": null,
   "read": "key sections",
-  "definedAt": 86
+  "definedAt": 83
  },
  {
   "id": "38/YAM21",
@@ -7942,7 +7942,7 @@
   "file": null,
   "size": null,
   "read": "results read",
-  "definedAt": 87
+  "definedAt": 84
  },
  {
   "id": "38/TEM22",
@@ -7955,7 +7955,7 @@
   "file": null,
   "size": null,
   "read": "abstract, intro, searched",
-  "definedAt": 88
+  "definedAt": 85
  },
  {
   "id": "38/ONO20",
@@ -7968,7 +7968,7 @@
   "file": null,
   "size": null,
   "read": "abstract, results searched",
-  "definedAt": 89
+  "definedAt": 86
  },
  {
   "id": "38/ALL24",
@@ -7981,7 +7981,7 @@
   "file": null,
   "size": null,
   "read": "abstract, sections searched",
-  "definedAt": 90
+  "definedAt": 87
  },
  {
   "id": "38/RF04",
@@ -7994,7 +7994,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 91
+  "definedAt": 88
  },
  {
   "id": "38/TAR24",
@@ -8007,7 +8007,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**, preprint",
-  "definedAt": 92
+  "definedAt": 89
  },
  {
   "id": "38/OTT06",
@@ -8020,7 +8020,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 93
+  "definedAt": 90
  },
  {
   "id": "38/CHE20",
@@ -8033,7 +8033,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**, preprint",
-  "definedAt": 94
+  "definedAt": 91
  },
  {
   "id": "38/GOL12",
@@ -8046,7 +8046,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 95
+  "definedAt": 92
  },
  {
   "id": "38/SUN09",
@@ -8059,7 +8059,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 96
+  "definedAt": 93
  },
  {
   "id": "38/NAV91",
@@ -8072,7 +8072,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 97
+  "definedAt": 94
  },
  {
   "id": "38/DOY22",
@@ -8085,7 +8085,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 98
+  "definedAt": 95
  },
  {
   "id": "38/GIA21",
@@ -8098,7 +8098,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 99
+  "definedAt": 96
  },
  {
   "id": "38/END83",
@@ -8111,7 +8111,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 100
+  "definedAt": 97
  },
  {
   "id": "38/END07",
@@ -8124,7 +8124,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 101
+  "definedAt": 98
  },
  {
   "id": "38/BEN00",
@@ -8137,7 +8137,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 102
+  "definedAt": 99
  },
  {
   "id": "38/RUA22",
@@ -8150,7 +8150,7 @@
   "file": null,
   "size": null,
   "read": "abstract, intro, results",
-  "definedAt": 103
+  "definedAt": 100
  },
  {
   "id": "38/XIA20",
@@ -8163,7 +8163,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 104
+  "definedAt": 101
  },
  {
   "id": "38/WEA23",
@@ -8176,7 +8176,7 @@
   "file": null,
   "size": null,
   "read": "searched by section",
-  "definedAt": 105
+  "definedAt": 102
  },
  {
   "id": "38/OLD23",
@@ -8189,7 +8189,7 @@
   "file": null,
   "size": null,
   "read": "searched by section",
-  "definedAt": 106
+  "definedAt": 103
  },
  {
   "id": "38/HIS24",
@@ -8202,7 +8202,7 @@
   "file": null,
   "size": null,
   "read": "searched by section",
-  "definedAt": 107
+  "definedAt": 104
  },
  {
   "id": "38/TYS21",
@@ -8215,7 +8215,7 @@
   "file": null,
   "size": null,
   "read": "**full text**",
-  "definedAt": 108
+  "definedAt": 105
  },
  {
   "id": "38/XIAO24",
@@ -8228,7 +8228,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 109
+  "definedAt": 106
  },
  {
   "id": "38/DOM23",
@@ -8241,7 +8241,7 @@
   "file": null,
   "size": null,
   "read": "searched",
-  "definedAt": 110
+  "definedAt": 107
  },
  {
   "id": "38/HAR89",
@@ -8254,7 +8254,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 111
+  "definedAt": 108
  },
  {
   "id": "38/JUN24",
@@ -8267,7 +8267,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 112
+  "definedAt": 109
  },
  {
   "id": "38/FRA14",
@@ -8280,7 +8280,7 @@
   "file": null,
   "size": null,
   "read": "**abstract only**",
-  "definedAt": 113
+  "definedAt": 110
  },
  {
   "id": "38/textbooks",
@@ -8293,7 +8293,7 @@
   "file": null,
   "size": null,
   "read": "searched",
-  "definedAt": 114
+  "definedAt": 111
  },
  {
   "id": "39/SCH99",
@@ -8306,7 +8306,7 @@
   "file": null,
   "size": null,
   "read": "full (text, table, figure legends; figures not seen)",
-  "definedAt": 72
+  "definedAt": 71
  },
  {
   "id": "39/FAI01",
@@ -8319,7 +8319,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 73
+  "definedAt": 72
  },
  {
   "id": "39/FAI02",
@@ -8332,7 +8332,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 74
+  "definedAt": 73
  },
  {
   "id": "39/PRE02",
@@ -8345,7 +8345,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 75
+  "definedAt": 74
  },
  {
   "id": "39/BUI10",
@@ -8358,7 +8358,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 76
+  "definedAt": 75
  },
  {
   "id": "39/WHO21",
@@ -8371,7 +8371,7 @@
   "file": null,
   "size": null,
   "read": "sections read: §1 introduction (pdf p. 24), §2.4.2.2 liquefaction (pdf p. 31), §3.9 sequence of ejaculation (pdf p. 149), §8.1 Tables 8.1–8.3 (pdf pp. 226–227)",
-  "definedAt": 77
+  "definedAt": 76
  },
  {
   "id": "39/LIL85",
@@ -8384,7 +8384,7 @@
   "file": null,
   "size": null,
   "read": "abstracts",
-  "definedAt": 78
+  "definedAt": 77
  },
  {
   "id": "39/LIL87",
@@ -8397,7 +8397,7 @@
   "file": null,
   "size": null,
   "read": "abstracts",
-  "definedAt": 78
+  "definedAt": 77
  },
  {
   "id": "39/AMA80",
@@ -8410,7 +8410,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 79
+  "definedAt": 78
  },
  {
   "id": "39/JOH88",
@@ -8423,7 +8423,7 @@
   "file": null,
   "size": null,
   "read": "abstract (truncated at 250 words; no transit values in it)",
-  "definedAt": 80
+  "definedAt": 79
  },
  {
   "id": "39/MEN03",
@@ -8436,7 +8436,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 81
+  "definedAt": 80
  },
  {
   "id": "39/VIG09",
@@ -8449,7 +8449,7 @@
   "file": null,
   "size": null,
   "read": "abstract (pore figures only via a web search summary — not used)",
-  "definedAt": 82
+  "definedAt": 81
  },
  {
   "id": "39/INS80",
@@ -8462,7 +8462,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 83
+  "definedAt": 82
  },
  {
   "id": "39/KAT80",
@@ -8475,7 +8475,7 @@
   "file": null,
   "size": null,
   "read": "abstracts (no speed values in them)",
-  "definedAt": 84
+  "definedAt": 83
  },
  {
   "id": "39/KAT82",
@@ -8488,7 +8488,7 @@
   "file": null,
   "size": null,
   "read": "abstracts (no speed values in them)",
-  "definedAt": 84
+  "definedAt": 83
  },
  {
   "id": "39/KAT90",
@@ -8501,7 +8501,7 @@
   "file": null,
   "size": null,
   "read": "abstracts (no speed values in them)",
-  "definedAt": 84
+  "definedAt": 83
  },
  {
   "id": "39/FER22",
@@ -8514,7 +8514,7 @@
   "file": null,
   "size": null,
   "read": "searched (mucus types, methods); proteomics not read",
-  "definedAt": 85
+  "definedAt": 84
  },
  {
   "id": "39/LAC20",
@@ -8527,7 +8527,7 @@
   "file": null,
   "size": null,
   "read": "searched (pore size, cycle, plug)",
-  "definedAt": 86
+  "definedAt": 85
  },
  {
   "id": "39/MAR26",
@@ -8540,7 +8540,7 @@
   "file": null,
   "size": null,
   "read": "abstract, introduction, methods (macaque)",
-  "definedAt": 87
+  "definedAt": 86
  },
  {
   "id": "39/BAR06",
@@ -8553,7 +8553,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 88
+  "definedAt": 87
  },
  {
   "id": "39/PEN00",
@@ -8566,7 +8566,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 89
+  "definedAt": 88
  },
  {
   "id": "39/WIL16",
@@ -8579,7 +8579,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 90
+  "definedAt": 89
  },
  {
   "id": "39/BEN10",
@@ -8592,7 +8592,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 91
+  "definedAt": 90
  },
  {
   "id": "39/DET20",
@@ -8605,7 +8605,7 @@
   "file": null,
   "size": null,
   "read": "full (Methods, Results, Table 1)",
-  "definedAt": 92
+  "definedAt": 91
  },
  {
   "id": "39/GOR98",
@@ -8618,7 +8618,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 93
+  "definedAt": 92
  },
  {
   "id": "39/KER91",
@@ -8631,7 +8631,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 94
+  "definedAt": 93
  },
  {
   "id": "39/THU21",
@@ -8644,7 +8644,7 @@
   "file": null,
   "size": null,
   "read": "abstract; Doyle 1951 culdoscopy only via a web search summary of this review — `cited`, unchecked",
-  "definedAt": 95
+  "definedAt": 94
  },
  {
   "id": "39/FIT20",
@@ -8657,7 +8657,7 @@
   "file": null,
   "size": null,
   "read": "abstract, introduction, methods (sample acquisition, experimental overview) read; results and discussion not finished at the scope cut",
-  "definedAt": 96
+  "definedAt": 95
  },
  {
   "id": "39/ARM11",
@@ -8670,7 +8670,7 @@
   "file": null,
   "size": null,
   "read": "abstract only (fetched; not read at the scope cut)",
-  "definedAt": 97
+  "definedAt": 96
  },
  {
   "id": "39/MIK13",
@@ -8683,7 +8683,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 98
+  "definedAt": 97
  },
  {
   "id": "39/DET16",
@@ -8696,7 +8696,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 99
+  "definedAt": 98
  },
  {
   "id": "39/LOU14",
@@ -8709,7 +8709,7 @@
   "file": null,
   "size": null,
   "read": "full, Tables 1–2",
-  "definedAt": 105
+  "definedAt": 104
  },
  {
   "id": "39/HJO22",
@@ -8722,7 +8722,7 @@
   "file": null,
   "size": null,
   "read": "methods and results on COC size",
-  "definedAt": 106
+  "definedAt": 105
  },
  {
   "id": "39/MOT95",
@@ -8735,7 +8735,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 107
+  "definedAt": 106
  },
  {
   "id": "39/NIS24",
@@ -8748,7 +8748,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 108
+  "definedAt": 107
  },
  {
   "id": "39/FAH20",
@@ -8761,7 +8761,7 @@
   "file": null,
   "size": null,
   "read": "composition, cortical granule and ZP2 sections",
-  "definedAt": 109
+  "definedAt": 108
  },
  {
   "id": "39/RAJ17",
@@ -8774,7 +8774,7 @@
   "file": null,
   "size": null,
   "read": "summary, data statement",
-  "definedAt": 110
+  "definedAt": 109
  },
  {
   "id": "39/FAM92",
@@ -8787,7 +8787,7 @@
   "file": null,
   "size": null,
   "read": "abstracts",
-  "definedAt": 111
+  "definedAt": 110
  },
  {
   "id": "39/MIG23",
@@ -8800,7 +8800,7 @@
   "file": null,
   "size": null,
   "read": "EM results",
-  "definedAt": 112
+  "definedAt": 111
  },
  {
   "id": "39/YAN22",
@@ -8813,7 +8813,7 @@
   "file": null,
   "size": null,
   "read": "§§3, 6, 11, 12, 15, Table 1",
-  "definedAt": 113
+  "definedAt": 112
  },
  {
   "id": "39/SAN92",
@@ -8826,7 +8826,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 114
+  "definedAt": 113
  },
  {
   "id": "39/TRE21",
@@ -8839,7 +8839,7 @@
   "file": null,
   "size": null,
   "read": "methods, results, discussion",
-  "definedAt": 115
+  "definedAt": 114
  },
  {
   "id": "39/AYD16",
@@ -8852,7 +8852,7 @@
   "file": null,
   "size": null,
   "read": "main text",
-  "definedAt": 116
+  "definedAt": 115
  },
  {
   "id": "39/OHT16",
@@ -8865,7 +8865,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 117
+  "definedAt": 116
  },
  {
   "id": "39/NSH16",
@@ -8878,7 +8878,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 118
+  "definedAt": 117
  },
  {
   "id": "39/ELO24",
@@ -8891,7 +8891,7 @@
   "file": null,
   "size": null,
   "read": "results, discussion",
-  "definedAt": 119
+  "definedAt": 118
  },
  {
   "id": "39/DEN24",
@@ -8904,7 +8904,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 120
+  "definedAt": 119
  },
  {
   "id": "39/AVI19",
@@ -8917,7 +8917,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 121
+  "definedAt": 120
  },
  {
   "id": "39/DUN16",
@@ -8930,7 +8930,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 122
+  "definedAt": 121
  },
  {
   "id": "39/CUR22",
@@ -8943,7 +8943,7 @@
   "file": null,
   "size": null,
   "read": "results, legends",
-  "definedAt": 123
+  "definedAt": 122
  },
  {
   "id": "39/CAV21",
@@ -8956,7 +8956,7 @@
   "file": null,
   "size": null,
   "read": "human sections, discussion",
-  "definedAt": 124
+  "definedAt": 123
  },
  {
   "id": "39/COT23",
@@ -8969,7 +8969,7 @@
   "file": null,
   "size": null,
   "read": "full",
-  "definedAt": 125
+  "definedAt": 124
  },
  {
   "id": "39/EZO21",
@@ -8982,7 +8982,7 @@
   "file": null,
   "size": null,
   "read": "methods, results, tables",
-  "definedAt": 126
+  "definedAt": 125
  },
  {
   "id": "39/PAL14",
@@ -8995,7 +8995,7 @@
   "file": null,
   "size": null,
   "read": "results",
-  "definedAt": 127
+  "definedAt": 126
  },
  {
   "id": "39/LIU11",
@@ -9008,7 +9008,7 @@
   "file": null,
   "size": null,
   "read": "searched",
-  "definedAt": 128
+  "definedAt": 127
  },
  {
   "id": "39/COT18",
@@ -9021,7 +9021,7 @@
   "file": null,
   "size": null,
   "read": "abstract",
-  "definedAt": 129
+  "definedAt": 128
  },
  {
   "id": "39/HIN90",
@@ -9034,7 +9034,7 @@
   "file": null,
   "size": null,
   "read": "abstracts",
-  "definedAt": 130
+  "definedAt": 129
  },
  {
   "id": "39/JUL15",
@@ -9047,7 +9047,7 @@
   "file": null,
   "size": null,
   "read": "searched",
-  "definedAt": 131
+  "definedAt": 130
  },
  {
   "id": "39/web",
@@ -9060,7 +9060,7 @@
   "file": null,
   "size": null,
   "read": "read; every value `cited`",
-  "definedAt": 132
+  "definedAt": 131
  },
  {
   "id": "40/HB-32",
@@ -9317,7 +9317,7 @@
   "author": "Richard Grossinger",
   "title": "Embryogenesis: Species, Gender, and Identity",
   "year": 2000,
-  "file": "`womb/grossinger-embryogenesis-2000.txt` (extracted 2026-12-04 with `pdftotext -layout`); flat copy `womb/grossinger-embryogenesis-2000.flat.txt`",
+  "file": "`womb/grossinger-embryogenesis-2000.txt` (extracted with `pdftotext -layout`); flat copy `womb/grossinger-embryogenesis-2000.flat.txt`",
   "size": "PDF 980 pp., 47.6 MB; 2,527 kB extracted, 2,204 kB flat",
   "read": "see the table below",
   "definedAt": 52
@@ -10749,7 +10749,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 1085
+  "definedAt": 1083
  },
  {
   "id": "50/V-H02",
@@ -10762,7 +10762,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 1086
+  "definedAt": 1084
  },
  {
   "id": "50/V-H03",
@@ -10775,7 +10775,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 1087
+  "definedAt": 1085
  },
  {
   "id": "50/V-H04",
@@ -10788,7 +10788,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 1088
+  "definedAt": 1086
  },
  {
   "id": "52/KAF-KW",
@@ -10801,7 +10801,7 @@
   "file": "`prenatal/kafkalides-knowledge-of-the-womb.txt`",
   "size": "4,572 lines",
   "read": "as described in this section",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "53/WK",
@@ -10814,7 +10814,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "53/EAT",
@@ -10827,7 +10827,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 44
+  "definedAt": 43
  },
  {
   "id": "53/HAN",
@@ -10840,7 +10840,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 45
+  "definedAt": 44
  },
  {
   "id": "53/FAD92",
@@ -10853,7 +10853,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "53/FAD96",
@@ -10866,7 +10866,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "53/FOR",
@@ -10879,7 +10879,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "53/BEN",
@@ -10892,7 +10892,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "53/BAK",
@@ -10905,7 +10905,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "53/KAH",
@@ -10918,7 +10918,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "53/CHU",
@@ -10931,7 +10931,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "53/MAR",
@@ -10944,7 +10944,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "53/LEO",
@@ -10957,7 +10957,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "53/ABE",
@@ -10970,7 +10970,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "53/APT",
@@ -10983,7 +10983,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 56
+  "definedAt": 55
  },
  {
   "id": "53/MET1",
@@ -10996,7 +10996,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 57
+  "definedAt": 56
  },
  {
   "id": "53/MET2",
@@ -11009,7 +11009,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 58
+  "definedAt": 57
  },
  {
   "id": "53/GOL",
@@ -11022,7 +11022,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 59
+  "definedAt": 58
  },
  {
   "id": "53/SCH",
@@ -11035,7 +11035,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 60
+  "definedAt": 59
  },
  {
   "id": "53/GUB",
@@ -11048,7 +11048,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 61
+  "definedAt": 60
  },
  {
   "id": "53/NAG",
@@ -11061,7 +11061,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 62
+  "definedAt": 61
  },
  {
   "id": "53/EIJ",
@@ -11074,7 +11074,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 63
+  "definedAt": 62
  },
  {
   "id": "53/LER04",
@@ -11087,7 +11087,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 64
+  "definedAt": 63
  },
  {
   "id": "53/LER08",
@@ -11100,7 +11100,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 65
+  "definedAt": 64
  },
  {
   "id": "53/DUN02",
@@ -11113,7 +11113,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 66
+  "definedAt": 65
  },
  {
   "id": "53/DUN04",
@@ -11126,7 +11126,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 67
+  "definedAt": 66
  },
  {
   "id": "53/WES",
@@ -11139,7 +11139,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 68
+  "definedAt": 67
  },
  {
   "id": "53/ROT",
@@ -11152,7 +11152,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 69
+  "definedAt": 68
  },
  {
   "id": "53/STE",
@@ -11165,7 +11165,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 70
+  "definedAt": 69
  },
  {
   "id": "53/MAG",
@@ -11178,7 +11178,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 71
+  "definedAt": 70
  },
  {
   "id": "53/NYB",
@@ -11191,7 +11191,7 @@
   "file": null,
   "size": null,
   "read": null,
-  "definedAt": 72
+  "definedAt": 71
  },
  {
   "id": "54/DV82",
@@ -11935,6 +11935,32 @@
   "definedAt": 42
  },
  {
+  "id": "54/PAT81",
+  "note": "54",
+  "key": "PAT81",
+  "citation": "Patrick et al., *Am J Obstet Gynecol* 1980 (PMID 7383483), 1981 (7468703), 1982 (7058842); McLeod 1983 (6849360)",
+  "author": "Patrick et al.",
+  "title": "Am J Obstet Gynecol",
+  "year": 1980,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 42
+ },
+ {
+  "id": "54/PAT82",
+  "note": "54",
+  "key": "PAT82",
+  "citation": "Patrick et al., *Am J Obstet Gynecol* 1980 (PMID 7383483), 1981 (7468703), 1982 (7058842); McLeod 1983 (6849360)",
+  "author": "Patrick et al.",
+  "title": "Am J Obstet Gynecol",
+  "year": 1980,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 42
+ },
+ {
   "id": "54/HIL90",
   "note": "54",
   "key": "HIL90",
@@ -11987,6 +12013,19 @@
   "definedAt": 46
  },
  {
+  "id": "54/PEI11",
+  "note": "54",
+  "key": "PEI11",
+  "citation": "Maged et al. 2014 (PMID 24433111); Peixoto-Filho et al. 2011 (PMID 20191282), fetal urine production by 3D ultrasound",
+  "author": null,
+  "title": null,
+  "year": 2011,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 46
+ },
+ {
   "id": "54/ROS97",
   "note": "54",
   "key": "ROS97",
@@ -12026,9 +12065,48 @@
   "definedAt": 49
  },
  {
+  "id": "54/LAV22",
+  "note": "54",
+  "key": "LAV22",
+  "citation": "StatPearls \"Braxton Hicks contractions\" (PMID 29262073); La Verde 2022 (PMID 34396910); Abaci Turk 2022 (PMID 36087451)",
+  "author": null,
+  "title": "Braxton Hicks contractions",
+  "year": 2022,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 49
+ },
+ {
+  "id": "54/ABA22",
+  "note": "54",
+  "key": "ABA22",
+  "citation": "StatPearls \"Braxton Hicks contractions\" (PMID 29262073); La Verde 2022 (PMID 34396910); Abaci Turk 2022 (PMID 36087451)",
+  "author": null,
+  "title": "Braxton Hicks contractions",
+  "year": 2022,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 49
+ },
+ {
   "id": "54/LEE05",
   "note": "54",
   "key": "LEE05",
+  "citation": "Lee et al., \"Fetal pain: a systematic multidisciplinary review\", *JAMA* (2005), PMID 16118385; Derbyshire & Bockmann, \"Reconsidering fetal pain\", *J Med Ethics* (2020), PMID 31937669",
+  "author": "Lee et al.",
+  "title": "Fetal pain: a systematic multidisciplinary review",
+  "year": 2005,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 50
+ },
+ {
+  "id": "54/DER20",
+  "note": "54",
+  "key": "DER20",
   "citation": "Lee et al., \"Fetal pain: a systematic multidisciplinary review\", *JAMA* (2005), PMID 16118385; Derbyshire & Bockmann, \"Reconsidering fetal pain\", *J Med Ethics* (2020), PMID 31937669",
   "author": "Lee et al.",
   "title": "Fetal pain: a systematic multidisciplinary review",
@@ -12052,9 +12130,48 @@
   "definedAt": 51
  },
  {
+  "id": "54/MOO13",
+  "note": "54",
+  "key": "MOO13",
+  "citation": "Mennella et al. 2001 (PMID 11389286); Moon et al. 2013 (PMID 23173548); Gonzalez-Gonzalez et al. 2006 (PMID 17068673)",
+  "author": null,
+  "title": null,
+  "year": 2001,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 51
+ },
+ {
+  "id": "54/GON06",
+  "note": "54",
+  "key": "GON06",
+  "citation": "Mennella et al. 2001 (PMID 11389286); Moon et al. 2013 (PMID 23173548); Gonzalez-Gonzalez et al. 2006 (PMID 17068673)",
+  "author": null,
+  "title": null,
+  "year": 2001,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 51
+ },
+ {
   "id": "54/RAY80",
   "note": "54",
   "key": "RAY80",
+  "citation": "Rayburn & McKean 1980 (PMID 7393504); Neldam 1980 (PMID 6104039); Navot 1983 (PMID 6875790)",
+  "author": null,
+  "title": null,
+  "year": 1980,
+  "file": null,
+  "size": null,
+  "read": null,
+  "definedAt": 52
+ },
+ {
+  "id": "54/NEL80",
+  "note": "54",
+  "key": "NEL80",
   "citation": "Rayburn & McKean 1980 (PMID 7393504); Neldam 1980 (PMID 6104039); Navot 1983 (PMID 6875790)",
   "author": null,
   "title": null,
@@ -12146,7 +12263,7 @@
   "id": "55/DRW",
   "note": "55",
   "key": "DRW",
-  "citation": "drawing sheet, `a-beginning/prototype/src/scenes/figures-cord.js` (header)",
+  "citation": "drawing sheet, `a-beginning/src/scenes/figures-cord.js` (header)",
   "author": null,
   "title": null,
   "year": null,
@@ -12516,7 +12633,7 @@
   "year": null,
   "file": null,
   "size": null,
-  "read": "N (full texts read in the earlier pass; **not re-read here**)",
+  "read": "N (full texts read for note 31; **not re-read**)",
   "definedAt": 80
  },
  {
@@ -12529,7 +12646,7 @@
   "year": null,
   "file": null,
   "size": null,
-  "read": "N (full texts read in the earlier pass; **not re-read here**)",
+  "read": "N (full texts read for note 31; **not re-read**)",
   "definedAt": 80
  },
  {
@@ -12542,7 +12659,7 @@
   "year": null,
   "file": null,
   "size": null,
-  "read": "N (full texts read in the earlier pass; **not re-read here**)",
+  "read": "N (full texts read for note 31; **not re-read**)",
   "definedAt": 80
  },
  {
@@ -12555,7 +12672,7 @@
   "year": null,
   "file": null,
   "size": null,
-  "read": "N (full texts read in the earlier pass; **not re-read here**)",
+  "read": "N (full texts read for note 31; **not re-read**)",
   "definedAt": 80
  },
  {
@@ -13050,7 +13167,7 @@
   "file": "`PP_07_2_Hepper`",
   "size": "15 kB",
   "read": "close",
-  "definedAt": 34
+  "definedAt": 33
  },
  {
   "id": "61/I2-LIT95",
@@ -13063,7 +13180,7 @@
   "file": "`PP_07_2_Little`",
   "size": "18 kB",
   "read": "close",
-  "definedAt": 35
+  "definedAt": 34
  },
  {
   "id": "61/I2-DOH95",
@@ -13076,7 +13193,7 @@
   "file": "`PP_07_2_Doherty`",
   "size": "18 kB",
   "read": "close",
-  "definedAt": 36
+  "definedAt": 35
  },
  {
   "id": "61/I2-MAR95",
@@ -13089,7 +13206,7 @@
   "file": "`PP_07_1_Marcovich`",
   "size": "42 kB",
   "read": "close (method, care section, results tables)",
-  "definedAt": 37
+  "definedAt": 36
  },
  {
   "id": "61/I2-SON95",
@@ -13102,7 +13219,7 @@
   "file": "`PP_07_1_Sontheimer`",
   "size": "22 kB",
   "read": "close (abstract and results)",
-  "definedAt": 38
+  "definedAt": 37
  },
  {
   "id": "61/I2-BRO99",
@@ -13115,7 +13232,7 @@
   "file": "`PP_11_3_Bronowski`",
   "size": "30 kB",
   "read": "close (abstract, tables, discussion searched)",
-  "definedAt": 39
+  "definedAt": 38
  },
  {
   "id": "61/I2-CEP97",
@@ -13128,7 +13245,7 @@
   "file": "`PP_09_2_Cepicky`",
   "size": "13 kB",
   "read": "abstract with results",
-  "definedAt": 40
+  "definedAt": 39
  },
  {
   "id": "61/I2-ATT98",
@@ -13141,7 +13258,7 @@
   "file": "`PP_10_1_Attree`",
   "size": "31 kB",
   "read": "close",
-  "definedAt": 41
+  "definedAt": 40
  },
  {
   "id": "61/I2-VER95",
@@ -13154,7 +13271,7 @@
   "file": "`PP_07_3_Verny`",
   "size": "41 kB",
   "read": "close (the five-stage \"Gestational Model\" and the method section)",
-  "definedAt": 42
+  "definedAt": 41
  },
  {
   "id": "61/I2-REI95",
@@ -13167,7 +13284,7 @@
   "file": "`PP_07_4_Reiter`",
   "size": "65 kB",
   "read": "close (case, pp. 512–516); rest sections",
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "61/I2-WIL98",
@@ -13180,7 +13297,7 @@
   "file": "`PP_10_2_Wilheim-E`",
   "size": "35 kB",
   "read": "close (both cases)",
-  "definedAt": 44
+  "definedAt": 43
  },
  {
   "id": "61/I2-BOA98",
@@ -13193,7 +13310,7 @@
   "file": "`PP_10_1_Boadella`",
   "size": "75 kB",
   "read": "abstract (English) and the germ-layer section",
-  "definedAt": 45
+  "definedAt": 44
  },
  {
   "id": "61/I2-BRE98",
@@ -13206,7 +13323,7 @@
   "file": "`PP_10_2_Brekhman`",
   "size": "16 kB",
   "read": "close (case 1; case 2 opening)",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "61/I2-GOL96",
@@ -13219,7 +13336,7 @@
   "file": "`PP_08_S_Goldman`",
   "size": "10 kB",
   "read": "close",
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "61/I2-MEI97",
@@ -13232,7 +13349,7 @@
   "file": "`PP_09_3_Meijel`, `PP_07_3_Meijel-Moonen`",
   "size": "58 / 55 kB",
   "read": "abstract; the standard induction text",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "61/I2-TUR98",
@@ -13245,7 +13362,7 @@
   "file": "`PP_10_1_Turner`",
   "size": "27 kB",
   "read": "sections (opening, the conception exercise)",
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "61/I2-COS95",
@@ -13258,7 +13375,7 @@
   "file": "`PP_07_3_CostaSegui`",
   "size": "46 kB",
   "read": "sections (embryological data and the \"oral\" case)",
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "61/I2-STE99",
@@ -13271,7 +13388,7 @@
   "file": "`PP_11_1_Steiner`",
   "size": "61 kB",
   "read": "abstract; searched",
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "61/I2-CAR98",
@@ -13284,7 +13401,7 @@
   "file": "`PP_10_3_Carr`",
   "size": "29 kB",
   "read": "searched for data",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "61/I2-PAN",
@@ -13297,7 +13414,7 @@
   "file": "`PP_07_4_Panthuraamphorn`, `PP_10_2_Panthuraamphorn ohne Abbildungen`, `PP_11_2_Panthuraamphorn`",
   "size": "20 / – / 20 kB",
   "read": "abstracts",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "61/I2-BLU98",
@@ -13310,7 +13427,7 @@
   "file": "`PP_10_4_Blum`",
   "size": "47 kB",
   "read": "abstract",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "62/11_3_Meistermann",
@@ -13712,7 +13829,7 @@
   "year": 2008,
   "file": "20_3-4_CongressReport",
   "size": "37 kB",
-  "read": "**failed** (font-garbled)",
+  "read": "font-garbled; read from the OCR copies in note 81",
   "definedAt": 63
  },
  {
@@ -14402,7 +14519,7 @@
   "file": "Being_and_Becoming_-_1_-_…",
   "size": "65 kB",
   "read": "prenatal stretches, ≈ 25 %",
-  "definedAt": 25
+  "definedAt": 24
  },
  {
   "id": "63/SB2",
@@ -14415,7 +14532,7 @@
   "file": "…_-_2_-_…",
   "size": "95 kB",
   "read": "prenatal stretches, ≈ 30 %",
-  "definedAt": 26
+  "definedAt": 25
  },
  {
   "id": "63/SB5",
@@ -14428,7 +14545,7 @@
   "file": "…_-_5_-_…",
   "size": "67 kB",
   "read": "prenatal stretches, ≈ 30 %",
-  "definedAt": 27
+  "definedAt": 26
  },
  {
   "id": "63/SB6",
@@ -14441,7 +14558,7 @@
   "file": "…_-_6_-_…",
   "size": "53 kB",
   "read": "context of search hits only",
-  "definedAt": 28
+  "definedAt": 27
  },
  {
   "id": "63/SB7",
@@ -14454,7 +14571,7 @@
   "file": "…_-_7_-_…",
   "size": "80 kB",
   "read": "prenatal stretches, ≈ 25 %",
-  "definedAt": 29
+  "definedAt": 28
  },
  {
   "id": "63/SB8",
@@ -14467,7 +14584,7 @@
   "file": "…_-_8_-_…",
   "size": "68 kB",
   "read": "prenatal stretches, ≈ 25 %",
-  "definedAt": 30
+  "definedAt": 29
  },
  {
   "id": "63/SB9",
@@ -14480,7 +14597,7 @@
   "file": "…_-_9_-_…",
   "size": "63 kB",
   "read": "context of search hits only",
-  "definedAt": 31
+  "definedAt": 30
  },
  {
   "id": "63/HE",
@@ -14493,7 +14610,7 @@
   "file": "Thomas_Harms_-_EEH_Einführung_2026-07-01.txt",
   "size": "396 kB",
   "read": "searched; ≈ 700 of 6,300 lines read (L1–40, 330–575, 2095–2225, 2885–3075, 4440–5290, samples to 6125, 6280–6300)",
-  "definedAt": 32
+  "definedAt": 31
  },
  {
   "id": "63/HB",
@@ -14506,7 +14623,7 @@
   "file": "Thomas_Harms_Buchpräsentation_…",
   "size": "128 kB",
   "read": "searched (birth and prenatal terms), hits read in context",
-  "definedAt": 33
+  "definedAt": 32
  },
  {
   "id": "63/EC",
@@ -14519,7 +14636,7 @@
   "file": "EEH-Verein_-_EEH_in_der_klinischen_Geburtshilfe_Kaiserschnitt.txt",
   "size": "131 kB",
   "read": "full",
-  "definedAt": 34
+  "definedAt": 33
  },
  {
   "id": "63/AP",
@@ -14532,7 +14649,7 @@
   "file": "M._Appleton_-_…",
   "size": "78 kB",
   "read": "full",
-  "definedAt": 35
+  "definedAt": 34
  },
  {
   "id": "63/GU",
@@ -14545,7 +14662,7 @@
   "file": "Near_Birth_Experience_-_…",
   "size": "16 kB",
   "read": "full",
-  "definedAt": 36
+  "definedAt": 35
  },
  {
   "id": "63/IK",
@@ -14558,7 +14675,7 @@
   "file": "TAMASHII_Before_Birth_-…",
   "size": "26 kB",
   "read": "full",
-  "definedAt": 37
+  "definedAt": 36
  },
  {
   "id": "63/VE",
@@ -14571,7 +14688,7 @@
   "file": "Before_Birth_-_…",
   "size": "28 kB",
   "read": "full",
-  "definedAt": 38
+  "definedAt": 37
  },
  {
   "id": "63/HS",
@@ -14584,7 +14701,7 @@
   "file": "The_Power_of_a_Mother_s_Voice_-_…",
   "size": "32 kB",
   "read": "full",
-  "definedAt": 39
+  "definedAt": 38
  },
  {
   "id": "63/OH",
@@ -14597,7 +14714,7 @@
   "file": "Life_Continues_-_…",
   "size": "13 kB",
   "read": "full",
-  "definedAt": 40
+  "definedAt": 39
  },
  {
   "id": "63/KA",
@@ -14610,7 +14727,7 @@
   "file": "Mia_Kalef_-_…",
   "size": "56 kB",
   "read": "full",
-  "definedAt": 41
+  "definedAt": 40
  },
  {
   "id": "63/HT",
@@ -14623,7 +14740,7 @@
   "file": "The_Hearth_-_…",
   "size": "21 kB",
   "read": "full",
-  "definedAt": 42
+  "definedAt": 41
  },
  {
   "id": "63/BL",
@@ -14636,7 +14753,7 @@
   "file": "The_Blueprint_-_…",
   "size": "12 kB",
   "read": "full; breaks off at L229",
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "63/OG",
@@ -14649,7 +14766,7 @@
   "file": "Smiles_from_the_Womb_-_…",
   "size": "11 kB",
   "read": "**failed** (see below)",
-  "definedAt": 44
+  "definedAt": 43
  },
  {
   "id": "63/GB",
@@ -14662,7 +14779,7 @@
   "file": "Geborgenheit_beginnt_im_Bauch_-_…",
   "size": "74 kB",
   "read": "full",
-  "definedAt": 45
+  "definedAt": 44
  },
  {
   "id": "63/IB",
@@ -14675,7 +14792,7 @@
   "file": "Interview_uber_das_Erleben_…",
   "size": "41 kB",
   "read": "full",
-  "definedAt": 46
+  "definedAt": 45
  },
  {
   "id": "63/HD",
@@ -14688,7 +14805,7 @@
   "file": "Bindungsanalyse_100_Jahre_-_…",
   "size": "37 kB",
   "read": "full",
-  "definedAt": 47
+  "definedAt": 46
  },
  {
   "id": "63/FS",
@@ -14701,7 +14818,7 @@
   "file": "Flüstern_und_Schreien_264590.txt",
   "size": "82 kB",
   "read": "searched; nothing relevant",
-  "definedAt": 48
+  "definedAt": 47
  },
  {
   "id": "63/FL",
@@ -14714,7 +14831,7 @@
   "file": "Faszination.Liebe…txt",
   "size": "31 kB",
   "read": "full",
-  "definedAt": 49
+  "definedAt": 48
  },
  {
   "id": "63/AMB",
@@ -14727,7 +14844,7 @@
   "file": "All_My_Babies_(1953)_George_C_Stoney.txt",
   "size": "23 kB",
   "read": "full",
-  "definedAt": 50
+  "definedAt": 49
  },
  {
   "id": "63/BAB",
@@ -14740,7 +14857,7 @@
   "file": "Babies-2010-Thomas_Balmes.txt",
   "size": "5 kB",
   "read": "full; almost wordless",
-  "definedAt": 51
+  "definedAt": 50
  },
  {
   "id": "63/BWK",
@@ -14753,7 +14870,7 @@
   "file": "Birth_As_We_Know_It_(2006).txt",
   "size": "37 kB",
   "read": "full",
-  "definedAt": 52
+  "definedAt": 51
  },
  {
   "id": "63/CBC",
@@ -14766,7 +14883,7 @@
   "file": "Cry.Baby.Cry.2017…txt",
   "size": "60 kB",
   "read": "full",
-  "definedAt": 53
+  "definedAt": 52
  },
  {
   "id": "63/HOB",
@@ -14779,7 +14896,7 @@
   "file": "The_Healing_of_Birth_-_…",
   "size": "41 kB",
   "read": "full",
-  "definedAt": 54
+  "definedAt": 53
  },
  {
   "id": "63/GAM",
@@ -14792,7 +14909,7 @@
   "file": "04_-_Games_to_Play_…",
   "size": "66 kB",
   "read": "full",
-  "definedAt": 55
+  "definedAt": 54
  },
  {
   "id": "64/GROF-BB",
@@ -15000,7 +15117,7 @@
   "file": "`anat/magli-jones-atlas-oocytes-preimplantation-embryos.txt` (93 PDF pp.; PDF page N = journal page i(N−1))",
   "size": "345 kB",
   "read": "**full** for the running text of all four chapters; figure captions read in chapters 1, 3, 4 and sampled in 2; reference lists not read",
-  "definedAt": 24
+  "definedAt": 26
  },
  {
   "id": "66/LEB",
@@ -15013,7 +15130,7 @@
   "file": "`womb/leboyer-birth-without-violence.txt` (EPUB)",
   "size": "88 kB",
   "read": "**full** (prefaces, parts one to four, afterword)",
-  "definedAt": 25
+  "definedAt": 27
  },
  {
   "id": "66/LEBp",
@@ -15026,7 +15143,7 @@
   "file": "`womb/leboyer-birth-without-violence-pdf.txt` (150 PDF pp.)",
   "size": "102 kB",
   "read": "used only for PDF page numbers beside LEB",
-  "definedAt": 26
+  "definedAt": 28
  },
  {
   "id": "66/VSL",
@@ -15039,7 +15156,7 @@
   "file": "`womb/verny-secret-life-of-the-unborn-child.txt` (260 PDF pp.; printed page ≈ PDF page − 2)",
   "size": "438 kB",
   "read": "chapter 1 full; chapters 3 (around \"Intrauterine Bonding\"), 5 (\"The Birth Experience\", pp. 103–107) and 10 (\"Retrieving Early Memories\", pp. 184–192) read closely; rest searched (memory, womb, birth, breast, Sontag, Reinold, Spelt)",
-  "definedAt": 27
+  "definedAt": 29
  },
  {
   "id": "66/VNU",
@@ -15052,7 +15169,7 @@
   "file": "`womb/verny-nurturing-the-unborn-child.txt` (EPUB)",
   "size": "326 kB",
   "read": "front matter, Introduction and \"Why the Program Works\" full; month chapters searched (conception, implant, fertiliz, heart, cord)",
-  "definedAt": 28
+  "definedAt": 30
  },
  {
   "id": "66/CAR",
@@ -15062,10 +15179,10 @@
   "author": "Elizabeth Carman and Neil Carman",
   "title": "Cosmic Cradle: Spiritual Dimensions of Life before Birth",
   "year": 2000,
-  "file": "`womb/carman-cosmic-cradle.txt` (451 PDF pp.; calibre PDF)",
+  "file": "`womb/carman-cosmic-cradle.txt` (451 PDF pp.; calibre PDF); repaired text `womb/carman-cosmic-cradle_OCR.txt` (ligatures restored, page-exact)",
   "size": "682 kB",
   "read": "contents; ch. 2 (one adult's womb and birth account, PDF pp. 74–76), ch. 11 \"Cosmic Conception\" (PDF pp. 246–253) and ch. 12 opening read closely; rest searched (womb, cord, birth, tummy, miscarri, twin)",
-  "definedAt": 29
+  "definedAt": 31
  },
  {
   "id": "66/MUN",
@@ -15078,7 +15195,7 @@
   "file": "`anat/muntinga-die-weibliche-brust.txt` (99 PDF pp.)",
   "size": "183 kB",
   "read": "searched (Stillen, Milch, Neugeboren, Säugling, Oxytocin, Warzenhof, Schwangerschaft) and every hit read",
-  "definedAt": 30
+  "definedAt": 32
  },
  {
   "id": "66/BAR",
@@ -15091,7 +15208,7 @@
   "file": "`cranio/barral-the-thorax.txt` (170 PDF pp.)",
   "size": "462 kB",
   "read": "triage only: searched pregnan, labor, fetus, birth, newborn, infant, umbilic",
-  "definedAt": 31
+  "definedAt": 33
  },
  {
   "id": "66/CLA",
@@ -15104,7 +15221,7 @@
   "file": "`cranio/clark-applied-anatomy.txt` (697 PDF pp.)",
   "size": "1,569 kB",
   "read": "triage only: same terms plus parturition",
-  "definedAt": 32
+  "definedAt": 34
  },
  {
   "id": "67/HEP91",
@@ -15325,7 +15442,7 @@
   "file": "`fetal/devries-1987-diurnal-fetal-movement.txt` (16 pdf pp.; printed = pdf + 332)",
   "size": "34 kB",
   "read": "**full** text, Tables I–VI as far as the OCR keeps them, all captions, references. Figs. 1–8 are plots; their values are taken from the authors' text only. Table III (rank orders) and pdf p. 10 (Fig. 5, printed upside down) are scrambled in extraction",
-  "definedAt": 16
+  "definedAt": 15
  },
  {
   "id": "70/VAR96",
@@ -15338,7 +15455,7 @@
   "file": "`fetal/varendi-1996-amniotic-fluid-odour.txt` (5 pdf pp.; printed = pdf + 1222)",
   "size": "23 kB",
   "read": "**full** incl. Table 1 and Fig. 1 caption",
-  "definedAt": 17
+  "definedAt": 16
  },
  {
   "id": "70/YEH05",
@@ -15351,7 +15468,7 @@
   "file": "`fetal/yehuda-2005-wtc-ptsd-infant-cortisol.txt` (4 pdf pp.; printed = pdf + 4114)",
   "size": "23 kB",
   "read": "**full** incl. both figure captions",
-  "definedAt": 18
+  "definedAt": 17
  },
  {
   "id": "70/NOR08",
@@ -15364,7 +15481,7 @@
   "file": "`fetal/nordtveit-2008-breech-recurrence.txt` (7 pdf pp. = \"page N of 7\")",
   "size": "35 kB",
   "read": "**full** incl. Tables 1–3 (column alignment partly lost; values cross-checked against the text)",
-  "definedAt": 19
+  "definedAt": 18
  },
  {
   "id": "70/SP84",
@@ -15377,7 +15494,7 @@
   "file": "`anat/stray-pedersen-1984-habitual-abortion.txt` (7 pdf pp.; pdf p. 1 = printed 140, which opens with the end of another paper)",
   "size": "36 kB",
   "read": "**full**. The body text is OCR with spaces inside words (\"tend er-loving ca re\"), so it does not match phrase search; only the abstract is quoted, the rest is paraphrase with a page",
-  "definedAt": 20
+  "definedAt": 19
  },
  {
   "id": "70/LID91",
@@ -15390,7 +15507,7 @@
   "file": "`anat/liddell-1991-recurrent-miscarriage-supportive-care.txt` (3 pdf pp.; printed = pdf + 319)",
   "size": "16 kB",
   "read": "**full** (short paper, not an image scan; OCR noise in tables and reference list)",
-  "definedAt": 21
+  "definedAt": 20
  },
  {
   "id": "70/CLI97",
@@ -15403,7 +15520,7 @@
   "file": "`anat/clifford-1997-recurrent-miscarriage-outcome.txt` (3 pdf pp.; printed = pdf + 386)",
   "size": "13 kB",
   "read": "**full** incl. Tables I–IV (the OCR renders \"=\" as \"5\" and \"≤/≥\" as \"ø/ù\"; values read accordingly)",
-  "definedAt": 22
+  "definedAt": 21
  },
  {
   "id": "71/MAR18",
@@ -15416,7 +15533,7 @@
   "file": "`library/extracted/anat/maran-2018-mri-urogenital-sinus-labour.txt`",
   "size": "40,286 B, 10 pdf pp.",
   "read": "**full**: text, Table 1 and Table 2 from the text layer (Table 2 partly scrambled, see §4c), figure captions, references. Figures not seen as images",
-  "definedAt": 27
+  "definedAt": 26
  },
  {
   "id": "71/BRI15",
@@ -15429,7 +15546,7 @@
   "file": "`library/extracted/fetal/brimdyr-2015-labour-drugs-suckling.txt`",
   "size": "41,270 B, 10 pdf pp.",
   "read": "**full**: text, Fig. 1 (stage list), Fig. 2 (flow chart), Tables 1–2 from the text layer; Figs. 3–6 (curves) not read for values; references",
-  "definedAt": 28
+  "definedAt": 27
  },
  {
   "id": "71/CAD18",
@@ -15442,7 +15559,7 @@
   "file": "`library/extracted/fetal/cadwell-2018-skin-to-skin-first-hour.txt`",
   "size": "37,472 B, 8 pdf pp.",
   "read": "**full**: text, Table 1 (stages), Table 2 (Robson groups), Fig. 1 (algorithm counts, text layer); Table 3 is scrambled in the text layer and was read only where its totals match the text",
-  "definedAt": 29
+  "definedAt": 28
  },
  {
   "id": "72/BAS",
@@ -15455,7 +15572,7 @@
   "file": "`library/extracted/anat/baskett-nagele-2000-naegeles-rule.txt`",
   "size": "12,481 B, 3 pdf pp.",
   "read": "**full**: text and all 17 references; Fig. 1 (title page of Naegele 1812) is garbled Fraktur in the text layer, not looked at",
-  "definedAt": 35
+  "definedAt": 34
  },
  {
   "id": "72/LOY",
@@ -15468,7 +15585,7 @@
   "file": "`library/extracted/anat/loytved-fleming-2016-naegeles-rule.txt`",
   "size": "8,631 B, 2 pdf pp.",
   "read": "**full** incl. the German passages from Naegele's midwifery textbook (1833, 1847)",
-  "definedAt": 36
+  "definedAt": 35
  },
  {
   "id": "72/ACO579",
@@ -15481,7 +15598,7 @@
   "file": "`library/extracted/anat/acog-579-2013-definition-of-term.txt`",
   "size": "7,252 B, 2 pdf pp.",
   "read": "**full**; the header and Box 1 are in a broken font in the text layer (\".UMBER\", \"%ARLY TERM\"); Box 1 read from a 120-dpi render of pdf p. 2",
-  "definedAt": 37
+  "definedAt": 36
  },
  {
   "id": "72/ACO700",
@@ -15494,7 +15611,7 @@
   "file": "`library/extracted/anat/acog-700-2017-estimated-due-date.txt`",
   "size": "22,901 B, 5 pdf pp.",
   "read": "**full**: text, Table 1 (redating thresholds), 24 references",
-  "definedAt": 38
+  "definedAt": 37
  },
  {
   "id": "72/KHA",
@@ -15507,7 +15624,7 @@
   "file": "`library/extracted/anat/khambalia-2013-date-of-birth.txt`",
   "size": "29,044 B, 5 pdf pp.",
   "read": "**full**: text; Tables 1–2 reassembled from the column-wise text layer (Table 2 checked by summing rows against the ranges the text gives); Fig. 1 (histograms) not looked at",
-  "definedAt": 39
+  "definedAt": 38
  },
  {
   "id": "72/MON",
@@ -15520,7 +15637,7 @@
   "file": "`library/extracted/anat/mongelli-1996-date-of-confinement.txt`",
   "size": "15,548 B, 4 pdf pp.",
   "read": "**full**: text, Tables I–II; Fig. 1 (cumulative curves) text layer only",
-  "definedAt": 40
+  "definedAt": 39
  },
  {
   "id": "72/BRA70",
@@ -15533,7 +15650,7 @@
   "file": "`library/extracted/anat/braaksma-1970-uterine-pressure.txt`",
   "size": "19,874 B, 15 pdf pp.",
   "read": "**full** text; Figs. 3 and 4 (in-vivo sponge-tip tracings, days 1 and 11) and Figs. 5–7 looked at in 110-dpi renders of pdf pp. 4–7; Figs. 8–15 text and captions only",
-  "definedAt": 41
+  "definedAt": 40
  },
  {
   "id": "72/MAG01",
@@ -15546,7 +15663,7 @@
   "file": "`library/extracted/fetal/magann-2001-amniotic-fluid-volume.txt`",
   "size": "18,222 B, 5 pdf pp.",
   "read": "**full**: text, Tables 1–2 (reassembled from the text layer), references",
-  "definedAt": 42
+  "definedAt": 41
  },
  {
   "id": "72/POE06",
@@ -15559,7 +15676,7 @@
   "file": "`library/extracted/anat/poehlmann-2006-hla-g-decidual-nk.txt`",
   "size": "43,721 B, 11 pdf pp.",
   "read": "**full**: text, figure captions, references; figure values (Figs. 3, 6, 7 bar charts) not read — the numbers below are from the text",
-  "definedAt": 43
+  "definedAt": 42
  },
  {
   "id": "73/RIC92s",
@@ -15624,7 +15741,7 @@
   "file": "`trauma/greenacre-1941-predisposition-to-anxiety.txt` (31 PDF pp.)",
   "size": "63 kB",
   "read": "**full** (pp. 66–94; the Halverson and Shirley charts are scrambled in extraction and were read for their numbers only where the prose repeats them)",
-  "definedAt": 34
+  "definedAt": 32
  },
  {
   "id": "74/PEE51",
@@ -15637,7 +15754,7 @@
   "file": "`trauma/peerbolte-birth-trauma-analysis.txt` (16 PDF pp.)",
   "size": "35 kB",
   "read": "**full**",
-  "definedAt": 35
+  "definedAt": 33
  },
  {
   "id": "74/LAI76",
@@ -15650,7 +15767,7 @@
   "file": "`trauma/laing-1976-facts-of-life.txt` (183 PDF pp.)",
   "size": "209 kB",
   "read": "**full** for ch. 3 \"Nature and Nurture\" (pp. 23–30), ch. 4 \"Feelings and Physics\" (pp. 31–33), ch. 5 \"Life Before Birth\" (pp. 34–65), ch. 6 \"Birth\" (pp. 66–72), ch. 7 \"Cutting the Umbilical Cord\" (pp. 73–77); contents, preface and prologue read; ch. 1–2 and 8–12 searched only (conception, implant, birth, womb, placenta, cord, Mott, Fodor)",
-  "definedAt": 36
+  "definedAt": 34
  },
  {
   "id": "74/NEW87",
@@ -15663,7 +15780,7 @@
   "file": "`prenatal/newton-1987-fetus-ejection-reflex.txt` (3 PDF pp.)",
   "size": "14 kB",
   "read": "**full** with the reference list",
-  "definedAt": 37
+  "definedAt": 35
  },
  {
   "id": "74/MAR91",
@@ -15676,7 +15793,7 @@
   "file": "`prenatal/martin-1991-egg-and-sperm.txt` (19 PDF pp.)",
   "size": "45 kB",
   "read": "**full** with the footnotes",
-  "definedAt": 38
+  "definedAt": 36
  },
  {
   "id": "75/VDB",
@@ -15701,7 +15818,241 @@
   "year": 2023,
   "file": "`morph/sadler.txt`",
   "size": "—",
-  "read": "searched: \"hydatidiform mole\" (one passage, pdf p. 80, printed p. 58), for the correction in §\"Corrections\"",
+  "read": "searched: \"hydatidiform mole\" (one passage, pdf p. 80, printed p. 58), for the hydatidiform-mole finding in \"Bearing on other notes\"",
   "definedAt": 19
+ },
+ {
+  "id": "76/LAK81",
+  "note": "76",
+  "key": "LAK81",
+  "citation": "Frank Lake, *Tight Corners in Pastoral Counselling*, Darton, Longman and Todd, London 1981 (this copy \"Reprinted 1987\"; School of Theology at Claremont library scan, OCR); body: PDF p. N = printed N + 22; preface pp. vii–xvii = PDF 11–21",
+  "author": "Frank Lake",
+  "title": "Tight Corners in Pastoral Counselling",
+  "year": 1981,
+  "file": "`trauma/lake-1981-tight-corners-pastoral-counselling.txt` (215 PDF pp.)",
+  "size": "466 kB",
+  "read": "**full**: preface (pp. vii–xvii), introduction (pp. 1–5), ch. 1 \"Alternatives in Pastoral Counselling\" (pp. 6–13), ch. 2 \"Counselling in the Presence of Primal Pain\" (pp. 14–37, with its two long footnotes), ch. 3 \"The Implications for Counselling of Pre-natal Distress\" (pp. 38–55), ch. 9 \"Understanding and Counselling the Violent\" (pp. 124–143), ch. 12 \"Attending to Ourselves\" (pp. 172–175); **read in the passages found** (prenatal, umbilical, trimester, placenta, foetal, womb): ch. 4 p. 63 (blastocyst week), ch. 10 \"The Pastoral Understanding of Homosexuality\" pp. 148–155; ch. 5–8, 11 and the indexes searched only",
+  "definedAt": 31
+ },
+ {
+  "id": "76/MAR97",
+  "note": "76",
+  "key": "MAR97",
+  "citation": "Stephen M. Maret, *The Prenatal Person: Frank Lake's Maternal-Fetal Distress Syndrome*, University Press of America, Lanham 1997 (Internet Archive scan, digitised 2022, OCR); PDF p. N = printed N + 8",
+  "author": "Stephen M. Maret",
+  "title": "The Prenatal Person: Frank Lake's Maternal-Fetal Distress Syndrome",
+  "year": 1997,
+  "file": "`trauma/maret-1997-prenatal-person.txt` (229 PDF pp.)",
+  "size": "535 kB",
+  "read": "**full**: introduction (pp. 1–4), ch. 1 \"The Maternal-Fetal Distress Syndrome\" (pp. 5–41), ch. 4 \"Analysis and Critique\", scientific part (pp. 129–160) and theological part (pp. 160–178, read in full to p. 170, then for its statements on fetal suffering and blame), conclusion (pp. 179–184); ch. 2 \"The Evidence for a Scientific Paradigm\" (pp. 42–76) and ch. 3 \"The Evidence for a Theological Paradigm\" (pp. 77–128) read in full by a delegated reader whose report and quotations were re-checked here with `flatgrep.py`; bibliography (pp. 185–213) read for the Lake, Mott, Fodor, Moss entries",
+  "definedAt": 32
+ },
+ {
+  "id": "77/FOD49",
+  "note": "77",
+  "key": "FOD49",
+  "citation": "Nandor Fodor, *The Search for the Beloved: A Clinical Investigation of the Trauma of Birth and Pre-Natal Conditioning*, Hermitage Press, New York 1949 (foreword dated May 1949; library copy of Asheville Biltmore College); pdf p. N = printed N + 16 throughout",
+  "author": "Nandor Fodor",
+  "title": "The Search for the Beloved: A Clinical Investigation of the Trauma of Birth and Pre-Natal Conditioning",
+  "year": 1949,
+  "file": "`trauma/fodor-1949-search-for-the-beloved.txt` (424 pdf pp.)",
+  "size": "833 kB",
+  "read": "**full**: front matter, contents and acknowledgment (pdf 7–16), ch. 1 \"Birth or Death\" and ch. 2 \"Genesis of the Trauma of Birth\" (pdf 19–44 [3–28]; ch. 2 runs on, read to p. 28), ch. 26 \"To Find the Beloved\" (pdf 292–315 [276–299]), Book III \"Traumata of the Unborn\", ch. 27–30 (pdf 319–367 [303–351]), ch. 32 \"Summary\" (pdf 399–416 [383–400]). **Partly read**: ch. 31 \"Integration of Pre-Natal Traumata\" (pdf 368–382 [352–366] in full, 383–395 by the opening of each page — Fodor's own dreams and the case of Miss B.); ch. 8 \"Nightmares of the Supernatural\", pdf 93–98 [77–82] (the Yvette case); ch. 25, pdf 288–289 [272–273] (umbilical fantasies); ch. 19, pdf 223–225 [207–209]; ch. 4, pdf 55 [39]; ch. 10, pdf 120–121 [104–105]. **Searched only**: the rest of Books I and II (concep-, umbilic-, placent-, telepath-, abort-, intercourse, poison, Rank, Sadger, proof, corroborat-)",
+  "definedAt": 27
+ },
+ {
+  "id": "77/MOT64",
+  "note": "77",
+  "key": "MOT64",
+  "citation": "Francis J. Mott, *The Universal Design of Creation*, Mark Beech Publishers, Edenbridge (Kent) 1964 (printed by the Sidney Press, Bedford); Internet Archive scan, 2022",
+  "author": "Francis J. Mott",
+  "title": "The Universal Design of Creation",
+  "year": 1964,
+  "file": "`trauma/mott-1964-universal-design-of-creation.txt` (860 pdf pp.)",
+  "size": "2.29 MB",
+  "read": "**chapters + appendices + search**, see § 1.1",
+  "definedAt": 28
+ },
+ {
+  "id": "78/GRE45",
+  "note": "78",
+  "key": "GRE45",
+  "citation": "Phyllis Greenacre, \"The Biological Economy of Birth\", *The Psychoanalytic Study of the Child* 1 (1945) 31–51, doi:10.1080/00797308.1945.11823125 (T&F reprint \"published online 13 Feb 2017\")",
+  "author": "Phyllis Greenacre",
+  "title": "The Biological Economy of Birth",
+  "year": 1945,
+  "file": "`trauma/greenacre-1945-biological-economy-of-birth.txt` (22 PDF pp.)",
+  "size": "59 kB",
+  "read": "**full**: text, 11 footnotes, bibliography of 44 items",
+  "definedAt": 30
+ },
+ {
+  "id": "78/BEN90",
+  "note": "78",
+  "key": "BEN90",
+  "citation": "Susan Benzaquen, Robert Gagnon, Cora Hunse, John Foreman, \"The intrauterine sound environment of the human fetus during labor\", *Am J Obstet Gynecol* 163(2) (August 1990) 484–490 (received Dec 4 1989 [sic], accepted May 15 1990); DOI not printed in the file — `10.1016/0002-9378(90)91180-k` is the one given in note 32",
+  "author": "Susan Benzaquen, Robert Gagnon, Cora Hunse, John Foreman",
+  "title": "The intrauterine sound environment of the human fetus during labor",
+  "year": 1989,
+  "file": "`fetal/benzaquen-1990-intrauterine-sound-labour.txt` (7 PDF pp. + empty p. 8)",
+  "size": "25 kB",
+  "read": "**full**: abstract, methods, results, Tables I–II, figure legends (Figs 1–5 are plots; the numbers in the text were read, the curves not), comment, 13 references. **Ignored:** the first lines of PDF p. 1 (down to \"August 1990\") are the reference list (refs 14–20) of the preceding article (Osteen et al.), and PDF p. 7 ends with the abstract and first lines of the next article (Carlan et al., amniocentesis, printed p. 490)",
+  "definedAt": 31
+ },
+ {
+  "id": "78/BAM17",
+  "note": "78",
+  "key": "BAM17",
+  "citation": "Christian Bamberg, Jan Deprest, Nikhil Sindhwani, Ulf Teichgräber, Felix Güttler, Joachim W. Dudenhausen, Karim D. Kalache, Wolfgang Henrich, \"Evaluating fetal head dimension changes during labor using open magnetic resonance imaging\", *J Perinat Med* 45(3) (2017) 305–308, doi:10.1515/jpm-2016-0005; received 1 Feb 2016, accepted 18 Apr 2016, **online 24 May 2016** (so \"Bamberg 2016\" in notes 21, 24, 71 is this paper)",
+  "author": "Christian Bamberg, Jan Deprest, Nikhil Sindhwani, Ulf Teichgräber, Felix Güttler, Joachim W. Dudenhausen, Karim D. Kalache, Wolfgang Henrich",
+  "title": "Evaluating fetal head dimension changes during labor using open magnetic resonance imaging",
+  "year": 2016,
+  "file": "`anat/bamberg-2017-fetal-head-mri-labour.txt` (4 PDF pp. + empty p. 5)",
+  "size": "15 kB",
+  "read": "**full**, with figure legends (the three MRI frames are images; legends read, pictures not seen) and 17 references",
+  "definedAt": 32
+ },
+ {
+  "id": "78/SPO13",
+  "note": "78",
+  "key": "SPO13",
+  "citation": "Catherine Y. Spong, \"Defining 'Term' Pregnancy: Recommendations From the Defining 'Term' Pregnancy Workgroup\", *JAMA* 309(23) (19 June 2013) 2445–2446, \"Viewpoint\", published online 3 May 2013, doi:10.1001/jama.2013.6235",
+  "author": "Catherine Y. Spong",
+  "title": "Defining 'Term' Pregnancy: Recommendations From the Defining 'Term' Pregnancy Workgroup",
+  "year": 2013,
+  "file": "`anat/spong-2013-defining-term.txt` (2 PDF pp. + empty p. 3)",
+  "size": "12 kB",
+  "read": "**full**, with the Figure legend, workgroup list and 8 references. Citation verified from the text (p. 1 footer, p. 2 \"Published Online: May 3, 2013. doi:10.1001/jama.2013.6235\")",
+  "definedAt": 33
+ },
+ {
+  "id": "79/BLE63",
+  "note": "79",
+  "key": "BLE63",
+  "citation": "Erich Blechschmidt, *Der menschliche Embryo. Dokumentationen zur Kinetischen Anatomie* / *The Human Embryo. Documentations on Kinetic Anatomy*, \"Zweite, unveränderte Auflage\" / \"Second, unaltered Edition\", F.-K. Schattauer-Verlag, Stuttgart; \"© 1963 by F.-K. Schattauer-Verlag\"; foreword dated Göttingen, January 1963; \"45 mehrfarbige und 47 einfarbige Tafeln\" / \"45 coloured and 47 black-white plates\"; drawings by W. Kircheiss (Dipl.-Ing.); printed by W. F. Mayr, Miesbach. PDF = Internet Archive scan (identifier `dermenschlicheem0000dreb`, scanned 2023-11); 128 pp.; filed as \"Blachschmidt\"",
+  "author": "Erich Blechschmidt",
+  "title": "Der menschliche Embryo. Dokumentationen zur Kinetischen Anatomie",
+  "year": 1963,
+  "file": "`blech/blechschmidt-1963-der-menschliche-embryo.txt` / `.flat.txt` (`-raw` extraction; 6317 lines; 118 form feeds = 129 text units, 14 of them empty)",
+  "size": "179 kB / 178 kB",
+  "read": "**text: full** — title pages, foreword (pdf 9–10), contents (11), introduction (13–18), both survey sheets (20, 22), every plate legend page (24–112, even pages), captions, literature (115–116), index (117–123). **Images: viewed** — pdf 20–113 in contact sheets, ~30 pages at 60–70 dpi, survey sheets 20–23 and the contents page at 110–200 dpi",
+  "definedAt": 41
+ },
+ {
+  "id": "80/VER96",
+  "note": "80",
+  "key": "VER96",
+  "citation": "Thomas R. Verny, \"Isolation, Rejection and Communion in the Womb\", *IJPPPM* 8:3 (1996) 287–294 (Toronto)",
+  "author": "Thomas R. Verny",
+  "title": "Isolation, Rejection and Communion in the Womb",
+  "year": 1996,
+  "file": "`ijpppm/PP_08_3_Verny` (8 pdf pp.; ninth unit empty)",
+  "size": "25.9 kB",
+  "read": "**full**, with the 28 references and the German abstract",
+  "definedAt": 54
+ },
+ {
+  "id": "80/BUC99",
+  "note": "80",
+  "key": "BUC99",
+  "citation": "Ester Schaler Buchholz, \"Alonetime: A Developmental Need with Prenatal Origins\", *IJPPPM* 11:2 (1999) 5–18 (New York University); the file is named `11_1`",
+  "author": "Ester Schaler Buchholz",
+  "title": "Alonetime: A Developmental Need with Prenatal Origins",
+  "year": 1999,
+  "file": "`ijpppm/PP_11_1_Buchholz` (14 pdf pp.)",
+  "size": "47.9 kB",
+  "read": "**full**, with the references and the German abstract",
+  "definedAt": 55
+ },
+ {
+  "id": "80/HUN96",
+  "note": "80",
+  "key": "HUN96",
+  "citation": "Barbara Hungar, \"Brutkastenerfahrung – Verletzung des Selbst: Klaus M. Die Nichterfahrung der mütterlichen Nähe führt zum Nichterlernenkönnen menschlicher Beziehungen. Eine psychotherapeutische Behandlung eines zu früh Geborenen\", *IJPPPM* 8:1 (1996) 85–88 (Heidelberg; child analyst)",
+  "author": "Barbara Hungar",
+  "title": "Brutkastenerfahrung – Verletzung des Selbst: Klaus M. Die Nichterfahrung der mütterlichen Nähe führt zum Nichterlernenkönnen menschlicher Beziehungen. Eine psychotherapeutische Behandlung eines zu früh Geborenen",
+  "year": 1996,
+  "file": "`ijpppm/PP_08_1_Hungar` (4 pdf pp.; fifth unit empty)",
+  "size": "9.2 kB",
+  "read": "**full**, German, with the 2 references and the English abstract",
+  "definedAt": 56
+ },
+ {
+  "id": "80/MOT99",
+  "note": "80",
+  "key": "MOT99",
+  "citation": "Pia Risholm Mothander, \"Premature Mothers of Premature Infants – a Relationship Trauma\", *IJPPPM* 11:2 (1999) 33–40 (Uppsala; lecture at the 14th International Congress of the IACAPAP, Stockholm, 2–6 August 1998); the file is named `11_1`",
+  "author": "Pia Risholm Mothander",
+  "title": "Premature Mothers of Premature Infants – a Relationship Trauma",
+  "year": 1998,
+  "file": "`ijpppm/PP_11_1_Mothander` (8 pdf pp.)",
+  "size": "27.3 kB",
+  "read": "**full**, with the references and the German abstract",
+  "definedAt": 57
+ },
+ {
+  "id": "80/NES96",
+  "note": "80",
+  "key": "NES96",
+  "citation": "D. A. Nesci, T. A. Poliseno, S. Averna, A. K. Mancuso, L. Ancona, S. Mancuso, \"Ultrasound Research on Prenatal Life: Transcripts of a Clinical Experience\", *IJPPPM* 8:2 (1996) 139–143 (Università Cattolica, Rome; institutes of psychiatry and of obstetrics)",
+  "author": "D. A. Nesci, T. A. Poliseno, S. Averna, A. K. Mancuso, L. Ancona, S. Mancuso",
+  "title": "Ultrasound Research on Prenatal Life: Transcripts of a Clinical Experience",
+  "year": 1996,
+  "file": "`ijpppm/PP_08_2_Nesci` (5 pdf pp.)",
+  "size": "14.5 kB",
+  "read": "**full**, with the references and the German abstract",
+  "definedAt": 58
+ },
+ {
+  "id": "80/DOL97",
+  "note": "80",
+  "key": "DOL97",
+  "citation": "Catherine Dolto-Tolitch, \"Pre- and Postnatal Haptonomic Communication, Affective Security and Development\", *IJPPPM* 9:2 (1997) 165–180 (Paris)",
+  "author": "Catherine Dolto-Tolitch",
+  "title": "Pre- and Postnatal Haptonomic Communication, Affective Security and Development",
+  "year": 1997,
+  "file": "`ijpppm/PP_09_2_Dolto` (16 pdf pp.)",
+  "size": "51.9 kB",
+  "read": "**full**, with the references and the German abstract",
+  "definedAt": 59
+ },
+ {
+  "id": "80/PIO92",
+  "note": "80",
+  "key": "PIO92",
+  "citation": "A. Piontelli, *From Fetus to Child*, Routledge 1992 (the book Verny and Buchholz relay), checked only where VER96 and BUC99 relay it",
+  "author": "A. Piontelli",
+  "title": "From Fetus to Child",
+  "year": 1992,
+  "file": "`anat/piontelli-from-fetus-to-child` (`.txt`, `.flat.txt`)",
+  "size": "684 kB",
+  "read": "**searched**: Gianni (pdf pp. 91–93, 250), Alice and Luca (pdf p. 139), Jacob (pdf p. 30)",
+  "definedAt": 60
+ },
+ {
+  "id": "81/KBD",
+  "note": "81",
+  "key": "KBD",
+  "citation": "Rupert Linder (comp.), *Kongressbericht 2008 / Tagungsbericht*, 18. Internationaler Kongress \"Prävention – Früher Dialog\", Heidelberg, Hotel Molkenkur, 10.–12. Oktober 2008; ISPPM; IJPPPM 20/3-4; German original",
+  "author": "Rupert Linder (comp.)",
+  "title": "Kongressbericht 2008 / Tagungsbericht",
+  "year": 2008,
+  "file": "`extracted/ijpppm/PP_20_3-4_KongressBericht_OCR.txt` / `flat/ijpppm/PP_20_3-4_KongressBericht_OCR.flat.txt`",
+  "size": "37.8 kB, 19 pp.",
+  "read": "full, every page",
+  "definedAt": 44
+ },
+ {
+  "id": "81/CRE",
+  "note": "81",
+  "key": "CRE",
+  "citation": "the same, *Congress Report 2008 … Conference Report compiled by Dr. Rupert Linder*, English version",
+  "author": "the same",
+  "title": "Congress Report 2008 … Conference Report compiled by Dr. Rupert Linder",
+  "year": 2008,
+  "file": "`extracted/ijpppm/PP_20_3-4_CongressReport_OCR.txt` / `flat/ijpppm/PP_20_3-4_CongressReport_OCR.flat.txt`",
+  "size": "35.6 kB, 18 pp.",
+  "read": "full, every page; read against KBD paragraph by paragraph",
+  "definedAt": 45
  }
 ]

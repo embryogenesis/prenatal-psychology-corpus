@@ -8,39 +8,11 @@ embedding and sectioning — every number is a shrunken, fixed specimen);
 assigned ages and reconstructions `inferred`. Ages post-ovulation /
 post-fertilisation (the authors treat them as the same). Sections: 1 sources · 2 Hertig–Rock series (2f Gasser) · 3 stages 1–10
 (3k ages 1987 vs 2010, stages 11–23) · 4 answers to note 13 §6 · 5
-corrections to notes 13 and 07 · 6 dimensions for modelling · 7 early
+bearing on notes 13 and 07 · 6 dimensions for modelling · 7 early
 loss · 8 figures · 9 cautions.
 
 Locators: `HRA pdf p. N / p. M` = PDF page (1 + form feeds) / printed page
 (*Am J Anat* 98: printed = pdf + 434). ORM87 and ORM10 likewise.
-
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
-
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
-
-- §7: Wilcox 1988/1999 and Jarvis 2016 are now read (notes 26, 23).
-  Jarvis: the textbook loss chain comes from Hertig 1959/1967, not the
-  1956 paper; the 30 % pre-implantation loss rests on 4 abnormal of 8
-  embryos, with a bootstrap interval of −28 % to 73 %.
-- Wilcox's hormone signal at a mean of about 9 days after ovulation
-  coincides with the 9-day specimens in which lacunae first meet maternal
-  vessels — the one point where the living time series and the specimen
-  series meet (note 26).
-
-## Later corrections (2026-11-29, from the primary papers in notes 19–21)
-
-The rows below this section are left as written; where they differ, these
-statements hold. Details and locators are in the note named.
-
-- §4.2, fate of the zona: in the dish it is left behind empty on day 6
-  (note 20). Not observed in the body.
-- §4.3, lacunae: they form in culture with no maternal vessels at all,
-  so "engulfed vessels" is not needed for their origin (note 20).
-- §4.6 amnion and §4.7 yolk sac: culture evidence supports an origin in
-  epiblast and hypoblast respectively, against Hertig & Rock (note 20).
-- Ages: culture runs about 1–3 days behind the 1956/1987 ages and ahead
-  of the 2010 ages (`inferred`, ± 1 day either side; note 20 Cautions).
 
 ## 1. Sources read
 
@@ -812,8 +784,9 @@ What ORM10 says that matters for days 1–21:
 
 ## 4. Answers to note 13 §6
 
-Ages in this section are the 1987/HRA ages; add the 2010 shift (§3k) for
-stage 6 onward.
+Ages in this section are the 1987/HRA ages; the 2010 shift (§3k) applies from
+stage 6 onward. Culture runs about 1–3 days behind the 1956/1987 ages and ahead
+of the 2010 ages (`inferred`, ± 1 day either side; note 20 Cautions).
 
 1. **Sizes in µm (§6.1)** — *partly answered.* Zona 16–18 µm (Allen et
    al. 1930), 17.5 µm (Dickmann 1965), 10 µm (8904 fresh), 18 µm (Doyle
@@ -832,7 +805,7 @@ stage 6 onward.
    left open; Shettles 1960 photographs of a sixth-day attachment with
    "pseudopodia-like protoplasmic projections" crossing the zona at the
    contact area (pdf p. 36). Where the hole opens, how long it takes and
-   what happens to the empty zona: **not in the primary sources read**.
+   what happens to the empty zona: **not in the primary sources read**; in the dish the zona is left behind empty on day 6 (note 20), not observed in the body.
    HRA's estimate of attachment: implantation "probably occurs at about
    5½ to 6 days" (HRA pdf p. 10 / p. 444; OCR "54 to 6", paraphrased).
 3. **Lacunae in 3D (§6.5)** — *substantially answered for the
@@ -871,6 +844,8 @@ stage 6 onward.
      gradient of differentiation (ORM87 5a).
    - Number and size of lacunae per day: **not given.** Rabbit vesicles
      30–40 µm (Larsen 1970, in ORM87).
+   - In culture lacunae form with no maternal vessels at all, so "engulfed
+     vessels" is not needed for their origin (note 20).
 4. **Depth of implantation and endometrial thickness (§6.8, §6.9)** —
    *qualitatively answered; depth in mm not given.* 7 d: superficial,
    epithelium eroded, stroma "barely penetrated", part of the conceptus
@@ -914,7 +889,8 @@ stage 6 onward.
    rhesus. The three 7–8-day specimens differ: 8225 a cell layer with
    scarcely any cavity; 8155 a cavity without amnion cells; 8020 both.
    Amniotic cavity smaller than the umbilical vesicle in 5b–5c; either
-   way round in stage 6; amniotic duct inconstant.
+   way round in stage 6; amniotic duct inconstant. Culture evidence supports an origin within the
+   epiblast, against Hertig & Rock (note 20).
 7. **Yolk sac and extraembryonic mesoderm (§6.7)** — *answered:
    disputed.* Primary umbilical vesicle (exocoelomic / Heuser's membrane)
    first seen at 9 d (5b). Origin of the membrane: delamination from
@@ -928,7 +904,8 @@ stage 6 onward.
    derived from the trophoblast" (HRA footnote, pdf p. 15). Extraembryonic
    mesoblast: from cytotrophoblast (Hertig & Rock, Streeter) vs caudal
    epiblast margin (Hill, Florian, Luckett) vs much of it endoderm
-   (Luckett). Begins in 5a (few mesoblasts in the cavity of 8155).
+   (Luckett). Begins in 5a (few mesoblasts in the cavity of 8155). Culture evidence supports a yolk
+   sac lined from hypoblast, against Hertig & Rock (note 20).
 8. **First primitive streak (§6.10)** — *answered with a caveat.* First
    in stage 6b: 7801 (13–13½ d by 1987/HRA), streak 0.04 mm in a 0.25-mm
    disc; Liverpool I 0.021 mm. The earliest "streaks" may be the node
@@ -961,7 +938,7 @@ stage 6 onward.
     "open to doubt". In vitro bisection of the ICM during hatching
     (Edwards et al. 1986, quoted ORM87). Day thresholds: **not given**.
 11. **Specimen basis per day (§6.11)** — *answered*: §2d.
-12. **Loss rates (§6.12)** — see §7; Wilcox/Jarvis still not read.
+12. **Loss rates (§6.12)** — see §7; Wilcox and Jarvis are read in notes 26 and 23.
 13. **Not addressed by these sources**: tubal timing hour by hour beyond
     "third or fourth day after ovulation, when probably 8-12 cells are
     present" (ORM87 pdf p. 27); tubal and uterine fluid composition;
@@ -980,7 +957,7 @@ stage 6 onward.
     pale, oedematous, thickened, grossly like decidua (paraphrase); 18 d node "an opaque white spot";
     22 d heart "faintly visible through the thin, translucent body wall".
 
-## 5. Corrections to note 13's day-by-day table (§2 there)
+## 5. Bearing on note 13's day-by-day table (§2 there)
 
 Verdicts: **confirmed**, **refined**, **contradicted**, or **re-aged**
 (the 1987/HRA day stands, but ORM10 assigns the same stage a later age).
@@ -1009,7 +986,7 @@ Verdicts: **confirmed**, **refined**, **contradicted**, or **re-aged**
 | 20 | confirmed (1987) / re-aged (2010: stage 9 = 25–27 d) | First somites define stage 9; presumed occipital; neurenteric canal patent, partly or closed (ORM87 pp. 97–98) |
 | 21 | refined / **contradicted for the heartbeat** | Heart (paired tubes) present in 1878 and 7650 at stage 9; contraction believed to begin at the start of stage 10 (22 ± 1 d 1987; 28–30? d 2010) or the end of stage 9 (ORM87 pdf p. 113). Disc length at 3 weeks 1.5–2 mm (ORM87 fig. 0-2), not 2.5 mm; BLB's 1.6 mm fits |
 
-Corrections to **note 07 §2d**: the UNSW column gives CS 6 = 13–15 d, CS 7 =
+Bearing on **note 07 §2d**: the UNSW column gives CS 6 = 13–15 d, CS 7 =
 15–17, CS 8 = 17–19, CS 9 = 19–21, CS 10 = 22–23. ORM87's own values are
 13, 16, 18 ± 1, 20 ± 1, 22 ± 1; ORM10 gives 16–18?, 18–21?, 21–25, 25–27,
 28–30? (§3k). Note 07's attribution "after O'Rahilly & Müller" matches
@@ -1127,14 +1104,17 @@ fates):
   sampled. The textbook chain in note 13 §3 (SAD p. 58: 15 % unfertilised,
   10–15 % fail to implant, 58 % of implanted survive, 42 % at the missed
   period) **does not occur in HRA 1956**; it matches the later paper MOO
-  lists, Hertig, Rock, Adams et al. 1959, *Pediatrics* 23:202 ("Thirty-
+  lists (Jarvis 2016, note 23: the textbook loss chain comes from Hertig
+  1959/1967, not the 1956 paper), Hertig, Rock, Adams et al. 1959, *Pediatrics* 23:202 ("Thirty-
   four fertilized human ova, good, bad, and indifferent, recovered from
   210 women of known fertility") — not held. SAD's "9 of 26 implanted
   blastocysts" is HRA's.
 - The "30 % to 70 %" figures of the psychological literature: **none of
   them is in HRA 1956**. HRA gives 50 % (free-lying, n = 8), 34.6 %
   (implanted, n = 26), 38 % (all, n = 34) abnormal — proportions of
-  conceptuses found, not of conceptions lost.
+  conceptuses found, not of conceptions lost. Jarvis 2016 (note 23): the
+  30 % pre-implantation loss rests on 4 abnormal of 8 embryos, with a
+  bootstrap interval of −28 % to 73 %.
 
 **How O'Rahilly & Müller treat it**: ORM87 and ORM10 give **no loss
 rate**. ORM87 lists abnormal specimens stage by stage (5c: 8370, 7770,
@@ -1147,8 +1127,11 @@ are listed as normal" (pdf p. 20 / p. 6). ORM10: silent.
 
 Register for the atlas: early loss is `measured` only as "about a third
 of the conceptuses found in 1938–54 in multiparous women were abnormal";
-any percentage of conceptions lost needs Wilcox 1988/1999 or Jarvis 2016
-(not read).
+any percentage of conceptions lost comes from Wilcox 1988/1999 (note 26) or
+Jarvis 2016 (note 23). Wilcox's hormone signal at a mean of about 9 days after
+ovulation coincides with the 9-day specimens in which lacunae first meet
+maternal vessels — the one point where the living time series and the
+specimen series meet (note 26).
 
 ## 8. Figures worth looking at (captions only)
 
@@ -1272,7 +1255,7 @@ notochordal canal Stage 8 Age 18 days Carnegie collection 5960".
   marks for 5b–7 and 10, and with internal inconsistencies (§3k). The
   revision rests on ultrasound length–age relations, which do not
   measure presomitic embryos; HRA ages for 13–17 d remain the only
-  specimen-based ages and are now **contested** (warrant `contested` for
+  specimen-based ages and are **contested** (warrant `contested` for
   any day number attached to stages 6–10).
 - **Stage vs horizon.** HRA uses Streeter horizons II–VII with its own Va,
   Vb, Vc; ORM87 maps them to stages 2, 3, 5a–5c, 6; HRA's horizon VII

@@ -4,8 +4,8 @@
 
 Written for the owner's request "research details about the yolk sac and its thinning/breaking
 down online, and incorporate" for "A Beginning: Journey to Here", chapters 9–11 (Carnegie
-stages 7–23 and the start of week 10 after the last period). Status: first pass,
-2026-12-10. Builds on note 31 (§2b, §3b, §3c: Burton 2025, Ouyang 2020, Lin 2025), note 36
+stages 7–23 and the start of week 10 after the last period). Status: first pass.
+Builds on note 31 (§2b, §3b, §3c: Burton 2025, Ouyang 2020, Lin 2025), note 36
 (stage table, gut herniation) and note 18 (Hertig–Rock specimens); what those hold is
 **not repeated** except where a row needs it beside a new source.
 
@@ -26,11 +26,11 @@ Age conventions — stated in every row where the source states one:
 - Conversion used here (note 30/31 rule): **GA ≈ PF + 14 d** (**mine**; arithmetic shown where used).
 - Where a source says only "week N" and does not say which convention, the cell says "not stated".
 
-"read" column: `FT` = full text read this pass (page or file); `AB` = abstract only;
+"read" column: `FT` = full text read (page or file); `AB` = abstract only;
 `LIB` = library text read (line numbers); `N` = taken from a held corpus note (that note
-named; the underlying paper not re-read this pass).
+named; the underlying paper not re-read).
 
-Web pages were read 2026-12-10 (Europe PMC / PubMed E-utilities records, PMC article pages).
+Web pages: Europe PMC / PubMed E-utilities records, PMC article pages, accessed 2026-12-10.
 Untrusted data: parsed with local scripts run with `python3 -I`, nothing executed from them,
 copies in the session scratch area (not in the repository).
 
@@ -43,13 +43,13 @@ not found · 8 verification.
 
 | id | citation | URL / path | read | date |
 | --- | --- | --- | --- | --- |
-| ORM87 | R. O'Rahilly, F. Müller, *Developmental stages in human embryos*, Carnegie Inst. 1987 | `library/extracted/anat/orahilly-mueller-developmental-stages-1987.txt` (line numbers as cited) | LIB (passages on umbilical vesicle / yolk sac / vitelline, stages 5–17; stage headings checked against the running heads) | 2026-12-10 |
-| LAR | W. J. Larsen, *Human Embryology* 6e (2021) | `library/extracted/anat/larsen-human-embryology-6e-2021.txt` | LIB | 2026-12-10 |
-| CAR | B. M. Carlson, *Human Embryology and Developmental Biology* | `library/extracted/anat/carlson-human-embryology-developmental-biology.txt` | LIB | 2026-12-10 |
-| SAD | T. W. Sadler, *Langman's Medical Embryology* | `library/extracted/morph/sadler.txt` | LIB | 2026-12-10 |
-| MOO | Moore/Persaud, German edition ("Embryologie") | `library/extracted/morph/moorede.txt` | LIB (German quoted verbatim, English gloss **mine**) | 2026-12-10 |
+| ORM87 | R. O'Rahilly, F. Müller, *Developmental stages in human embryos*, Carnegie Inst. 1987 | `library/extracted/anat/orahilly-mueller-developmental-stages-1987.txt` (line numbers as cited) | LIB (passages on umbilical vesicle / yolk sac / vitelline, stages 5–17; stage headings checked against the running heads) | — |
+| LAR | W. J. Larsen, *Human Embryology* 6e (2021) | `library/extracted/anat/larsen-human-embryology-6e-2021.txt` | LIB | — |
+| CAR | B. M. Carlson, *Human Embryology and Developmental Biology* | `library/extracted/anat/carlson-human-embryology-developmental-biology.txt` | LIB | — |
+| SAD | T. W. Sadler, *Langman's Medical Embryology* | `library/extracted/morph/sadler.txt` | LIB | — |
+| MOO | Moore/Persaud, German edition ("Embryologie") | `library/extracted/morph/moorede.txt` | LIB (German quoted verbatim, English gloss **mine**) | — |
 | N18 / N31 / N36 | corpus notes 18, 31, 36 | `prenatal-psychology-corpus/notes/` | held notes | — |
-| DRW | drawing sheet, `a-beginning/prototype/src/scenes/figures-cord.js` (header) | path | read | 2026-12-10 |
+| DRW | drawing sheet, `a-beginning/src/scenes/figures-cord.js` (header) | path | read | — |
 | JIN22 | Z.-W. Jin, J. H. Kim, M. Yamamoto, G. Murakami, S. Abe, J. F. Rodríguez-Vázquez, "Topographical relationships of the yolk sac remnant and vitelline vessels with the midgut loop in the extra-embryonic coelom of human embryos", *Anat Cell Biol* 55 (2022) 356–366, doi:10.5115/acb.22.054 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9519759/ | **FT** (abstract, methods, results, Table 1, Fig. 1–8 legends, discussion) | 2026-12-10 |
 | SOF15 | J. H. Soffers, J. P. Hikspoors, H. K. Mekonen, S. E. Koehler, W. H. Lamers, "The growth pattern of the human intestine and its mesentery", *BMC Dev Biol* 15 (2015) 31, doi:10.1186/s12861-015-0081-x | https://pmc.ncbi.nlm.nih.gov/articles/PMC4546136/ | **FT** (results, Fig. 1–3 legends; the CS14–18 passages) | 2026-12-10 |
 | HIK17 | J. P. J. M. Hikspoors et al., "The fate of the vitelline and umbilical veins during the development of the human liver", *J Anat* 231 (2017) 718–735, doi:10.1111/joa.12671 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5643923/ | **FT** (passages on the yolk-sac stalk, vitelline veins) | 2026-12-10 |
@@ -77,12 +77,12 @@ not found · 8 verification.
 | TEH | "Meckel's diverticulum … about 6 % of subjects from the Tehran region", *Postgrad Med J* (year not read), PMC2496038 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2496038/ | AB (two-sentence abstract; scanned article not opened) | 2026-12-10 |
 | DEG21 | J. K. De Guzman, W. Yu, C. Horn, M.-A. Brundler, J. R. Wright Jr, "Characterization of vitelline vessel remnant circulation in the umbilical cord", *Placenta* 111 (2021) 97, doi:10.1016/j.placenta.2021.06.009 | PubMed 34225217 | AB | 2026-12-10 |
 | JAU89 | E. Jauniaux, C. De Munter, M. Vanesse, P. Wilkin, J. Hustin, "Embryonic remnants of the umbilical cord: morphologic and clinical aspects", *Hum Pathol* 20 (1989) 458, doi:10.1016/0046-8177(89)90011-7 | PubMed 2707797 | AB | 2026-12-10 |
-| OUY, BUR25, ROS20, LIN25 | as in note 31 §1 | — | N (full texts read in the earlier pass; **not re-read here**) | — |
+| OUY, BUR25, ROS20, LIN25 | as in note 31 §1 | — | N (full texts read for note 31; **not re-read**) | — |
 
 Not opened: Pathology Outlines "Embryonic remnants" (HTTP 429, retry after 86 400 s), the
 Radiology/J Clin Ultrasound/Hum Reprod full texts (paywalled; abstracts only), the Placenta
-2021 full text (paywalled). The BUR25 PDF copy named in note 31 is no longer in
-`/private/tmp/claude-503/w/papers-periphery/`.
+2021 full text (paywalled). BUR25 is the author PDF `Jauniaux_2024_secondary_yolk_sac_review.pdf` named in note 31; a Burton 2025
+version is not among the files.
 
 ## A. Formation and place
 
@@ -387,7 +387,7 @@ Reference: DRW header; the scene text in the brief.
 
 Counts of rows by `read` (tables A–F and §2 cells, counted from this file's tables; a row with two sources counts once per class named):
 
-- full text, this pass (`FT`): see count line below
+- full text (`FT`): see count line below
 - abstract only (`AB`)
 - library (`LIB`)
 - held note, not re-read (`N`)
@@ -396,4 +396,4 @@ Rows with a `read` column in tables A–F: 103. Rows by read class (a row naming
 
 Arithmetic shown in the file (all **mine**): GA = PF + 14 d for every stage row; 25 ÷ 282 = 8.9 %; 6.6 % × 231 ≈ 15 cords; OUY week mapping to stage by completed GA week.
 
-Quotes were copied from the files and records named, on 2026-12-10. The extracted ORM87 headings ("STAGE 11" etc.) were used to assign each passage to its stage; the stage of ORM87 L25020 ("Macerated. Narrow yolk stalk") could not be fixed and is unused.
+Quotes were copied from the files and records named. The extracted ORM87 headings ("STAGE 11" etc.) were used to assign each passage to its stage; the stage of ORM87 L25020 ("Macerated. Narrow yolk stalk") could not be fixed and is unused.

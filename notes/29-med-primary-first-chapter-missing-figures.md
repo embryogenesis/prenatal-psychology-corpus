@@ -12,21 +12,21 @@ consensus panel statement), `contested`. Settings: **[HV]** in a woman's
 body, **[HT]** human cells or embryos in a dish, **[A:species]** animal, each
 with living / fixed stated.
 
-Written 2026-11-30 for the opening chapter (`a-beginning/docs/TIMELINE.md`,
+For the opening chapter (`a-beginning/docs/TIMELINE.md`,
 "The opening, re-thought from the findings"). Questions 1–9 are those left
 open by notes 07, 12, 19, 22, 25 (see each note's "Still unanswered"), by
 `../catalog/WANTED.md` and by `a-beginning/docs/INFORMATION-NEEDS.md` §3.
 
 Locators: JATS XML from Europe PMC or NCBI — section heading as printed plus
 `Fig. N` / `Table N`. Abstract-only items are marked "abstract". Full texts
-are kept outside the repository (`/private/tmp/claude-503/w/papers-2026-11-30/`).
+are kept outside the repository (`<sources>/prenatal/anatomie/primary-papers-2026-11-30/first-chapter/`).
 
 ## 1. Sources read
 
 "Full" = JATS XML read section by section (body, tables, figure legends;
 supplements and videos not opened; equations lost). "Abstract" = Europe
 PMC record only; every figure from an abstract is marked `cited` below even
-when the paper is primary. All files obtained 2026-11-30 from Europe PMC
+when the paper is primary. All files obtained from Europe PMC
 (REST `fullTextXML`) or NCBI efetch (PMC), except BAE13 (arXiv PDF).
 
 | id | citation | obtained how | read how |
@@ -369,17 +369,17 @@ were IVF; MAN22's 20–23 post-fertilisation days for it assume ovulation on
 day 14. SCH90's "days after follicle aspiration" ≈ days after
 fertilisation to within a day.
 
-## 11. Corrections to earlier notes
+## 11. Bearing on other notes
 
-| note / place | earlier statement | what these papers say | verdict |
+| note / place | statement in that note | what these papers say | bearing |
 | --- | --- | --- | --- |
-| 07 `con.sperm-journey` "the sperm itself"; 19 §6 item 1; 22 §7 item 10 | beat ~10–20 Hz (GAF via search) `inferred`; "no human number at 37 °C" | free-swimming median 19 Hz in diluted semen, 10 Hz in methyl cellulose (GAL19, n = 205 / 119); tethered ~20 Hz at 37 °C (SAG17); hyperactivated (4-AP, adhered, 21 °C) 11.7 Hz (OOI14) | **fill in**: `measured`, in a dish; recording temperature of GAL19 not found |
+| 07 `con.sperm-journey` "the sperm itself"; 19 §6 item 1; 22 §7 item 10 | beat ~10–20 Hz (GAF via search) `inferred`; "no human number at 37 °C" | free-swimming median 19 Hz in diluted semen, 10 Hz in methyl cellulose (GAL19, n = 205 / 119); tethered ~20 Hz at 37 °C (SAG17); hyperactivated (4-AP, adhered, 21 °C) 11.7 Hz (OOI14) | **measured value**: `measured`, in a dish; recording temperature of GAL19 not found |
 | CASA-derived "beat frequency" anywhere | BCF taken as beat frequency | BCF does not measure beat frequency (R² 0.042 / 0.00054; GAL19) | **do not use BCF as Hz of the tail** |
-| 07 §5 item 5; 12 §3 row 20; 19 §3d; INFORMATION-NEEDS §3 | human zona crossing and fusion times "only hamster/mouse" | cIVF time-lapse: membrane reached 96 min after insemination (mean, n = 22); head gone 37 min after attachment; tail visible ~20 min more; cone ~2 h (MIO12, MIO24) | **partly filled (human, dish)**; crossing duration of one sperm still unmeasured (≥ ~31 min in one cell, `inferred`) |
+| 07 §5 item 5; 12 §3 row 20; 19 §3d; INFORMATION-NEEDS §3 | human zona crossing and fusion times "only hamster/mouse" | cIVF time-lapse: membrane reached 96 min after insemination (mean, n = 22); head gone 37 min after attachment; tail visible ~20 min more; cone ~2 h (MIO12, MIO24) | **partly answered (human, dish)**; crossing duration of one sperm still unmeasured (≥ ~31 min in one cell, `inferred`) |
 | 07 §5 item 6; 12 §4 row "zona reaction <10 s" (probable sea-urchin origin) | "less than 10 s" in humans (YAN22), source not traced | MIO12: a following sperm inside the zona stopped "within 10 s" of the leading sperm's attachment (n = 3, 10-s frames) | **source very probably found** (`inferred`: YAN22 not re-read here). It is not a zona reaction time; it is an arrest of one sperm, n = 3, mechanism unknown. Keep `contested` as a zona-reaction figure; note 12's sea-urchin hypothesis is less likely |
-| 12 §3 row 21 | "This process takes 30 minutes" (SIN, step unclear) | attachment → head incorporation 37 min (MIO12) | **consistent in order**; SIN's figure now has a measured neighbour |
+| 12 §3 row 21 | "This process takes 30 minutes" (SIN, step unclear) | attachment → head incorporation 37 min (MIO12) | **consistent in order**; SIN's figure has a measured neighbour |
 | 12 §3 row 22; §4 "tail detaches and degenerates" (SAD p. 41) | head + midpiece + "usually the tail" enter; tail degenerates | MIO24: after head fusion the tail "still appears to be present in the PVS for approximately 20 min and thereafter disappears" with 2nd PB extrusion | **refine**: in human cIVF the tail lingers outside ~20 min, then vanishes from view; whether it enters is not resolved by light microscopy |
-| 12 §5 item 11 | "whether a fertilisation cone forms in humans (WIL 1966 … no modern book)" | MIO24: cone in human cIVF eggs, appears ~30 min after start of 2nd PB extrusion, lasts ~2 h (first described by the group in 2006) | **filled** (`cited`, own earlier work) |
+| 12 §5 item 11 | "whether a fertilisation cone forms in humans (WIL 1966 … no modern book)" | MIO24: cone in human cIVF eggs, appears ~30 min after start of 2nd PB extrusion, lasts ~2 h (first described by the group in 2006) | **answered** (`cited`, the group's own earlier work) |
 | 12 §3 row 26; §4 (2nd polar body) | textbooks "immediately"; BAY median 3.5 h | MIO24: 2nd PB at ~2.5 h post-insemination in cIVF; ~1 h later after ICSI | **refine**: in cIVF ≈ 1 h after the sperm reaches the membrane (my arithmetic: 2.5 h − ~1.5 h); BAY's 3.5 h is timed from ICSI (note 12 §4), which MIO24 says delays this step by ~1 h |
 | 07 §5 item 7; 12 §3 row 24 | Ca²⁺ every 10–35 min, ~2 min, 5–6 h (TAY + review); MOO 10–20 min, ~1 min, 3–4 h | TAY93 abstract confirms ~120 s and every 10–35 min (IVF); TES94: after ICSI the sperm-dependent oscillations start after a 4–12 h lag | **period and spike length confirmed (abstract)**; total duration still secondary; add the ICSI lag |
 | 07 / 12 §2.9 zona thickness | 13 µm (CAR); 15–18 µm [HT inferred] (note 07); 10–31 µm (CHG) | 19.5 ± 2.2 µm mature egg (PEL04, abstract); 11–25 µm range in 33 eggs (PRI26); day-3 15.2 µm (PEL04) | **refine**: ~20 µm for the egg, thinner (~15 µm) by day 3 in one study; CAR's 13 µm is at the low end |
@@ -387,9 +387,9 @@ fertilisation to within a day.
 | 07 §5 item 3; 12 §2.10 (MOO ~5,000 cells); INFORMATION-NEEDS §3 first bullet | cumulus size unknown; ~5,000 cells (uncited) | nothing measured found; "about 3 mm" is an unsourced model input (BAE13); "up to 2000 cells" is textbook via a review | **still open**; do not adopt 3 mm, 2,000 or 5,000 as measured |
 | 12 §2.11 survival; §4 "egg fertilisable 12–24 h" | spread of textbook survival times | WIL95: fertile window 6 days ending on ovulation day (n = 221 women); egg lifespan short, sperm up to ~5 days (`inferred` from the window) | **refine** with the one prospective human dataset |
 | 12 §3 row 8; note 22 §6 "no human value" for egg in the tube | COC reaches ampulla "in 25 minutes" (SIN) | CRO78: unfertilised egg retained ~72 h in the ampulla, in the uterus ~80 h after ovulation (abstract) | **add** human timing for the unfertilised egg's whole stay in the tube |
-| 12 §2.6, 22 §6, 25 §8 "ciliary beat frequency: no source gives"; "human ciliary beat frequency in vivo" | none human | human explants: 16–19 Hz (NEV25, video FFT) or 5.3 ± 0.2 Hz (LYO02, photometric); no site difference | **filled (ex vivo)**; values differ ×3 by method |
-| 07 §5 item 9; 13 §6 item 1 | blastocyst diameter not found | ~155–158 µm at 110 h post-ICSI (TEN24, n = 378) | **filled (dish)** |
-| WANTED "human time-lapse hatching series" | — | one hatching filmed, ~7 h 25 min (MIO24, n = 1) | **partly filled** |
+| 12 §2.6, 22 §6, 25 §8 "ciliary beat frequency: no source gives"; "human ciliary beat frequency in vivo" | none human | human explants: 16–19 Hz (NEV25, video FFT) or 5.3 ± 0.2 Hz (LYO02, photometric); no site difference | **answered (ex vivo)**; values differ ×3 by method |
+| 07 §5 item 9; 13 §6 item 1 | blastocyst diameter not found | ~155–158 µm at 110 h post-ICSI (TEN24, n = 378) | **answered (dish)** |
+| WANTED "human time-lapse hatching series" | — | one hatching filmed, ~7 h 25 min (MIO24, n = 1) | **partly answered** |
 | research/mined-corpus-records.md §4.1 rows 1–2; `TIMELINE.md` "first beat, about day 22"; MOMENTS `emb.heart` "d 21–23" | day 22 unsourced | first ultrasound-detectable activity 20–23 days post-fertilisation in the earliest series (BRI94: day 34–37 from LMP), up to 27–35 days in others; window 20–35 days (MAN22); never observed directly at onset | **re-label**: "first beats from about day 20–23 at the earliest; in most embryos by the end of week 5" — day 22 is a textbook point inside an IVF-measured window, `cited`; the CS-10 link is an extrapolation |
 
 ## 12. Still unanswered
@@ -477,4 +477,4 @@ fertilisation to within a day.
 | 2 | Smith et al. 2009, *Cell Motil Cytoskeleton* 66:220 | 10.1002/cm.20345 | beat in low vs high viscosity |
 | 2 | Hunter & López-Gatius 2020, *Eur J Obstet Gynecol Reprod Biol* 252:382 | 10.1016/j.ejogrb.2020.07.022 | table of human follicle/tract temperatures |
 | 3 | Tesarik, Sousa, Mendoza 1995, *Mol Reprod Dev* 41:257 | 10.1002/mrd.1080410217 | Ca²⁺ wave geometry |
-| 3 | Chang et al. 2026, *Hum Reprod Update* (OA, PMC13319360; downloads truncated here) | 10.1093/humupd/dmag008 | recent review of sperm–oocyte interaction; retry |
+| 3 | Chang et al. 2026, *Hum Reprod Update* (OA, PMC13319360; downloads truncated here) | 10.1093/humupd/dmag008 | recent review of sperm–oocyte interaction |

@@ -4,7 +4,7 @@
 
 Written for the factoid "The calculated date is a middle, not an appointment"
 (`a-beginning/docs/TIMELINE.md`, `birth.onset`; research plan §6, "The due
-date", questions 1–7). Status: first pass, 2026-11-30.
+date", questions 1–7).
 
 Register: `morphological` (obstetrics) and `epidemiological` (counts of births
 and deaths by week). Warrants per datum: `measured` (in the paper named, from
@@ -27,7 +27,7 @@ Age conventions — never mixed silently:
 
 Locators: section headings as printed; `Abstract` = the structured abstract;
 `T` = table. Fetched copies are under
-`/private/tmp/claude-503/w/papers-due-date/` (untrusted data, outside the
+`<sources>/prenatal/anatomie/primary-papers-2026-11-30/due-date/` (untrusted data, outside the
 repository; not to be committed).
 
 ## 1. Sources read
@@ -35,8 +35,8 @@ repository; not to be committed).
 | id | citation | how obtained | read how |
 | --- | --- | --- | --- |
 | JUK | A. M. Jukic, D. D. Baird, C. R. Weinberg, D. R. McConnaughey, A. J. Wilcox, "Length of human pregnancy and contributors to its natural variation", *Hum Reprod* 28(10) (2013) 2848–2855, doi:10.1093/humrep/det297, PMC3777570 | PMC HTML (`jukic2013.html`, `jukic2013-body.txt`) | **full text** read (Introduction to Implications, Tables I–II, figure legends); Supplementary Tables SI–SIII not held |
-| BAS | T. F. Baskett, F. Nagele, "Naegele's rule: a reappraisal", *BJOG* 107(11) (2000) 1433–1435, doi:10.1111/j.1471-0528.2000.tb11661.x | PubMed abstract; Wiley full text answered 403 | **abstract only**; contents known otherwise only via LOY and EBB (secondary) |
-| LOY | C. A. Loytved, V. Fleming, "Naegele's rule revisited", *Sex Reprod Healthc* 8 (2016) 100–101, doi:10.1016/j.srhc.2016.01.005 | PubMed abstract | **abstract only** |
+| BAS | T. F. Baskett, F. Nagele, "Naegele's rule: a reappraisal", *BJOG* 107(11) (2000) 1433–1435, doi:10.1111/j.1471-0528.2000.tb11661.x | PubMed abstract; Wiley full text answered 403 | **abstract only** here; full text read in note 72 |
+| LOY | C. A. Loytved, V. Fleming, "Naegele's rule revisited", *Sex Reprod Healthc* 8 (2016) 100–101, doi:10.1016/j.srhc.2016.01.005 | PubMed abstract | **abstract only** here; full text read in note 72 |
 | LAW | G. W. Lawson, "Naegele's rule and the length of pregnancy – A review", *Aust N Z J Obstet Gynaecol* 61(2) (2021) 177–182, doi:10.1111/ajo.13253 | PubMed abstract | **abstract only** |
 | GRU | A. Grünebaum, F. A. Chervenak, "Naegele's rule is not a 280-day count: generative AI conflates two distinct pregnancy-dating algorithms", *J Perinat Med* (2026, online ahead of print), doi:10.1515/jpm-2026-0477 | PubMed abstract | **abstract only** |
 | SAU | N. Saunders, C. Paterson, "Can we abandon Naegele's rule?", *Lancet* 337 (1991) 600–601, doi:10.1016/0140-6736(91)91653-c | PubMed abstract | **abstract only** |
@@ -46,17 +46,17 @@ repository; not to be committed).
 | SMI | G. C. S. Smith, "Use of time to event analysis to estimate the normal duration of human pregnancy", *Hum Reprod* 16(7) (2001) 1497–1500, doi:10.1093/humrep/16.7.1497 | PubMed abstract | **abstract only** |
 | LIE | R. T. Lie, A. J. Wilcox, R. Skjaerven, "Maternal and paternal influences on length of pregnancy", *Obstet Gynecol* 107(4) (2006) 880–885, doi:10.1097/01.AOG.0000206797.52832.36 | PubMed abstract | **abstract only** |
 | MOG | I. Mogren, H. Stenlund, U. Högberg, "Recurrence of prolonged pregnancy", *Int J Epidemiol* 28(2) (1999) 253–257, doi:10.1093/ije/28.2.253 | PubMed abstract | **abstract only** |
-| KHA | A. Z. Khambalia, C. L. Roberts, M. Nguyen, C. S. Algert, M. C. Nicholl, J. Morris, "Predicting date of birth and examining the best time to date a pregnancy", *Int J Gynaecol Obstet* 123(2) (2013) 105–109, doi:10.1016/j.ijgo.2013.05.007 | PubMed abstract | **abstract only** |
-| MON | M. Mongelli, M. Wilcox, J. Gardosi, "Estimating the date of confinement: ultrasonographic biometry versus certain menstrual dates", *Am J Obstet Gynecol* 174(1) (1996) 278–281, doi:10.1016/s0002-9378(96)70408-8 | PubMed abstract | **abstract only** |
+| KHA | A. Z. Khambalia, C. L. Roberts, M. Nguyen, C. S. Algert, M. C. Nicholl, J. Morris, "Predicting date of birth and examining the best time to date a pregnancy", *Int J Gynaecol Obstet* 123(2) (2013) 105–109, doi:10.1016/j.ijgo.2013.05.007 | PubMed abstract | **abstract only** here; full text read in note 72 |
+| MON | M. Mongelli, M. Wilcox, J. Gardosi, "Estimating the date of confinement: ultrasonographic biometry versus certain menstrual dates", *Am J Obstet Gynecol* 174(1) (1996) 278–281, doi:10.1016/s0002-9378(96)70408-8 | PubMed abstract | **abstract only** here; full text read in note 72 |
 | GAR | J. Gardosi, T. Vanner, A. Francis, "Gestational age and induction of labour for prolonged pregnancy", *Br J Obstet Gynaecol* 104(7) (1997) 792–797, doi:10.1111/j.1471-0528.1997.tb12022.x | PubMed abstract | **abstract only** |
 | HOF | C. S. Hoffman, L. C. Messer, P. Mendola, D. A. Savitz, A. H. Herring, K. E. Hartmann, "Comparison of gestational age at birth based on last menstrual period and ultrasound during the first trimester", *Paediatr Perinat Epidemiol* 22(6) (2008) 587–596, doi:10.1111/j.1365-3016.2008.00965.x | PubMed abstract | **abstract only** |
 | BEN | K. A. Bennett, J. M. Crane, P. O'Shea, J. Lacelle, D. Hutchens, J. A. Copel, "First trimester ultrasound screening is effective in reducing postterm labor induction rates: a randomized controlled trial", *Am J Obstet Gynecol* 190(4) (2004) 1077–1081, doi:10.1016/j.ajog.2003.09.065 | PubMed abstract | **abstract only** |
 | WHI | M. Whitworth, L. Bricker, C. Mullan, "Ultrasound for fetal assessment in early pregnancy", *Cochrane Database Syst Rev* 2015(7) CD007058, doi:10.1002/14651858.CD007058.pub3 | PubMed abstract (PMC XML held only the abstract) | **abstract only** |
 | SKA | A. Skalkidou, H. Kieler, O. Stephansson, N. Roos, S. Cnattingius, B. Haglund, "Ultrasound pregnancy dating leads to biased perinatal morbidity and neonatal mortality among post-term-born girls", *Epidemiology* 21(6) (2010) 791–796, doi:10.1097/EDE.0b013e3181f3a660 | PubMed abstract | **abstract only** |
 | ISU | L. J. Salomon et al. (ISUOG Clinical Standards Committee), "ISUOG practice guidelines: performance of first-trimester fetal ultrasound scan", *Ultrasound Obstet Gynecol* 41(1) (2013) 102–113, doi:10.1002/uog.12342 | PDF from isuog.org (`isuog2013.pdf`, 12 pp.) | dating section (printed pp. 104–105) read in full; rest not read |
-| ACO700 | ACOG Committee on Obstetric Practice, AIUM, SMFM, "Committee Opinion No 700: Methods for estimating the due date", *Obstet Gynecol* 129(5) (2017) e150–e154, doi:10.1097/AOG.0000000000002046 (reaffirmed 2025 per acog.org) | acog.org page (abstract only shown); full text on journals.lww.com answered 402 | **abstract only**; one sentence on CRL accuracy known only from a search-engine excerpt — marked |
-| ACO579 | ACOG Committee on Obstetric Practice, SMFM, "Committee Opinion No 579: Definition of term pregnancy", *Obstet Gynecol* 122(5) (2013) 1139–1140, doi:10.1097/01.AOG.0000437385.88715.4a | acog.org page and PubMed | **abstract only** |
-| SPO | C. Y. Spong, "Defining 'term' pregnancy: recommendations from the Defining 'Term' Pregnancy Workgroup", *JAMA* 309(23) (2013) 2445–2446, doi:10.1001/jama.2013.6235 | PubMed record (no abstract) | **not read** — content known only through ACO579 |
+| ACO700 | ACOG Committee on Obstetric Practice, AIUM, SMFM, "Committee Opinion No 700: Methods for estimating the due date", *Obstet Gynecol* 129(5) (2017) e150–e154, doi:10.1097/AOG.0000000000002046 (reaffirmed 2025 per acog.org) | acog.org page (abstract only shown); full text on journals.lww.com answered 402 | **abstract only** here; full text read in note 72 (the CRL-accuracy sentence is at pdf p. 2, printed e151) |
+| ACO579 | ACOG Committee on Obstetric Practice, SMFM, "Committee Opinion No 579: Definition of term pregnancy", *Obstet Gynecol* 122(5) (2013) 1139–1140, doi:10.1097/01.AOG.0000437385.88715.4a | acog.org page and PubMed | **abstract only** here; full text read in note 72 |
+| SPO | C. Y. Spong, "Defining 'term' pregnancy: recommendations from the Defining 'Term' Pregnancy Workgroup", *JAMA* 309(23) (2013) 2445–2446, doi:10.1001/jama.2013.6235 | PubMed record (no abstract) | **full text read in note 78**; confirms ACO579's labels, with the details at § 5.3 below |
 | NICE207 | NICE guideline NG207, "Inducing labour" (2021), https://www.nice.org.uk/guidance/ng207 | web page `Recommendations` and guideline PDF | recommendations 1.2.1–1.2.9 and Table 1 read; Appendix A (risk figures) **not found** in page or PDF |
 | NICE201 | NICE guideline NG201, "Antenatal care" (2021), recommendations page | web page | recommendation 1.2.14 (dating scan) read; rest searched only |
 | TIT | A. T. N. Tita, M. B. Landon, C. Y. Spong et al. (NICHD MFMU Network), "Timing of elective repeat cesarean delivery at term and neonatal outcomes", *N Engl J Med* 360(2) (2009) 111–120, doi:10.1056/NEJMoa0803267, PMC2811696 | PMC HTML | Abstract, Methods (dating), Results incl. Table 2 read |
@@ -74,11 +74,10 @@ repository; not to be committed).
 | MEN17 | C. R. Mendelson, A. P. Montalbano, L. Gao, "Fetal-to-maternal signaling in the timing of birth", *J Steroid Biochem Mol Biol* 170 (2017) 19–27, doi:10.1016/j.jsbmb.2016.09.006, PMC5346347 | PMC HTML | Abstract, §§1–2, §4 (fetal signals) read; rest searched |
 | MEN19 | R. Menon, "Initiation of human parturition: signaling from senescent fetal tissues via extracellular vesicle mediated paracrine mechanism", *Obstet Gynecol Sci* 62(4) (2019) 199–211, doi:10.5468/ogs.2019.62.4.199, PMC6629986 | NCBI PMC XML | Abstract read; body searched for model systems (human cells vs mouse) |
 
-Not read / failed: BAS full text (Wiley 403); ACO700 and ACO579 full
-texts (LWW 402); SPO (JAMA, no abstract, paywalled); NICE NG207 Appendix A;
-PMC HTML for several papers after the first requests (PMC served a
-browser-check page — not circumvented; Europe PMC and NCBI E-utilities used
-instead). A stray file `8150920.txt` in the download folder belongs to
+Not read here: NICE NG207 Appendix A (BAS, ACO700 and ACO579 are read in
+full in note 72, SPO in note 78). PMC HTML for several papers was not served
+(PMC returned a browser-check page — not circumvented; Europe PMC and NCBI
+E-utilities used instead). A stray file `8150920.txt` in the download folder belongs to
 another task and was not used.
 
 ## 2. Q1 — Naegele's rule: origin, assumptions, critiques
@@ -86,7 +85,7 @@ another task and was not used.
 | # | datum | value | population / n | age convention | locator | warrant |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1.1 | the rule as usually taught | "adds nine months and seven days to the first day of the last menstrual period"; attributed to Franz Naegele (1778–1851) | — | LMP (first day) | LAW, Abstract (Background) | `cited` (review) |
-| 1.2 | origin before Naegele | the calculation was "first set down" by Hermann Boerhaave (1668–1738); Boerhaave's *Praelectiones*, ed. Haller, Göttingen 1744; Naegele 1812 (*Erfahrungen und Abhandlungen …*, p. 281) quoted it | — | — | BAS as quoted by a search-engine excerpt and by EBB; **BAS full text not read** | `cited` (secondary only) |
+| 1.2 | origin before Naegele | the calculation was "first set down" by Hermann Boerhaave (1668–1738); Boerhaave's *Praelectiones*, ed. Haller, Göttingen 1744; Naegele 1812 (*Erfahrungen und Abhandlungen …*, p. 281) quoted it | — | — | BAS as quoted by EBB; BAS full text read in note 72 | `cited` |
 | 1.3 | BAS's thesis | the rule "has been misinterpreted, resulting in an earlier estimated date of delivery with implications for induction of labour for post dates pregnancy" | — | — | BAS, Abstract | `cited` / `contested` (see 1.4) |
 | 1.4 | rebuttal | "the original textbooks of Naegele clearly advise taking the first day of menstruation for the calculation"; the claimed misreading would have moved the date "forward by five days" | — | LMP | LOY, Abstract | `contested` — BAS vs LOY; neither full text read |
 | 1.5 | calendar rule ≠ 280-day count | across 78 163 LMP dates (1812–2025) the two give the same date in 44.3 %; Naegele's calendar rule later by 1 day in 27.0 %, 2 days in 21.0 %, 3 days in 7.7 %; differences "unlikely to be clinically important" | arithmetic, not patients | LMP | GRU, Abstract (Results, Conclusions) | `measured` (deterministic computation) |
@@ -191,7 +190,7 @@ indicated early delivery unless restricted as in KHA and NICE.
 | --- | --- | --- | --- | --- | --- |
 | 4.1 | CRL precision (ISUOG) | CRL allows "accurate determination of the day of conception, to within 5 days either way in 95% of cases" (refs 48–52); CRL to be used up to 84 mm, then head circumference | — | ISU p. 104–105 | `consensus` (citing measured studies, not read) |
 | 4.2 | what ultrasound dating assumes | "embryonic and fetal size correspond to post-conception (post fertilization) age"; "structures measured are normal" | — | ISU p. 104 | `consensus` — an **assumption**, not a finding |
-| 4.3 | CRL precision (ACOG) | "Up to and including 13 6/7 weeks of gestation, gestational age assessment based on measurement of the crown–rump length (CRL) has an accuracy of ±5–7 days" | — | ACO700 body — **known only from a search-engine excerpt; not read at source** | `cited` (unverified) |
+| 4.3 | CRL precision (ACOG) | "Up to and including 13 6/7 weeks of gestation, gestational age assessment based on measurement of the crown–rump length (CRL) has an accuracy of ±5–7 days" | — | ACO700 body (pdf p. 2, printed e151; note 72) | `cited` |
 | 4.4 | ACOG position | EDD to be fixed as soon as LMP and/or first accurate ultrasound are available; changes "reserved for rare circumstances"; a pregnancy without an ultrasound confirming or revising the EDD before 22 0/7 weeks "should be considered suboptimally dated"; the "best obstetric estimate" rather than LMP alone for research | — | ACO700, Abstract | `consensus` |
 | 4.5 | NICE position | offer a scan between 11+2 and 14+1 weeks to "determine gestational age" | — | NICE201, rec. 1.2.14 | `consensus` |
 | 4.6 | prediction of the actual birth day | ±7 d: LMP 49.5 % vs ultrasound 55.2 %; ±10 d: 64.1 % vs 70.3 %; scan alone better than any LMP-based or combined rule | 34 249, certain LMP | MON, Abstract | `measured` (abstract only) |
@@ -223,14 +222,14 @@ method; the closest are the within-±7/±10-day shares. That remains open.
 | --- | --- | --- | --- | --- |
 | 5.1 | old definition | "the period from 3 weeks before until 2 weeks after the estimated date of delivery was considered 'term,' with the expectation that neonatal outcomes from deliveries in this interval were uniform and good" (i.e. 37+0 to 41+6, LMP convention — `inferred` from 280 d ± 21/14 d) | ACO579, Abstract | `consensus` |
 | 5.2 | reason for change | "research has shown that neonatal outcomes, especially respiratory morbidity, vary depending on the timing of delivery within this 5-week gestational age range" | ACO579, Abstract | `consensus` (citing measured data such as TIT) |
-| 5.3 | new labels (work group convened late 2012; SPO) | early term 37 0/7–38 6/7; full term 39 0/7–40 6/7; late term 41 0/7–41 6/7; postterm ≥ 42 0/7 | ACO579, Abstract | `consensus` |
+| 5.3 | new labels (work group met 17 December 2012, Bethesda; SPO13) | early term 37 0/7–38 6/7; full term 39 0/7–40 6/7; late term 41 0/7–41 6/7; postterm ≥ 42 0/7 (the "≥ 42 0/7" is ACO579's Box 1; SPO13 prints no postterm interval for the new scheme — "after 42 weeks" is the classical definition on his p. 1). SPO13 calls 37+0–41+6 a "6-week" range; it is 5 (ACO579's "5-week" is the arithmetic). The WHO odds ratios (aOR 1.21 / 1.31) rest on a written communication, April 2013, with no printed source | ACO579, Abstract; SPO13 p. 2 (note 78) | `consensus` |
 | 5.4 | WHO post-term | "pregnancies that extend beyond 293 days (41 weeks and 6 days, from the first day of the last menstrual period-LMP)" | ROB, Introduction (citing WHO, ref. 3) | `cited` |
 | 5.5 | historical post-term | in the 1950s "post-maturity was defined as pregnancies lasting longer than 300 days or more" | ROB, Introduction (citing Clifford 1954) | `cited` |
 | 5.6 | standard limits from ovulation | preterm < 245 d, post-term > 280 d from ovulation (LMP equivalents 259 and 294 under the day-14 assumption) | JUK, Methods | `consensus` restated |
 
 The labels are calendar labels attached to a dated pregnancy, not
 measurements of the child: every one is counted from the LMP (or its
-ultrasound equivalent). Spong 2013 itself was not read.
+ultrasound equivalent). Spong 2013 (*JAMA* 309(23):2445–2446) gives the same three intervals (SPO13 p. 2, note 78).
 
 ## 7. Q6 — maturity versus calendar age; who starts labour
 
@@ -445,7 +444,7 @@ spread and the gradient and passes no verdict on any decision.
   mostly European population (ROB tables not held; GAL's "about 20 %" rests
   on 1975/1988 sources not read).
 - Naegele's own wording (1812, p. 281) and Boerhaave's (1744) — primary
-  texts not consulted; BAS and LOY full texts not read.
+  texts not consulted; BAS and LOY quote them (note 72).
 - ARRIVE perinatal death counts per arm (Table 2 not in the held XML).
 - NICE NG207 Appendix A (absolute risks by week as given to women).
 - Ultrasound-era misdating rate among "post-term" pregnancies (GAR and HOF
@@ -457,7 +456,7 @@ spread and the gradient and passes no verdict on any decision.
 - **One ovulation-dated cohort.** The central "natural spread" figure rests
   on 125 births from 1982–85, white, well educated, self-selected (JUK
   Strengths and weaknesses). Censoring was imputed for 27 births. No
-  replication was found in this pass.
+  replication was found.
 - **Conventions differ.** JUK's 268 days is from ovulation; BER's 282, SMI's
   283 and JUK's own 285 are from LMP. Adding 14 days is an assumption, not a
   measurement (ISU 1.6). Do not show 268 and 280 side by side without the
@@ -474,9 +473,10 @@ spread and the gradient and passes no verdict on any decision.
   rec. 1.2.5 MBRRACE figures) mean one gradient does not fit all; the piece
   should not suggest a universal "own time".
 - **Abstract-only figures** (KHA, MON, GAR, HOF, BER, SMI, MIT, LIE, MOG,
-  BEN, WHI, SKA, HAN, MID, ACO700, ACO579) are marked as such; check the
-  full text before a figure goes on screen.
-- **ACO700's "±5–7 days"** sentence was not read at source.
+  BEN, WHI, SKA, HAN, MID, ACO700, ACO579) are marked as such (KHA, MON,
+  ACO700 and ACO579 are read in full in note 72); check the full text
+  before a figure goes on screen.
+- **ACO700's "±5–7 days"** sentence is at pdf p. 2, printed e151 (note 72).
 - **Register.** "On its own time" is the lineage's and the owner's reading;
   the medical sources speak of distributions and risks, not of a child's
   time. Keep the two registers visibly apart (`embryogenesis-register-discipline`).
@@ -489,14 +489,7 @@ spread and the gradient and passes no verdict on any decision.
 
 | item | DOI / identifier | why |
 | --- | --- | --- |
-| Baskett & Nagele 2000, *BJOG* | 10.1111/j.1471-0528.2000.tb11661.x | history of the rule, Boerhaave, first vs last day |
-| Loytved & Fleming 2016, *Sex Reprod Healthc* | 10.1016/j.srhc.2016.01.005 | rebuttal from Naegele's own texts |
 | Lawson 2021, *ANZJOG* | 10.1111/ajo.13253 | review of factors |
-| ACOG Committee Opinion 700 (2017) full text | 10.1097/AOG.0000000000002046 | CRL accuracy sentence; Table 1 redating thresholds; ART dating |
-| ACOG Committee Opinion 579 (2013) full text | 10.1097/01.AOG.0000437385.88715.4a | reasons in full |
-| Spong 2013, *JAMA* | 10.1001/jama.2013.6235 | workgroup reasoning |
-| Mongelli, Wilcox, Gardosi 1996, *AJOG* | 10.1016/s0002-9378(96)70408-8 | source of the "4 % on the day" figure |
-| Khambalia et al. 2013, *IJGO* | 10.1016/j.ijgo.2013.05.007 | day-by-day distribution, spontaneous labour |
 | Gardosi, Vanner, Francis 1997, *BJOG* | 10.1111/j.1471-0528.1997.tb12022.x | misdating of post-term |
 | Hoffman et al. 2008, *Paediatr Perinat Epidemiol* | 10.1111/j.1365-3016.2008.00965.x | LMP vs CRL distributions |
 | Smith 2001, *Hum Reprod* | 10.1093/humrep/16.7.1497 | CRL-concordant time-to-event curve |
@@ -506,6 +499,6 @@ spread and the gradient and passes no verdict on any decision.
 | Lie, Wilcox, Skjaerven 2006, *Obstet Gynecol* | 10.1097/01.AOG.0000206797.52832.36 | heritability of timing |
 | Mogren et al. 1999, *Int J Epidemiol* | 10.1093/ije/28.2.253 | recurrence |
 | Bennett et al. 2004, *AJOG* | 10.1016/j.ajog.2003.09.065 | RCT, dating and post-term induction |
-| Condon et al. 2004, *PNAS* (PMC387359 exists; NCBI fetch failed in this pass — retry) | 10.1073/pnas.0401124101 | mouse SP-A experiment in full |
+| Condon et al. 2004, *PNAS* (PMC387359 exists) | 10.1073/pnas.0401124101 | mouse SP-A experiment in full |
 | Clifford 1954 (post-maturity signs) | not identified — cited by ROB ref. 1 | original description |
-| Robillard et al. 2021, Tables 1–3 (PMC7427839; retry) | 10.1080/14767058.2019.1670161 | post-maturity signs by week |
+| Robillard et al. 2021, Tables 1–3 (PMC7427839) | 10.1080/14767058.2019.1670161 | post-maturity signs by week |

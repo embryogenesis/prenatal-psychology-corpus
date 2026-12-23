@@ -17,7 +17,7 @@ ultrasound convention; **PF** = post-fertilisation (GA − 2 weeks, conversion
 mine where given); **min after birth** for the first hour. Every row states
 its convention.
 
-Written 2026-11-30 against gap 5 of
+Written against gap 5 of
 `a-beginning/docs/research/journey-fact-sheet-chapters-0-and-6-13.md` §4
 ("the fetal heart rate by week, and the mother's heart rate and breathing")
 and the "dominant rhythms" column of its §2. Notes 24 (labour), 27 (fetal
@@ -26,14 +26,14 @@ repeated; where this note adds to them it says so.
 
 Locators: JATS XML from Europe PMC or NCBI — section heading as printed plus
 `Fig. N` / `Table N`. Abstract-only items are marked "abstract". Full texts
-are kept outside the repository (`/private/tmp/claude-503/w/papers-rhythms/`).
+are kept outside the repository (`<sources>/prenatal/anatomie/primary-papers-2026-11-30/rhythms/`).
 
 ## 1. Sources read
 
 "Full" = JATS XML read section by section (body, tables, figure legends;
 supplements not opened). "Abstract" = Europe PMC record only; every figure
 from an abstract is marked `cited` below even when the paper is primary.
-Files obtained 2026-11-30 from NCBI efetch or Europe PMC `fullTextXML`,
+Files obtained from NCBI efetch or Europe PMC `fullTextXML`,
 except WOO92 (PDF from the University of Cape Town open repository,
 OpenUCT, via WebFetch; text extracted with pdftotext — a two-page-spread
 scan, so columns interleave; passages were read in place).
@@ -59,7 +59,7 @@ scan, so columns interleave; passages were read in place).
 | WOO92 | S. C. Woodward, *The transmission of music into the human uterus and the response to music of the human fetus and neonate*, PhD thesis, University of Cape Town, September 1992 | OpenUCT PDF (via WebFetch) | abstract, chapter 1 review, chapter 7 methods and results (pdf pp. 9, 27–32, 146–159) |
 | MOO22 | L. G. Moore, S. R. Wesolowski, R. A. Lorca, A. J. Murray, C. G. Julian, "Why is human uterine artery blood flow during pregnancy so high?", *Am J Physiol Regul Integr Comp Physiol* 323, R694 (2022), doi:10.1152/ajpregu.00167.2022 | NCBI XML, PMC9602899 — only the abstract served | abstract |
 
-Abstract only (Europe PMC records read 2026-11-30): GRE20 (Green et al.
+Abstract only (Europe PMC records): GRE20 (Green et al.
 2020, doi:10.1097/aog.0000000000003721); MEA16 (Meah et al. 2016,
 doi:10.1136/heartjnl-2015-308476); LIA00 (Liao et al. 2000,
 doi:10.1046/j.1469-0705.2000.00292.x); SAD89 (Sadovsky & Nicolaides 1989,
@@ -96,7 +96,7 @@ Gynecol* 7:239); PMID 18955756 (UA flow 5–10 weeks); an *EJOG* 1984 case
 report on fetal sucking; a 2026 MDPI cord-Doppler study.
 
 Not obtained although attempted: FIGO CTG consensus 2015 (Wiley, 403);
-the *EJOG* PDFs of Querleu 1988 and the 1978 and 1984 papers (403); the
+the *EJOG* PDFs of the 1978 and 1984 papers (403; Querleu 1988 is read in note 67); the
 fetal mouthing paper PMC7259622 (download truncated, then error 500).
 
 ## 2. Q1 — the child's heart rate from first beat to the first hour
@@ -396,8 +396,7 @@ Note 27 §5 (GER00) and note 21 §7 (PAR, external stethoscope) hold the
 Gainesville sheep work, the human 60 dB at 0.1 kHz (Gagnon via GER00) and
 the "70–90 dB" and "+5 dB, 60–75 dB" figures cited from Querleu and
 Richards. This section adds: the abstracts of Richards 1992, Gagnon 1992,
-Benzaquen 1990 and Querleu 1988 (Querleu's full text is behind a bot
-block), and one primary read in full — **Woodward's 1992 Cape Town PhD
+Benzaquen 1990 and Querleu 1988, and one primary read in full — **Woodward's 1992 Cape Town PhD
 thesis**, with its own hydrophone measurements in eight women.
 
 **Verdict.** Answered as far as anyone has measured, and **every human
@@ -405,8 +404,9 @@ intrauterine level is from labour** (hydrophone through the cervix,
 mostly after the membranes have broken); nothing from an intact
 pregnancy before term. Background: about **85–90 dB unweighted, almost
 all below 100 Hz, ≈ 65–66 dBA** (WOO92; Querleu 1981 as cited there);
-falls to ~60 dB at 100 Hz and < 40 dB above 200–500 Hz (GAG92,
-BEN90 abstracts). **The mother's heartbeat is not always audible**: in 8
+falls to ~60 dB at 100 Hz and < 40 dB above 200 Hz (GAG92 abstract);
+BEN90's results are 97.4 / 59.2 / 48.4 / 43.3 dB at 12.5 Hz / 100 Hz / 500 Hz / 1 kHz
+(note 78; BEN90 row below). **The mother's heartbeat is not always audible**: in 8
 of 10 women in labour no cardiovascular sound was heard; in two it was
 heard between contractions and vanished during them (BEN90 abstract);
 where heard, the level differs by ~10 dB during and between beats
@@ -424,7 +424,7 @@ voices (WOO92). **The mother's breathing: no measured level found.**
 | subjects differed mainly in "the presence and amplitude of cardiovascular and intestinal sounds", attributed to the hydrophone's nearness to major arteries | — | same | same | 8 | — | WOO92 pdf p. 157 | `measured` / `inferred` |
 | voices presented at ~60 dB (linear) at 1 m: highest emergence at ~200 Hz — mother's voice +25 dB above residual sound, external female +15 dB, male +15 dB; emergence mainly 200–500 Hz | dB | same | same | 8 | same | WOO92 pdf p. 157 | `measured` |
 | attenuation of external pure tones: ~10 dB at 400 Hz, rising from 400 to 1,000 Hz, ~35 dB average above 1 kHz | dB | same | same | 8 | tones presented at 80 dB at 1 m | WOO92 pdf p. 156 | `measured` |
-| no cardiovascular noise audible in 8 of 10; background mostly < 100 Hz at 60–85 dB; above 100 Hz < 60 dB, falling to 40 dB above 500 Hz; maternal cardiovascular sounds audible in 2 women during relaxation, gone during contractions; maternal bowel sounds and vocalisation "well above" the background | dB SPL | near term, in labour | women with indications for internal monitoring | 10 | miniaturised hydrophone, transcervical, at the fetal neck under ultrasound | BEN90 abstract | `cited` (abstract only) |
+| no cardiovascular noise audible in 8 of 10; the abstract's "mostly < 100 Hz at 60–85 dB … 40 dB above 500 Hz" differs from the results (8 women relaxed): mean 97.4 ± 1.8 dB at 12.5 Hz, 59.2 ± 2.5 at 100 Hz, 48.4 ± 1.3 at 500 Hz, 43.3 ± 0.4 at 1 kHz. Voice peaks 70–75 dB at 200–250 Hz, about 20 dB above the background (QUE88 24–25 dB; WOO92 25 dB). Analysed band 12.5 Hz–1 kHz only; n = 10, 6 under epidural, membranes ruptured; contractions vs relaxation: no significant difference. The heartbeat was audible in 2 of 10, only between contractions, which the authors read as falling uteroplacental flow. The "85 dB at 12.5 Hz" in the GAG92 row below is Gagnon's own figure, not BEN90's; maternal bowel sounds and vocalisation "well above" the background | dB SPL | near term, in labour | women with indications for internal monitoring | 10 | miniaturised hydrophone, transcervical, at the fetal neck under ultrasound | BEN90 pdf p. 3 (printed 486), read in full (note 78) | `measured` (labour, n = 10) |
 | baseline 85 dB at 12.5 Hz → 60 dB at 100 Hz → < 40 dB above 200 Hz; electronic artificial larynx on the abdomen raises intrauterine level to ~95 dB | dB SPL | near term, active labour | as above | 9 | same | GAG92 abstract | `cited` (abstract only) |
 | outside low tones (0.125 kHz) enhanced by 3.7 dB; attenuation rises with frequency to a maximum 10.0 dB at 4 kHz; mother's voice enhanced 5.2 dB; external male and female voices attenuated 2.1 and 3.2 dB | dB | in labour ("parturients") | — | 8 | intrauterine hydrophone, one-third-octave noise bands, voices | RIC92 abstract | `cited` (abstract only) |
 | basal noise 85 dB (linear) with peaks of 95 dB "simultaneously with maternal pulse"; external sound attenuated 30–40 dB (50–1,000 Hz), 60 dB at 3 kHz | dB | — | microphone in a rubber sleeve through the cervix | — | — | Walker et al. 1971 as cited in WOO92 pdf p. 147 | `cited` |
@@ -440,8 +440,8 @@ Notes on standing: Europe PMC lists RIC92 under *Obstetrics and
 Gynecology* with an *Am J Obstet Gynecol*-type DOI (10.1016/s0002-
 9378(12)91524-0) — journal not checked. A web search summary of
 QUE88's full text (heartbeat-linked noise peaking at 95 dB 300 ms after
-the maternal R wave; mother's voice emerging +24 dB) could not be checked
-and is not used.
+the maternal R wave; mother's voice emerging +24 dB) is read in note 67; the
+web summary is not used here.
 
 ## 9. Q8 — the first hour: heart, first breath, first cry, breathing rate
 
@@ -528,18 +528,18 @@ mother's 4 s; the newborn's 1.3 s) also runs in real time. Contractions
 sit at the edge (a ~70-s wave). Everything from swallowing to day and
 night needs the second clock.
 
-## 11. Corrections to earlier notes
+## 11. Bearing on other notes
 
-| note / place | earlier statement | what these papers say | verdict |
+| note / place | statement there | what these papers say | bearing |
 | --- | --- | --- | --- |
-| fact sheet §2 "dominant rhythms", §4 gap 5; note 29 §10 | fetal heart only 94 → 166 bpm to LMP day 56; nothing after | GA 6–10 chart (OUY20, n = 30,416): median 117 → 176 (GA 9) → 174 (GA 10); GA 10–14: 170 → 155 (LIA00 abstract); GA < 28 ~141 → term ~136 (PIL13) | **fill in**; only GA 14–20 stays empty |
+| fact sheet §2 "dominant rhythms", §4 gap 5; note 29 §10 | fetal heart only 94 → 166 bpm to LMP day 56; nothing after | GA 6–10 chart (OUY20, n = 30,416): median 117 → 176 (GA 9) → 174 (GA 10); GA 10–14: 170 → 155 (LIA00 abstract); GA < 28 ~141 → term ~136 (PIL13) | **values given**; only GA 14–20 is empty |
 | note 29 §10 (BRI94 abstract, "94 → 166 to day 56") | — | OUY20 at gestational day 56: median 162 (5th–95th 142.5–174) | **consistent** |
-| fact sheet §2 and §4 gap 5 | mother's heart rate and breathing: no values | HR ~79–82 → 87–91 bpm (LOE19; GRE20 abstract); breathing 15/min unchanged (GRE20 abstract) | **fill in** |
+| fact sheet §2 and §4 gap 5 | mother's heart rate and breathing: no values | HR ~79–82 → 87–91 bpm (LOE19; GRE20 abstract); breathing 15/min unchanged (GRE20 abstract) | **values given** |
 | common textbook figure (not in the notes, but likely in any script) | mother's heart rises 10–20 bpm | rise ~7.6 bpm (95 % CI 1.8–13.4) GA 10 → 40 (LOE19) | **use ~8 bpm** |
-| fact sheet §2 "labour, first stage … 60–90 s (cited)"; note 07 §2f "30–50 mmHg above … tone" | cited only | 68.6 ± 17.8 s, peak 40.4 ± 16.9 mmHg in 827 contractions (SEI75 abstract) | **duration and amplitude now cited from a primary abstract**; frequency still from secondary sources |
+| fact sheet §2 "labour, first stage … 60–90 s (cited)"; note 07 §2f "30–50 mmHg above … tone" | cited only | 68.6 ± 17.8 s, peak 40.4 ± 16.9 mmHg in 827 contractions (SEI75 abstract) | **duration and amplitude cited from a primary abstract**; frequency still from secondary sources |
 | fact sheet §2 "first hour: cry ~2 min" | cry ~2 min | first cry at a median 28 s (vaginal) (MAY22); the ~2 min of note 28 is when crying stops | **reword**: "first breath ~15 s, first cry ~30 s, crying stops ~2 min" |
 | MOMENTS `post.cord` "minutes"; fact sheet proposal "transfusion up to ~3 min" | minutes | palpable pulse stops at a median 68 s (WU24, n = 345); Doppler flow continues ~4–5 min in most (BOE15, n = 30); the two are unrelated (BOE15) | **split** "pulse felt" from "blood still moving"; both are measured, they measure different things |
-| sound layer strand 1 (decision 10: "the mother's heartbeat") | heartbeat as a dominant inner sound | in labour hydrophone recordings no cardiovascular sound was audible in 8 of 10 women (BEN90 abstract); in WOO92 the heartbeat modulates the level by ~10 dB and varies with hydrophone position | **qualify**: the heartbeat is one strand among bowel sounds and a low-frequency bed, and may be faint; no measurement exists outside labour |
+| sound layer strand 1 (decision 10: "the mother's heartbeat") | heartbeat as a dominant inner sound | in labour hydrophone recordings no cardiovascular sound was audible in 8 of 10 women (BEN90, full text, note 78 — the two audible cases lost the heartbeat during a contraction, which the authors read as falling uteroplacental flow; earlier human recordings with the microphone in the vagina, cervix or near the aorta sat in well-vascularised sites, p. 6, and may have given the "loud heartbeat" picture); in WOO92 the heartbeat modulates the level by ~10 dB and varies with hydrophone position | **qualify**: the heartbeat is one strand among bowel sounds and a low-frequency bed, and may be faint; no measurement exists outside labour |
 | note 21 §7 (PAR citing Richards "+5 dB, 60–75 dB") | cited | RIC92 abstract: mother's voice +5.2 dB, outside voices −2.1/−3.2 dB; level "60–75 dB" not in the abstract | **+5 dB confirmed (abstract)**; the 60–75 dB level stays unconfirmed |
 | note 27 §5a (Gagnon via GER00, 60 dB at 0.1 kHz) | cited | GAG92 abstract: 85 dB at 12.5 Hz, 60 dB at 100 Hz, < 40 dB above 200 Hz, labour, n = 9 | **confirmed (abstract)** |
 
@@ -562,7 +562,7 @@ night needs the second clock.
    mother's breathing in labour.
 7. **Any intrauterine sound measured outside labour** (all hydrophone
    data are in labour, mostly after rupture of the membranes); a level for
-   the mother's breathing; QUE88's full text.
+   the mother's breathing.
 8. **Breathing rate minute by minute in the first hour** (BLA18 has it
    for minutes 0–10 and at 60 min; full text not obtained).
 9. **Total blood volume and cardiac output by week from a primary
@@ -584,7 +584,7 @@ night needs the second clock.
   sound data are from women in labour, most after the membranes broke.
 - **Abstract-only figures** (GRE20, MEA16, LIA00, SAD89, DAW10, RIZ92,
   HUI92, CHA14, GOM08, KON01, BOE15, MOO94, IAM02, CHU17, PAT78, PAT80,
-  LEV05, NIJ82, SEI75, FAI88, FU97, BUH02, RIC92, GAG92, BEN90, QUE88,
+  LEV05, NIJ82, SEI75, FAI88, FU97, BUH02, RIC92, GAG92, QUE88,
   TVE16, BLA18, VAN12, SOH11): methods, exclusions and n per measurement
   not checked. PAT80's abstract text is corrupted in its first sentence.
 - **Second-hand only** (web search summaries; not used as values except
@@ -609,9 +609,7 @@ night needs the second clock.
 
 | pri | item | DOI | why |
 | --- | --- | --- | --- |
-| 1 | Querleu, Renard, Versyp, Paris-Delrue, Crèpin 1988, *Eur J Obstet Gynecol Reprod Biol* "Fetal hearing" (free PDF on ejog.org refused automated download, 403) | 10.1016/0028-2243(88)90030-5 | heartbeat-linked noise level and timing; mother's voice emergence |
 | 1 | Richards, Frentzen, Gerhardt, McCann, Abrams 1992 "Sound levels in the human uterus" | 10.1016/s0002-9378(12)91524-0 (as listed by Europe PMC) | voice levels, spectra |
-| 1 | Benzaquen, Gagnon, Hunse, Foreman 1990, *Am J Obstet Gynecol* | 10.1016/0002-9378(90)91180-k | spectra; when the mother's heart is audible |
 | 1 | Gagnon, Benzaquen, Hunse 1992, *Obstet Gynecol* (DOI not listed in Europe PMC) | — | baseline spectrum in labour |
 | 1 | Green et al. 2020, *Obstet Gynecol* (accepted manuscript may be on ORA Oxford) | 10.1097/aog.0000000000003721 | centile charts for HR and breathing by week |
 | 1 | Meah et al. 2016, *Heart* | 10.1136/heartjnl-2015-308476 | cardiac output by trimester |

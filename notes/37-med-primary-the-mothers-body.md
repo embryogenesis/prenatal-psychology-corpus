@@ -28,7 +28,7 @@ birth** for the first hour and after.
 to be read as a cause of anything in the child. Where a source draws such a
 link it is reported as the source's claim, with its standing, or left out.
 
-Written 2026-12-03 for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §1
+Written for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §1
 ("the mother: almost nothing") and §6. Not repeated here: uterine waves and
 sperm transport (note 25), placenta, membranes and cord (note 31), her heart
 rate, breathing, plasma volume and the contraction rhythms of pregnancy
@@ -40,7 +40,7 @@ to them it says so.
 Locators: JATS XML from Europe PMC or NCBI — section heading as printed
 plus `Fig. N` / `Table N`. Abstract-only items are marked "abstract". Full
 texts are kept outside the repository
-(`/private/tmp/claude-503/w/papers-37/`).
+(`<sources>/prenatal/anatomie/primary-papers-2026-12-03/note-37/`).
 
 ## What the journey needs from this note
 
@@ -62,7 +62,7 @@ texts are kept outside the repository
 
 "Full" = JATS XML read for the passages cited (abstract, methods, results,
 tables; supplements not opened). "Abstract" = Europe PMC record only; every
-figure from an abstract is `cited`. All obtained 2026-12-03.
+figure from an abstract is `cited`.
 
 | id | citation | obtained how | read how |
 | --- | --- | --- | --- |
@@ -135,13 +135,13 @@ body); Calguneri 1982 (PMC1000894, same); Sherman & Korenman 1975
 (PMC301805, same); IOM 2009 *Weight Gain During Pregnancy* chapter on
 components (NCBI Bookshelf answered with a browser check).
 
-Overlap with earlier notes: Flo 2010 uterine artery flow is new beside note
+Overlap with earlier notes: Flo 2010 uterine artery flow is additional to note
 32 §6 (whose figure is from another study); AMA23 pelvimetry (note 24 §4) and
 the MAR26 pelvic-floor MRI rows (note 24 §5) are cross-referenced, not
 repeated.
 
-Scope: cut short by the project owner on 2026-12-03 ("more detail than the
-journey needs"). Only material already read is written up; open questions
+Scope: reduced ("more detail than the
+journey needs"). Only material read is written up; open questions
 are one line each in §12.
 
 Table columns: finding | value, unit | age (convention) | setting, n |
@@ -290,7 +290,7 @@ The child's column is from `journey-fact-sheet-chapters-0-and-6-13.md`.
 | relaxin loosens her joints | laxity rises, but does not track relaxin | MAR03 (abstract) |
 | the pelvis is a fixed ring | squatting changes outlet diameters by several mm | MIC02 (abstract) |
 
-## 13. Corrections to earlier notes
+## 13. Bearing on other notes
 
 - Note 30: "ovulation on cycle day 14" is a dating convention; the measured
   mode in 28-day cycles is day 15 (SOU20). Its arithmetic stands.

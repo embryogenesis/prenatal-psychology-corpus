@@ -3,7 +3,7 @@
 # Eggs by age, the fertile years, and the chance of pregnancy by age — Wallace & Kelsey 2010, Eaton 1994, menarche (KiGGS, NHANES III, NSFG), menopause (SWAN, Schoenaker), Dunson, Wesselink, Rothman, Steiner, Magnus
 
 Written for chapter 0, "Before" (the egg's long wait on a line of years), of
-"A Beginning: Journey to Here". Status: first pass, read 2026-12-10.
+"A Beginning: Journey to Here". Status: first pass.
 
 Register: `morphological` (follicle counts in removed or autopsy ovaries),
 `modelled` (a curve fitted to those counts), `epidemiological` (cohorts, surveys,
@@ -35,8 +35,7 @@ repository; not to be committed).
 
 ## 1. Sources read
 
-"Full text" = the article body, tables and legends were read. Dates are the
-date read (2026-12-10).
+"Full text" = the article body, tables and legends were read.
 
 | id | citation | URL | what was read |
 | --- | --- | --- | --- |
@@ -449,7 +448,7 @@ abstract only). If a third column is wanted, STE alone can fill rows from 30 on.
 
 ## 12. Verification
 
-Figures and sources by how they were read (2026-12-10):
+Figures and sources by how they were read:
 
 - **30 sources listed.** Full text read (8): WK (with the Figure 4 image),
   EAT, MAR (Abstract, Methods, Tables 1–2), SCH (Methods, Results, Tables),

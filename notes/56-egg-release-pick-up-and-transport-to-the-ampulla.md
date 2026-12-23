@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 
-# Egg release, pick-up by the fringes, and the way into the wide part (hamster, mouse, women): what the corpus held and what a short web pass added
+# Egg release, pick-up by the fringes, and the way into the wide part (hamster, mouse, women): what the corpus holds and what a short web pass found
 
 Register: `physiological` for movement, speed, mechanism; `morphological` for shape.
 Warrants: `measured` (in the paper read), `cited` (the paper repeats another source),
@@ -8,10 +8,10 @@ Warrants: `measured` (in the paper read), `cited` (the paper repeats another sou
 title: not usable as a figure). Settings: **[HV]** woman in vivo, **[A:species]** animal,
 in vitro or in vivo said.
 
-Written 2026-12-10 for chapter 3 ("The egg"), because the pick-up and the way through the
-funnel had, in the corpus, only one case in a woman (GOR98, abstract) and one timed mouse
-passage (HIN25, note 22). This note adds the hamster work on how the fringes take up the
-cloud, and says what could not be reached. Where the corpus already held a figure it is
+Written for chapter 3 ("The egg"), because the pick-up and the way through the
+funnel have, in the corpus, only one case in a woman (GOR98, abstract) and one timed mouse
+passage (HIN25, note 22). This note gives the hamster work on how the fringes take up the
+cloud, and says what could not be reached. Where the corpus already holds a figure it is
 pointed to, not copied again.
 
 ## 1. Sources read
@@ -45,7 +45,7 @@ human ciliary beat figures already in the corpus are in note 29 (NEV25, LYO02).
 | time for the funnel to take the cloud up in a woman | not found | woman | — | none | — | — |
 | time from the fringe to the wide part in a woman | not found (one textbook's 25 minutes is unsupported: note 12 §3 row 8) | woman | — | none | — | — |
 
-What already stood in the corpus and is used by the scene with this note: pick-up seen once in a woman (GOR98, note 39 §0 item 5, abstract only); rupture "not explosive", the egg and cloud "slowly extruded onto the surface" (LAR, note 12 §2.7); fringes "sweep rhythmically over its surface" (CAR, note 12 §2.7); a mouse egg drawn into the opening "within a short period varying from a few to a dozen sec" and carried from fringe to the lower wide part in 139 s (34 to 222), by the cilia (HIN25, note 22 §2c); the mouse loop of 7.0–18.4 µm/s and the gate in the wide part (WL21, note 22 §2a); unfertilised eggs recovered from women stay about 72 h in the wide part, reaching the uterus about 80 h after ovulation (CRO78, note 29, abstract only); the fertilisable life of an egg, 12–24 h in the textbooks (note 12 §2.8).
+What already stands in the corpus and is used by the scene with this note: pick-up seen once in a woman (GOR98, note 39 §0 item 5, abstract only); rupture "not explosive", the egg and cloud "slowly extruded onto the surface" (LAR, note 12 §2.7); fringes "sweep rhythmically over its surface" (CAR, note 12 §2.7); a mouse egg drawn into the opening "within a short period varying from a few to a dozen sec" and carried from fringe to the lower wide part in 139 s (34 to 222), by the cilia (HIN25, note 22 §2c); the mouse loop of 7.0–18.4 µm/s and the gate in the wide part (WL21, note 22 §2a); unfertilised eggs recovered from women stay about 72 h in the wide part, reaching the uterus about 80 h after ovulation (CRO78, note 29, abstract only); the fertilisable life of an egg, 12–24 h in the textbooks (note 12 §2.8).
 
 ## 3. Verdict
 

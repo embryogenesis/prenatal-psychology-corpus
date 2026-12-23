@@ -2,7 +2,7 @@
 
 # OCR-recovered sources: Janus (ed.) *Erscheinungsweisen*, Harms, Auhagen-Stephanos, two Renggli articles
 
-Written 2026-11-29. Reading depth is stated per source; nothing here claims a
+Reading depth is stated per source; nothing here claims a
 full read where the table says "sampled". Page locators are OCR-file pages
 (1 + form feeds); for H1, K1 and A1 printed page = file page − 2.
 
@@ -30,7 +30,7 @@ from J1–J3 was checked there with `flatgrep.py`.
 ## Not read / failed
 
 - Janus volume: **not read in full.** About 730 kB (347 file pages) is too
-  large to read verbatim in this pass; every chapter was opened at its first
+  large to read verbatim; every chapter was opened at its first
   page and scanned by keyword. The chapters on LSD (Bolle, Scheffler), hypnosis
   (Dowling, second half), primal therapy (Bieback), holotropic breathing
   (Sahlberg), the art/poetry chapters (Reiter, Lampart, Huber), Damm, Hollweg,
@@ -998,7 +998,7 @@ Trautmann-Voigt, Greil, Hausch, Geißler, Lange, Merkel, Beckedorf, Wagenknecht
 only as titles), so "all chapters on prenatal and birth experience" is only
 covered for the six named.
 
-### Castellino through Bücher (what is new against notes 01, 08)
+### Castellino through Bücher (what it adds to notes 01, 08)
 
 - Orientation to health: below trauma lies "die innewohnende Gesundheit, der
   »Blaupause« oder »Original Matrix«" (p.77, after Sills 2001); the aim is that
@@ -1485,20 +1485,18 @@ given above with locator; they are repeated by reference unless one is added.
 - **OCR.** Quotation marks in the Janus volume are mangled (`¿`, `'`); quotes above have
   been checked against flat text; check "ß"/"ss" before reuse.
 
-## Leads (sources cited there that we do not hold)
+## Leads (sources cited in J1–K1)
 
-- Chamberlain 1980, 1982 on hypnotic birth memory (Dowling, J2 p.32).
-- Veldman, Haptonomie (J1 p.28 notes); Terruwe; Bastiaans.
-- Hidas and Raffai, *Nabelschnur der Seele* (2006); Raffai 2015 (A1 p.85–86), the claim of
-  preterm birth falling from 10 % to zero.
-- Quagliata 2006 (A1 p.35).
-- Verdult 2014 and Terry 2004, 2014 on IVF children (A1 p.74–76); Terry 2005, 2009 on
-  Babykörpersprache (K1 p.57–58); Larimore and Farrant 1995 (K1 p.57); Emerson 2004b.
-- Golombok 1998, 2001 and Berger 1997 on IVF children (A1 p.77): the measured studies to
-  fetch before any entry on `con.assisted`.
-- Soet et al. 2003, Davies et al. 2008 (K1 p.211): traumatic birth prevalence.
-- Korte and Siegmund 2004 (K1 p.101): cord blood catecholamines and caesarean.
-- Renggli 2013, *Das goldene Tor zum Leben* (the source of the cases in R13).
-- Frank Lake's LSD work (K1 p.134), with the claim that patients learned of abortion
-  attempts from their parents; not held.
-- Castellino and White 2013 (the seven principles; K1 p.79).
+Held items carry their note or directory; the rest are not held.
+
+- Chamberlain 1980, 1982 on hypnotic birth memory (Dowling, J2 p.32): not held (his IJPPPM papers PP_04_3-4, PP_05_4, PP_12_4 and *Windows to the Womb*, note 68, are held).
+- Veldman, Haptonomie (J1 p.28 notes): not held as cited; his IJPPPM papers PP_04_1-2 and PP_06_1 are held. Terruwe and Bastiaans are not held.
+- Hidas and Raffai, *Nabelschnur der Seele* (2006): not held; the English *Prenatal Bonding Analysis: The Invisible Umbilical Cord* (2022) is held (note 06). Raffai 2015 (A1 p.85–86), the claim of preterm birth falling from 10 % to zero: not held.
+- Quagliata 2006 (A1 p.35): not held.
+- Verdult 2014 and Terry 2004, 2014 on IVF children (A1 p.74–76); Terry 2005, 2009 on Babykörpersprache (K1 p.57–58); Larimore and Farrant 1995 (K1 p.57); Emerson 2004b: not held.
+- Golombok 1998, 2001 and Berger 1997 on IVF children (A1 p.77): the measured studies to fetch before any entry on `con.assisted`; not held.
+- Soet et al. 2003, Davies et al. 2008 (K1 p.211): traumatic birth prevalence; not held.
+- Korte and Siegmund 2004 (K1 p.101): cord blood catecholamines and caesarean; not held.
+- Renggli 2013, *Das goldene Tor zum Leben* (the source of the cases in R13): the book is not held; his 2015 lecture "Das goldene Tor zum Leben" is held (`renggli/`).
+- Frank Lake's LSD work (K1 p.134), with the claim that patients learned of abortion attempts from their parents: the LSD papers are not held; Lake's *Tight Corners* is held (LAK81, note 76).
+- Castellino and White 2013 (the seven principles; K1 p.79): the Kate White interview "The Principles" (JPPPH 27-3, 2013) is held (`castellino/`; note 08).

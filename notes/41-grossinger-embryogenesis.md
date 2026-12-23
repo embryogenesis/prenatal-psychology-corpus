@@ -5,7 +5,7 @@
 Source id **G2** (note 03 holds the other Grossinger title, *Embryos,
 Galaxies, and Sentient Beings*, 2003, as **G1**; the two are different books
 — G2 is the one with the fertilisation, gastrulation, organ and birth
-chapters that note 03 "Leads" listed as not held). Locators: `G2 p. <printed>
+chapters). Locators: `G2 p. <printed>
 / PDF <n>`; PDF page = 1 + number of form feeds before the passage in the
 extracted file.
 
@@ -49,7 +49,7 @@ cortisol, a fetus "heard crying") they are listed under Cautions, not used.
 
 | id | author, title, year | file | size | read how |
 | --- | --- | --- | --- | --- |
-| G2 | Richard Grossinger, *Embryogenesis: Species, Gender, and Identity*, illustrated by Phoebe Gloeckner and Jillian O'Malley; North Atlantic Books, Berkeley 2000; ISBN 9781556432491. Internet Archive scan (library discard copy; a discard stamp on the cover) with an OCR text layer | `womb/grossinger-embryogenesis-2000.txt` (extracted 2026-12-04 with `pdftotext -layout`); flat copy `womb/grossinger-embryogenesis-2000.flat.txt` | PDF 980 pp., 47.6 MB; 2,527 kB extracted, 2,204 kB flat | see the table below |
+| G2 | Richard Grossinger, *Embryogenesis: Species, Gender, and Identity*, illustrated by Phoebe Gloeckner and Jillian O'Malley; North Atlantic Books, Berkeley 2000; ISBN 9781556432491. Internet Archive scan (library discard copy; a discard stamp on the cover) with an OCR text layer | `womb/grossinger-embryogenesis-2000.txt` (extracted with `pdftotext -layout`); flat copy `womb/grossinger-embryogenesis-2000.flat.txt` | PDF 980 pp., 47.6 MB; 2,527 kB extracted, 2,204 kB flat | see the table below |
 
 How each chapter was read (printed pages; PDF offset in §0):
 
@@ -1003,7 +1003,7 @@ pregnancies); the stress part is handled in `fact.band.stress`.
   embryo's and mother's bodies across which metabolites can be exchanged.
   These extraembryonic organs … will be relinquished at birth and play no
   role in adult existence" (p. 184 / PDF 212). `morphological`, `claimed`.
-  Consistent with the project's periphery (`DECISIONS.md` 2026-11-30).
+  Consistent with the project's periphery (`DECISIONS.md`).
 - The allantois: in humans its endoderm "does not even reach the placenta",
   but its blood system becomes part of the placenta (p. 185 / PDF 213); a
   "sickle-shaped allantoic bud" grows from the yolk sac into the stalk; the
@@ -1280,10 +1280,6 @@ Works he cites that the library lacks and that would carry a chapter:
 - **Stanley Keleman, *Emotional Anatomy*** (Center Press, 1985) — the somatic
   reading of the embryo as tube, pouches and diaphragms (pp. 189, 469–470,
   490); for the biodynamic layer of chapters 8 and 10.
-- **John E. Upledger, *A Brain Is Born*** (1996) — the source of the birth
-  narration (p. 594). **Held but not extracted**:
-  `<sources>/cranio/John Upledger - A brain is born.pdf`. Extract it
-  before using §13's Upledger lines further.
 - **David Chamberlain, *Consciousness at Birth*** (1983) / *The Mind of Your
   Newborn Baby* (1998) — behind §12's movement list and §14's newborn-crying
   claim. Three IJPPPM papers by Chamberlain are held (`ijpppm/`); the books
@@ -1296,8 +1292,6 @@ Works he cites that the library lacks and that would carry a chapter:
   "before birth, creeping, crawling, and standing", p. 531).
 - **Peter Redgrove, *The Black Goddess and the Unseen Real*** (1987) — the
   placenta as sibling (p. 598); for the periphery's readings.
-- **Frédérick Leboyer, *Birth Without Violence*** (1976) — quoted at third
-  hand; note 28 has the Leboyer trial (Nelson 1980), not the book.
 - **Emil Witschi, *Development of Vertebrates*** (1956) — plate C1 and fig.
   20J (germ cells in a 32-somite embryo); a picture source.
 - **A second copy of G2** to recover printed pp. 134–135 (human

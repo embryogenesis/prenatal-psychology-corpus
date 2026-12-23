@@ -3,9 +3,8 @@
 # Moments — seed list
 
 Shared ids for the developmental moments the reading notes map onto. This is a
-**seed**, written before the reading; the notes may propose additions, splits
-and renames. Times were first conventional textbook values measured from
-fertilisation; since the revision of 2026-11-30 each time **names its own
+**seed**; the notes may propose additions, splits
+and renames. Each time **names its own
 convention**, and none was converted silently: **PF** = days or weeks after
 fertilisation; **PO** = days after ovulation; **GA** = weeks from the first
 day of the last period (obstetrics, ultrasound); **hpi** = hours after sperm
@@ -63,7 +62,7 @@ named in each cell.
 | `post.first-look` | the newborn's first look at the mother's face | median 15.5 min (24 of 28; note 28 §5c) |
 | `post.separation` | separation, incubator, the first days | hours–days |
 
-## Proposed by the reading notes (2026-11-29) — not yet merged into the table
+## Proposed by the reading notes — not yet merged into the table
 
 | id | moment | proposed in |
 | --- | --- | --- |
@@ -78,15 +77,15 @@ named in each cell.
 | `post.crying` | the crying baby held on a parent's body | 02 |
 | `evo.carrying` | carrying and body contact as the human norm (frame, not a moment) | 02 |
 
-`post.placenta` (proposed in 03, "the end of the peripheral body") was merged
-into the seed table on 2026-11-30, with measured times from corpus note 31
-§8; `DECISIONS.md` of that day makes it a moment of the child's.
+`post.placenta` (proposed in 03, "the end of the peripheral body") is in
+the seed table, with measured times from corpus note 31
+§8; `DECISIONS.md` makes it a moment of the child's.
 
 Overlays rather than points: `ignition.conception`, `ignition.heart`,
 `ignition.birth` (Sills); Castellino's triad conception–implantation–discovery
 and its replay in birth; Grof's four matrices, entered below as phases.
 
-## The egg cells form in the fetus — entered 2026-11-29 as a highlighted moment
+## The egg cells form in the fetus — a highlighted moment
 
 `fet.egg-cells` — **three generations in one body.** A daughter in the womb
 forms, during her own fetal months, every egg cell she will ever have. A
@@ -99,7 +98,7 @@ where it happens on the timeline, and the two point at each other.
 
 | step | when (age from fertilisation) | source |
 | --- | --- | --- |
-| the first germ cells can be recognised in the wall of the yolk sac, outside the embryo proper | before week 4 (the week was not read from the text; to verify — still unverified 2026-11-30, `mined-corpus-records.md` §1.1) | Larsen 6e, ch. 1 |
+| the first germ cells can be recognised in the wall of the yolk sac, outside the embryo proper | before week 4 (the week was not read from the text; unverified, `mined-corpus-records.md` §1.1) | Larsen 6e, ch. 1 |
 | they travel by their own movement along the gut and its mesentery to the back wall of the body, either side of the midline | "Between 4 and 6 weeks" | Larsen 6e, ch. 1 |
 | in a female they multiply: "from only a few thousand to nearly 7 million" | "from the second through the fifth month" | Carlson, ch. 1 |
 | they begin the first division of meiosis and stop in it; each is wrapped by a single layer of cells (a primordial follicle) | from "12 weeks"; all by "5 months" | Larsen 6e, ch. 1 |
@@ -162,7 +161,7 @@ Cautions:
 In the seed table this sits between `fet.transition` and `fet.movement`
 (weeks 4–20 as a band, densest at months 2–5).
 
-## Grof's basic perinatal matrices — phases, entered 2026-11-29
+## Grof's basic perinatal matrices — phases
 
 Four phase bands laid over the seed moments, not points on the line. Source
 and all quotations: `../notes/05-birth-janov-grof-winnicott.md`, where each

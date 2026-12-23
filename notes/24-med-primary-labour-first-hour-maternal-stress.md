@@ -16,8 +16,8 @@ in the second stage) · 4 Ami & Maran 2023 (birth simulation) · 5 Maran &
 Ami 2026 (maternal pelvis and perineum on MRI) · 6 what the three Ami/
 Maran papers add to Ami 2019 and the cardinal-movement question · 7
 Widström 2019 (nine stages of the first hour) · 8 Buss 2010 · 9 DiPietro
-2012 · 10 how to speak of maternal stress (proposal) · 11 corrections to
-earlier notes · 12 populations, consent, ethics · 13 still unanswered ·
+2012 · 10 how to speak of maternal stress (proposal) · 11 bearing on
+other notes · 12 populations, consent, ethics · 13 still unanswered ·
 14 cautions.
 
 Locators: all seven papers are PubMed Central JATS XML, cited by section
@@ -27,18 +27,17 @@ tables were read as the JATS rows. Figures exist in the XML only as
 captions — the images were not seen; anything read only off a figure is
 absent from this note. Supplementary files were not held.
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
+## Further findings from notes 22–28
 
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
+Details and locators are in the note named.
 
-- Widström 2011 is now read (note 28) and supplies the timings this note
-  could not: first look at the mother at a median of 15.5 min; crawling
+- Widström 2011 is read (note 28) and supplies the timings that WID
+  (§7) lacks: first look at the mother at a median of 15.5 min; crawling
   36; familiarisation 43; suckling 62 (15 of 28 babies); sleeping 70.
-  "About an hour and a half" for sleep and "20 minutes or more" of
-  familiarisation are superseded.
-- Righard & Alade 1990 is read (note 28): not randomised; "interruption
-  disturbs the sequence" should read "was associated with".
+  WID's "about an hour and a half" for sleep and "20 minutes or more" of
+  familiarisation give way to these medians.
+- Righard & Alade 1990 is read (note 28): not randomised; the interruption
+  effect is an association (WID: "disturbs the sequence").
 - Bamberg 2012 is read (note 28): one birth, extension under the pubis
   filmed, no measurements. The verdict here stands: no measured sequence
   of the cardinal movements.
@@ -904,16 +903,16 @@ mother's mood; the word "toxic". If the cord band (SAFETY §4) shows the
 mother's state at all, show it as two-way traffic and as variable, not
 as a dose.
 
-## 11. Corrections to earlier notes
+## 11. Bearing on other notes
 
 1. **07 §2f `birth.stage1`** ("mean 12 h nullipara, 7 h multipara",
    MOO; "modern labour curves (Zhang et al. 2010) are slower in early
-   labour — not read"). Now read. ZHA gives no mean first-stage duration
+   labour — not read"). ZHA gives no mean first-stage duration
    from onset; it gives cumulative time **from admission** in nulliparas:
    median 8.4 h (95th 20.0 h) from 2–2.5 cm to 10 cm, 5.3 h (16.4 h) from
    4–4.5 cm (Table 3). Active phase from ~6 cm, not 4 cm (§Discussion);
    4→5 cm may take > 6 h (95th 6.4–7.3 h) in all parities (Table 2).
-   Replace "contested as a norm" by these numbers, with the caveat that
+   These numbers replace "contested as a norm", with the caveat that
    84 % of nulliparas had epidurals and 47 % oxytocin (Table 1).
 2. **07 §2f `birth.stage2`** ("mean 50 min nullipara, 20 min multipara",
    MOO). ZHA medians: nullipara 1.1 h with epidural (95th 3.6 h), 0.6 h
@@ -927,10 +926,9 @@ as a dose.
 4. **07 §2f `birth.stage2` cardinal movements** (`inferred`). Unchanged:
    no paper in notes 21 or 24 measures them as a sequence. Partial data:
    descent and angle of progression at two time points, occiput position
-   at three levels, one dynamic image of extension (§6d). Add MAR26 Table
-   3 as the only per-case rotation record (6 LOA, 1 OP → OA).
-5. **07 §2f `birth.stage2` skull moulding** (already updated from note
-   21). AMI22 adds CSF shift to the posterior fossa (qualitative, n = 7).
+   at three levels, one dynamic image of extension (§6d). MAR26 Table
+   3 is the only per-case rotation record (6 LOA, 1 OP → OA).
+5. **07 §2f `birth.stage2` skull moulding** (see note 21). AMI22 adds CSF shift to the posterior fossa (qualitative, n = 7).
    No numbers change.
 6. **Note 21 §2 setting** "Clermont-Ferrand". The scans were done at
    Hôpital Privé de l'Essonne, Evry (AMI22 §Research Protocol);
@@ -938,31 +936,30 @@ as a dose.
    scanner.
 7. **Note 21 §2a/§2b patient 4 "tertipara"** (from Ami 2019 §Results II).
    MAR26 Table 2 lists patient 4 with parity 2 and patient 6 with parity
-   3. Mark patient 4's parity as contested between the two papers.
+   3. Patient 4's parity is contested between the two papers.
 8. **Note 21 §2a "pre-labour MRI 36–39 weeks"**: MAR26 says within ~2 h
    before labour onset (Methods) or within 12 h of delivery in 5 of 7,
-   5 and 16 days in the others (Results). Mark contested.
+   5 and 16 days in the others (Results). The timing is contested.
 9. **Note 21 §2f** "The paper declares 'no competing interests exist'".
-   Add: AMA23 discloses that Ami is the PREDIBIRTH inventor and holds
+   AMA23 discloses that Ami is the PREDIBIRTH inventor and holds
    stock in Babyprogress; the reconstructions in Ami 2019 used
    Predibirth.
 10. **Note 21 §2f** "The shapes are therefore those of a head between
-    pushes at mid-pelvis, not at crowning" — confirmed and extended:
-    MAR26's intrapartum scans were a median 32.5 min (14–57) before
+    pushes at mid-pelvis, not at crowning" — MAR26's intrapartum scans were a median 32.5 min (14–57) before
     birth.
 11. **Note 07 `birth.emergence` / `post.cord`**: WID recommends cord
     clamping > 180 s (`cited` refs 55–58); consistent with note 07's
     placental-transfusion figures; no new measurement.
 12. **07 §Open questions item 14** ("Labour norms ... Zhang 2010 not
-    read; cardinal movements from no source read"). First half closed by
-    §2; second half still open (§6d, §13).
+    read; cardinal movements from no source read"). First half answered by
+    §2; second half open (§6d, §13).
 13. **02 (Renggli R-K2 p. 21) "self-attach to the breast within ¾ hour
     (Righard)"**. WID does not confirm a 45-min figure: it gives eye
     contact "around half an hour", familiarisation "20 minutes or more",
     sleep "about an hour and a half after birth", and no suckling onset
     time. Righard & Alade 1990 (WID ref. 13) is cited only for
     interruption effects and latch. Keep ¾ hour as Renggli's figure,
-    `reported`, until Righard & Alade or Widström 2011 is read.
+    `reported`; Righard & Alade 1990 and Widström 2011 are read in note 28.
 14. **04 `post.self-attachment`** (crawl and latch "completing the birth
     sequence within the 'golden hour'"). WID's sequence ends in sleep at
     ~90 min, i.e. beyond one hour; and WID's scope is healthy, unmedicated
@@ -1007,24 +1004,28 @@ Ethics points for the piece (`inferred`):
 
 - **The cardinal movements as measured sequence**: no paper in notes
   21/24 has continuous kinematics (descent, flexion, rotation angle,
-  extension, restitution) over time. Candidates cited but not held:
+  extension, restitution) over time. Candidates cited:
   Bamberg et al. 2012 (*Am J Obstet Gynecol* 206:505.e1, real-time open
-  MRI of a birth; MAR26 ref. 6, AMI22 ref. 10); Güttler et al. 2012
+  MRI of a birth; MAR26 ref. 6, AMI22 ref. 10) is read (note 28); the
+  companion Bamberg et al. 2016/2017 is held as *J Perinat Med* 45:305–308
+  (note 78) and is the same single birth, adding only three head diameters
+  at three stills, so the gap stays open. Not held: Güttler et al. 2012
   (*Eur Radiol* 22:2020; AMI22 ref. 11); intrapartum transperineal
   ultrasound series (Dietz & Lanzarone 2005, MAR26 ref. 8; head
   rotation by ultrasound not cited here). Borell & Fernström 1967 (*The
   mechanism of labour*, MAR26 ref. 12) — the classic radiographic
   series.
 - Per-stage onset and duration of the nine newborn stages, with n:
-  Widström 2011 (WID ref. 17) and Cadwell, Brimdyr & Phillips 2018 (WID
-  ref. 30). Not held.
-- Stage timings after caesarean and after labour medication (Brimdyr
-  2015, WID ref. 29, *Birth* 42:319 — fentanyl/oxytocin and suckling).
+  Widström 2011 (WID ref. 17; note 28) and Cadwell, Brimdyr & Phillips
+  2018 (WID ref. 30; note 71) are held; WID itself gives three sentences.
+- Stage timings after caesarean and after labour medication: Brimdyr
+  2015 (WID ref. 29, *Birth* 42:319 — fentanyl/oxytocin and suckling) is
+  held, note 71.
 - Righard & Alade 1990 (*Lancet* 336:1105) — the source of the
-  lineage's self-attachment film and the "¾ hour".
+  lineage's self-attachment film and the "¾ hour"; held, note 28.
 - Levator hiatus dimensions and perineal thickness in labour: not in
   MAR26; Maran et al. 2018 (*Surg Radiol Anat* 40:371, MAR26 ref. 17) on
-  the urogenital sinus may have them. Not held.
+  the urogenital sinus is held, note 71.
 - ZHA's definition of "normal neonatal outcome" (Fig 1, image) and the
   first stage from onset rather than admission (Zhang et al. 2010, *Obstet
   Gynecol* 115:705, ZHA ref. 18, "natural history of the normal 1st stage").

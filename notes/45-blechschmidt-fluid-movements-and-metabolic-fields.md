@@ -3,10 +3,10 @@
 # Blechschmidt's growth movements, "fluid" flows and metabolic fields — what he describes, where, in which direction, at which stage (an arrow table for the drawings)
 
 Written for the owner's request for an experimental arrow layer on the stage drawings of *A Beginning*
-(c6, c7, c8, c10). Reading pass, 2026-12-05. Register: `biokinetic` throughout (his own term for his
+(c6, c7, c8, c10). Register: `biokinetic` throughout (his own term for his
 reading), warrant `claimed` (his interpretation; no independent test held). Registers and warrants as in
 `README.md` and note 03. Nothing here is a measurement. Every quotation is the English as printed in the
-translation; German originals are not held. Quotations are cut at two sentences.
+translation (B1–B3 are held in English; the bilingual 1963 plate volume is note 79). Quotations are cut at two sentences.
 
 ## Locators used (read this first)
 
@@ -476,7 +476,7 @@ Age: 7 mm tongue (B1 L593); lips and oral cavity before 30 mm; teeth ~30 mm (B1 
 Confidence codes: **E** = he shows this in a figure of this stage and this view (figure number given);
 **W** = he describes it in words for this stage, no arrow in a figure of that stage; **T** = transferred from a
 neighbouring stage or view (ours). "Most" of his arrow figures are sections; whole-body drawings (side views
-from the reconstructions) carry few arrows in B1/B2 and none in the plates.
+from the reconstructions) carry few arrows in B1/B2 and none in the plates. For the 1963 plate volume (BLE63) "none in the plates" was confirmed by viewing: numbered leaders only, no arrows (note 79).
 
 **c6 — cleavage and blastocyst, section, days 1–5 (4–6 arrows; the thinnest sheet)**
 - A01 intracellular circuit — E (B2 Fig. 1-1; B3 Fig. 2.2), one-cell ovum.
@@ -560,7 +560,7 @@ shapes** by comparing neighbouring stages: "These forces can be measured by phys
 from the change in shape when certain physiologically well-known data are taken in consideration." (B1 L137). No
 tissue force, flow rate or pressure is reported as a measured number in the passages read. B2's preface adds that
 "All the arrows are valid only if related to a datum point" (B2 L154) — i.e. they are relative statements. The
-extracts hold the legends but not the figures (not viewed), so the geometry of an arrow in the printed figure may
+extracts of B1–B3 hold the legends but not the figures (not viewed). The 1963 plate volume (BLE63) was viewed: its 47 legend pages (plates 1–2 survey + 45 key pages) carry numbered leaders only, no arrows, and its text has no force or metabolic-field vocabulary (BLE63 pdf p. 21–113; note 79). So the geometry of an arrow in the printed figure may
 differ from what the words allow; **anyone placing an arrow should check the printed figure**.
 
 **What present-day embryology accepts, in some form** (locators: Larsen 6e extract `library/extracted/anat/larsen-human-embryology-6e-2021.txt`; Carlson extract `carlson-human-embryology-developmental-biology.txt`):

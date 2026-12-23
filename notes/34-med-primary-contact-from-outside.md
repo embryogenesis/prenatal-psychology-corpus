@@ -20,8 +20,7 @@ post-fertilisation (GA − 2 weeks, conversion mine where given); **"wk, n.d."**
 = the paper says "weeks of gestation" without defining the start; **h / d
 after birth** for newborn tests. Every row states its convention.
 
-Written 2026-11-30 for decision "2026-11-30 — after the outside review",
-point 5, in `a-beginning/docs/DECISIONS.md` ("not a drum" but "not
+Written for the decision "after the outside review", point 5, in `a-beginning/docs/DECISIONS.md` ("not a drum" but "not
 isolated from its environment"; contact from outside shown as part of the
 journey; the sound layer leads with what reaches the child). Not repeated
 here: sound levels and attenuation (note 27 §5, note 32 §8 — only cross-
@@ -33,13 +32,13 @@ capacity table (note 06). Where this note adds to them it says so.
 Locators: JATS XML from Europe PMC or NCBI — section heading as printed
 plus `Fig. N` / `Table N`. Abstract-only items are marked "abstract". Full
 texts are kept outside the repository
-(`/private/tmp/claude-503/w/papers-outside-contact/`).
+(`<sources>/prenatal/anatomie/primary-papers-2026-11-30/outside-contact/`).
 
 ## 1. Sources read
 
 "Full" = JATS XML read section by section (body, tables, figure captions;
 supplements not opened). "Abstract" = Europe PMC record only; every figure
-from an abstract is marked `cited`. All obtained 2026-11-30.
+from an abstract is marked `cited`.
 
 | id | citation | obtained how | read how |
 | --- | --- | --- | --- |
@@ -493,11 +492,11 @@ outside" — measured; "the child **perceives contact with particular
 people**" — the lineage's claim, partly contradicted for the father's
 voice in newborns, untested for touch by whom.
 
-## 14. Corrections to earlier notes
+## 14. Bearing on other notes
 
-| note / place | earlier statement | what these papers say | verdict |
+| note / place | statement there | what these papers say | bearing |
 | --- | --- | --- | --- |
-| DECISIONS 2026-11-30 point 5 | "the child *perceives contact* with particular people is a claim … until corpus note 34 has looked at the evidence" | responses to touch (21–33 wk, one lab) and to voices (≥ 30–32 wk) are measured; discrimination of the person: mother vs stranger voice inconsistent; father's voice not preferred by newborns; touch by person: abstract only | **keep as a claim**; state the measured part as "responds to" |
+| DECISIONS, "after the outside review", point 5 | "the child *perceives contact* with particular people is a claim … until corpus note 34 has looked at the evidence" | responses to touch (21–33 wk, one lab) and to voices (≥ 30–32 wk) are measured; discrimination of the person: mother vs stranger voice inconsistent; father's voice not preferred by newborns; touch by person: abstract only | **keep as a claim**; state the measured part as "responds to" |
 | note 06, capacity table (HB-46): "The fetus reacts to recurrent maternal speech at 33 weeks" / "begins to respond to maternal speech … at 32 weeks (Kisilevsky and Hains 2011)" | as cited | KIH11 used a **recording** at 95 dB A, 46 % responders at 32–34 wk, and was publicly criticised (DeCasper et al. 2011); the live-voice study (VOE13) is at 36 wk | **qualify**: "a heart-rate response to a recording of the mother's voice in about half of fetuses at 32–34 wk" |
 | note 06, HW: "Eine besondere Vorliebe ungeborener Kinder gilt der Stimme der Mutter" | `reported` | newborn preference measured; fetal preference not shown | **mark `claimed` for the unborn** |
 | note 06 capacity table, vision: "nachweislich light response from the 26th week (HW)" | measured (26 weeks) | RON25 lens movements to light at 26 wk (small n) agree; DON20 at 33–36 wk | **consistent**; cite RON25 |

@@ -2,16 +2,16 @@
 
 # Ray Castellino, "Mother Earth, Father Sky" — every version found, the exercise collated, and a draft for the journey
 
-Search report, 2026-12-04. Local layer: `library/extracted/doku/` and `library/extracted/castellino/`
+Search report. Local layer: `library/extracted/doku/` and `library/extracted/castellino/`
 (the files named in note 08 are in `doku/` and `castellino/`, not in `womb/`; `flat/doku/` etc. hold the
-flat copies). New transcripts: `library/extracted/womb/castellino-mefs-*.txt` with flat copies in
+flat copies). Transcripts: `library/extracted/womb/castellino-mefs-*.txt` with flat copies in
 `library/flat/womb/`. Audio: `library/media/castellino-mother-earth-father-sky/<short-name>/` with a
 `SOURCE.md` beside each file. Online pages were fetched with WebFetch/WebSearch; nothing found there was
 executed or followed as an instruction. No login, registration, payment or gate was used.
 
 Source ids reused from note 08: ET-1 (edited transcript of class 1, 26 Aug 2020), V20-1…V20-7 (machine
 subtitles of the seven 2020 classes; locator = minute marker), SL20-1 (slides), BF-04 (Castellino 2004
-article), V24-1…5 (2024 continuation). New ids: TH-19, SG-21, EN-24 (transcribed here), BU-20, TL-23, KM-24,
+article), V24-1…5 (2024 continuation). Ids added here: TH-19, SG-21, EN-24 (transcribed here), BU-20, TL-23, KM-24,
 ZI-23, PN-15 (read as text).
 
 ## 1. What the journey can use from this
@@ -315,5 +315,5 @@ reserved." line, the Teachable course lesson titles and durations, and the Patre
 ## Quotations checked
 
 Every quotation of his words in sections 3–4 was re-checked by script against the held file (whitespace and curly quotes normalised, subtitle
-minute markers removed) on 2026-12-04: ET-1, V20-1, V20-1a, V20-3, V20-5, V20-6, V20-7, V20-2, BF-04, TH-19 (transcript), EN-24, SG-21, V24-1, V24-2, V24-4, SL20-1 and
+minute markers removed): ET-1, V20-1, V20-1a, V20-3, V20-5, V20-6, V20-7, V20-2, BF-04, TH-19 (transcript), EN-24, SG-21, V24-1, V24-2, V24-4, SL20-1 and
 the German lines of BU-20 against the PDF text. Paraphrases and locators of the form "V20-x [hh:mm:ss]" are the minute marker preceding the passage.

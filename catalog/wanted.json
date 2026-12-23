@@ -60,48 +60,29 @@
   }
  },
  {
-  "id": "ijpppm-20-3-4-congress-report",
-  "type": "article-journal",
-  "title": "Congress report",
-  "container-title": "International Journal of Prenatal and Perinatal Psychology and Medicine",
-  "volume": "20",
-  "issue": "3-4",
-  "custom": {
-   "priority": 3,
-   "status": "held-unreadable",
-   "section": "held but not readable",
-   "why": "font-garbled extraction; OCR the PDF (note 62)"
-  }
- },
- {
-  "id": "magli-jones-atlas",
-  "type": "article-journal",
-  "title": "Atlas of Human Embryology: from Oocytes to Preimplantation Embryos",
+  "id": "oxford-handbook-music-psychology",
+  "type": "book",
   "editor": [
    {
-    "family": "Magli",
-    "given": "M. C."
+    "family": "Hallam",
+    "given": "Susan"
    },
    {
-    "family": "Jones",
-    "given": "G. M."
+    "family": "Cross",
+    "given": "Ian"
    },
    {
-    "family": "Lundin",
-    "given": "K."
-   },
-   {
-    "family": "Van den Abbeel",
-    "given": "E."
+    "family": "Thaut",
+    "given": "Michael"
    }
   ],
-  "container-title": "Human Reproduction",
-  "volume": "27",
-  "issue": "Suppl. 1",
+  "title": "The Oxford Handbook of Music Psychology",
+  "edition": "2",
+  "publisher": "Oxford University Press",
   "issued": {
    "date-parts": [
     [
-     2012
+     2016
     ]
    ]
   },
@@ -109,36 +90,7 @@
    "priority": 3,
    "status": "held-unreadable",
    "section": "held but not readable",
-   "why": "two-column extraction interleaved; extract again without -layout, or OCR (note 66)"
-  }
- },
- {
-  "id": "carman-cosmic-cradle",
-  "type": "book",
-  "author": [
-   {
-    "family": "Carman",
-    "given": "Elizabeth"
-   },
-   {
-    "family": "Carman",
-    "given": "Neil"
-   }
-  ],
-  "title": "Cosmic Cradle: Spiritual Dimensions of Life before Birth",
-  "edition": "rev. ed.",
-  "issued": {
-   "date-parts": [
-    [
-     2013
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "held-unreadable",
-   "section": "held but not readable",
-   "why": "extraction lost the fi/ff ligatures; re-extract or OCR (note 66)"
+   "why": "the file held is a saved Cloudflare 504 error page, not the book; download again"
   }
  },
  {
@@ -508,23 +460,6 @@
   }
  },
  {
-  "id": "lake-tight-corners",
-  "type": "book",
-  "author": [
-   {
-    "family": "Lake",
-    "given": "Frank"
-   }
-  ],
-  "title": "Tight Corners in Pastoral Counselling",
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": ""
-  }
- },
- {
   "id": "lake-research-reports",
   "type": "report",
   "author": [
@@ -533,36 +468,12 @@
     "given": "Frank"
    }
   ],
-  "title": "Research reports 1978–79",
+  "title": "Report from the Research Department #1, #2; Research and Pre-natal Reconciling; The Internal Consistency of the Maternal-Fetal Distress Syndrome",
   "custom": {
-   "priority": 3,
+   "priority": 2,
    "status": "not held",
    "section": "the womb-surround lineage",
-   "why": ""
-  }
- },
- {
-  "id": "mott-1964",
-  "type": "book",
-  "author": [
-   {
-    "family": "Mott",
-    "given": "Francis"
-   }
-  ],
-  "title": "The Universal Design of Creation",
-  "issued": {
-   "date-parts": [
-    [
-     1964
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": ""
+   "why": "Clinical Theology Association typescripts 1977–80, the research reports (note 76)"
   }
  },
  {
@@ -583,50 +494,10 @@
    ]
   },
   "custom": {
-   "priority": 3,
+   "priority": 2,
    "status": "not held",
    "section": "the womb-surround lineage",
-   "why": ""
-  }
- },
- {
-  "id": "maret-prenatal-person",
-  "type": "book",
-  "author": [
-   {
-    "literal": "Maret"
-   }
-  ],
-  "title": "The Prenatal Person",
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": ""
-  }
- },
- {
-  "id": "fodor-1949",
-  "type": "book",
-  "author": [
-   {
-    "family": "Fodor",
-    "given": "Nandor"
-   }
-  ],
-  "title": "The Search for the Beloved",
-  "issued": {
-   "date-parts": [
-    [
-     1949
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "the womb-surround lineage",
-   "why": ""
+   "why": "probable source of the 'umbilical affect' definition, which is not in Mott 1964 (note 77); title also given as 'Mythology and the Prenatal Life'"
   }
  },
  {
@@ -644,6 +515,229 @@
    "status": "not held",
    "section": "the womb-surround lineage",
    "why": ""
+  }
+ },
+ {
+  "id": "lake-constricted-confusion",
+  "type": "manuscript",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Studies in Constricted Confusion: Exploration of a Pre- and Peri-natal Paradigm",
+  "publisher": "Clinical Theology Association",
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "source of the umbilical-affect grades and four levels of response; Maret dates it 1981 (note 76)"
+  }
+ },
+ {
+  "id": "lake-mutual-caring",
+  "type": "manuscript",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Mutual Caring",
+  "publisher": "Clinical Theology Association",
+  "issued": {
+   "date-parts": [
+    [
+     1982
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "his late statement; moves the 'womb of the spirit' into pregnancy (note 76)"
+  }
+ },
+ {
+  "id": "lake-1978",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Treating psychosomatic disorders relating to birth trauma",
+  "container-title": "Journal of Psychosomatic Research",
+  "volume": "22",
+  "page": "227-238",
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "his one peer-reviewed paper on the method (note 76)"
+  }
+ },
+ {
+  "id": "moss-1986",
+  "type": "article-journal",
+  "author": [
+   {
+    "literal": "Moss"
+   }
+  ],
+  "container-title": "Pre- and Peri-Natal Psychology Journal",
+  "volume": "1",
+  "page": "52-63",
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "survey of Lake's workshop participants, n = 281; held only via Maret (note 76); a 1987 version in Verny (ed.), pp. 201–208"
+  }
+ },
+ {
+  "id": "mott-1959",
+  "type": "book",
+  "author": [
+   {
+    "family": "Mott",
+    "given": "Francis J."
+   }
+  ],
+  "title": "The Nature of the Self",
+  "issued": {
+   "date-parts": [
+    [
+     1959
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "Laing's stated source (note 77)"
+  }
+ },
+ {
+  "id": "fodor-1951",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Fodor",
+    "given": "Nandor"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1951
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "the text that uses 'conception shock'; not in Fodor 1949 (note 77); title not identified"
+  }
+ },
+ {
+  "id": "sadger-1941",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Sadger",
+    "given": "J."
+   }
+  ],
+  "title": "Preliminary study of the psychic life of the fetus and the primary germ",
+  "container-title": "Psychoanalytic Review",
+  "volume": "28",
+  "issued": {
+   "date-parts": [
+    [
+     1941
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "earliest reachable claim that the embryo feels whether its mother loves it (notes 76, 77)"
+  }
+ },
+ {
+  "id": "lake-clinical-theology",
+  "type": "book",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Clinical Theology",
+  "issued": {
+   "date-parts": [
+    [
+     1964
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "the charts; the original 'womb of the spirit' (note 76)"
+  }
+ },
+ {
+  "id": "mott-1948",
+  "type": "book",
+  "author": [
+   {
+    "family": "Mott",
+    "given": "Francis J."
+   }
+  ],
+  "title": "The Universal Design of Birth",
+  "issued": {
+   "date-parts": [
+    [
+     1948
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "(note 77)"
   }
  },
  {
@@ -752,30 +846,6 @@
   }
  },
  {
-  "id": "blechschmidt-1963",
-  "type": "book",
-  "author": [
-   {
-    "family": "Blechschmidt",
-    "given": "Erich"
-   }
-  ],
-  "title": "The Human Embryo",
-  "issued": {
-   "date-parts": [
-    [
-     1963
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "phenomenological embryology",
-   "why": ""
-  }
- },
- {
   "id": "hartmann-1959",
   "type": "book",
   "author": [
@@ -816,27 +886,52 @@
   }
  },
  {
-  "id": "greenacre-1945",
-  "type": "article-journal",
+  "id": "blechschmidt-1961",
+  "type": "book",
   "author": [
    {
-    "family": "Greenacre",
-    "given": "Phyllis"
+    "family": "Blechschmidt",
+    "given": "Erich"
    }
   ],
-  "title": "The biological economy of birth",
+  "title": "Die vorgeburtlichen Entwicklungsstadien des Menschen",
+  "publisher": "Karger",
   "issued": {
    "date-parts": [
     [
-     1945
+     1961
     ]
    ]
   },
   "custom": {
-   "priority": 3,
+   "priority": 2,
    "status": "not held",
-   "section": "depth psychology and birth",
-   "why": ""
+   "section": "phenomenological embryology",
+   "why": "the earlier text presentation of the 1963 reconstructions (note 79)"
+  }
+ },
+ {
+  "id": "hochstetter-1907",
+  "type": "book",
+  "author": [
+   {
+    "family": "Hochstetter",
+    "given": "Ferdinand"
+   }
+  ],
+  "title": "Bilder der äußeren Körperformen einiger menschlicher Embryonen aus den beiden ersten Monaten",
+  "issued": {
+   "date-parts": [
+    [
+     1907
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "phenomenological embryology",
+   "why": "external form, a check on Blechschmidt's reconstructions (note 79)"
   }
  },
  {
@@ -866,7 +961,16 @@
   "type": "article-journal",
   "author": [
    {
-    "literal": "Gagnon"
+    "family": "Gagnon",
+    "given": "R."
+   },
+   {
+    "family": "Benzaquen",
+    "given": "S."
+   },
+   {
+    "family": "Hunse",
+    "given": "C."
    }
   ],
   "issued": {
@@ -880,7 +984,7 @@
    "priority": 2,
    "status": "not held",
    "section": "empirical fetal development",
-   "why": "internal noise, human, in labour (note 27)"
+   "why": "fetal rest–activity and the baseline sound spectrum in labour (note 27); Benzaquen 1990 is held (note 78)"
   }
  },
  {
@@ -900,17 +1004,26 @@
   }
  },
  {
-  "id": "parncutt-2015",
-  "type": "article-journal",
+  "id": "parncutt-2006",
+  "type": "chapter",
   "author": [
    {
-    "literal": "Parncutt"
+    "family": "Parncutt",
+    "given": "Richard"
+   }
+  ],
+  "title": "Prenatal development",
+  "container-title": "The Child as Musician",
+  "editor": [
+   {
+    "family": "McPherson",
+    "given": "Gary E."
    }
   ],
   "issued": {
    "date-parts": [
     [
-     2015
+     2006
     ]
    ]
   },
@@ -918,7 +1031,209 @@
    "priority": 3,
    "status": "not held",
    "section": "empirical fetal development",
-   "why": ""
+   "why": "first edition of the chapter; the 2016 revision is held (note 73)"
+  }
+ },
+ {
+  "id": "buchholz-marben-1999",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Buchholz",
+    "given": "Ester Schaler"
+   },
+   {
+    "family": "Marben",
+    "given": "H."
+   }
+  ],
+  "container-title": "American Journal of Orthopsychiatry",
+  "volume": "69",
+  "page": "9-18",
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 1,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the measured part of Buchholz's 'alonetime' (note 80)"
+  }
+ },
+ {
+  "id": "david-1988-born-unwanted",
+  "type": "book",
+  "author": [
+   {
+    "family": "David",
+    "given": "Henry P."
+   }
+  ],
+  "title": "Born Unwanted: Developmental Effects of Denied Abortion",
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the Prague cohort Verny relays (note 80)"
+  }
+ },
+ {
+  "id": "bustan-coker-1994",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Bustan",
+    "given": "M. N."
+   },
+   {
+    "family": "Coker",
+    "given": "A. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "unwanted pregnancy and outcome, relayed by Verny (note 80)"
+  }
+ },
+ {
+  "id": "piontelli-1987-1989",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Piontelli",
+    "given": "Alessandra"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "papers on Gianni and the twins, Verny's source (note 80); the 1992 book is held"
+  }
+ },
+ {
+  "id": "negri-1994",
+  "type": "book",
+  "author": [
+   {
+    "family": "Negri",
+    "given": "Romana"
+   }
+  ],
+  "title": "The Newborn in the Intensive Care Unit",
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "behind Mothander's NICU as substitute uterus (note 80)"
+  }
+ },
+ {
+  "id": "nesci-1991",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Nesci",
+    "given": "D. A."
+   }
+  ],
+  "container-title": "Acta Medica Romana",
+  "volume": "29",
+  "page": "395-424",
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "five papers on the group-ultrasound work (note 80)"
+  }
+ },
+ {
+  "id": "isppm-journal-2008",
+  "type": "book",
+  "author": [
+   {
+    "literal": "ISPPM"
+   }
+  ],
+  "title": "Journal 2008",
+  "publisher": "Mattes",
+  "publisher-place": "Heidelberg",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the full talks of the Heidelberg congress 2008, incl. Schauf on the nidation dialogue (note 81)"
+  }
+ },
+ {
+  "id": "isppm-charter-2005",
+  "type": "document",
+  "author": [
+   {
+    "literal": "ISPPM"
+   }
+  ],
+  "title": "Charta der Rechte des Kindes vor, während und nach der Geburt",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "named, not reproduced, in the congress report (note 81)"
   }
  },
  {
@@ -950,28 +1265,6 @@
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
    "why": "watch it: Nir 2002's only in-vivo source for the rotating egg (note 25); NOVA broadcast 1983"
-  }
- },
- {
-  "id": "bamberg-2016",
-  "type": "article-journal",
-  "author": [
-   {
-    "literal": "Bamberg"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2016
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
   }
  },
  {
@@ -1024,35 +1317,6 @@
   }
  },
  {
-  "id": "spong-2013",
-  "type": "article-journal",
-  "author": [
-   {
-    "family": "Spong",
-    "given": "C. Y."
-   }
-  ],
-  "title": "Defining 'term' pregnancy: recommendations from the Defining 'Term' Pregnancy Workgroup",
-  "issued": {
-   "date-parts": [
-    [
-     2013
-    ]
-   ]
-  },
-  "DOI": "10.1001/jama.2013.6235",
-  "container-title": "JAMA",
-  "volume": "309",
-  "issue": "23",
-  "page": "2445-2446",
-  "custom": {
-   "priority": 2,
-   "status": "not held",
-   "section": "fertilisation, the first days, birth mechanics",
-   "why": ""
-  }
- },
- {
   "id": "martin-rd-2013",
   "type": "book",
   "author": [
@@ -1074,6 +1338,142 @@
    "status": "not held",
    "section": "fertilisation, the first days, birth mechanics",
    "why": "the history of the 'macho sperm' story"
+  }
+ },
+ {
+  "id": "bamberg-2012-video",
+  "type": "motion_picture",
+  "author": [
+   {
+    "family": "Bamberg",
+    "given": "Christian"
+   }
+  ],
+  "title": "Video supplement to Bamberg et al. 2012 (open-MRI birth)",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "the only moving record of the MRI birth; Bamberg 2017 is held and is the same case, three stills (note 78)"
+  }
+ },
+ {
+  "id": "vogel-who-multicountry",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Vogel",
+    "given": "J. P."
+   }
+  ],
+  "title": "WHO Multicountry Survey on Maternal and Newborn Health: timing of birth",
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "Spong 2013 cites its odds ratios only from a written communication (note 78)"
+  }
+ },
+ {
+  "id": "naegele-boerhaave",
+  "type": "book",
+  "author": [
+   {
+    "family": "Naegele",
+    "given": "Franz Karl"
+   },
+   {
+    "family": "Boerhaave",
+    "given": "Herman"
+   }
+  ],
+  "title": "Naegele's and Boerhaave's own texts on the due date",
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "fertilisation, the first days, birth mechanics",
+   "why": "the history of the due-date rule and the share of births on the day (note 30 §14)"
+  }
+ },
+ {
+  "id": "windle-1940",
+  "type": "book",
+  "author": [
+   {
+    "family": "Windle",
+    "given": "William F."
+   }
+  ],
+  "title": "Physiology of the Fetus",
+  "issued": {
+   "date-parts": [
+    [
+     1940
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": "source of Greenacre's fetal-quiet argument (note 78)"
+  }
+ },
+ {
+  "id": "langworthy-1933",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Langworthy",
+    "given": "O. R."
+   }
+  ],
+  "container-title": "Contributions to Embryology",
+  "volume": "24",
+  "number": "139",
+  "issued": {
+   "date-parts": [
+    [
+     1933
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": "the myelination finding behind Greenacre's argument (note 78)"
+  }
+ },
+ {
+  "id": "newton-1966-1968",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Newton",
+    "given": "Niles"
+   }
+  ],
+  "title": "Mouse experiments on disturbance and labour",
+  "issued": {
+   "date-parts": [
+    [
+     1966
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "depth psychology and birth",
+   "why": "the experiments behind the fetus ejection reflex; Newton 1987 is held (note 74); titles not identified, 1966 and 1968"
   }
  }
 ]

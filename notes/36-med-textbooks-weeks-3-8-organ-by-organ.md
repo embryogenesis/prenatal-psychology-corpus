@@ -5,7 +5,7 @@
 Written for the open item of `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` (§0 "Still to do
 from the shelf: weeks 3–8 organ by organ"; §1 row "weeks 3–8"; §3 first bullet) and for the
 journey's chapters 8 ("The first form", weeks 2–4) and 10 ("Becoming a body", weeks 5–8) in
-`a-beginning/docs/research/journey-fact-sheet-chapters-0-and-6-13.md`. Status: reduced pass, 2026-12-04 — the project owner cut the scope during the work (2026-12-03): "the research is going into more detail than the journey needs". What was not reached is listed under §3 "Not done".
+`a-beginning/docs/research/journey-fact-sheet-chapters-0-and-6-13.md`. Scope: reduced ("the research is going into more detail than the journey needs"); what was not reached is listed under §3 "Not done".
 
 
 ## What the journey needs from this note
@@ -49,12 +49,11 @@ Locators: Larsen and Carlson are EPUB extractions without pages — locator = ch
 heading as printed, and line number in the extracted file (`L` + number). Sadler, Moore and
 England are PDF extractions — locator = printed page where the running head shows it,
 otherwise `pdf p.` (1 + form feeds before the line), plus line number. Files under
-`library/extracted/` (not in the repository). Working extracts of each book are under
-`/private/tmp/claude-503/w/s36/` (outside the repository, not to be committed).
+`library/extracted/` (not in the repository).
 
 Sections: 1 sources · 2 stage-by-stage table CS 6–23 · 3 organ systems (short sequences; "Not
 done" list) · 4 disagreements · 5 first function · 6 periphery (not done) · 7 must be invented (not
-done; see top) · 8 factoid candidates · 9 corrections to earlier notes · 10 still unanswered · 11 cautions ·
+done; see top) · 8 factoid candidates · 9 bearing on other notes · 10 still unanswered · 11 cautions ·
 12 wanted.
 
 ## 1. Sources read
@@ -63,7 +62,7 @@ done; see top) · 8 factoid candidates · 9 corrections to earlier notes · 10 s
 
 Method: each book was split into chapter ranges and read in order, chunk by chunk, by a
 reading pass that wrote one row per dated event with the line number (working extracts
-`extract-<book>-<part>.md` in `/private/tmp/claude-503/w/s36/`). The quotations kept in
+`extract-<book>-<part>.md`, not kept). The quotations kept in
 this note were checked against the text file at the line given, either by a script or by
 eye. The sections below were then drafted from the extracts and checked against the text
 again. Molecular-signalling passages and clinical-malformation boxes were skimmed, not
@@ -79,7 +78,7 @@ tabulated, unless they date an event or correct a belief.
 
 Not read here: Williams 1966, Nilsson 1965/1986 (earlier notes cover them), Blechschmidt
 (only through `mined-corpus-records.md` §3), the O'Rahilly & Müller 1987 monograph
-(through note 18).
+(held; read through note 18).
 
 ### 1b. Each book's age convention, in its own words
 
@@ -199,7 +198,7 @@ from her day. GA (LMP-based) = add 14 d to every figure above.
 
 ## 3. Organ systems — short dated sequences
 
-Scope cut by the project owner (2026-12-03): one short sequence per system, at most two
+Scope: one short sequence per system, at most two
 lines on "what moves". The rows below are taken from drafts whose quotations were checked
 by script against the textbook text at the line given; I re-checked a sample of twelve by
 eye. CS marked *mine* is read off note 18's 1987 ages, and the 2010 age follows.
@@ -384,7 +383,7 @@ What moves: the gut loop grows out into the cord, turns, and later comes back. M
 cause is assumed ("nimmt man an": the belly is too small). The kidneys rise from the pelvis
 from CS 16 (LAR Table).
 
-### Not done (scope cut, 2026-12-03)
+### Not done
 
 - 3j liver, gall bladder, pancreas, spleen: no sequence drafted. Single rows in §2 and §5 (bile) only.
 - 3k lungs and airways: not done.
@@ -400,8 +399,7 @@ from CS 16 (LAR Table).
 - §7, "must be invented": only line 10 of the top section. A fuller treatment is not done.
 - Disagreement rows for the systems not drafted (ventricular septum, sternum, pancreas fusion, anal membrane) were cut.
 
-All of these are in the working extracts `/private/tmp/claude-503/w/s36/extract-*.md`, with
-line numbers, but have not been merged or re-checked.
+None of these is merged or re-checked; the working extracts that held them, with line numbers, are not kept.
 
 ## 4. Disagreements
 
@@ -409,7 +407,7 @@ Whole-embryo and stage-level items, plus the main inconsistencies inside single 
 (extract sections F). Values are given as printed, with each book's convention (PF unless
 noted). Day → CS conversions are **mine**, using the 1987 table. Quotations in this section
 come from the extracts; those not re-read in the textbook text are marked *unverified*. Cut
-to 20 rows after the scope cut, so some organ items from the extracts are left out
+to 20 rows, so some organ items from the extracts are left out
 (ventricular septum, sternum, pancreas fusion, anal membrane).
 
 | item | value A (source, locator) | value B (source, locator) | value C … | note-18 value | comment |
@@ -518,11 +516,11 @@ specimen-derived beliefs and should be shown as "textbooks date".
 
 ## 6. The child's periphery in weeks 3–8
 
-Not done (scope cut).
+Not done.
 
 ## 7. Must be invented
 
-Not done beyond line 10 of "What the journey needs" (scope cut).
+Not done beyond line 10 of "What the journey needs".
 
 ## 8. Factoid candidates for `a-beginning/docs/FACTOIDS.md`
 
@@ -605,9 +603,9 @@ low recognition); fetal kidneys not excreting waste (SAD p. 266 L23430; belongs 
 ch. 11); placental "barrier" not a barrier (SAD p. 118 L10491; check against the band
 entries first); the earlier teratogenic window (SAD ch. 6, `Difficult: yes`, not checked).
 
-## 9. Corrections to earlier notes
+## 9. Bearing on other notes
 
-- Fact sheet ch. 8 / `fact.8.first-blood-outside`: the "day 13 vs 17 vs 3 weeks" spread for first blood islands is confirmed. CAR adds "18 days" and MOO "zu Beginn der dritten Woche" (§3c).
+- Fact sheet ch. 8 / `fact.8.first-blood-outside`: the "day 13 vs 17 vs 3 weeks" spread for first blood islands holds. CAR adds "18 days" and MOO "zu Beginn der dritten Woche" (§3c).
 - Fact sheet ch. 10 / `mined-corpus-records.md` §1.7: "midgut out into the cord and back, days 48–51 → 66–77". The books start the herniation in week 6 (days 36–42, = CS 16–17 by 1987 ages, **mine**), not at CS 19. They date the return anywhere from week 8 to the end of month 3 (§4).
 - Note 18 §3k lists no scalp vessel band. England (XX–XXI) and Moore (week 8) describe one as a visible feature (§2).
 - `mined-corpus-records.md` §1.5 has CS 13 "four limb buds". This agrees with MOO, ENG, LAR and SAD. Carlson's "limbs (which are still absent)" at the end of week 4, 4 mm (ch. 6 L3281), is the outlier, and his own ch. 10 contradicts it.
@@ -629,6 +627,5 @@ entries first); the earlier teratogenic window (SAD ch. 6, `Difficult: yes`, not
 
 ## 12. Wanted (not obtainable freely)
 
-- R. O'Rahilly, F. Müller, *Developmental Stages in Human Embryos*, Carnegie Institution Publ. 637 (1987): held only through note 18. Needed for per-stage external features beyond the summaries.
 - The printed pages of Moore, *Embryologie* 6. Aufl., Tab. 5.1 (and the English *The Developing Human* 9th ed., Table 5.1), and of Carlson 5th ed., "Carnegie Stages of Early Human Embryonic Development (Weeks 1 to 8)": these are tables that lost their bodies in extraction. No DOI (books).
 - Sadler 15th ed., Table 8.2 (fetal function milestones), printed page 111: two-column scrambling in the extraction.

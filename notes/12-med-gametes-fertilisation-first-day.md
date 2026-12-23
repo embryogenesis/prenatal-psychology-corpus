@@ -6,7 +6,7 @@ Register throughout: `morphological`. Warrants as in `README.md`. Settings:
 **[TB]** textbook statement with no cited basis (warrant `claimed` at textbook
 authority); **[HV]** woman/man in vivo; **[HT]** human in vitro (IVF/ICSI);
 **[A:species]** animal. Ages post-fertilisation unless marked. This sheet
-deepens and corrects note 07 (`07-embryology-fact-base.md`); it does not repeat
+deepens note 07 (`07-embryology-fact-base.md`); it does not repeat
 its primary-literature rows, which remain the better source wherever they exist.
 
 Locators: Sadler `p. N` = printed page (pdf page − 22, from form-feed counts;
@@ -23,33 +23,6 @@ count at puberty, viability, where the acrosome reaction happens, whether the
 tail enters). For the atlas they are good for *structure and vocabulary*,
 weak for *numbers*, and nearly silent on *appearance and motion*. Where note 07
 has a human primary measurement, it outranks every textbook value here.
-
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
-
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
-
-- §2.5 uterine waves: frequency 1.2 / 1.6 / 2.8 per min through the
-  follicular phase, fundus-to-cervix share 31 / 12 / 1 % (Kunz 1996; note 25).
-- §3 row 17: "a few hundred" fits Williams 1993 for both tubes together
-  (median 251), not the ampulla alone (note 25).
-- §2.6–2.7 and §3 row 8: mouse values for pickup, transit and holding in
-  the tube are in notes 22 and 25; there is still no human value.
-
-## Later corrections (2026-11-29, from the primary papers in notes 19–21)
-
-The rows below this section are left as written; where they differ, these
-statements hold. Details and locators are in the note named.
-
-- §2.11: beat shape in 3D and head roll are now filled from Gong 2021
-  and Hernández 2024; beat frequency is still missing (note 19).
-- §3 row 14, isthmic reservoir in humans: keep `contested`; the reviews
-  state it for humans on transport data from other mammals (note 19).
-- §3 row 16, "no attracting force": refuted in vitro; three candidate
-  attractants are named (progesterone, CCL20, DEFB119) (note 19).
-- §3 row 17: consistent with "about one in a million reaches the tube"
-  (cited). §3 row 23: the electrical fast block as a sea-urchin import is
-  confirmed; the mammalian membrane block takes 30–45 min (note 19).
 
 ## 1. Sources read
 
@@ -110,14 +83,14 @@ disagreements. "No source gives" means none of the nine books.
 ### 2.5 Uterine cavity and wall
 - **Shape/size**: pear-shaped; "Der ruhende Uterus ist 7–8 cm lang, 2–3 cm dick und in seinem oberen Anteil 5–7 cm breit" (MOO pdf p. 31; gloss: the resting uterus is 7–8 cm long, 2–3 cm thick and 5–7 cm wide above); corpus two-thirds, cervix one-third, isthmus ~1 cm. [TB].
 - **Wall**: perimetrium, myometrium (SIN Table 3.1: outer longitudinal, middle circular, inner reticular), endometrium. Endometrium thickness: MOO 4–5 mm at its peak; SIN 0.5–1 → 2–3 → 5–7 mm (post-menstrual, proliferative, secretory). Secretory glands "saw-toothed" (SIN). Ischaemic endometrium "erscheint blass" (MOO; appears pale). Cavity shape (a slit, not a space): no source states it.
-- **Transport role**: "the contraction of uterine smooth muscle, rather than sperm motility, seems to be the main intrauterine transport mechanism" (CAR); SAD p. 39 the same. Seminal prostaglandins "möglicherweise" stimulate uterine motility (MOO). Wave frequency, direction, amplitude: no textbook gives (note 07 KUN). CAR: "Relatively little is known about the passage of spermatozoa through the uterine cavity".
+- **Transport role**: "the contraction of uterine smooth muscle, rather than sperm motility, seems to be the main intrauterine transport mechanism" (CAR); SAD p. 39 the same. Seminal prostaglandins "möglicherweise" stimulate uterine motility (MOO). Wave frequency, direction, amplitude: no textbook gives (note 07 KUN). Measured: frequency 1.2 / 1.6 / 2.8 per min through the follicular phase, fundus-to-cervix share 31 / 12 / 1 % (Kunz 1996; note 25). CAR: "Relatively little is known about the passage of spermatozoa through the uterine cavity".
 
 ### 2.6 Uterine tube
 - **Size**: "die 10–12 cm lange Tuba uterina …, die einen Durchmesser von etwa 1 cm hat" (MOO pdf p. 32). Segment lengths and lumen diameters: no source gives.
 - **Parts**: infundibulum (Fimbrientrichter) with finger-like fimbriae; ampulla "dem längsten und weitesten Teil" (MOO; SIN "widest and longest"); isthmus; intramural part (MOO "Pars uterina"; CAR "intramural segment", "a very thin lumen containing mucus"). Fertilisation in the ampulla, "lateral one-third" (SIN), "upper third" (CAR), "outer third" (WIL).
 - **Folds**: "high density of prominent longitudinal folds in the upper ampulla", "progressively simpler" toward the uterus (CAR); folds subdivide the lumen into "fine intercommunicating spaces" (WIL). For modelling: the ampullary lumen is a labyrinth, not a pipe — `claimed` [TB], fold height and count not given.
 - **Cells**: ciliated and secretory cells (CAR); "secretory cells predominating at the uterine end and ciliated cells at the ampullary end" (WIL); cells tallest near ovulation; after ovulation secretory cells active and ciliated cells regress (WIL, CAR). Ciliary beat frequency and direction: no source gives. Peg cells: not named by any.
-- **Muscle**: peristalsis; around ovulation rhythmic contractions; "These contractions subdivide the tube into compartments", churning gametes together "over 1 or 2 days" (CAR).
+- **Muscle**: peristalsis; around ovulation rhythmic contractions; "These contractions subdivide the tube into compartments", churning gametes together "over 1 or 2 days" (CAR). Mouse values for pickup, transit and holding in the tube: notes 22 and 25; there is no human value.
 - **Fluid**: secretion + transudate; role "less clear" in humans (CAR).
 
 ### 2.7 Ovary, follicle, ovulation, corpus luteum
@@ -160,7 +133,7 @@ disagreements. "No source gives" means none of the nine books.
 - **Midpiece**: "contains large, helical mitochondria" (LAR); "mitochondrial helix" (CAR ch. 1; but ch. 2 places mitochondria "in the sperm neck"); "kragenartige Hülle um den Anfangsteil des Schwanzfadens" (MOO Abb. 2.4; collar-like sheath); ends at the annulus / "terminal ring" (SIN, WIL). Mitochondria count, midpiece length: no source gives. LAR Fig. 1.4C: bull sperm fluorescence (nucleus blue, mitochondria green, microtubules red — stains, not natural colours).
 - **Principal piece / end piece**: axoneme = central pair + nine doublets, plus "nine coarser petal-shaped fibrils" (outer dense fibres) and fibrous sheath (SIN Fig. 3.12); "the fibrils of the end-piece appear naked" (WIL). Lengths of each piece: no source gives.
 - **Abnormal forms**: ≤10 % grossly abnormal in normal semen (CAR, SAD, MOO); LAR: ≥50 % normal is unimpaired; WIL: 20–25 % abnormal.
-- **Swimming speed**: "2-3 mm/min" (WIL pdf p. 30; MOO "etwa 2–3 mm pro Minute", pH-dependent) ≈ 33–50 µm/s — agrees with note 07's CASA values; through cervical mucus "2 to 3 mm/hour" (CAR) — 60× slower. Beat frequency, waveform, head roll: no textbook gives.
+- **Swimming speed**: "2-3 mm/min" (WIL pdf p. 30; MOO "etwa 2–3 mm pro Minute", pH-dependent) ≈ 33–50 µm/s — agrees with note 07's CASA values; through cervical mucus "2 to 3 mm/hour" (CAR) — 60× slower. Beat frequency, waveform, head roll: no textbook gives; beat shape in 3D and head roll are in Gong 2021 and Hernández 2024, beat frequency is missing (note 19).
 - **Survival in the female tract** — spread: 1–3 days in the ampulla (LAR); "about 80 hours" (CAR); "nicht länger als 48 Stunden" for most (MOO pdf p. 41); 24–48 h / up to 4 d (SIN); 2–3 d fertilising power (WIL); several days in the cervix (SAD).
 
 ### 2.12 Pronuclei
@@ -189,22 +162,22 @@ surge onset (`t_LH`) or from ejaculation (`t_ej`); after fusion from sperm entry
 | 5 | MII arrest | ~3 h before ovulation | LAR, SAD p. 29 | TB | no |
 | 6 | ovulation | t_LH ≈ 38 h (LAR), ~36 h (MOO), 28–36 h (CAR); 24–36 h after LH peak (MOO Abb. 2.12) | — | TB | no |
 | 7 | COC extruded slowly, scraped off by fimbriae | "Within minutes after rupture" cumulus detaches (CAR); slow, not explosive (LAR) | LAR, CAR | TB | no |
-| 8 | COC reaches ampulla | "in 25 minutes" (SIN p. 48) | SIN | TB, unique, unsupported | no |
+| 8 | COC reaches ampulla | "in 25 minutes" (SIN p. 48) | SIN | TB, unique, unsupported; mouse values for pickup and transit: notes 22, 25; no human value | no |
 | 9 | coitus, ejaculation into upper vagina | seconds; vaginal pH 4.3 → 7.2 "Within about 10 seconds", buffer lasts minutes | CAR | TB (probably human) | no |
 | 10 | coagulum, then liquefaction | liquefies "in 30 minutes" | SIN | TB | no |
 | 11 | entry to cervix | ~1 % of sperm | SAD p. 39 | TB | no |
 | 12 | rapid transport to tube | 5–20 min (CAR); 5–45 min to ampulla (MOO: "bereits fünf Minuten … in der Ampulle", some ~45 min); 5–45 min to uterus (SIN); cervix → tube 30 min–6 d (SAD) | CAR, MOO, SIN, SAD | MOO phrasing implies women; none cites (Settlage 1973 is the likely basis — note 07 TRE) | no |
 | 13 | slow phase: crypts → uterus → tube | swimming 2–3 mm/h in mucus; crypt release up to 2–4 d later | CAR | TB | no |
-| 14 | isthmic holding, capacitation | bind epithelium "about 24 hours" (CAR); capacitation "approximately 7 hours in humans" (SAD p. 39), "etwa sieben Stunden" (MOO pdf p. 40), "7 hours" (SIN); LAR: no duration | CAR, SAD, MOO, SIN | TB; CAR's isthmic binding contradicts WIL93 [HV] (note 07) | no |
+| 14 | isthmic holding, capacitation | bind epithelium "about 24 hours" (CAR); capacitation "approximately 7 hours in humans" (SAD p. 39), "etwa sieben Stunden" (MOO pdf p. 40), "7 hours" (SIN); LAR: no duration | CAR, SAD, MOO, SIN | TB; CAR's isthmic binding contradicts WIL93 [HV] (note 07); the isthmic reservoir in humans stays `contested`: the reviews state it for humans on transport data from other mammals (note 19) | no |
 | 15 | hyperactivation, release a few at a time | at ovulation | SAD, CAR | TB | no |
-| 16 | guidance | thermotaxis + chemotaxis (progesterone) (SAD, CAR; CAR thermal gradient rabbit); "currently unknown sperm chemotropic factor" (LAR, in vitro); WIL 1966: "no specific attracting force … only random contacts" | — | TB / [A:rabbit] | CAR refs list Spehr 2003 |
-| 17 | numbers reaching ampulla | "only a few hundred" (LAR); 300–500 (SAD, SIN); "Etwa 200 Spermien erreichen den Befruchtungsort" (MOO pdf p. 40); "only several hundred … enter the uterine tubes", mostly the ovulatory side (CAR) | — | TB | no |
+| 16 | guidance | thermotaxis + chemotaxis (progesterone) (SAD, CAR; CAR thermal gradient rabbit); "currently unknown sperm chemotropic factor" (LAR, in vitro); WIL 1966: "no specific attracting force … only random contacts" (refuted in vitro; three candidate attractants: progesterone, CCL20, DEFB119; note 19) | — | TB / [A:rabbit] | CAR refs list Spehr 2003 |
+| 17 | numbers reaching ampulla | "only a few hundred" (LAR); 300–500 (SAD, SIN); "Etwa 200 Spermien erreichen den Befruchtungsort" (MOO pdf p. 40); "only several hundred … enter the uterine tubes", mostly the ovulatory side (CAR); "a few hundred" fits Williams 1993 for both tubes together (median 251), not the ampulla alone (note 25); consistent with "about one in a million reaches the tube" (cited; note 19) | — | TB | no |
 | 18 | corona/cumulus passage | "Capacitated sperm pass freely through corona radiata cells" (SAD); hyaluronidase "widely believed" (CAR); evidence "etwas widersprüchlich" (MOO) | — | TB | no |
 | 19 | acrosome reaction | after zona binding: LAR, SAD, CAR, MOO, WEB; at contact with the corona: SIN p. 49 (and zona-induced on p. 54) | — | TB / mouse model | CAR: Wassarman 1988 (figure) |
 | 20 | zona penetration | no textbook gives a time | — | — | — |
 | 21 | oolemma binding/fusion | "This process takes 30 minutes" (SIN, step unclear); equatorial / posterior head membrane fuses (CAR, SAD) | SIN, CAR, SAD | TB | no |
 | 22 | entry | head + midpiece + "usually the tail" (CAR); head and tail (SAD pp. 39–40; MOO; SIN p. 50) | — | TB | no |
-| 23 | fast block | sea urchin "−70 to +10 mV within 2 to 3 seconds"; mammals "short-lived, lasting only several minutes"; human "still not well defined" (CAR) — CAR summary nonetheless says depolarisation is "the first block"; MOO: not shown in mammals; others silent | CAR, MOO | [A:sea urchin] | no |
+| 23 | fast block | sea urchin "−70 to +10 mV within 2 to 3 seconds"; mammals "short-lived, lasting only several minutes"; human "still not well defined" (CAR) — CAR summary nonetheless says depolarisation is "the first block"; MOO: not shown in mammals; others silent | CAR, MOO | [A:sea urchin]; the electrical fast block is a sea-urchin import; the mammalian membrane block takes 30–45 min (note 19) | no |
 | 24 | Ca²⁺ waves | "immediately" (LAR); "within minutes" from contact site, "für drei bis vier Stunden alle zehn bis 20 Minuten" a rise lasting ~1 min (MOO pdf p. 44) | LAR, MOO | TB (matches TAY [HT], note 07) | no |
 | 25 | cortical reaction, zona reaction | simultaneous with fusion (LAR Fig. 1.14); later waves trigger it (CAR); "observed in human eggs that have undergone in vitro fertilization" (CAR) | — | TB / [HT] stated | no |
 | 26 | MII completes, second polar body | "immediately after entry" (SAD p. 41; SIN); "rapidly" (LAR); ootid "nur wenige Minuten" (MOO) | — | TB; note 07 BAY [HT]: median 3.5 h — **conflict** | no |
@@ -214,7 +187,7 @@ surge onset (`t_LH`) or from ejaculation (`t_ej`); after fusion from sperm entry
 | 30 | first cleavage begins | "Within 24 hours after fertilization" (LAR); "around 24 hours" (WEB); ~30 h "nach Beginn der Befruchtung" (MOO pdf p. 47); 2-cell ~30 h (SAD p. 44); 2-cell "24–36 hrs" (SIN Table 4.1); one division per day (CAR) | — | TB (note 07 BAY: t2 25.8 h [HT]) | no |
 | 31 | 4 cells | ~40 h (LAR, SAD); 36–48 h (SIN) | — | TB | no |
 
-## 4. Corrections and confirmations against note 07
+## 4. Bearing on note 07
 
 | note-07 row / claim | textbooks | verdict |
 | --- | --- | --- |

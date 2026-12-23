@@ -2,7 +2,7 @@
 
 # Developmental origins and perinatal programming — what reaches the child before and around birth, and what follows from it; with the Makabe–Van Blerkom atlas read for chapters 0–5
 
-Written 2026-12-05 from seven books added to the library that day. Six are about
+Read from seven books in the library. Six are about
 what reaches the child (food, hormones, stress, the placenta, size at birth, the
 mode of birth, early feeding) and what is *associated* with it later in life; the
 seventh is a picture atlas of the human ovary, egg and early embryo.
@@ -824,7 +824,7 @@ the setting.
 ## 6. Proposed additions
 
 Viewer wording is plain and carries no document references. "Standing" is in the
-words of §0; the project's seven hands (`a-beginning/prototype/README.md`) are not
+words of §0; the project's seven hands (`a-beginning/README.md`) are not
 assigned here. "Check" compares with the notes and the existing ids in
 `prototype/src/data/factoids.js` and `hard.js` (read for ids and wording only).
 Nothing here edits `a-beginning/`.
@@ -1033,9 +1033,6 @@ any of them.
    hour (they begin again at months and years).
 9. **The atlas's images**: two plates were viewed at 60 dpi; no scale bars. Scale for a
    drawing must come from elsewhere (note 12, note 18).
-10. **The README list**: `prenatal-psychology-corpus/README.md` keeps a "The notes" list that stops
-    at note 18; it was **not** extended with 19–43. The table of notes in `catalog/CATALOG.md`
-    carries note 43.
 
 ## Verification
 

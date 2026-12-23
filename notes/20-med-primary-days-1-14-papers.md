@@ -19,7 +19,7 @@ conditions.
 Sections: 1 sources · 2 Gomez 2022 time-lapse dataset (own statistics) ·
 3 Istanbul 2025 · 4 ESHRE good practice 2026 · 5 Kromp 2023 · 6 Shahbazi
 2016 · 7 Molè 2025 · 8 hour-by-hour synthesis table · 9 dish versus body ·
-10 corrections to notes 07, 13, 18 · 11 answers to note 13 §6 · 12 still
+10 bearing on notes 07, 13, 18 · 11 answers to note 13 §6 · 12 still
 unanswered · 13 cautions.
 
 Locators: XML papers (Europe PMC JATS) have no pages — locator =
@@ -121,8 +121,7 @@ compaction and fills within ≈8 h more.
 
 ## 3. Istanbul consensus update 2025 (IST)
 
-**Table 1 was read afterwards from its image** (2026-11-29, by the main
-session). In the JATS XML, Table 1 is a single embedded image
+**Table 1 was read from its image.** In the JATS XML, Table 1 is a single embedded image
 (`deaf021ilf1.jpg`); it was fetched with the article's supplementary
 archive from the Europe PMC interface and is kept beside the papers in
 `Istanbul_2025_images/`. Table 7 (morula ranking, `deaf021ilf2.jpg`) was
@@ -731,15 +730,15 @@ What these papers say or show about in-vivo difference, with the evidence:
    fragmented or arrested embryos; survival of thawing). In MOL 26 % of
    thawed embryos degenerated before transfer (Fig. 3E).
 
-## 10. Corrections to earlier notes
+## 10. Bearing on other notes
 
-| note, place | earlier statement | correction from these papers |
+| note, place | statement in that note | what these papers say |
 | --- | --- | --- |
-| 07 §1 IST row; 07 §2c `imp.hatching` | Istanbul 2025 timing table "is an image and was not read"; tHB "not read" | the table is now read (§3): medians for pronuclear fading to expanded blastocyst, **no hatching row**. Hatching timing in the dish now: MOL 5 d hatching, hatched by 6 d; KRO none hatched by day 5; GOM tHB n = 5 (median 138 h) — no usable time-lapse reference for hatching in these sources |
+| 07 §1 IST row; 07 §2c `imp.hatching` | Istanbul 2025 timing table "is an image and was not read"; tHB "not read" | the table is read (§3): medians for pronuclear fading to expanded blastocyst, **no hatching row**. Hatching timing in the dish: MOL 5 d hatching, hatched by 6 d; KRO none hatched by day 5; GOM tHB n = 5 (median 138 h) — no usable time-lapse reference for hatching in these sources |
 | 07 §2a `pre.ovulation` | normal MII ooplasm ≈103–119 µm, zona ≈15–18 µm via IST (`inferred`) | IST gives only thresholds: < 100 µm and ≥ 125 µm low potential, > 180 µm giant (Bassil 2021; §2 "Oocyte size"). **IST gives no zona thickness and no normal range.** 103–119 µm and 15–18 µm rest on OOC's other, secondary sources (Pelletier 2004 via summary) or on ORM87 (zona 16–18 µm, note 18), not on IST |
 | 07 §2b `con.pronuclei` | "PN ~20–30 µm (1PN cutoff "≥31 µm" diameter, IST 2025)" | ≥ 31 µm (or ≥ 710 µm²) is the cut-off for a *single large* pronucleus that may be diploid (IST §3 "Nulli- …"), not a normal size; normal PN diameter is **not** given in IST. Keep 20–30 µm only as `inferred` |
 | 07 §2b `tube.cleavage` | "zygote <113 µm (IST)" | < 113 µm is a risk threshold from one study (Kljajic 2023, IST Table 3), not the normal zygote size |
-| 07 §2b–c timings (BAY) | BAY medians | confirmed in order and magnitude by GOM (704 ICSI embryos, mixed quality), GOM 1–5 h later from PN fading on (§8). Not a correction; a second source |
+| 07 §2b–c timings (BAY) | BAY medians | GOM (704 ICSI embryos, mixed quality) agrees in order and magnitude, GOM 1–5 h later from PN fading on (§8); a second source |
 | 13 §2 day 5 | epiblast and hypoblast precursors "segregating into two layers by 5.5–6 d" (SAD) | in cultured human embryos the segregation was **not** seen in free day 5–6 blastocysts and was clear at day 7–8, after attachment (SHA, "Development of the embryonic …"). Contradicted for the dish; in vivo untested here |
 | 13 §2 day 6; 07 `imp.implantation` "by the sixth day" | attachment day 6 | dish: apposition ≈6–7, adhesion ≈7, implantation into stroma peak 8 d (MOL Fig. 3). Day 6 is the early tail (≈1–2 %) |
 | 13 §2 day 4.5–5 | zona gone "end of the fourth day" (SAD), hatching day 5 (LAR) | dish: hatching on day 5, complete by day 6, empty zona left behind (MOL Fig. 3B); KRO found no completely hatched blastocyst by day 5 |
@@ -803,8 +802,8 @@ What these papers say or show about in-vivo difference, with the evidence:
 
 ## 12. Still unanswered
 
-- A time-lapse reference for **hatching**: Istanbul 2025 Table 1 (now
-  read, §3) stops at the expanded blastocyst.
+- A time-lapse reference for **hatching**: Istanbul 2025 Table 1
+  (§3) stops at the expanded blastocyst.
 - Human blastocyst diameter by expansion stage, zona thickness during
   expansion, blastocoel volume, hatching-hole position and duration —
   none of these six papers; candidates: time-lapse morphometry papers,

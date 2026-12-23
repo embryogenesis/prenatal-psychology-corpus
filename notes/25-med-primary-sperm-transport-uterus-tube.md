@@ -14,7 +14,7 @@ Sections: 1 sources · 2 Nir 2002, what was observed · 3 do the uterus's
 waves carry sperm (Kunz 1996, Kunz 1998, van Gestel 2003, Leyendecker 2004)
 · 4 how many sperm in the human tube (Williams 1993; Suarez & Pacey 2006)
 · 5 the mouse tube in vivo (Wang & Larina 2018; Scully 2025) · 6 subjects,
-animals, consent · 7 agreement with note 22 · 8 corrections to notes 07,
+animals, consent · 7 agreement with note 22 · 8 bearing on notes 07,
 12, 19, 21 · 9 still unanswered · 10 cautions.
 
 Locators: `pdf p. N` = page of the PDF file (1-based). Where the printed
@@ -770,38 +770,38 @@ this note was finished; its verdict sections (§3, §5c–d, §6) were read.
 | sperm in the ampulla | WL23 (cited): sperm move towards the epithelium and swim faster near it (WL18) | WL18 read in full: speeds, slopes, grouping, n = 44 tracks | **agree**; numbers added here |
 | sperm numbers in the oviduct | no new count; mouse at the egg 0.58 ± 0.15 per COC (CHU17, note 19) | human tubes: median 251 in both tubes after insemination (WIL93) | complementary |
 | flow and wave speeds | no fluid speed in µm/s; isthmic contraction wave 0.6–1.2 mm/s (WL21) | none in WL18 or SCU25; no single-wave speed in the uterine papers either | **agree**: fluid speed in the tube is unmeasured in all papers read |
-| SCU25 reading status | abstract only | read in full here | update |
+| SCU25 reading status | note 07 lists abstract only | read in full here | read status |
 
-## 8. Corrections to earlier notes
+## 8. Bearing on other notes
 
-| note / place | earlier statement | what these papers say | verdict |
+| note / place | statement in that note | what these papers say | verdict |
 | --- | --- | --- | --- |
-| 07 §1 NIR row; rotation table "theory" row | "abstract only (Europe PMC); full text paywalled"; in-vivo claim `contested`, "no in-vivo observation is identifiable from the abstract" | read in full: the in-vivo source is "Nilsson et al., 1986", *The Miracle of Life*, Swedish Television; Fig. 1 is a still whose legend says sperm heads "were made visible by fluorescence"; no rate, species or setting given; NIR is a model only | **correct**: in-vivo rotation claim **refuted as an observation** (it is a film, almost certainly of a prepared in-vitro scene — that last part `inferred`) |
-| 07 §5 open question 1 | "Only Nir's abstract claims an in-vivo observation; no source was identified" | source identified (the film); no in-vivo observation exists in NIR | **close the NIR part**; the question stays open for any species |
-| 07 §5 open question 2; MOL row | film setting unknown; broadcast date 15 Feb 1983 | NIR cites the film as 1986, Swedish Television AB, Stockholm; caption: fluorescent sperm heads; counter-clockwise arrow drawn | **add** the fluorescence evidence; note the date difference (1983 NOVA broadcast vs 1986 as cited) |
-| 07 rotation verdict item 2 | in vivo probably no rotation because few sperm | NIR's own estimate λ ≈ 50/N: rotation needs N > ~50 sperm pressing at once (`inferred` from `modelled`) | **support** with NIR's number |
-| 07 §1 KUN, SP06, WIL93, SCU25 rows | "abstract" | read in full (this note) | **update** read status |
-| 07 `con.sperm-journey` rapid transport row | "particles reach tube within ~1 min of placement at the cervix"; "sperm-sized albumin macrospheres" | placed in the **posterior vaginal fornix** (KUN96 methods; abstract says external os); 5–40 µm, ~2 × 10⁶ particles; 1 min is the first image; preference for the dominant side measured in 11 + 10 women; no sperm tracked | **refine**: "particles laid in the posterior fornix were seen over the uterus and tube regions on the first image at 1 min"; sperm transport by waves `inferred` |
-| 07 numbers-in-the-tubes row | "median 251 sperm (range 79–1386); ovulatory ampulla holds more than the other" | the ovulatory ampulla holds a larger **share** (P ≤ 0.01); numbers per tube did not differ; total over 9 women; 0.5 ml intracervical insemination of median 6.1 × 10⁶ motile sperm, not coitus; recovery 25–61 %, uncorrected; ≈ 1 in 25 000 motile sperm | **refine** wording and add the denominator |
-| 07 coagulation row | liquefaction "usually within 15–30 min" (CHG) | SP06: coagulum forms within ~1 min, degraded "in ½ to 1 h" (cited Lilja & Lundwall 1992) | **add range**: 15–60 min across sources |
-| 07 myths row "the sperm race"; design implications | "uterine peristalsis carries sperm-sized particles to the tube within ~1 min"; "the mother's tract carrying — peristaltic waves" | particle data only; the sperm claim is the authors' inference; LEY04 re-labels particles as sperm | **keep, but label** the sperm part `inferred` |
+| 07 §1 NIR row; rotation table "theory" row | "abstract only (Europe PMC); full text paywalled"; in-vivo claim `contested`, "no in-vivo observation is identifiable from the abstract" | read in full: the in-vivo source is "Nilsson et al., 1986", *The Miracle of Life*, Swedish Television; Fig. 1 is a still whose legend says sperm heads "were made visible by fluorescence"; no rate, species or setting given; NIR is a model only | in-vivo rotation claim is **not an observation** (it is a film, almost certainly of a prepared in-vitro scene — that last part `inferred`) |
+| 07 §5 open question 1 | "Only Nir's abstract claims an in-vivo observation; no source was identified" | source identified (the film); no in-vivo observation exists in NIR | **answered for NIR**; open for any species |
+| 07 §5 open question 2; MOL row | film setting unknown; broadcast date 15 Feb 1983 | NIR cites the film as 1986, Swedish Television AB, Stockholm; caption: fluorescent sperm heads; counter-clockwise arrow drawn | fluorescence evidence in the caption; date difference (1983 NOVA broadcast vs 1986 as cited) |
+| 07 rotation verdict item 2 | in vivo probably no rotation because few sperm | NIR's own estimate λ ≈ 50/N: rotation needs N > ~50 sperm pressing at once (`inferred` from `modelled`) | **supported** by NIR's number |
+| 07 §1 KUN, SP06, WIL93, SCU25 rows | "abstract" | read in full (this note) | read in full here |
+| 07 `con.sperm-journey` rapid transport row | "particles reach tube within ~1 min of placement at the cervix"; "sperm-sized albumin macrospheres" | placed in the **posterior vaginal fornix** (KUN96 methods; abstract says external os); 5–40 µm, ~2 × 10⁶ particles; 1 min is the first image; preference for the dominant side measured in 11 + 10 women; no sperm tracked | **refines**: "particles laid in the posterior fornix were seen over the uterus and tube regions on the first image at 1 min"; sperm transport by waves `inferred` |
+| 07 numbers-in-the-tubes row | "median 251 sperm (range 79–1386); ovulatory ampulla holds more than the other" | the ovulatory ampulla holds a larger **share** (P ≤ 0.01); numbers per tube did not differ; total over 9 women; 0.5 ml intracervical insemination of median 6.1 × 10⁶ motile sperm, not coitus; recovery 25–61 %, uncorrected; ≈ 1 in 25 000 motile sperm | **refines** wording; adds the denominator |
+| 07 coagulation row | liquefaction "usually within 15–30 min" (CHG) | SP06: coagulum forms within ~1 min, degraded "in ½ to 1 h" (cited Lilja & Lundwall 1992) | range 15–60 min across sources |
+| 07 myths row "the sperm race"; design implications | "uterine peristalsis carries sperm-sized particles to the tube within ~1 min"; "the mother's tract carrying — peristaltic waves" | particle data only; the sperm claim is the authors' inference; LEY04 re-labels particles as sperm | the sperm part is `inferred` |
 | 07 `con.sperm-journey` guidance (rheotaxis) | rheotaxis against oviduct flow | WL18's in-vivo sperm-to-wall behaviour is interpreted as rheotaxis under an assumed ampulla→isthmus flow; note 22 reports in-vivo adovarian flow | **contested** (agrees with note 22) |
-| 07 later corrections "sperm transport by them is still only Kunz" | — | confirmed; sharper: Kunz measured particles; KUN98 has no transport data; VGE and LEY04 repeat KUN96 | **confirmed, sharpened** |
+| 07 "sperm transport by them is only Kunz" | — | Kunz measured particles; KUN98 has no transport data; VGE and LEY04 repeat KUN96 | **sharpened**: transport rests on Kunz alone |
 | 12 §2.5 uterine cavity | "Wave frequency, direction, amplitude: no textbook gives (note 07 KUN)" | ultrasound frequency 1.2 → 1.6 → 2.8 /min early → late follicular, fundus→cervix share 31 → 12 → 1 % (KUN96); luteal short isthmic waves ~1.6–2 /min, fundus quiet (LEY04); pressure amplitude 13.6 (menses) → 5.2 → 2.9 mmHg (Braaksma 1970 via VGE) | **filled** (§3) |
-| 12 §3 row 12 | "Settlage 1973 is the likely basis" | SP06 states it: sperm in the fimbrial ampulla of 2 women 5 min after insemination into the cranial vagina, all along the tubes in 2 at 10 min; motility not assessed (Settlage itself not read) | **confirmed via SP06** (`cited`) |
-| 12 §2.3 vagina pH | "Within about 10 seconds … 4.3 to as much as 7.2" (CAR) | "from 4.3 to 7.2 within 8 s", one couple, radio-telemetry, Fox 1973 (via SP06) | **refine**: n = 1 couple |
-| 12 §2.4 cervix | crypt storage (CAR, MOO) | SP06: crypts "thought to" store sperm; human SEM shows mucosal grooves as possible paths; whether sperm are stored there is unknown; motile sperm in the cervix up to 5 days (Gould 1984) | **qualify**: storage in crypts `inferred` |
+| 12 §3 row 12 | "Settlage 1973 is the likely basis" | SP06 states it: sperm in the fimbrial ampulla of 2 women 5 min after insemination into the cranial vagina, all along the tubes in 2 at 10 min; motility not assessed (Settlage itself not read) | SP06 states it (`cited`) |
+| 12 §2.3 vagina pH | "Within about 10 seconds … 4.3 to as much as 7.2" (CAR) | "from 4.3 to 7.2 within 8 s", one couple, radio-telemetry, Fox 1973 (via SP06) | **refines**: n = 1 couple |
+| 12 §2.4 cervix | crypt storage (CAR, MOO) | SP06: crypts "thought to" store sperm; human SEM shows mucosal grooves as possible paths; whether sperm are stored there is unknown; motile sperm in the cervix up to 5 days (Gould 1984) | **qualifies**: storage in crypts `inferred` |
 | 12 §2.6 tube cells, cilia | "Ciliary beat frequency and direction: no source gives" | mouse ex vivo 5.6 ± 1.1 Hz (SCU25); cilia sparse at the isthmic junction, in grooves only in the isthmus, uneven around the ring in the ampulla | **partly filled (mouse)** |
-| 12 §3 row 17 | "only a few hundred" / 300–500 / ~200 reach the ampulla (textbooks) | WIL93 per-segment medians in the ovulatory tube ~76 ampulla, ~44 isthmus, ~22 intramural (my arithmetic); SP06 says "a few thousand" reach the tubes, uncited | **refine**: textbook "few hundred" fits WIL93 for both tubes, not for the ampulla alone; SP06's "few thousand" unsupported |
-| 12 §5 items 1, 3, 4 | semen pool position; peristalsis; tube flow | semen "pooled in the anterior vagina near the cervical os" (SP06 citing Sobrero & MacLeod 1962); peristalsis filled; tube fluid speed still none | **partly filled** |
+| 12 §3 row 17 | "only a few hundred" / 300–500 / ~200 reach the ampulla (textbooks) | WIL93 per-segment medians in the ovulatory tube ~76 ampulla, ~44 isthmus, ~22 intramural (my arithmetic); SP06 says "a few thousand" reach the tubes, uncited | **refines**: textbook "few hundred" fits WIL93 for both tubes, not for the ampulla alone; SP06's "few thousand" unsupported |
+| 12 §5 items 1, 3, 4 | semen pool position; peristalsis; tube flow | semen "pooled in the anterior vagina near the cervical os" (SP06 citing Sobrero & MacLeod 1962); peristalsis filled; tube fluid speed none | **partly filled** |
 | 19 §2b PCE15 isthmic binding row | "apparently bind strongly to the oviductal epithelium in the isthmus" cited to SP06 | SP06 on humans: binding seen only in vitro, "intermittently", "not as quickly or as tightly"; no reservoir seen in the woman (WIL93) | **PCE15 overstates its source**; keep `contested` for women |
-| 19 §2c EIS25 reservoir row | general mammalian, cited SP06 | SP06 lists hamster, mouse, rabbit, cow, pig, sheep for the reservoir; none human | **confirmed** as animal-only |
-| 19 PCE15 note "one in a million … ~300 in the tube" | consistent with WIL93 251 | WIL93: 1 in ~25 000 of motile sperm **inseminated intracervically** (median 6.1 M); different denominator from a 300 M ejaculate | **refine**: the two ratios measure different things |
-| 19 hyperactivation | in vitro only | WIL93: 3 of 4 sperm in native ampullary fluid of one woman showed hyperactivation qualitatively | **add** (n = 4 sperm, 1 woman) |
-| 21 §3a (VID Table 3) | "Amplitude in mmHg can only come from intrauterine pressure recording (`inferred`)"; "Mild" | VGE Table I: 1964–1972 open-tip catheter studies; 13.6 / 5.2 / 2.9 mmHg are Braaksma 1970 (thesis) for menses / mid / late follicular; frequencies match VGE's "1 per x s" entries (Hendricks, Cibils) converted | **confirmed and sourced**; "Mild" = mid-follicular |
+| 19 §2c EIS25 reservoir row | general mammalian, cited SP06 | SP06 lists hamster, mouse, rabbit, cow, pig, sheep for the reservoir; none human | animal-only |
+| 19 PCE15 note "one in a million … ~300 in the tube" | consistent with WIL93 251 | WIL93: 1 in ~25 000 of motile sperm **inseminated intracervically** (median 6.1 M); different denominator from a 300 M ejaculate | **refines**: the two ratios measure different things |
+| 19 hyperactivation | in vitro only | WIL93: 3 of 4 sperm in native ampullary fluid of one woman showed hyperactivation qualitatively | adds: n = 4 sperm, 1 woman |
+| 21 §3a (VID Table 3) | "Amplitude in mmHg can only come from intrauterine pressure recording (`inferred`)"; "Mild" | VGE Table I: 1964–1972 open-tip catheter studies; 13.6 / 5.2 / 2.9 mmHg are Braaksma 1970 (thesis) for menses / mid / late follicular; frequencies match VGE's "1 per x s" entries (Hendricks, Cibils) converted | sourced here; "Mild" = mid-follicular |
 | 21 §1 / §3 junctional zone | "mainly of longitudinal smooth muscle fibres" (VID) | LEY04: wave layer (stratum subvasculare) "predominantly circular"; longitudinal fibres are the outer stratum supravasculare | **contested** between VID and LEY04 |
-| 21 §3d | transport claim rests on Kunz/Leyendecker | confirmed: KUN96 particles only; KUN98 no transport data (VID cites KUN98 for a transport statement); LEY04 restates KUN96 | **confirmed, sharpened** |
-| 21 §3a cycle pattern | late follicular fastest, CF; luteal opposing | Darmstadt ultrasound agrees for late follicular CF; Maastricht (IJland, via VGE) counts many FC waves (~3.9/min) in the late follicular phase | **add disagreement** |
+| 21 §3d | transport claim rests on Kunz/Leyendecker | KUN96 particles only; KUN98 no transport data (VID cites KUN98 for a transport statement); LEY04 restates KUN96 | **sharpened** |
+| 21 §3a cycle pattern | late follicular fastest, CF; luteal opposing | Darmstadt ultrasound agrees for late follicular CF; Maastricht (IJland, via VGE) counts many FC waves (~3.9/min) in the late follicular phase | groups disagree |
 
 ## 9. Still unanswered
 
@@ -817,7 +817,7 @@ this note was finished; its verdict sections (§3, §5c–d, §6) were read.
 5. **Human tube flow direction and speed**; human ciliary beat frequency
    in vivo. Mouse in-vivo flow direction is from note 22 (HIN25), not from
    these papers.
-6. **How many sperm reach the human egg** — still none; WIL93 counts tubes
+6. **How many sperm reach the human egg** — none; WIL93 counts tubes
    ~18 h after insemination and its ampullary fluid held 4 sperm in one
    woman.
 7. **Mouse sperm in the isthmus in vivo** — Ishikawa 2016, Muro 2016,

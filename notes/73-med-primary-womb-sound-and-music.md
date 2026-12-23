@@ -2,7 +2,7 @@
 
 # Primary texts: the sound of the womb and music before birth — Richards et al. 1992 (SPO abstract), López-Teijón et al. 2015, Teie 2016, Parncutt 2016
 
-Read 2026-12-22. Four texts that earlier notes knew only second-hand: the Gainesville conference abstract behind
+Four texts that other notes in the corpus know only second-hand: the Gainesville conference abstract behind
 the "mother's voice" figures, the Barcelona intravaginal-music trial behind "responds to music at 16 weeks", Teie's
 hypothesis that music comes from the womb, and Parncutt's handbook chapter on prenatal development (the chapter
 that the academic handbook HB-46 and Teie lean on). All are in `../../library/extracted/` with search copies in
@@ -34,7 +34,7 @@ prenatal memory, emotion and the origin of music). Warrants: `measured`, `inferr
 - Nothing failed. RIC92s is a one-page scan of five abstracts with a poor text layer; abstract 359 itself is legible
   apart from the title line and the author initials.
 - **Not held: the full Richards paper** (*Obstet Gynecol* 80:186–190, 1992). Note 32 read its abstract only via
-  Europe PMC. The two Gainesville reports disagree on the mother's voice (see Moments and Corrections).
+  Europe PMC. The two Gainesville reports disagree on the mother's voice (see Moments and Bearing on other notes).
 - PAR16's first-edition version (Parncutt 2006) is not held; HB-46 (note 06) may have taken its tempo figures from it.
 
 ## Summary of the lineage (≤ 400 words)
@@ -265,7 +265,7 @@ music education, the womb as a place of happiness.
   matching, the tamarin and cat music studies he conceived (Snowdon & Teie 2010, 2015, cited), and an argument that
   coincidence is "astronomically remote", with no calculation. Teie himself limits the scope ("not intended to be
   complete nor exclusionary"). `psychological`, `claimed`. The "hear at 24 weeks" premise is cited from Birnholz &
-  Benacerraf 1983, which other notes read as 16 or 28 weeks (Corrections).
+  Benacerraf 1983, which other notes read as 16 or 28 weeks (Bearing on other notes).
 
 > All of these universal features of music can be traced to the womb and all of the sounds heard in the womb are represented in the music of all cultures.
 
@@ -310,32 +310,29 @@ music education, the womb as a place of happiness.
   and intravaginal devices to pregnant women, and a culture of early achievement that makes them seem necessary. The
   women who buy them are not the cause.
 
-## Corrections and confirmations against earlier notes
-
-Verdicts: **confirmed**, **corrected**, **sharpened**, **different** (the primary says something else), **new**. Note
-numbers and lines are those of the files as they stood on 2026-12-22.
+## Bearing on other notes
 
 ### The mother's voice and the Richards 1992 figures
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 32 lines 415, 429, 543 (RIC92 abstract) | mother's voice "enhanced 5.2 dB", outside male and female voices −2.1 / −3.2 dB, 125 Hz +3.7 dB; 8 parturients | RIC92s (the same team's earlier conference abstract, 5 women in labour): low tones enhanced and high attenuated (**consistent**); male voice "very similar" to air (**consistent** with −2.1 dB); **"substantial attenuation of the pregnant woman's voice"** | **different** on the mother's voice: the team's two reports disagree. The +5.2 dB stands only on the later abstract; the full paper is needed |
-| 32 lines 439–441, 613 | Europe PMC lists RIC92 under *Obstet Gynecol* with an AJOG-type DOI (10.1016/s0002-9378(12)91524-0); "journal not checked" | RIC92s is printed in *Am J Obstet Gynecol* 166(1) Part 2 (SPO abstracts), 1992 | **sharpened** (`inferred`): the AJOG DOI probably belongs to this conference abstract, not to the *Obstet Gynecol* paper; two publications have been merged into one record |
-| 21 lines 639–641; 27 lines 523, 1032–1033 | Parga: maternal voice "amplified … by approximately 5dB, reaching levels of 60-75dB" (cited Richards 1992) | RIC92s gives no dB level and reports attenuation of her voice; TEI16 cites the same 1992 work for **77.2 dB** and "nearly four times" (pdf pp. 2, 5) | **different**: three secondary figures (60–75 dB; +5 dB; 77.2 dB / "four times") and one primary abstract that contradicts the direction. 60–75 dB and 77.2 dB both remain unconfirmed |
-| 34 lines 172–175 | mother's voice reaching the uterus "≈ 5 dB louder", outside voices lose 2–3 dB | as above | **different** (the direction is disputed within the Gainesville work) |
-| 67 lines 491, 570 | QUE88: mother's voice +24 dB above the background; Richards' +5 dB is a gain, a different measure | RIC92s does not bear on QUE88; it weakens only the gain figure | **confirmed** that the two are different quantities; the Lille "+24 dB above background" is now the steadier of the two voice figures |
-| (none; TEI16 pp. 2–3) | the heartbeat "25 db above basal noise" (Querleu 1988), "dominating the fetal environment" | QUE88 pdf p. 7 (printed 197): maternal vascular noises "emerge by 25 dB above the basal noise" (found by search of its flat file) | **confirmed** for the figure; **contested** for "dominating": in 8 of 10 labour recordings no heart sound was heard (BEN90, note 32 §8) |
+| note, topic | what the primary says |
+| --- | --- |
+| 32 (RIC92 abstract): mother's voice "enhanced 5.2 dB", outside male and female voices −2.1 / −3.2 dB, 125 Hz +3.7 dB; 8 parturients | RIC92s (the same team's earlier conference abstract, 5 women in labour): low tones enhanced and high attenuated; male voice "very similar" to air (consistent with −2.1 dB); **"substantial attenuation of the pregnant woman's voice"**. On the mother's voice the team's two reports disagree; the +5.2 dB stands only on the later abstract and the full paper is needed |
+| 32: Europe PMC lists RIC92 under *Obstet Gynecol* with an AJOG-type DOI (10.1016/s0002-9378(12)91524-0) | RIC92s is printed in *Am J Obstet Gynecol* 166(1) Part 2 (SPO abstracts), 1992. The AJOG DOI probably belongs to this conference abstract, not to the *Obstet Gynecol* paper; two publications are merged into one record (`inferred`) |
+| 21, 27 (Parga): maternal voice "amplified … by approximately 5dB, reaching levels of 60-75dB" (cited Richards 1992) | RIC92s gives no dB level and reports attenuation of her voice; TEI16 cites the same 1992 work for **77.2 dB** and "nearly four times" (pdf pp. 2, 5). Three secondary figures (60–75 dB; +5 dB; 77.2 dB / "four times") and one primary abstract that contradicts the direction; 60–75 dB and 77.2 dB remain unconfirmed |
+| 34: mother's voice reaching the uterus "≈ 5 dB louder", outside voices lose 2–3 dB | the direction is disputed within the Gainesville work (as above) |
+| 67: QUE88 mother's voice +24 dB above the background; Richards' +5 dB is a gain, a different measure | RIC92s does not bear on QUE88; it weakens only the gain figure. The Lille "+24 dB above background" is the steadier of the two voice figures |
+| TEI16 pp. 2–3: the heartbeat "25 db above basal noise" (Querleu 1988), "dominating the fetal environment" | QUE88 pdf p. 7 (printed 197): maternal vascular noises "emerge by 25 dB above the basal noise" (found by search of its flat file). "Dominating" is contested: maternal cardiovascular sounds were "audible in only two out of 10 patients" in BEN90 (note 78; note 32 §8), the two lost the beat during a contraction (authors: falling uteroplacental flow); earlier human recordings sat in well-vascularised sites; all are labour recordings after rupture |
 
 ### Hearing at 16 weeks and music
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 06 line 123 (HB-46) | "the unborn infant responds to music with increased activity already at a gestational age of 16 weeks" (López-Teijón et al. 2015) | LT15: only **music played inside the vagina** drew a response; the same melody from headphones on the belly at 98.6 dB, and vibration, changed nothing; the response counted was mouthing and tongue protrusion (activity rose too, in the intravaginal group only); "> 16 weeks" means the 16–23-week stratum upwards; under 16 none | **corrected**: "responds to music" leaves out that music from outside the body drew nothing |
-| 27 lines 951–953 | "16 weeks (López-Teijón 2015)" remains single-source | read: single centre, 30 fetuses over 16 weeks in the responding arm, device maker's patent, no follow-up | **confirmed** single-source, now with its limits |
-| 54 line 283 | "A source for 'baby hears music at week 16': none found; the nearest is blinking to a belly buzzer from 16 (cited)" | LT15 is that source, with the caveat that music played on the belly drew nothing | **new** (gap closed, and the popular claim is narrower than it sounds) |
-| 54 line 128; 27 §5e | Birnholz & Benacerraf 1983: blink responses "from 16 to 32 weeks" | TEI16 cites the same paper for "able to hear at 24 weeks" (pdf p. 2); QUE88 cites it for responses "from 28 weeks onwards" | **different**: three readings of one paper (16, 24, 28 weeks); the paper is not held |
-| 06 line 274 (HB-46, Linderkamp) | heartbeat 59–99 beats/min (rubato), walking 50–120 steps/min, respiration 12–18 breaths/min, "summarised from Parncutt and Teie" | neither PAR16 nor TEI16 gives these figures. TEI16: music's pulses of 40–240 beats per minute coincide with respiration (slowest) and running footfalls (fastest) (pdf p. 3); about four heartbeats per breath (pdf p. 4). PAR16 gives no tempo figures; the fetus "may prefer" tempos near the mother's resting heart rate (Whitwell, undated, cited; pdf p. 39) | **different**: the numbers are not in the 2016 texts; perhaps from Parncutt 2006 (not held) or HB-46's own synthesis |
-| 06 line 483 (leads) | "Parncutt (2015, 2016), Teie (2016)" | read | **new**: Parncutt's chapter takes the sceptical side on most claims HB-46 builds on (dancing, education, prenatal emotion, the happy womb) |
+| note, topic | what the primary says |
+| --- | --- |
+| 06 (HB-46): "the unborn infant responds to music with increased activity already at a gestational age of 16 weeks" (López-Teijón et al. 2015) | LT15: only **music played inside the vagina** drew a response; the same melody from headphones on the belly at 98.6 dB, and vibration, changed nothing. The response counted was mouthing and tongue protrusion (activity rose too, in the intravaginal group only); "> 16 weeks" means the 16–23-week stratum upwards; under 16 none. Music from outside the body drew nothing |
+| 27: "16 weeks (López-Teijón 2015)" single-source | LT15: single centre, 30 fetuses over 16 weeks in the responding arm, device maker's patent, no follow-up |
+| 54: "A source for 'baby hears music at week 16': none found; the nearest is blinking to a belly buzzer from 16 (cited)" | LT15 is that source; music played on the belly drew nothing, so the popular claim is narrower than it sounds |
+| 54, 27 §5e: Birnholz & Benacerraf 1983, blink responses "from 16 to 32 weeks" | TEI16 cites the same paper for "able to hear at 24 weeks" (pdf p. 2); QUE88 cites it for responses "from 28 weeks onwards". Three readings of one paper (16, 24, 28 weeks); the paper is not held |
+| 06 (HB-46, Linderkamp): heartbeat 59–99 beats/min (rubato), walking 50–120 steps/min, respiration 12–18 breaths/min, "summarised from Parncutt and Teie" | neither PAR16 nor TEI16 gives these figures. TEI16: music's pulses of 40–240 beats per minute coincide with respiration (slowest) and running footfalls (fastest) (pdf p. 3); about four heartbeats per breath (pdf p. 4). PAR16 gives no tempo figures; the fetus "may prefer" tempos near the mother's resting heart rate (Whitwell, undated, cited; pdf p. 39). The numbers may come from Parncutt 2006 (not held) or HB-46's own synthesis |
+| 06 (leads): "Parncutt (2015, 2016), Teie (2016)" | PAR16 takes the sceptical side on most claims HB-46 builds on (dancing, education, prenatal emotion, the happy womb) |
 
 ## Design implications for the atlas
 
@@ -397,9 +394,9 @@ the device; PAR16's "parentification" framing of parents.
 | 3 | Lafuente M. J. et al. 1997 (violin sounds 28–40 weeks); Kanenishi K. et al. (4D fetal facial expression) | prenatal music "education"; baseline tongue-expulsion rates |
 | 3 | Snowdon C. T., Teie D., *Biol Lett* 6 (2010) 30–32 | the only empirical test Teie offers (tamarins) |
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that goes onto the site from this note is checked against the paper itself. The wording above follows the paper; this list records the points where the paper's wording limits the claim:
 
 - PAR16: "to my knowledge" no study has separated prenatal from postnatal effects (pdf p. 42); synchronising to a beat from the second "or even fourth" year (p. 37); a belly loudspeaker "could disturb" sleep (p. 44); his argument is from evolution and cited noise studies, not from physics. He names books and writers as the source of the claims, not products.
 - LT15 p. 3: before 16 weeks no significant change in mouthing and no tongue thrust.

@@ -9,9 +9,8 @@ stage; nothing of them is drawn. Per item it needs one or two plain
 sentences on what it physically is, one sourced rate, and at most one
 measured fact about the baby at the time. That is §14 ("One table: how
 often"), §15 (the baby at the time), §16 (what the piece can say) and
-§17 (what it must not say). Sections 2–3 (induction, pain relief) were
-written in full before the scope was cut on 2026-12-03; sections 4–13
-are in the reduced form only. Three rules carry over to every sentence:
+§17 (what it must not say). Sections 2–3 (induction, pain relief) are
+written in full; sections 4–13 are in reduced form only. Three rules carry over to every sentence:
 
 1. A rate is always "in [country], [year]" — rates of induction,
    epidural, episiotomy, caesarean differ two- to tenfold between
@@ -34,8 +33,8 @@ GA = completed weeks from the last menstrual period; "wk, n.d." = the
 source does not define its convention. Every row giving a week states
 which.
 
-Written 2026-12-03 for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §6
-("Interventions, described neutrally") and the decisions of 2026-12-03
+Written for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §6
+("Interventions, described neutrally") and the decisions
 in `a-beginning/docs/DECISIONS.md` (warn once, then "not shy";
 `SAFETY-AND-ETHICS.md` §4). Not repeated here: labour curves and the
 epidural/oxytocin shares of Zhang 2010 (note 24 §2), Righard & Alade,
@@ -47,14 +46,14 @@ induction trials at 41 weeks (note 30 §8b), third stage and cord flow
 Locators: JATS XML from Europe PMC / NCBI (section heading as printed,
 `Table N`, Cochrane "Summary of findings N" = SoF N); the US vital
 statistics report by PDF page. Full texts are kept outside the
-repository (`/private/tmp/claude-503/w/papers-interventions/`). Parts of
+repository (`<sources>/prenatal/anatomie/primary-papers-2026-12-03/note-35/`). Parts of
 Q8–Q12 were read by two sub-readers; every figure from a saved full
 text that is used here was re-found in the saved file (§1, last
 paragraph).
 
 ## 1. Sources read
 
-All obtained 2026-12-03. "Full" = JATS XML read in the sections cited;
+"Full" = JATS XML read in the sections cited;
 "abstract-level" = the PMC copy of a Cochrane review contains only the
 abstract and plain-language summary, so its figures are `cited`.
 
@@ -229,7 +228,7 @@ three-fold (1.3). The variation is in practice, not in women.
 What is **not** in the table: the cord-to-maternal concentration ratio of
 pethidine and its metabolite norpethidine in the newborn, and the size
 of epidural-related fever in absolute terms — no open full text was
-found in this pass (see Wanted).
+found (see Wanted).
 
 ## 4. Q3 — Monitoring and procedures during labour (reduced form)
 
@@ -491,17 +490,16 @@ summaries (sub-reader draft); not used (§19).
   neither of suffering nor of its absence (note 34 §10).
 - **No "up to 30 % of conceptions" for vanishing twins** (§11).
 
-## 18. Corrections to earlier notes
+## 18. Bearing on other notes
 
 - `a-beginning/docs/CORRECTIONS.md`, `older.vanishing-twin`, and
-  `SAFETY-AND-ETHICS.md` (twin-loss row, "a measured frequency is not
-  yet held"): now held — about one in five twin pregnancies (KHA25),
+  `SAFETY-AND-ETHICS.md` (twin-loss row): measured frequencies are held — about one in five twin pregnancies (KHA25),
   36 % before week 12 in an infertility clinic (DIC02); "8–10 %" applies
-  only to IVF singleton births (§11). Not edited here.
+  only to IVF singleton births (§11).
 - Note 28 §4 (Righard & Alade on pethidine): RAN01, BRI19 and TAK21 add
   three further small observational studies in the same direction (2.9–2.11).
 - Note 34 §10, row 9.5 ("external cephalic version, amniocentesis — not
-  read"): ECV and amniocentesis outcomes now in 6.2 and 9.1 (abstracts).
+  read"): ECV and amniocentesis outcomes are in 6.2 and 9.1 (abstracts).
 
 ## 19. Still unanswered
 

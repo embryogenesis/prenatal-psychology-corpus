@@ -2,13 +2,11 @@
 
 # The psychoanalytic trunk at first hand, the fetus ejection reflex, and the egg and the sperm as a story — Greenacre 1941; Lietaert Peerbolte 1951; Laing 1976; Newton 1987; Emily Martin 1991
 
-Five texts that the corpus has so far known only through others: two
+Five texts: two
 psychoanalytic papers of the birth-trauma line (Greenacre, Peerbolte), Laing's
 book on life before birth, Niles Newton's own account of the fetus ejection
 reflex, and Emily Martin's anthropological reading of the egg-and-sperm story.
-All arrived in `~/incoming/ebooks/prenatal` and were extracted to
-`../../library/extracted/` (`trauma`, `prenatal`) on 2026-12-22. Written
-2026-12-22.
+All are in `../../library/extracted/` (`trauma`, `prenatal`).
 
 Registers: `psychological` (Greenacre, Peerbolte, Laing: theory and clinical
 report), `morphological` (Newton on the physiology of labour; the textbook
@@ -59,9 +57,13 @@ file; the printed page follows in brackets.
   description, psychiatry, a lecture, field notes) were searched, not read:
   the searches found nothing on conception, the prenatal months or birth
   beyond a passing line.
-- Greenacre's second part of 1941 and her 1945 "The Biological Economy of
-  Birth" are not held; GRE41 announces the clinical material for "a
-  subsequent paper" (pdf p. 2, printed 66; again p. 92).
+- Greenacre's second part of 1941 is not held; GRE41 announces the clinical
+  material for "a subsequent paper" (pdf p. 2, printed 66; again p. 92). Her
+  1945 "The Biological Economy of Birth" is held and read (note 78,
+  `trauma/greenacre-1945-biological-economy-of-birth.txt`). It is not the
+  clinical "subsequent paper" GRE41 announced: it cites only "Predisposition
+  to Anxiety, Part I" and itself defers its clinical material (head
+  sensations) and masochism to papers still to come.
 
 ## 3. Summary of the lineage (≤ 400 words)
 
@@ -76,6 +78,10 @@ neurosis. Her evidence is borrowed: Sontag and Wallace's fetal responses to
 sound, Watson's newborn "fear" and "rage", Blanton's 1917 newborn
 observations, Halverson's infant erections during frustrated feeding, Ford's
 pathology of birth injury, Shirley's prematurely born children.
+This is the 1941 line, not her whole position. In 1945 she works on *normal* birth ("This paper concerns itself
+with normal birth-whatever that is"), adds the sensory-motor ratio as the
+source of a tension level, and is more open on fetal consciousness than
+"devoid of psychic content" (GRE45 pp. 2, 6, 13–14; note 78).
 
 **Peerbolte (1951)** applies Nandor Fodor's *The Search for the Beloved*
 (1949) to his own patients' dreams: the uterine contraction as an "ejecting
@@ -305,6 +311,12 @@ describes, not a finding about gametes.
   rival, double", and whether infants grieve for it (pdf pp. 77–83, printed
   59–65). He credits these ideas in a footnote to Francis J. Mott. The first
   sentence is textbook embryology; the rest is `psychological`, `claimed`.
+  MOT64 has part of this (note 77): the placenta as twin or companion (pdf 331–332), sister (725), "primary sexual
+  partner" (831), blood-sucker (354), "love-hate" partner (353), and the
+  fetus–cord–placenta as one "uterine organism" (337). Not found in MOT64:
+  "double", grief or mourning for the placenta, a "placental-umbilical-uterine
+  stage" before the oral stage — Laing's own framing, or from *The Nature of
+  the Self* (1959), not held.
 
 > The placenta, amniotic sack, umbilical cord (all the fetal "membranes") are cellularily, biologically, physically, genetically, me.
 
@@ -338,6 +350,8 @@ describes, not a finding about gametes.
   reading).
 
 ### `fet.hearing` — Greenacre on the fetus's responses, and her guess that water amplifies sound
+
+This section is GRE41 only. GRE45 has no sound, hearing or water-as-conductor passage (0 hits for "sound"); the 1945 paper's position on birth and fetal consciousness is in note 78.
 
 - **What she relays (measured, second-hand).** The fetal heart quickens when
   a tuning fork is set on the mother's belly; Sontag and Wallace (1935)
@@ -607,105 +621,88 @@ describes, not a finding about gametes.
 
 — LAI76, pdf p. 93 (printed 75); `psychological`, `claimed`
 
-## 5. Corrections and confirmations against earlier notes
+## 5. Bearing on other notes
 
-1. **Note 05, line 369** ("Term from Niles Newton's rat studies (1960s),
-   revived by Odent"). **Corrected:** mice, not rats — "100 mice at term"
-   (Newton, Peeler and Newton 1968) and "Parturient mice" (Newton, Foshee and
-   Newton 1966, *Science*) (NEW87 pdf p. 2, printed 107; references 5, 6,
-   11). **Also corrected:** Odent's "true" reflex is not Newton's original.
-   Newton's 1966 reflex is oxytocin-based (Ferguson's type 2, slowly
-   augmenting); the reflex she
-   proposes to name the "Odent fetus ejection reflex" (Ferguson's type 4,
-   which Odent links to catecholamines; pdf p. 3, printed 108). Note 05's
-   `morphological`/`inferred` for Odent stands.
-2. **Note 05, line 825** ("Niles Newton's papers on the fetus ejection
-   reflex (1960s)"). **Confirmed:** postulated 1966 (pdf p. 3); the three
-   experimental papers are 1966 (two) and 1968.
-3. **Note 05, lines 72–73** (Peerbolte, Laing "not held at all") and
-   **catalog/WANTED.md** (pri. 3 rows: "Fodor; Peerbolte; Laing, *The Facts of
-   Life*" and "Greenacre 1941, 1945; Niles Newton … (Newton 1987)", and the
-   Emily Martin row). Now held: Laing 1976, Peerbolte 1951, Greenacre 1941
-   (Part I), Newton 1987, Martin 1991. Still not held: Greenacre 1945, Fodor,
-   Peerbolte's later *Psychic Energy*.
-4. **Note 05, line 88** ("Greenacre's 'pre-anxiety'"). **Confirmed**, spelled
-   "preanxiety" in GRE41 (pdf pp. 6, 10, 22), and with her own limit: in the
-   fetal period it is "devoid of psychic content" and "pure reflex" (pdf p.
-   22, printed 86). **Note 05, lines 816–817; note 16, lines 288 and 324:**
-   the 1941 title and journal confirmed — *Psychoanalytic Quarterly* 10:1,
-   66–94; the paper announces a "subsequent paper" with the clinical material
-   (pdf pp. 2 and 28), which fits Winnicott's "two articles (1941)" (note 16,
-   line 324).
-5. **Note 05, lines 89–90; note 04, line 529** ("Lietaert Peerbolte and Mott
-   (placental symbolism)"; "Peerbolte 1951 (placental symbolism)").
-   **Confirmed:** PEE51 pp. 596–600 — the placenta as the prenatal "double",
-   "Id-mind", localised in the placenta; dated by its footer "OCT.—1951".
-6. **Note 05, line 152** ("conception shock" … "taken up by Peerbolte") and
-   **note 02, line 177** ("Peerbolte cited for conception as the origin of all
-   human distress"). **Not in PEE51:** the 1951 paper never discusses
+1. **Note 05, fetus ejection reflex.** NEW87 pdf p. 2 (printed 107; references
+   5, 6, 11): the experiments are on mice, "100 mice at term" (Newton, Peeler
+   and Newton 1968) and "Parturient mice" (Newton, Foshee and Newton 1966,
+   *Science*), not rats. Newton's 1966 reflex is oxytocin-based (Ferguson's
+   type 2, slowly augmenting); the reflex she proposes to name the "Odent
+   fetus ejection reflex" is Ferguson's type 4, which Odent links to
+   catecholamines (pdf p. 3, printed 108). The reflex was postulated in 1966
+   (pdf p. 3); the three experimental papers are 1966 (two) and 1968.
+2. **Note 05, held texts.** Held and read:
+   Laing 1976, Peerbolte 1951, Greenacre 1941 (Part I), Newton 1987, Martin
+   1991 (this note); Greenacre 1945 (note 78); Fodor 1949 and Mott 1964 (note
+   77). Not held: Peerbolte's later *Psychic Energy*.
+3. **Note 05, Greenacre's "pre-anxiety".** GRE41 spells it "preanxiety" (pdf
+   pp. 6, 10, 22), with her own limit: in the fetal period it is "devoid of
+   psychic content" and "pure reflex" (pdf p. 22, printed 86). "Pre-anxiety"
+   is GRE41's term; GRE45 never uses it (0 hits) and writes "the forerunner of
+   anxiety" (note 78). GRE41 is *Psychoanalytic Quarterly* 10:1, 66–94; it
+   announces a "subsequent paper" with the clinical material (pdf pp. 2 and
+   28), which fits Winnicott's "two articles (1941)" (note 16). GRE45 is not
+   that paper; it defers its own clinical material.
+4. **Notes 05, 04, Peerbolte and placental symbolism.** PEE51 pp. 596–600: the
+   placenta as the prenatal "double", "Id-mind", localised in the placenta;
+   dated by its footer "OCT.—1951".
+5. **Notes 05, 02, conception as origin of distress.** PEE51 never discusses
    conception (no occurrence of the word in its sense); its claim is that
    where the abreaction of childhood traumata does not cure, the trauma of
    birth or some prenatal trauma must be analysed (pdf p. 13, printed 601;
-   paraphrase, the OCR spaces the letters). Both attributions must rest on another
-   Peerbolte text (note 11, line 329 names *Psychic Energy*, 1975, via
-   Renggli); unconfirmed.
-7. **Note 02, line 176** ("Laing: birth repeats conception (R-K1 p. 25)").
-   **Corrected as to Laing's own words:** LAI76 says "birth is implantation in
-   reverse" (pdf p. 64, printed 46) and that "implantation may be mapped onto
-   birth" (pdf p. 63, printed 45). Conception appears only as the start of
-   the first stage, "conception to implantation". Where the shift
-   from implantation to conception entered the chain was not checked.
-8. **Note 05, line 91** ("Laing (1976, by his own footnote derived from
-   Mott)"). **Confirmed:** pdf p. 79 (printed 61): "Many of the above
-   suggestions, and more, have been put forward by Francis J. Mott", citing
-   Mott, *The Nature of the Self* (1959).
-9. **Note 46, lines 714–717; note 49, lines 563–565** (Sills quoting Laing:
-   "When I look at the embryological stages … sympathetic vibrations in me now
-   ... how I now feel I felt then"). **Corrected:** Laing (pdf p. 53, printed
-   35) writes "When I look at embryological stages" (no "the") and "sympathetic
-   reverberations, vibrations in me now with how I now feel I felt then". Sills
-   dropped "reverberations," so that "sympathetic" now qualifies "vibrations",
-   and replaced "with" by an ellipsis. The sense is unchanged; the wording in
-   the voice is Sills's, not Laing's. Locator: LAI76 p. 35.
-10. **Note 46, lines 1503–1506 (HARMS-KPS) and note 50, line 1085 (V-H01)**
-    ("Laing (1976, p. 73)"). **Corrected page:** the woman's lines ("It was a
-    body blow / right here (pointing to navel)") are on **p. 76** (pdf p. 94);
-    p. 73 is the first page of chapter 7. **Confirmed context:** Laing places
-    them in "Cutting the Umbilical Cord", just after "placenta / umbilical
-    cord / yoyo / string"; so the cord reading is already Laing's by placement,
-    not only Appleton's, and the woman herself points only to her navel (as
-    note 46 says).
-11. **Note 61, lines 184–185, 233–239, 638–641; note 46, lines 600–603**
-    ("I do not feel myself to have a front, back, up, down, or laterality …
-    spherical eye", Laing via Verny, footnote 14). **Not found in LAI76:**
-    neither "spherical" nor "laterality" occurs anywhere in the held text (183 PDF
-    pages, through the epilogue; searched in flat and extracted). Verny's footnote may
-    point to another Laing book; until it is seen, this voice has no confirmed
+   paraphrase, the OCR spaces the letters). An attribution of "conception
+   shock" to Peerbolte must rest on another text (note 11 names *Psychic
+   Energy*, 1975, via Renggli); unconfirmed.
+6. **Note 02, Laing on birth and conception.** LAI76 says "birth is
+   implantation in reverse" (pdf p. 64, printed 46) and that "implantation may
+   be mapped onto birth" (pdf p. 63, printed 45). Conception appears only as
+   the start of the first stage, "conception to implantation".
+7. **Note 05, Laing's derivation from Mott.** LAI76 pdf p. 79 (printed 61):
+   "Many of the above suggestions, and more, have been put forward by Francis
+   J. Mott", citing Mott, *The Nature of the Self* (1959). Against Mott 1964
+   only part holds (note 77, `fet.umbilical` above): placenta as twin, sister,
+   sexual partner, blood-sucker, "love-hate" partner and one "uterine
+   organism" are found; "double", grief for the placenta and the
+   "placental-umbilical-uterine stage" are not.
+8. **Notes 46, 49, Sills quoting Laing** ("When I look at the embryological
+   stages … sympathetic vibrations in me now ... how I now feel I felt
+   then"). Laing (pdf p. 53, printed 35) writes "When I look at embryological
+   stages" (no "the") and "sympathetic reverberations, vibrations in me now
+   with how I now feel I felt then". Sills drops "reverberations," so that
+   "sympathetic" qualifies "vibrations", and replaces "with" by an ellipsis.
+   The sense is unchanged; the wording in the voice is Sills's. Locator: LAI76
+   p. 35.
+9. **Notes 46 (HARMS-KPS), 50 (V-H01), "Laing (1976, p. 73)".** The woman's
+   lines ("It was a body blow / right here (pointing to navel)") are on **p.
+   76** (pdf p. 94); p. 73 is the first page of chapter 7. Laing places them
+   in "Cutting the Umbilical Cord", just after "placenta / umbilical cord /
+   yoyo / string"; the cord reading is Laing's by placement, not only
+   Appleton's, and the woman herself points only to her navel.
+10. **Notes 61, 46, the "spherical eye" lines** (Laing via Verny, footnote
+    14). Neither "spherical" nor "laterality" occurs anywhere in LAI76 (183
+    PDF pages, through the epilogue; searched in flat and extracted). Verny's
+    footnote may point to another Laing book; this voice has no confirmed
     Laing source. Keep it as Verny's quotation only.
-12. **Note 61, lines 251–257, 649–651** ("clinging to crumbling rocks …",
-    "client A", Laing 1976 pp. 46–47). **Page confirmed** (pdf p. 64, printed
-    46, running on to p. 47). **Speaker not confirmed:** in LAI76 the lines are
-    unattributed first-person verse set directly after Laing's "proposition"
-    (birth as implantation in reverse); Laing does not call them a patient's.
-    The other businessman lines ("I feel I'm hanging onto a cliff", p. 53) are
-    attributed ("A businessman of thirty-six"). Verny's "two of Laing's
-    patients" is his reading.
-13. **Note 61, line 545** (Leads: "Laing … pp. 34–48"). Now held; the
-    implantation material runs to p. 55 and the placenta and cord to p. 77.
-14. **Note 03, lines 208 and 813** ("THE MACHO SPERM MYTH", citing Robert D.
-    Martin, Aeon 2018). **Earlier source now held:** Emily Martin 1991
-    documented the textbook imagery and the Baltz–Cone weak-thrust finding
-    (MAR91 pp. 489–494). Robert D. Martin is a different author; the 2018 essay
-    repeats an argument made in print in 1991.
-15. **Note 25, lines 101 and 110** (Baltz et al. 1988 cited for tethering).
-    **Consistent:** MAR91 relays the same laboratory's finding — weak forward
-    thrust, lateral force about ten times larger, capture by the zona at the
-    first bond (pdf pp. 9–11, printed 492–494) — and adds the disclosure that
-    the lab is her husband's.
-16. **Laing's "30 percent"** (LAI76 p. 59) against **note 31, line 502**
-    (Farrar 2011, abstract only: placental transfusion "30–40 % of total
-    potential blood volume"). Laing's uncited figure is of the right size;
-    nothing in the corpus supports his "lasting effects".
+11. **Note 61, "clinging to crumbling rocks …", "client A", Laing 1976 pp.
+    46–47.** Page: pdf p. 64, printed 46, running on to p. 47. In LAI76 the
+    lines are unattributed first-person verse set directly after Laing's
+    "proposition" (birth as implantation in reverse); Laing does not call
+    them a patient's. The other businessman lines ("I feel I'm hanging onto a
+    cliff", p. 53) are attributed ("A businessman of thirty-six"). Verny's
+    "two of Laing's patients" is his reading.
+12. **Note 61, Laing pp. 34–48.** The implantation material runs to p. 55 and
+    the placenta and cord to p. 77.
+13. **Note 03, "THE MACHO SPERM MYTH" (Robert D. Martin, Aeon 2018).** Emily
+    Martin 1991 documents the textbook imagery and the Baltz–Cone weak-thrust
+    finding (MAR91 pp. 489–494). Robert D. Martin is a different author; the
+    2018 essay repeats an argument made in print in 1991.
+14. **Note 25, Baltz et al. 1988 on tethering.** MAR91 relays the same
+    laboratory's finding — weak forward thrust, lateral force about ten times
+    larger, capture by the zona at the first bond (pdf pp. 9–11, printed
+    492–494) — and discloses that the lab is her husband's.
+15. **Note 31, placental transfusion** (Farrar 2011: "30–40 % of total
+    potential blood volume"). Laing's uncited "30 percent" (LAI76 p. 59) is of
+    the right size; nothing in the corpus supports his "lasting effects".
 
 ## 6. What the piece can use
 
@@ -714,7 +711,7 @@ spherical eye, crumbling rocks, body blow, navel, greenacre, peerbolte, fodor,
 niles, ejection, emily martin, macho, harpoon, sleeping beauty, preanxiety,
 passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
 
-**Corrections to what the site shows**
+**Changes the site needs**
 
 1. **`voice.13.35`** (`data/voices.js` lines 5462–5477): "Laing (1976, p. 73)"
    → **p. 76** (LAI76 pdf p. 94). **Corrects** the locator in `setting` and
@@ -865,15 +862,13 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
   (*Science* 235:553–560).
 - The source of the "spherical eye" lines Verny ascribes to Laing (Verny 1995,
   footnote 14): not in *The Facts of Life*.
-- Greenacre 1941 Part II and 1945 "The Biological Economy of Birth";
-  Blanton 1917 (*Psychological Review* 24:456); Halverson 1938.
-- Fodor, *The Search for the Beloved* (1949), the book Peerbolte applies;
-  Peerbolte's 1938 paper on mother–infant "telepathy" (*Psychiatrische en
+- Greenacre 1941 Part II; Blanton 1917 (*Psychological Review* 24:456); Halverson 1938.
+- Peerbolte's 1938 paper on mother–infant "telepathy" (*Psychiatrische en
   Neurologische Bladen*) and *Psychic Energy* (1975), for the conception
   claims notes 02 and 05 attribute to him.
 - F. J. Mott, *The Nature of the Self* (1959), Laing's stated source.
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
 Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
 

@@ -2,11 +2,10 @@
 
 # Athanassios Kafkalides — *The Knowledge of the Womb: Autopsychognosia with Psychedelic Drugs* (Greek 1980, English 1995): read for the journey, with a high bar
 
-Reading pass 2026-12-09, under the owner's line "only add substantially new facts to the journey. potentially none." Nothing in the
-prototype was changed. Ids K01–K18 belong to this note. Proposals, as data:
-`/private/tmp/claude-503/w/reflection-additions-kafkalides.json` (2 needs lines, 2 Reflection items, 4 voices). Before this pass the
-corpus held Kafkalides only second-hand: the 1967 congress paper (note 40, source IJ-KAF; voices 11.3 and 13.5) and two patients quoted
-through Janus (note 46, JAN-EE; voices 9.11 and 9.12). Note 40 lists the book as "not held" (L935–936); it is now held. The frame of
+Ids K01–K18 belong to this note. Proposals were 2 needs lines, 2 Reflection items and 4 voices; the adopted entries are in
+`a-beginning/tools/data/reflection.json` and `a-beginning/src/data/voices.js`. Elsewhere
+the corpus has Kafkalides through the 1967 congress paper (note 40, source IJ-KAF; voices 11.3 and 13.5) and two patients quoted
+through Janus (note 46, JAN-EE; voices 9.11 and 9.12); R-K1 p. 24 mentions the book without a title (note 40, L935–936). The frame of
 note 48 ("Frame: responsibility, stated plainly") governs the wording of the proposals.
 
 ## Register and warrant
@@ -83,8 +82,8 @@ Three journal pieces in `library/extracted/ijpppm/` were read as extracted (each
   Vol. 14 (2002) No. 1/2, 9–17 (Sydney congress 2001). It says the three "arrived at approximately the same theoretical conclusions" and
   "completed their main and basic theoretical assumptions between 1975 and 1982". The book itself names neither Grof nor Lake.
 
-About 45 candidate passages were weighed against `a-beginning/prototype/tools/data/reflection.json` (all 143 items and 60 needs lines,
-listed whole), `a-beginning/prototype/src/data/voices.js` (264 voices; searched by script for breath, hunger, boy/girl/sex, slap,
+About 45 candidate passages were weighed against `a-beginning/tools/data/reflection.json` (all 143 items and 60 needs lines,
+listed whole), `a-beginning/src/data/voices.js` (264 voices; searched by script for breath, hunger, boy/girl/sex, slap,
 forceps, before conception, rape, war, grandmother, cord, swaddling, and the c0, s1, s4–s7 voices read whole) and notes 40, 46, 48–51
 (searched for sex preference, coerced sex in pregnancy, "wanted a boy", "wrong sex").
 
@@ -354,7 +353,7 @@ checked at a primary source in this pass.
 - **voice.9.11** (JAN-EE, "a single young woman … aged 20 in the English edition") is **R6, Session 14** (L2407), in Janus's (Dowling's)
   wording, not the book's. Book: "When I saw my mother pregnant – I felt I was in her belly – and she was hitting me furiously, I realized that
   she wanted to remove me from her body and I felt afraid because everyone was against me and at the same time I felt very weak." The voice has
-  "dreadfully" and "she wanted to abort me". Not a fault in the voice (its source is Janus), but the book's own wording now exists.
+  "dreadfully" and "she wanted to abort me". Not a fault in the voice (its source is Janus), but the book's own wording exists.
 - **voice.9.12** (JAN-EE, "a 26-year-old woman") is **R10**, "R10’s Answers to the History Questionnaire after Autopsychognosia Sessions"
   (L1695, L1699). Book: "As a foetus in the womb, I felt my mother’s rejection as an attempt to kill me." … "I’m still living in the womb."
   The voice has "fetus" and "Actually I am still living in the womb."
@@ -374,6 +373,6 @@ begins on the line given. The journal quotations were checked the same way again
 left-out quotations, the correspondence anchors, the 1967 paper's variants). No line-break hyphen had to be joined. Quotations keep the
 book's spelling ("foetus", "Psilocybine", "diminuation"). The proposal file carries only quotations from this list.
 
-## Curation (2026-12-09)
+## Curation
 
 Of the eight proposals, six were taken into the journey: K10 as a pattern, K07 and K11 as needs lines, K03, K08 and K09 as voices (held in note 46, source KAF-KW; K08 trimmed further, to its two sentences on breathing). Two were not taken: K02 (dissolving into matter before conception) is tied to no fact of the journey, and K12 (an attempt to end the pregnancy, and no rejection relived) rests on one case in which the book does not say who reported the attempt. In the viewer text the case labels (R6, R12) are written out as “a patient”.

@@ -4,8 +4,7 @@
 
 *International Journal of Prenatal and Perinatal Psychology and Medicine*,
 vols. 7–11 (1995–1999) as held: the 173 files of
-`/private/tmp/claude-503/s/090601207861/scratchpad/ijpppm-part-01` (the list
-given to this reader; parts 1 and 3 are notes 60 and 62). Note 06 read the
+`../../library/extracted/ijpppm/` (parts 1 and 3 are notes 60 and 62). Note 06 read the
 journal from abstract-and-first-page stubs; this note records what the full
 texts add: measured findings with their numbers and settings, case material,
 first-person words. It does not repeat note 06.
@@ -63,7 +62,7 @@ Eriksen 7/3, Huber 7/4, Müssig 7/4, W. E. Freud 8/1, Friedrich 8/1, Hungar
 8/1, Leyh 8/1, Baker 8/1, Ingalls 8/2, Adamson-Macedo 9/1, 9/4, 10/4, Alves
 9/1 (×2), Nazari 8/S, Van de Carr (René) 10/4, Reinert 9/4, Brisch 10/3,
 Kafkalides 11/1; and, from the second batch, Verny 8/3, Seelig 10/3,
-Buchholz 11/1, Hungar 9/3, Mothander 11/1, Turner 9/3, Share 8/3, Klimek
+Buchholz 11/2, Hungar 9/3, Mothander 11/2, Turner 9/3, Share 8/3, Klimek
 10/3, Heimes 11/2, Schulz 8/2.
 
 ## Not read / failed
@@ -87,13 +86,14 @@ Buchholz 11/1, Hungar 9/3, Mothander 11/1, Turner 9/3, Share 8/3, Klimek
 - No extraction failures: the smallest files (`PP_08_4_KieselbachE` 3.4 kB,
   `KieselbachD` 3.6 kB, `PP_07_4_Buchbesprechung` 5.6 kB, `Dalton2` 5.7 kB)
   are short report and review items, complete as printed.
-- **Not read, worth a later pass for the piece:** Verny, "Isolation, Rejection
-  and Communion in the Womb" (8/3); Buchholz, "Alonetime … with Prenatal
-  Origins" (11/1; the newborn's own withdrawal and self-soothing); Hungar,
-  "Brutkastenerfahrung" (8/1; a 4½-year-old after an incubator); Mothander,
-  "Premature Mothers of Premature Infants" (11/1); Nesci et al., group
-  ultrasound sessions with 13 high-risk pregnancies (8/2); Dolto-Tolitch,
-  haptonomy (9/2; note 34 already holds the controlled trials of haptonomy).
+- **Read in note 80:** Verny, "Isolation, Rejection and Communion in the
+  Womb" (8/3); Buchholz, "Alonetime … with Prenatal Origins" (Vol. 11, No. 2,
+  1999, pp. 5–18; the file prefix says `11_1`); Hungar, "Brutkastenerfahrung"
+  (8/1; a 4½-year-old after an incubator); Mothander, "Premature Mothers of
+  Premature Infants" (Vol. 11, No. 2, pp. 33–40); Nesci et al. (8/2; 13
+  pregnancies followed, one group-ultrasound session transcribed);
+  Dolto-Tolitch, haptonomy (9/2; note 34 holds the controlled trials of
+  haptonomy).
 
 ## Triaged out (one line per group)
 
@@ -542,9 +542,6 @@ Wilheim's "model of the sperm"). That belongs on the same line as the words.
 
 ## Leads (cited there, not held)
 
-- R. D. Laing, *The Facts of Life* (Pantheon 1976), pp. 34–48 (the
-  sources of Verny's oviduct and implantation quotations; also used by notes
-  46 and 49 via Sills and Appleton).
 - Schaal and Orgeur 1992 (cumin, one newborn; cited by Hepper).
 - Mulder and Visser 1991; Visser et al. 1985 (delayed fetal behaviour in
   type 1 diabetes).

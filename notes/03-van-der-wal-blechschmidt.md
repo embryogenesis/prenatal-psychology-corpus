@@ -802,9 +802,13 @@ NICHT PENETRIEREN" (slide 234); "Worin 'Álles' kann und Nichts 'soll'" (slide
   animal–human staging.
 - G. H. van der Bie, *Embryology – Early development from a phenomenological
   point of view*, Louis Bolk Institute 2001.
-- Blechschmidt: *Der menschliche Embryo / The Human Embryo* (1963); *Die
+- Blechschmidt: *Der menschliche Embryo / The Human Embryo* (1963), held and
+  read (note 79): "second, unaltered edition", © 1963 Schattauer, 47 plates,
+  drawings only; *Die
   pränatalen Organsysteme des Menschen* (1973, the photographs and drawings);
-  *The Stages of Human Development Before Birth* (1961); *Sein und Werden*
+  *The Stages of Human Development Before Birth* (1961) [= Karger, *Die
+  vorgeburtlichen Entwicklungsstadien des Menschen*, the "preliminary
+  treatise" of the 1963 volume, note 79]; *Sein und Werden*
   (1982); *Wie beginnt das menschliche Leben* (German original of B1). R. F.
   Gasser, *Atlas of Human Embryos* (1975).
 - Hinrichsen (ed.), *Humanembryologie* (Springer 1990/1998) — van der Wal's
@@ -816,9 +820,8 @@ NICHT PENETRIEREN" (slide 234); "Worin 'Álles' kann und Nichts 'soll'" (slide
   *Vorgeburtliche Menschwerdung* (1979); J. W. Rohen, *Morphologie des
   menschlichen Organismus* (1998); G. Verhulst, *Der Erstgeborene* (1999).
 - Grossinger, *Embryogenesis: Species, Gender, and Identity* — the Grossinger
-  volume that does have fertilisation, gastrulation and birth chapters; not
-  in the library. (Added 2026-12-04 as `womb/grossinger-embryogenesis-2000`;
-  read in note 41 as G2.)
+  volume that does have fertilisation, gastrulation and birth chapters; held
+  as `womb/grossinger-embryogenesis-2000`, read in note 41 as G2.
 - Second pass on held texts: B2 ch. 2 (blastocyst), ch. 5 (early embryo),
   ch. 12 (limbs), ch. 13–20 (the fields with figures); B3 ch. 2–3; W10
   pp. 25–112.

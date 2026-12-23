@@ -26,7 +26,7 @@ Hertig quoted by ORM87). Every such conversion below is marked `inferred`.
 
 Sections: 1 sources · 2 Wilcox 1988 · 3 Wilcox 1999 · 4 Deglincerti 2016
 · 5 Coticchio 2023 · 6 Istanbul 2011 · 7 implantation in the body versus
-in the dish · 8 subjects, consent, ethics · 9 corrections to earlier notes
+in the dish · 8 subjects, consent, ethics · 9 bearing on other notes
 · 10 still unanswered · 11 cautions.
 
 Locators: `pdf p. N` = PDF page; printed journal page given where useful
@@ -777,22 +777,22 @@ The 14-day rule appears only in DEG (and in SHA, MOL via note 20). It is
 why every dish series ends at days 12–14; nothing after that is
 observable in human embryos by these methods.
 
-## 9. Corrections to earlier notes
+## 9. Bearing on other notes
 
-| note, place | earlier statement | correction |
+| note, place | statement in that note | what these papers say |
 | --- | --- | --- |
 | 07 §2c `imp.implantation` | "6–12 days after ovulation; 84 % on day 8, 9 or 10 … 189 conceptions" | the 6–12 d range and 84 % refer to the **141 pregnancies lasting ≥ 6 weeks after LMP** (118/141; live births 106/126), not to all 189; the 48 early losses ranged **6–18 d** (mean 10.5). 199 conceptions, 189 analysed. "Implantation" = first day urinary hCG > 0.015 ng/ml, i.e. after invasion, not attachment (W99 Methods, Discussion pdf pp. 1–2) |
-| 07 §1 WIL row | WIL "abstract" read | now read in full (§3) |
-| 07 §1 IST row | 2011 Table IV "via search summary" | now read directly: 17 ± 1, 23 ± 1 (syngamy, 50 %), 26 ± 1 ICSI / 28 ± 1 IVF, 44 ± 1, 68 ± 1, 92 ± 2, 116 ± 2 hpi (IST11 Table IV, pdf p. 8) |
+| 07 §1 WIL row | WIL "abstract" read | read in full (§3) |
+| 07 §1 IST row | 2011 Table IV "via search summary" | read directly: 17 ± 1, 23 ± 1 (syngamy, 50 %), 26 ± 1 ICSI / 28 ± 1 IVF, 44 ± 1, 68 ± 1, 92 ± 2, 116 ± 2 hpi (IST11 Table IV, pdf p. 8) |
 | 07 §3 screen-time row "fusion → implantation (hCG) 8–10 d after ovulation" | single window | 8–10 d is where 84 % of successful pregnancies fall; full range 6–12 d (successful), 6–18 d (early losses) |
-| 13 §4 (line ≈412) | "Wilcox 1999 … hCG first appears 6–12 days after ovulation, 84 % on days 8–10" | add the denominator (pregnancies lasting ≥ 6 weeks) and that early losses extend to 18 d; W88: hCG detectable in half of clinical pregnancies by cycle day 25 and 80 % by day 28 (pdf p. 5) |
+| 13 §4 (line ≈412) | "Wilcox 1999 … hCG first appears 6–12 days after ovulation, 84 % on days 8–10" | the denominator is pregnancies lasting ≥ 6 weeks, and early losses extend to 18 d; W88: hCG detectable in half of clinical pregnancies by cycle day 25 and 80 % by day 28 (pdf p. 5) |
 | 13 §5 loss row ("Implantation loss 40–70 %…") | Wilcox 1988/1999 named as "primary leads" | W88 measured: of 198 hCG-detected pregnancies **22 % (43) lost before clinical recognition** (95 % CI 16–28 %), **31 % (62) lost in total** before delivery (95 % CI 25–38 %); loss before implantation "presumably … undetectable with our methods". No loss figure for week 1 exists in W88/W99 |
 | 13 §6 item 6 | Deglincerti 2016 as a lead for amnion origin | DEG: amniotic cavity as a lumen inside the compacted epiblast at d10 (phalloidin-lined); no amnion epithelium distinguished. Agrees with SHA (note 20 §6) on hollowing within the epiblast |
 | 13 §6 item 7 | yolk-sac origin open | DEG: yolk-sac cavity on the far side of the hypoblast at d10, lined by hypoblast **and** a CDX2+ "ysTE" population — the latter is not in any other note; identity is the authors' claim |
-| 18 §7 | "Wilcox/Jarvis still not read" | W88, W99 now read. W88 cites Hertig 1959 as **18** implanted blastocysts in women operated at cycle days 25–28, **5 (28 %) abnormal**; W99 cites the same paper as **26** implanted blastocysts. HRA 1956 (note 18 §2c): 9 of 26 implanted abnormal (34.6 %). Three different Hertig numbers in circulation; W88's 18 is a subset (by operation day) |
-| 18 §3 Stage 4 / §5 | attachment ≈5–6 d, no human stage-4 specimen | no change; W99 adds that hCG-dated implantation in living women centres on 8–10 d after ovulation, ≈2–4 days after ORM87's stage-4 age — consistent if hCG marks invasion (§7) |
+| 18 §7 | "Wilcox/Jarvis still not read" | W88, W99 are read here. W88 cites Hertig 1959 as **18** implanted blastocysts in women operated at cycle days 25–28, **5 (28 %) abnormal**; W99 cites the same paper as **26** implanted blastocysts. HRA 1956 (note 18 §2c): 9 of 26 implanted abnormal (34.6 %). Three different Hertig numbers in circulation; W88's 18 is a subset (by operation day) |
+| 18 §3 Stage 4 / §5 | attachment ≈5–6 d, no human stage-4 specimen | W99 adds that hCG-dated implantation in living women centres on 8–10 d after ovulation, ≈2–4 days after ORM87's stage-4 age — consistent if hCG marks invasion (§7) |
 | 20 §3b row "blastocyst formation in embryos that became live births" | 98.4 / 112.4 / 131.6 / 151.2 h | these are **tEB (expanded blastocyst)** means ± **SEM** for **all 9 609 cryopreserved blastocysts** by day group, not live-birth embryos; tB = 91.9 / 103.4 / 118.0 / 133.9 h (COT Table 3) |
-| 20 §8 row "full blastocyst" | same four values under full blastocyst | move to the "expanded" row; label as COT tEB, all cryopreserved blastocysts |
+| 20 §8 row "full blastocyst" | same four values under full blastocyst | the values belong in the "expanded" row, labelled COT tEB, all cryopreserved blastocysts |
 | 20 §9 point 4 | "Wilcox's hCG appearance at 8–10 days after ovulation … fits the dish timing about as well" | W99 dates invasion-level hCG, not attachment; compare with MOL's 8 d implantation peak / 10 d sub-surface, not with 7 d adhesion (§7) |
 | 20 §6c / §8 syncytium row | SHA multinucleated cells with lacunae from day 8 | DEG found **no hCGβ** at d8 and first hCGβ+ cells at d10, multinucleated cells with nascent lacunae at d12 — the two sister studies disagree by 2–4 days |
 | 20 §6c epiblast count | SHA 328 epiblast cells at day 11 | DEG ≈107 OCT4-high cells at d12 (n = 2) and ≈63 at d10 (n = 4), read from ED Fig. 1b — a ≈3-fold difference; treat any day-11 count as ± 3× |
@@ -819,8 +819,6 @@ observable in human embryos by these methods.
 - Blastocyst diameters by expansion stage, hatching duration and site —
   none of the five papers; COT only gives the 160/180 µm vitrification
   cut-offs.
-- Whether the Coticchio mislabel is in IST 2025 itself (re-read IST 2025
-  §6 "Timing of blastocyst scoring").
 - IST 2025 wording on early compaction (day 2 vs day 3 "atypical").
 - Jarvis's 28.1 % "sub-fertile Wilcox".
 
@@ -856,16 +854,16 @@ observable in human embryos by these methods.
   for transfer, not a description of normal development; its windows
   describe "the majority of patients/cases" in 2010 labs.
 
-## Addendum, 2026-11-29 (main session): one open item closed
+## Addendum: the Coticchio values in the Istanbul 2025 update
 
-The mislabel of the Coticchio values is **in the Istanbul 2025 update
+The Coticchio values are mislabelled **in the Istanbul 2025 update
 itself**, not in note 20's paraphrase. The update's sentence, checked in
 its full text: "formation and expansion of a blastocoel cavity in embryos
 leading to a live birth occurs over a wide timeframe, from as early as
 Day 4 (98.4 ± 0.4 hpi) to the 'typical' timing of Day 5 (112.4 ± 0.1 hpi)
 or delayed until Day 6 (131.6 ± 0.1 hpi) or Day 7 (151.2 ± 0.5 hpi)". In
 Coticchio 2023 these are times to the expanded blastocyst for all frozen
-blastocysts. Note 20 §3 and its synthesis table are corrected.
+blastocysts. Note 20 §3 and its synthesis table carry the corrected labels.
 
 On early compaction: the 2025 update's evidence table has "Negative
 correlation with Day 3 development (atypical early compaction)"; the

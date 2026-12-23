@@ -372,7 +372,7 @@ Kept off the list on purpose: every sentence on women's sexuality, "perversions"
 - The paper as searched does not describe Freud's initial welcome of the book (no hit for greeting, dedication or gift); the only welcome-related datum we hold is the dedication in the book itself (PDF 11). We do not state Freud's early reaction. The "rejection" is documented only as the 1926 text and Janus's reading of it. Janus's judgement that this is the most important book after the *Traumdeutung* is his own, not evidence for the atlas.
 
 **Dated or hurtful passages, kept off the quote list** (locators are PDF page and printed page; this is a flag, not an exhaustive index):
-- Ch. III (PDF 49–56, S. 33–40) and ch. X (PDF 196–197): perversions, homosexuality (read as horror of the female genital, "das dritte Geschlecht"), masochism, sadism, "Männlichkeitskomplex", female frigidity and "Vergewaltigungsphantasien", fetishism: pathologising and now refuted; also sexist generalisations on women (ch. V, PDF 106, S. 90: "die Frau wirkt antisozial"; ch. VIII, PDF 165, S. 149: the Greek who understood woman "nur als Gebärorgan"; ch. X, PDF 197, S. 181: the "geringe Rolle" of women in cultural development).
+- Ch. III (PDF 49–56, S. 33–40) and ch. X (PDF 196–197): perversions, homosexuality (read as horror of the female genital, "das dritte Geschlecht"), masochism, sadism, "Männlichkeitskomplex", female frigidity and "Vergewaltigungsphantasien", fetishism: pathologising and refuted; also sexist generalisations on women (ch. V, PDF 106, S. 90: "die Frau wirkt antisozial"; ch. VIII, PDF 165, S. 149: the Greek who understood woman "nur als Gebärorgan"; ch. X, PDF 197, S. 181: the "geringe Rolle" of women in cultural development).
 - "Primitives", "Wilde", Australian initiation operations (ch. III note, PDF 57, S. 41) and the Aztec, Inca, Sabbatian and Gnostic sexual or sacrificial material (ch. V, VII, PDF 100–140): colonial-era ethnography and prurient second-hand sources.
 - Socrates as "type degenere", ugly and rachitic (ch. IX, PDF 188–190, S. 172–174, via Nietzsche); the Greeks' "Knabenliebe" as flight from the mother (ch. VIII).
 - Death and suicide: the child's death wish against siblings and the death-as-return-to-the-womb reading (ch. II, PDF 42, S. 26 ff.; ch. X, PDF 196, S. 180: the "mutige" suicide who can pass the anxiety barrier backwards; PDF 204, S. 188). These cannot appear beside a reader in crisis; the atlas should not render death as return to the womb.
@@ -393,20 +393,22 @@ Kept off the list on purpose: every sentence on women's sexuality, "perversions"
 - Rank's German is a 1924 psychoanalytic idiom: "Trauma", "Urverdrängung", "Libido" and "Mutterfixierung" will mislead a lay reader. Gloss in plain words, not in Rank's terms (see user memory: speak of the sea and the hands).
 - The `gloss:` lines in this file are our own translations, not quotations.
 - The few quotations printed here are all drawn from running text read directly; nothing is taken from Janus or note 05 second-hand.
-- Contradictions between sources, new for note 05: see "Corrections to note 05".
+- Contradictions between sources and note 05: see "Bearing on note 05".
 
-## Corrections to note 05
+## Bearing on note 05
 
-1. Note 05 lists Rank, *Das Trauma der Geburt* (1924) as "not held at all". It is held (`womb/rank-trauma-der-geburt-1924.txt`) and read in full here.
+1. Note 05 lists Rank, *Das Trauma der Geburt* (1924) as "not held at all". It is held (`womb/rank-trauma-der-geburt-1924.txt`) and read in full in this note.
 2. Note 05 summarises Rank 1924 as "birth is traumatic as the first *separation from the mother*". The 1924 text puts the physiology first: the trauma is a pleasurable state turned into the "Urangst" of breathlessness and constriction (Atemnot, Enge, Angst) and the separation reading is added to it; the emphasis on separation as object-loss is stronger in 1927. Both are in the book.
-3. "Rank: womb as paradise, birth as the trauma" is confirmed. The refinement: Rank has no disturbed womb, but he admits a late-pregnancy interruption ("Verlagerungen und Druck"), graded birth severity, and a "womb with negative sign" as image in hell and punishment myths. Ployé's "no room for birth as liberation from a bad womb" is correct in substance (liberation images are read by Rank as disguised return wishes).
-4. Note 05 attributes to Ployé the objection that Rank made one trauma the centre of technique. It needs one qualification: Rank names weaning as a second and the Oedipus complex as a third repetition (ch. II, S. 23; ch. III), but they are repetitions of the first, so the point stands.
-5. For the contradiction table: add "Rank: the womb is never described as disturbed; the hostile uterus appears only as a psychotic projection (ch. IV, S. 70)".
+3. "Rank: womb as paradise, birth as the trauma" agrees with the text, with a refinement: Rank has no disturbed womb, but he admits a late-pregnancy interruption ("Verlagerungen und Druck"), graded birth severity, and a "womb with negative sign" as image in hell and punishment myths. Ployé's "no room for birth as liberation from a bad womb" is correct in substance (liberation images are read by Rank as disguised return wishes).
+4. Note 05 attributes to Ployé the objection that Rank made one trauma the centre of technique. Rank names weaning as a second and the Oedipus complex as a third repetition (ch. II, S. 23; ch. III), but they are repetitions of the first, so the point stands.
+5. Contradiction table entry: "Rank: the womb is never described as disturbed; the hostile uterus appears only as a psychotic projection (ch. IV, S. 70)".
 
-## Leads (sources cited there that we do not hold)
+## Leads (sources cited in the book and in Janus)
+
+Held items carry their file; the rest are not held.
 
 - Freud, *Geschichte einer infantilen Neurose* (Wolf Man, 1918) and *Hemmung, Symptom und Angst* (1926); Ferenczi, *Versuch einer Genitaltheorie* (1924) and *Entwicklungsstufen des Wirklichkeitssinnes* (1913/1915); Ferenczi and Rank, *Entwicklungsziele der Psychoanalyse* (1924) on technique and the time limit.
 - Rank's announced but, in this book, absent case material: "Die Technik der Traumdeutung in der Psychoanalyse", "Zum Verständnis der Libidoentwicklung im Heilungsvorgang" (*Int. Z. Psychoanal.* IX, 1923), "Mikrokosmos und Makrokosmos"; Rank, *Der Mythus von der Geburt des Helden* (1909, 2nd ed. 1922).
 - Sources for the womb-and-cave readings: Weidner on the Babylonian labyrinth (1917); Fuhrmann, *Der Sinn im Gegenstand* (1925) and *Der Grabbau*; Danzel, *Mexiko* (1922); Winterstein (Imago II, 1913) on philosophy as womb fantasy; Roheim on the Primal father; Storch (1922) and Tausk (1919) on the psychoses.
-- Janus: the second Rank paper in `janus/` (`de-Rank_Genetische_Psychologie.txt`) for the 1927 book that restated the thesis, and the Wittenberger/Tögel edition of the Secret Committee's circular letters 1923–27 (Janus cites it for the discussion of this book).
+- Janus: the second Rank paper, `janus/de-Rank_Genetische_Psychologie.txt` (held, not read), for the 1927 book that restated the thesis; the Wittenberger/Tögel edition of the Secret Committee's circular letters 1923–27 (Janus cites it for the discussion of this book) is not held.
 - Wirth (2015), "Das Trauma der Geburt bei Ödipus ..." (cited by Janus).

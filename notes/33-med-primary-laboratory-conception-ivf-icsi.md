@@ -14,7 +14,7 @@ dish, **[HV]** in a woman's body, **[A:species]** animal, **[R]** registry
 count, **[P]** clinical practice description (how laboratories do it — a
 practice, not an observation of the cells).
 
-Written 2026-11-30 for `a-beginning/docs/research/first-chapter-storyboard-options.md`
+Written for `a-beginning/docs/research/first-chapter-storyboard-options.md`
 §5a ("Conceived by IVF or ICSI") and its closing list ("The laboratory path's
 first beats"), which found that the laboratory path could not be drawn before
 S5 and that "ICSI skips the crossing and the touch" was an unchecked reading.
@@ -29,7 +29,7 @@ uses them shows *one usual way*, not *the* way.
 
 Locators: JATS XML from Europe PMC or NCBI — section heading as printed plus
 `Table N` / `Fig. N`. Web pages: page title and heading. Full texts are kept
-outside the repository (`/private/tmp/claude-503/w/papers-lab-path/`).
+outside the repository (`<sources>/prenatal/anatomie/primary-papers-2026-11-30/laboratory-path/`).
 
 ## 1. Sources read
 
@@ -38,8 +38,7 @@ supplements not opened). "Sections" = the sections named in the locators
 were read in full, others only searched. "Abstract" = Europe PMC record only;
 every figure from an abstract is marked `cited`. Web pages were read through
 a fetch tool that returns a model's extraction of the page; numbers from
-them were taken only where quoted, and are marked `cited`. All obtained
-2026-11-30.
+them were taken only where quoted, and are marked `cited`.
 
 | id | citation | obtained how | read how |
 | --- | --- | --- | --- |
@@ -389,7 +388,7 @@ the 8 µl ICSI drops (KOC25) and the 5 µl insemination drop of the Mio films
 
 ## 8. Question 7 — freezing (vitrification)
 
-**Verdict.** Embryos (and eggs) are now frozen by **vitrification**: the
+**Verdict.** Embryos (and eggs) are frozen by **vitrification**: the
 embryo is held **10–15 min** in an equilibration solution of two
 cryoprotectants (ethylene glycol and DMSO), moved briefly into a stronger
 solution with sucrose, placed in **≤ 1 µl** on a thin carrier and plunged
@@ -536,16 +535,16 @@ with the row reference in this note (§N) or in the notes it points to.
 | 14 — the first division, in the tube | **different place, same event**: in the drop, ≈ 27 h after insemination (note 20 §3); static checks or time-lapse photographs (§7) | **different place, same event**: ≈ 26 h after injection (note 20 §3) (§7) |
 | after 14 (later chapters) — days 2–5 in the tube, entry into the uterus | **different**: days 2–5 in the drop; transfer by catheter in 10–20 µl, mostly as a blastocyst; or vitrified, stored, warmed first (§7; §8; §9) | **different**: as for IVF (§7–§9) |
 
-## 13. Corrections to earlier notes and documents
+## 13. Bearing on other notes and documents
 
-| where | what was said | what the sources read show | locator |
+| where | statement there | what the sources read show | locator |
 | --- | --- | --- | --- |
 | `first-chapter-storyboard-options.md` §5a row "6–9, conventional IVF" | "the cloud stripped an hour later (sheet beat 7)" as part of the IVF path | stripping at 1 h is the Mio research protocol; in routine IVF the cloud stays on overnight (or 2–4 h in short co-incubation) and is stripped at the 16–17 h check | §5 (ESH26 "Conventional IVF", "Scoring for fertilization") |
 | same row | "about 50 000 sperm put to one egg (sheet beat 7)" as the IVF figure | the guideline gives a concentration, 0.1–0.5 × 10⁶/ml; the Mio films used ~50 000 in a 5 µl drop (≈ 10 × 10⁶/ml, mine) — a research set-up | §5 |
 | same document, closing list and row "6–10, ICSI" | "That ICSI skips the crossing and the touch is my reading" | holds for the sperm; but the cloud is removed beforehand, the egg is pierced and its membrane broken by glass, and ooplasm is aspirated — "skipped" should read "replaced by the pipette" for beats 8–10 | §6b |
-| same row "11" | "the waves that the sperm starts begin after a lag of 4–12 hours" | unchanged; still one abstract (TES94); no further human ICSI calcium timing read | §6b |
+| same row "11" | "the waves that the sperm starts begin after a lag of 4–12 hours" | one abstract only (TES94); no further human ICSI calcium timing read | §6b |
 | scene sheet §0, note 20 §3a | IVF runs "about 1–1.5 h later" than ICSI | VIE17 cites 1.5–2.0 h for pronuclear formation (Nagy 1998; Montag 2001); Istanbul 2024 data ≈ 1 h for t2. The gap depends on the event | §5 |
-| scene sheet beat 5 | cloud size: 0.3–0.5 mm (patent) or 3 mm (model) | still unsourced; no measurement of a collected COC was found | §3; Still unanswered |
+| scene sheet beat 5 | cloud size: 0.3–0.5 mm (patent) or 3 mm (model) | unsourced; no measurement of a collected COC was found | §3; Still unanswered |
 
 ## 14. Still unanswered
 
@@ -568,7 +567,7 @@ with the row reference in this note (§N) or in the notes it points to.
 8. **The embryo's movement after transfer** — only air bubbles and contrast
    are tracked; no direct observation.
 9. **Calcium oscillations after ICSI in normally fertilised (2PN) human eggs
-   with full timing** — still only the TES94 abstract.
+   with full timing** — only the TES94 abstract.
 10. **Whether the cortical reaction after ICSI matches the natural one in
     normal zygotes** — GHE98 studied unfertilised, 1PN and 3PN eggs only.
 11. **Age-banded UK and German figures** — HFEA figures 4–5 and the D·I·R

@@ -17,16 +17,15 @@ injection as the paper states. No row in this note needs weeks of
 gestation; where a cycle day appears it is "days of the menstrual cycle"
 (from the first day of the period), stated in the row.
 
-Written 2026-12-03 for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §4
+Written for `a-beginning/docs/MEDICAL-RESEARCH-PLAN.md` §4
 ("primary literature to read in full") against
 `a-beginning/docs/research/first-chapter-scene-sheet.md` §4–§6. The
-brief named ten questions; **the project owner cut the scope during the
-work** ("more detail than the journey needs"): items 1–4 were worked by me,
+brief named ten questions; **the scope was reduced**
+("more detail than the journey needs"): items 1–4 were worked by me,
 items 5–7 and 8–10 by two parallel readers whose returns are folded in
-below and marked as theirs. Searches stopped at the cut; what was not
+below and marked as theirs. Searches stopped there; what was not
 reached is one line each under "Still unanswered". Full texts are kept
-outside the repository (`/private/tmp/claude-503/w/papers-39/`); scripts in
-`/private/tmp/claude-503/w/s39/`.
+outside the repository (`<sources>/prenatal/anatomie/primary-papers-2026-12-03/note-39/`).
 
 Check against the plan's §4 table (what was never read in full before
 this note): Schultz 1999 — abstract only (note 07); Fitzpatrick 2020 —
@@ -186,7 +185,7 @@ pore size is for cervicovaginal mucus generally, not ovulatory mucus.
 
 ## 4. The setting at scene scale (item 3)
 
-**Verdict.** Vagina and uterine cavity now have measured dimensions; the
+**Verdict.** Vagina and uterine cavity have measured dimensions; the
 tube's lumen and folds have none from a read primary source (textbook and
 web values disagree tenfold for the ampulla — not used). Pickup observed
 once in a woman.
@@ -207,7 +206,7 @@ once in a woman.
 
 ## 5. Guidance (item 4)
 
-**Verdict.** FIT20 read through its methods only (scope cut): follicular
+**Verdict.** FIT20 read through its methods only: follicular
 fluid from different women attracts sperm of different men to different
 degrees, with high repeatability, and this did not favour the partner's
 sperm. The other items stay at abstract level.
@@ -330,8 +329,8 @@ draw; **partly** = a measured frame, details still drawn freely;
 | 34 | halo and granularity | **sourced** | §7 EZO21 (96 %, ~14 h, phases, starts opposite the male PN) |
 | 35–40 | colour; line and paper; camera; time compression; crowd size; ending view | invented | design decisions; nothing here changes them (39 crowd size: §2 WHO21 medians give the ejaculate scale only) |
 
-Of the five largest (sheet: 4, 14, 3, 35, 37): **4 moved to partly**;
-14, 3, 35, 37 unchanged.
+Of the five largest (sheet: 4, 14, 3, 35, 37): **4 is partly sourced**;
+14, 3, 35 and 37 keep the status in the table.
 
 ## 10. The ten questions for a reproductive biologist, answered from the literature where possible
 
@@ -339,20 +338,20 @@ Of the five largest (sheet: 4, 14, 3, 35, 37): **4 moved to partly**;
 | --- | --- | --- | --- |
 | 1 | cumulus size at ovulation and at sperm arrival; any left at fusion | partly | count ~16 000 cells per mature egg (LOU14, IVF); cumulus still around pronuclear eggs and 4-cell embryos flushed from tubes (MOT95, abstract); expanded diameter not measured — **ask** |
 | 2 | any observation of the egg and cloud in the ampulla | not answerable from published work found | pickup observed once (GOR98); nothing inside the ampulla |
-| 3 | direction and speed of fluid in a woman's tube | not answerable | nothing new |
-| 4 | how many sperm near the egg in a woman | not answerable | nothing new |
+| 3 | direction and speed of fluid in a woman's tube | not answerable | no published observation |
+| 4 | how many sperm near the egg in a woman | not answerable | no published observation |
 | 5 | time, path, angle of zona crossing | partly | human sperm can cross perpendicularly; slit as in hamster; times only from rodents (YAN22 §12) and Mio (note 29) |
 | 6 | does the egg rise before fusion, or is the cone later | partly | cone after entry in IVF films (note 29) and in 4.3 % of ICSI eggs after PB2 (COT18); no pre-fusion rise reported; human microvilli cover the whole surface (SAN92) |
-| 7 | human membrane block and zona change times; the "< 10 s" | not answered | mechanism of zona closure now modelled (NIS24); no human time found |
-| 8 | Ca²⁺ oscillation duration and spacing after sperm; start site | partly | unchanged: 10–35 min spacing (TAY93 abstract); duration and start site relative to entry still open |
+| 7 | human membrane block and zona change times; the "< 10 s" | not answered | mechanism of zona closure modelled (NIS24); no human time found |
+| 8 | Ca²⁺ oscillation duration and spacing after sperm; start site | partly | 10–35 min spacing (TAY93 abstract); duration and start site relative to entry still open |
 | 9 | does the tail enter | partly | at least the tail base enters: it sits at a spindle pole in the zygote (AVI19, SIM95); how much of the rest — open |
-| 10 | which roll direction | not answerable | nothing new |
+| 10 | which roll direction | not answerable | no published observation |
 
 For the email the project may send: questions 1, 7, 8 and 9 are the ones
 the literature narrows but does not close; 2, 3, 4 have no published
 human observation at all.
 
-## 11. Corrections to the scene sheet
+## 11. Bearing on the scene sheet
 
 1. §4 item 1 and `FACTOIDS.md` `fact.1.mri-shape` ("Other positions have
    not been imaged"): rear entry was imaged in one couple (FAI02,
@@ -419,7 +418,7 @@ human observation at all.
   expansion in the body.
 - COT18 rows are from an abstract and from ICSI, where entry is artificial.
 
-## 14. Still unanswered (not reached after the scope cut, one line each)
+## 14. Still unanswered (not reached; one line each)
 
 - Sperm speed in human midcycle mucus, mesh size and channel width (KAT80/82/90, MEN03 paywalled).
 - Crypt colonisation numbers (INS80 paywalled).

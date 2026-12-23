@@ -16,7 +16,7 @@ a woman.
 Sections: 1 sources · 2 per-paper extracts (2a BAH06 · 2b PCE15 · 2c EIS25 ·
 2d CHU17 · 2e BIA14 · 2f GON21 · 2g HER24 · 2h MON25 · 2i HHE26) · 3 synthesis
 tables for the opening scene · 4 answers to open questions (note 12 §5,
-note 07 §5) · 5 corrections to notes 07 and 12 · 6 still unanswered · 7
+note 07 §5) · 5 bearing on notes 07 and 12 · 6 still unanswered · 7
 cautions.
 
 Locators: XML papers (Europe PMC JATS) — section heading as printed, plus
@@ -143,7 +143,7 @@ data are from other mammals (§ Oviductal effects).
 | who secretes attractants after ovulation | egg and cumulus cells; the oocyte's secretion more potent | human, in vitro | `cited` (ref. 53) | § Short-range navigation |
 | progesterone | chemotactically active at "1–100 pM"; forms a gradient within the cumulus; removing it from cumulus-cell culture abolishes activity; active also when bound to corticosteroid-binding globulin; bell-shaped dose response | human, in vitro (also rabbit, cattle, horse, mouse) | `cited` (refs 55–58, 64) | § Sperm chemoattractants |
 | other human attractants | CCL20 (oocyte and cumulus; receptor CCR6 all along the flagellum); DEFB119 (cumulus–oocyte complex); an unidentified hydrophobic oocyte factor | human, in vitro | `cited` (refs 65–68) | § Sperm chemoattractants; § Molecular mechanism of chemotaxis |
-| fraction responding | "other chemoattractants only affect ~10% of motile cells", the capacitated ones; bourgeonal's "~90%" was later corrected by the same group to ~10 % | human, in vitro | `cited` (refs 69–71) | § Sperm chemoattractants |
+| fraction responding | "other chemoattractants only affect ~10% of motile cells", the capacitated ones; bourgeonal's "~90%" is corrected by the same group to ~10 % | human, in vitro | `cited` (refs 69–71) | § Sperm chemoattractants |
 | one sperm per egg initially | "approximately one sperm cell per egg across most of the eggs in the cumulus cell mass" | mouse, rat, pig in vivo | `cited` (Hunter, ref. 72) | § Sperm chemorepellents |
 | chemorepulsion after entry | Zn²⁺, released "immediately after sperm penetration", repels human sperm and turns progesterone into a repellent; only capacitated sperm are repelled | Zn²⁺ release: mouse (ref. 73, Kim 2011); repulsion: human sperm in vitro (ref. 74) | `cited` | § Sperm chemorepellents; Fig. 1 zoom pane 2 |
 | Zn²⁺ and IZUMO1 | Zn²⁺ shifts IZUMO1 "into its non-binding conformation" | molecular dynamics | `modelled` (`cited` from ref. 104, Pacak 2023) | § Where does navigation occur? |
@@ -531,34 +531,34 @@ zinc repulsion of the rest. None of it has been observed in a woman.
 | other items (1–3, 5, 7, 8, 10, 13–15) | not addressed by these papers |
 
 Also answered, from note 12 §3 row 16 (guidance): the "currently unknown
-sperm chemotropic factor" (LAR) now has three named human candidates —
+sperm chemotropic factor" (LAR) has three named human candidates —
 progesterone (1–100 pM), CCL20, DEFB119 — all shown in vitro (EIS25).
 
-## 5. Corrections to earlier notes
+## 5. Bearing on other notes
 
-| note / row | earlier statement | what these papers say | verdict |
+| note / row | statement in that note | what these papers say | verdict |
 | --- | --- | --- | --- |
-| 07 master timeline 2a, `con.sperm-journey` "the sperm itself" (COR) | "the head rolls continuously **counter-clockwise seen from head to tail**" | GON21: "all sperm rolled clockwise when viewed from the head towards the flagellum’s distal tip" (n = 18, both walls; `measured`) | **direct contradiction in direction.** Either COR and GON21 disagree, or note 07 flipped COR's viewpoint (COR not re-read here). Clockwise head→tail = counter-clockwise tail→head. Re-check COR's exact sentence before using either |
-| 07 same row | "Head-roll rate in Hz was not obtained" (§5 item 8) | 7.8 ± 2.7 turns/s, human, n = 14 (GON21) | **fill in** |
-| 07 same row | speed "curvilinear ~50 µm/s, straight-line ~30 µm/s (CASA… not read)", `inferred` | GON21: v_ap 49 ± 19 µm/s in 3D, n = 12 (`measured`) | **confirmed in order of magnitude**; replace the unread CASA source with GON21 (note: v_ap is averaged-path speed, not VCL) |
+| 07 master timeline 2a, `con.sperm-journey` "the sperm itself" (COR) | "the head rolls continuously **counter-clockwise seen from head to tail**" | GON21: "all sperm rolled clockwise when viewed from the head towards the flagellum’s distal tip" (n = 18, both walls; `measured`) | **direct contradiction in direction** between COR and GON21. Note 07 reports COR's viewpoint correctly (COR23 addendum below). Clockwise head→tail = counter-clockwise tail→head; the direction is `contested` (note 22 §4) |
+| 07 same row | "Head-roll rate in Hz was not obtained" (§5 item 8) | 7.8 ± 2.7 turns/s, human, n = 14 (GON21) | **fills the gap** |
+| 07 same row | speed "curvilinear ~50 µm/s, straight-line ~30 µm/s (CASA… not read)", `inferred` | GON21: v_ap 49 ± 19 µm/s in 3D, n = 12 (`measured`) | **agrees in order of magnitude**; GON21 is the measured source for the unread CASA claim (note: v_ap is averaged-path speed, not VCL) |
 | 07 same row | flagellar beat ~10–20 Hz (GAF via search) | none of the nine gives a human beat frequency | **still unverified**; keep `inferred` |
 | 07 same row | flagellum ~55 µm, head ~5 µm (GAF) | EIS25 uses "46 µm" for the whole body, unsourced | **conflict, weak on both sides**; neither is measured here. Do not adopt 46 µm without a primary morphometry source |
 | 07 `con.sperm-journey` guidance | thermotaxis "BAH [A + HT] `measured` in vitro, in-vivo gradient in women unmeasured"; BAH title only | BAH06/EIS25: rabbit ~2 °C, 0.8 → 1.6 °C at ovulation, pig ~0.7 °C; human sperm threshold 0.010–0.014 °C/mm; only capacitated (~10 %) respond; human gradient unmeasured | **confirmed and filled**; all `cited` from Bahat 2003/2005/2012, David 1972, Hunter & Nichol 1986, Yan 2021 |
-| 07 same row | rheotaxis (MIK) presented as active | EIS25: human rolling and rheotaxis are "passive processes driven by hydrodynamic forces", CatSper not required (Zhang 2016; Schiffer 2020). PCE15 (2015) and CHU17 (2017, mouse) still treat CatSper as essential | **refine**: in human, rheotaxis is passive and CatSper-independent; the CatSper dependence is a mouse result |
+| 07 same row | rheotaxis (MIK) presented as active | EIS25: human rolling and rheotaxis are "passive processes driven by hydrodynamic forces", CatSper not required (Zhang 2016; Schiffer 2020). PCE15 (2015) and CHU17 (2017, mouse) still treat CatSper as essential | **refines**: in human, rheotaxis is passive and CatSper-independent; the CatSper dependence is a mouse result |
 | 07 same row | chemotaxis to progesterone "1–100 pmol/l (CHG)" | EIS25: 1–100 pM (Teves 2006), cumulus is the source; plus CCL20, DEFB119 | **confirmed**; add the two other attractants and the ~10 % responder fraction |
-| 07 `con.sperm-journey` hyperactivation | Heliyon 2024 read as abstract; CatSper role | HER24 full text: ~17 % of 87 sperm in capacitating medium hyperactivated (unsupervised clusters, no ground truth); hyperactivated beat lower frequency, higher amplitude, more anisotropic in 3D; **no numerical values in the text** | **refine**: warrant stays `measured` but only for direction of change and fraction |
+| 07 `con.sperm-journey` hyperactivation | Heliyon 2024 read as abstract; CatSper role | HER24 full text: ~17 % of 87 sperm in capacitating medium hyperactivated (unsupervised clusters, no ground truth); hyperactivated beat lower frequency, higher amplitude, more anisotropic in 3D; **no numerical values in the text** | **refines**: warrant stays `measured` but only for direction of change and fraction |
 | 07 `con.sperm-journey` capacitation | COH: 2–14 % capacitated at a time, state lasts 50–240 min | BAH06, PCE15, EIS25 repeat ~10 % and 1–4 h (same source, Cohen-Dayag 1995) | **confirmed** (single underlying source) |
-| 07 `con.fusion` BIA row | "BIA [A:mouse; interaction conserved in human] `measured`", read as abstract + summary | Full text: human conservation = recombinant human Izumo1 and Juno ectodomains bind in a plate assay (AVEXIS, n = 3); no human egg, no human fertilisation data; Juno–Izumo1 is an adhesion step, not the fusogen | **refine**: "conserved in human" = protein binding in vitro only |
+| 07 `con.fusion` BIA row | "BIA [A:mouse; interaction conserved in human] `measured`", read as abstract + summary | Full text: human conservation = recombinant human Izumo1 and Juno ectodomains bind in a plate assay (AVEXIS, n = 3); no human egg, no human fertilisation data; Juno–Izumo1 is an adhesion step, not the fusogen | **refines**: "conserved in human" = protein binding in vitro only |
 | 07 `con.fusion` membrane block | JUNO undetectable ~40 min [A:mouse] | confirmed; add: barely detectable at ~30–40 min (anaphase II, zona-free), weak at telophase II, gone at pronuclear stage, shed in vesicles into the perivitelline space within 1 h; **ICSI and parthenogenetic eggs keep Juno** | **confirmed + extended** |
 | 07 `con.fusion` zona reaction | mouse "less than 5 min" (YAN22) | BIA14 background: zona hardening "relatively slow-acting (>1 hour)" | **conflicting `cited` values** for the mouse zona block (<5 min vs >1 h); they may describe different end-points (ZP2 cleavage onset vs complete hardening). Record both |
 | 07 myths "Hundreds of millions reach the egg" | "in vivo the oocyte is meant not to be swarmed" (YAN22) | mouse 0.58 ± 0.15 sperm per COC at 8 h (CHU17); ~1 per egg in mouse/rat/pig (EIS25, cited) | **strengthened** with an in-vivo animal count |
 | 07 myths "The passive egg" | cumulus progesterone, FIT | add CCL20 from the oocyte; oocyte attractant more potent than cumulus; after entry Zn²⁺ repels sperm (EIS25, human sperm in vitro) | **extended** |
-| 07 `con.fusion` zinc spark | zinc made visible by a probe; mouse spark at sperm entry | EIS25: zinc released "immediately after sperm penetration" (mouse, Kim 2011) repels capacitated human sperm in vitro (Guidobaldi 2017) | **extend**: the spark has a proposed function, chemorepulsion; still not light |
+| 07 `con.fusion` zinc spark | zinc made visible by a probe; mouse spark at sperm entry | EIS25: zinc released "immediately after sperm penetration" (mouse, Kim 2011) repels capacitated human sperm in vitro (Guidobaldi 2017) | **extends**: the spark has a proposed function, chemorepulsion; still not light |
 | 12 §3 row 14 / 07 isthmic reservoir | contested in women (WIL93) | PCE15 and EIS25 state human isthmic binding as fact, but EIS25 says passive-transport data are "from studies in other mammals" | **keep `contested`**; the reviews repeat the animal model for humans without human data |
-| 12 §3 row 16 guidance | textbooks: thermotaxis + progesterone chemotaxis; LAR "currently unknown sperm chemotropic factor"; WIL 1966 "no specific attracting force" | three human chemoattractants named; thermotaxis shown with human sperm; all in vitro | **textbooks partly outdated**; "no attracting force" refuted in vitro |
+| 12 §3 row 16 guidance | textbooks: thermotaxis + progesterone chemotaxis; LAR "currently unknown sperm chemotropic factor"; WIL 1966 "no specific attracting force" | three human chemoattractants named; thermotaxis shown with human sperm; all in vitro | **textbooks partly superseded**; "no attracting force" is contradicted in vitro |
 | 12 §3 row 17 numbers reaching ampulla | 200–500 (textbooks) | PCE15 ~1 in a million of ~300 M | **consistent**; same Harper 1982 lineage |
 | 12 §3 row 23 fast block | electrical fast block a sea-urchin import | BIA14: frogs/invertebrates seconds–minutes electrical; mammals 30–45 min, Juno shedding a candidate mechanism | **confirms** note 12's verdict |
-| 12 §2.11 | "Beat frequency, waveform, head roll: no textbook gives" | waveform and roll now from GON21/HER24; frequency still missing | **partly filled** |
+| 12 §2.11 | "Beat frequency, waveform, head roll: no textbook gives" | waveform and roll from GON21/HER24; frequency missing | **partly filled** |
 | 07 `con.fusion` membrane-block quote | JUNO "undetectable on the oolemma approximately 40 min after fertilization" | BIA14 § Discussion reads "approximately 40 minutes after fertilisation" | **quote refinement** (wording, not substance) |
 | EIS25 itself (not a project note) | "CatSper on the midpiece" (citing Kirichok 2006) | CHU17: CatSper subunits localise to the **principal piece**, human and mouse (`measured`) | **EIS25 is wrong on location**; do not repeat it |
 
@@ -573,8 +573,8 @@ progesterone (1–100 pM), CCL20, DEFB119 — all shown in vitro (EIS25).
    from GAF is via a search snippet).
 3. **Swimming in viscous or mucus-like media, human**: none of the 3D papers
    used a viscosity agent; CHU17's 0.3 % methyl cellulose is mouse.
-4. **Roll direction**: GON21 (clockwise head → tail) vs note 07's report of
-   COR (counter-clockwise head → tail). Resolve by reading COR's sentence.
+4. **Roll direction**: GON21 (clockwise head → tail) vs COR and COR23
+   (counter-clockwise head → tail); `contested`, see the COR23 addendum and note 22 §4.
 5. **Temperature in the human tube** at ovulation — never measured.
 6. **Flow speed in the human tube** — never measured; mouse direction only.
 7. **Human sperm numbers at the egg** in vivo — none.
@@ -626,7 +626,7 @@ progesterone (1–100 pM), CCL20, DEFB119 — all shown in vitro (EIS25).
   long-range directions on offer, and both are animal-derived hypotheses for
   a woman.
 
-## Addendum, 2026-11-29: Corkidi et al. 2023 read (COR23)
+## Addendum: Corkidi et al. 2023 (COR23)
 
 G. Corkidi, F. Montoya, A. L. González-Cota, P. Hernández-Herrera, N. C.
 Bruce, H. Bloomfield-Gadêlha, A. Darszon, "Human sperm rotate with a
@@ -666,14 +666,14 @@ not obviously apply to GON21's 3D holography. Warrant for the direction:
 `contested`. In favour of COR23: 23 times as many cells, four media, a
 method built for this question. Against treating it as settled: one
 laboratory, a novel optical argument, no independent replication held.
-Note 07's row (counter-clockwise from head to tail, COR) reported its
+Note 07's row (counter-clockwise from head to tail, COR) reports its
 source correctly.
 
 A check within reach: the tail outlines in `models/sperm3d-2026-flagella-
 centerlines` come from the COR23 laboratory, so they cannot arbitrate;
 an independent 3D dataset would be needed.
 
-New from COR23 for the opening scene: in thick fluid of the kind the
+From COR23 for the opening scene: in thick fluid of the kind the
 cervix holds, about a third of sperm that are not yet capacitated do not
 roll at all, and capacitation brings rolling back in about half of
 those (36 % down to 18 % not rotating). In a dish, `measured`; in the

@@ -2,10 +2,8 @@
 
 # Thomas Harms — *Emotionelle Erste Hilfe* (2016), *Körperpsychotherapie mit Säuglingen und Eltern* (ed., 2016), *Verkörperte Bindung* (2026): what a beginning needs from those around it, and whose it is to give — read for the journey and its "Reflection" chapter, against notes 48 and 49
 
-Reading pass 2026-12-06, after the owner's line "similarly read and incorporate Thomas Harms' books". Nothing in the prototype or in
-`tools/data/reflection.json` was changed. Ids T01–T68 belong to this note (T for Thomas Harms; H is note 48's). Proposals for the owner,
-as data: `/private/tmp/claude-503/w/reflection-additions-harms.json` (30 "needs" lines N-H01–N-H30, 10 Reflection items, one closing
-paragraph) and `/private/tmp/claude-503/w/voices/m9-harms.jsonl` (4 voices: 1 verbatim, 3 invented). The frame of note 48 ("Frame:
+Ids T01–T68 belong to this note (T for Thomas Harms; H is note 48's). Proposals for the owner were 30 "needs" lines N-H01–N-H30, 10 Reflection items, one closing
+paragraph and 4 voices (1 verbatim, 3 invented); the adopted entries are in `a-beginning/tools/data/reflection.json` and `a-beginning/src/data/voices.js`. The frame of note 48 ("Frame:
 responsibility, stated plainly") governs the wording: hard things named, what a parent felt or did said plainly, the sentence never
 stopped at the parent, what partner, family, midwives, doctors, clinics and society owed said as such.
 
@@ -1075,7 +1073,7 @@ No opening is proposed: note 49's opening already says what Harms would say abou
 
 ## Voices
 
-`/private/tmp/claude-503/w/voices/m9-harms.jsonl`, miner format, verified as the miner brief asks. Kept small and strict: a parent
+The voices proposed from this note are in miner format, verified as the miner brief asks (adopted ones: `a-beginning/src/data/voices.js`). Kept small and strict: a parent
 speaking about the baby, or about her own labour, is not the child's voice (Ellen, Petra, Eva, Mira, Sophia, the mothers in T12, T28
 are not carried as voices); a baby's behaviour carries an invented line only where the author narrates what that baby went through at
 its beginning as its experience.

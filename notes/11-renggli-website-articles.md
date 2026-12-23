@@ -171,7 +171,7 @@ consent, resource first, leave-and-return, a witnessing group. A user-facing
 stop, to look away, to stay in the resource picture as long as wanted), not the
 therapeutic touch or the roles.
 
-## Course structure now (Kurse_neu, W17)
+## Course structure (Kurse_neu, W17)
 
 From the one-page descriptions (undated, address block only; training title
 "Erfahrungen aus Schwangerschaft und Geburt als Quelle von Heilung"):
@@ -213,7 +213,8 @@ on conception and rich on stance.
    "in den ersten Tagen oder Wochen" (W05, W04b, W08a). All `cosmological` /
    `claimed`; the first is the only one a bereaved reader will find
    hurtful (see Cautions).
-3. **A pre-conception space** is new: in 2017 Anke Eyrich describes a
+   Renggli's account of Lake differs from LAK81 (note 76). In LAK81 the conception and first-trimester material came from Lake's deep-breathing workshops after 1969 (chiefly from 1976), not from LSD; under LSD Lake found mainly birth, and prenatal experience went "to the realm of myths" (LAK81 pdf 39, 43, 57). Implantation is not named a trauma in LAK81; it ends the blissful blastocyst week. The stab at the navel belongs to the start of the umbilical circulation at "four-or-five weeks" (pdf 49, 54), not to discovery. The triad conception / implantation day 7 / discovery is not in the Lake texts held.
+3. **A pre-conception space**: in 2017 Anke Eyrich describes a
    "präkonzeptioneller Raum", "Wolke Sieben", a value-free place of being from
    which a person looks at her life and says yes to it (W17 pp. 5–7). It is
    offered as a moment before the atlas's first moment.
@@ -428,6 +429,7 @@ Renggli.
   Schulkinder ... Ritalin" (a number, again). Lake is credited here in the
   exact words "Sein Zeitgenosse Frank Lake konnte ebenfalls mittels LSD
   nachweisen" (p. 2) — the claim that LSD "proved" the prenatal layers.
+  In LAK81 the prenatal material came from the breathing workshops, not LSD; under LSD Lake found mainly birth (LAK81 pdf 39, 43, 57; note 76; see item 2 of the first list).
 
 > Hochsensibilität ist nicht gleich (psychische) Krankheit, sondern im Gegenteil ein Zeichen von Gesundheit, Stabilität und Stärke
 — W18, p. 7
@@ -474,7 +476,7 @@ conception only.
   this source, not a description.
 - **Implantation as threshold** (`cosmological` / `claimed`, all after Lake and
   Emerson): Lake's triad "Zeugung, Einnistung der befruchteten Eizelle am 7. Tag,
-  Entdeckung der Eltern" (W15a p. 1; W04b p. 4–5; W08a p. 6). Emerson's figure
+  Entdeckung der Eltern" (W15a p. 1; W04b p. 4–5; W08a p. 6) (in LAK81 implantation is not a trauma but ends the blissful blastocyst week, and the triad is not in the Lake texts held; note 76). Emerson's figure
   that more than half of fertilised eggs cannot implant and are flushed out
   at the next bleeding, which he reads as souls deciding to leave (W05 p. 3;
   W04b p. 4 fn 3) — **withheld from the register** (see Cautions). The
@@ -513,7 +515,7 @@ gloss: a silent soul companion. Like a kind of guardian angel.
 ### emb.discovery — the parents learn of the pregnancy
 
 - Lake's third trauma and the red thread of the first three months (W15a p. 1;
-  W16 p. 2; W08a p. 6–7; W04b p. 4). Castellino credited with "Ein Baby ist
+  W16 p. 2; W08a p. 6–7; W04b p. 4) (the triad is not in the Lake texts held; LAK81 says the discovery matters but that the work compelled him "to look earlier", pdf 37 [15]; note 76). Castellino credited with "Ein Baby ist
   ein voll bewusstes ... Wesen seit der Zeugung" and Emerson with the "ersten
   Drittel der Schwangerschaft – bis die Eltern entdecken, dass sie schwanger
   sind" as decisive (W08a p. 7, in a list of conclusions).
@@ -529,7 +531,7 @@ gloss: a silent soul companion. Like a kind of guardian angel.
   Problem ihres Vaters".
 - **Withheld**: the abortion arithmetic in nearly every article (W05 p. 3; W14
   p. 16; W15a p. 9; W16 p. 4 fn 4); Lake's patients scalded and stabbed
-  who learn of attempted abortions (W15a pp. 1–2; W16 p. 2; W14 pp. 13–14);
+  who learn of attempted abortions (in LAK81 the stab at the navel belongs to the start of the umbilical circulation at "four-or-five weeks", pdf 49, 54, not to the discovery; note 76) (W15a pp. 1–2; W16 p. 2; W14 pp. 13–14);
   Angelika's mother's forgotten abortion (W05 p. 3; W14 p. 13; = n02).
 
 > Wir können somit dem Baby erklären, dass dies nicht seine Schuld sei
@@ -648,7 +650,7 @@ aller Eltern" carry again (p. 9) — `invented` as a number, his impression.
 | 2004 | W04a, W04b | "Erfahrung der Babytherapie zeigt" as the warrant; "Und ich glaube, dass die Ergebnisse ... unser Menschenbild ... grundlegend verändern wird" (W04b p. 4); Levine's rule "Eine Retraumatisierung ... muss unter allen Umständen vermieden werden" (W04b p. 8) | first dated "aus dem Jenseits" (W04a p. 9; W04b p. 5), twin as "Schutzengel" (W04b p. 4) |
 | 2005 | W05 | "Das Seelenleben beginnt tatsächlich im Mutterleib, dies ist heute wissenschaftlich eindeutig nachweisbar" (p. 4); also "Sind das alles nur Theorien?" answered with Chamberlain, Piontelli, Marcovich (pp. 4–5) | "Zwilling aus dem Jenseits" (p. 3); soul decides to leave at implantation (p. 3) |
 | 2006 | W06m | hypothesis labelled "meine These" (p. 2) and "nur angedeutet" (pp. 1, 9); W06t "Hypothese", "Vermutung" (pp. 2–3) next to "Wir wissen heute" (p. 4) | Emerson's "höheres Bewusstsein" (W06t p. 3) |
-| 2007/08 | W08b, W08c | W08b "wagen wir die Annahme" (p. 4, decoded); W08c "vermuten", "vermutlich", "Ich glaube" (pp. 5, 9, 13) next to "wie Francis Mott nachgewiesen hat" (p. 11) | "Jenseits", "Schutzengel" tied to the twin (W08c p. 9); none in W08b except "seine Seele verlässt den Körper" |
+| 2007/08 | W08b, W08c | W08b "wagen wir die Annahme" (p. 4, decoded); W08c "vermuten", "vermutlich", "Ich glaube" (pp. 5, 9, 13) next to "wie Francis Mott nachgewiesen hat" (p. 11) (the verb repeats Mott's own claim of proof, "The circle of my proof was complete", MOT64 pdf 98; prediction "completely validated", pdf 501; MOT64 also has "no complete statistical records" and "I had no proof of the fetal skin feeling as physical fact"; note 77) | "Jenseits", "Schutzengel" tied to the twin (W08c p. 9); none in W08b except "seine Seele verlässt den Körper" |
 | 2010–11 | W10, W11 | W10: premise labelled "Grundannahmen ... der pP" (p. 1); W11: "Eine gewagte Hypothese" for the plague (p. 3) but "so eindeutig und klar" for prenatal research (p. 12) | strongest soul register of 2008–13: "Seele ... aus dem göttlichen Jenseits" (W11 p. 13) |
 | 2013 | W13 (decoded) | universal causal claim "je stärker eine Krankheit ... desto eindeutiger" (p. 6) | "geistige Welt" once (p. 6) |
 | 2017/18 | W18 | "nachweisen" (pp. 1–2), "Ich gehe davon aus", "Ich vermute" (p. 4); McCarty/Wilber for primary consciousness | "Seele", "göttlicher Kern", pre-birth choice (pp. 4, 7) |
@@ -716,53 +718,51 @@ gloss: and I believe that the findings of prenatal psychology and psychotherapy 
   is fully conscious from the start of pregnancy (W04a p. 3 after Emerson, via the
   sub-reader). No text of his journeys.
 - **Lake** (not asked, but he carries the first-days structure; W18 p. 2 says he "nachweisen" konnte, "bis zurück zur Zeugung", with LSD): LSD patients, the first three months decisive, conception /
-  implantation on day 7 / discovery (W15a p. 1; W16 p. 2; W04b p. 4; W08a p. 6).
+  implantation on day 7 / discovery (W15a p. 1; W16 p. 2; W04b p. 4; W08a p. 6). LSD and the triad do not match LAK81 (note 76; see item 2 of the first list).
 - **Grof**: COEX, nested traumas, birth trauma innermost (W06m p. 6; W15a p. 1;
   W16 p. 2). **Janov**: 0 hits in all 23 articles and the course pages (confirmed
   by search; n02 had 0 too).
 
-## What changes against note 02
+## Bearing on other notes
 
-1. **Course scripts**: S-I … S-IV are n02's R-K1 … R-K4, byte for byte. The
-   "Anleitung zur Reise" file is R-K4. Nothing new, and a documentation error on
-   the site.
-2. **Curriculum**: n02 gave a two-year, four-block training; by 2017 it is
+1. **Note 02, course scripts**: S-I … S-IV are n02's R-K1 … R-K4, byte for byte. The
+   "Anleitung zur Reise" file is R-K4, a documentation error on the site.
+2. **Note 02, curriculum**: n02 gives a two-year, four-block training; by 2017 it is
    seven blocks of 5.5 days over five years with a conception block (V) with
    Eyrich and a couples block (VI); the one-page text for Kurs III still
    carries the sperm/egg/tube/implantation material that n02 read from the
    script.
-3. **Method in print**: n02 summarised the method from the scripts. The articles
-   add: the 11-step baby-therapy sequence (W04a), eight-helper group (W15a),
+3. **Note 02, method**: n02 summarises the method from the scripts. The articles
+   add the 11-step baby-therapy sequence (W04a), eight-helper group (W15a),
    the traveller choosing narrower or wider canal (W17), the stopping rule
    for therapist dissociation (W17 p. 3), "Ich arbeite weitgehend ohne Deutungen"
    (W08a p. 3) and 2016's dropping of the family-history inquiry (W16 p. 6).
-4. **Pre-conception space** (Eyrich, 2017): not in n02, which only had the
+4. **Note 02, pre-conception space** (Eyrich, 2017): n02 has only the
    "separation from the beyond" as a *wound*. The 2017 texts show the same
    threshold as *resource*: a joyful, undemanding "Wolke Sieben" and a yes.
-   The atlas's first moment can therefore be offered in both registers.
-5. **Conception in myth** (W06m): n02 had only the flood-hero-as-sperm line
-   (R-K1 p. 21). New: Inanna/Dumuzi, Ninurta/Asag, Baal/Yamm, Gilgamesh/Enkidu as
+   The atlas's first moment can be offered in both registers.
+5. **Note 02, conception in myth** (W06m): n02 has only the flood-hero-as-sperm line
+   (R-K1 p. 21). W06m adds Inanna/Dumuzi, Ninurta/Asag, Baal/Yamm, Gilgamesh/Enkidu as
    sperm–egg pairs; the egg as feared queen, the sperm that dies; the claim that
    the Sumerian male dread of woman originates here (W06m pp. 8–9) — `claimed`,
    his own, learnt at Terry's seminar, offered as hints.
-6. **Egyptian conception model** (W00, via Stricker): soul-rays, "Gott mit den
-   zwei Seelen", plant soul until movement; not in n02 (n02 had only
-   Re/Nut/Apophis from the abstract).
-7. **The ">50 % do not implant" figure** reappears in 2004–05 attributed to
-   Emerson, as n02 said; new here: it is read as the soul's *decision to
-   leave*, and it is in print since 2004 (W04b fn 3; W05 p. 3).
-8. **Twin formula** stable from 2004 (W04b, W05, W08a), softened in W17
+6. **Note 02, Egyptian conception model** (W00, via Stricker): soul-rays, "Gott mit den
+   zwei Seelen", plant soul until movement; n02 has only
+   Re/Nut/Apophis from the abstract.
+7. **Note 02, the ">50 % do not implant" figure**: attributed to
+   Emerson in 2004–05, as n02 says; it is read as the soul's *decision to
+   leave*, and it is in print from 2004 (W04b fn 3; W05 p. 3).
+8. **Twin formula**: stable from 2004 (W04b, W05, W08a), softened in W17
    (love not returned, rather than guilt).
-9. **Evidence stance over time**: n02 notes that the scripts mark belief and the
+9. **Note 02, evidence stance**: n02 notes that the scripts mark belief and the
    late book states laws. The articles show the turn between 2002 and 2005
    ("zu früh" → "eindeutig nachweisbar") and the 2017 creed.
 10. **Politics**: 2021 W21 is a Corona/capitalism text (like n02's R-UV).
-11. **Janov**: still 0.
-12. **Contradiction to correct in n02**: n02 says the training dating of his
-    "specialisation since about 1990 by his own dating" — the articles date it
+11. **Janov**: 0 hits.
+12. **Note 02, dating of the specialisation**: n02 gives "specialisation since about 1990 by his own dating"; the articles date it
     "nach einer 20jährigen Spezialisierung" in 2015 (W15a p. 2) and "nahezu 25
-    Jahre" in 2017 (W17 p. 1), i.e. 1990–95; consistent, no correction needed.
-    A date discrepancy to flag: the plague book is "1992" (n02, W06m bibliography)
+    Jahre" in 2017 (W17 p. 1), i.e. 1990–95; consistent.
+    The plague book is "1992" (n02, W06m bibliography)
     but "1990" in W21 p. 3 ("Ich habe mein Pestbuch 1990 geschrieben").
 
 ## Register picks (index of the verified quotations above)
@@ -897,12 +897,14 @@ of caesareans):
   transcribed by a sub-reader and corrected here; any later use should
   re-run `flatgrep.py` first.
 
-## Leads (sources cited here that we do not hold)
+## Leads (sources cited in the articles)
+
+Held items carry their note; the rest are not held.
 
 - Karlton Terry, *Eggjourney* and *Spermjourney* (Eigenverlag; W06m p. 12);
   the only systematic conception-to-implantation narrative in this lineage.
-- Francis Mott, *Mythology of the Prenatal Life* (1960) and *The Universal
-  Design of Creation* (1964), "in den Bibliotheken der Welt nicht mehr
+- Francis Mott, *Mythology of the Prenatal Life* (1960; not held) and *The Universal
+  Design of Creation* (1964; held, MOT64, note 77), "in den Bibliotheken der Welt nicht mehr
   erhältlich" (W00 p. 18, per sub-reader).
 - B. H. Stricker, *De Geboorte van Horus* (1963–89) and *Zijnen Worden* (1997,
   2002); the Egyptian conception scheme (W00).
@@ -914,7 +916,7 @@ of caesareans):
 - The article "Michaela Mardonovic and Andreas Leuschner" on the birth-canal
   exercise at horus-center.com (W17 fn 2).
 - Thomas Harms (ed.), *Körperpsychotherapie mit Säuglingen und Eltern* (2016)
-  where W16 appeared; Schindler, *Am Anfang des Lebens* (W08a).
+  where W16 appeared (held, sampled: K1, note 15); Schindler, *Am Anfang des Lebens* (W08a; not held).
 - A separate "Anleitung zur Reise" PDF on the site (see Not read, item 1).
 - Renggli, *Früheste Erfahrungen – ein Schlüssel zum Leben* (2017/18): still the
   main missing book (n02).

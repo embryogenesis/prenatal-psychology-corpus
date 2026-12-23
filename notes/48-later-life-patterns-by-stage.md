@@ -2,16 +2,15 @@
 
 # Later-life patterns by stage — what the schools of prenatal and perinatal psychology say can repeat when a stage was overwhelming and never met; compiled for the "Reflection" chapter
 
-Compiled 2026-12-06 for the unnumbered chapter "Reflection" of *A Beginning* (owner's order: lists of potential "repetitions", behaviour
+Compiled for the unnumbered chapter "Reflection" of *A Beginning* (owner's order: lists of potential "repetitions", behaviour
 patterns and struggles later in life around unprocessed events of the different stages). Local layer: `library/extracted/` (read as data,
 by line excerpt and script, never run). Every locator is a line `L…` of the extracted file named; "PDF p." is 1 + the number of form feeds
 before the line; printed pages are given where the text carries them. Entry ids H01–H111 belong to this note (they are not note 47's H ids).
-The viewer text built from it is `a-beginning/prototype/tools/data/reflection.json`, whose `note48` field points here.
-The frame and the cautions were reworded on 2026-12-06 after the owner's direction (see "Frame"); the entries and quotations are unchanged.
+The viewer text built from it is `a-beginning/tools/data/reflection.json`, whose `note48` field points here.
 
 ## Frame: responsibility, stated plainly
 
-The owner's direction (2026-12-06): directness and clarity over false taboos. A child, a parent, a family needs a nurturing, holding
+The owner's direction: directness and clarity over false taboos. A child, a parent, a family needs a nurturing, holding
 environment. We are all responsible.
 
 This note therefore does not treat the question of responsibility as something to step around. What the schools describe as overwhelming
@@ -72,7 +71,7 @@ physiology is listed under the entry and not carried into the viewer text.
 - **Castellino** (polarity, womb surround): conception–implantation–discovery as the primary triad, "recapitulated" in the trimesters and
   "imbedded into structure" at birth (1995 p. 20); in 2020, "It's never too late".
 - **Terry**: the implantation journey (tube, "fall", hatching, implantation) and umbilical affect, each with lists of later themes.
-- **Lake**: the first trimester as "the focus for psychopathology" (reader L786), from about 1,200 subjects in breathing workshops.
+- **Lake**: the first trimester as "the focus for psychopathology" (reader L786), from about 1,200 subjects in breathing workshops. The workshops were residential, three to six days, with deep breathing as the technique (LAK81 pdf 12–13 [viii–ix]; note 76).
 - **Grof**: four perinatal matrices from LSD and breathwork sessions; he links the second to inhibited, the third to agitated depression,
   and writes that a causal link with actual birth "still remains to be established" (*Realms* L705).
 - **Janov**: the birth sequence as "prototype"; separation after birth as the "Grundtrauma"; many illness claims (kept out).
@@ -124,7 +123,7 @@ The schools speak of a time before the body, of the parents’ history, and of l
 - locator: Cherionna Menzam-Sills, The Prenatal Shadow (Park Street Press, 2025), ch. 5; Sheila Fabricant Linn, William Emerson, Dennis Linn, Matthew Linn, Remembering Our Home (Paulist Press, 1999), ch. 6, p. 78 ("the haunted womb syndrome"); extract `trauma/Cherionna Menzam-Sills - The Prenatal Shadow.txt` L1734
 - quote: > It is as if they become the grief that they marinate in.
 - also: "William calls this "the haunted womb syndrome."" — `womb/linn-emerson-remembering-our-home.txt` L2631 (PDF p. 86)
-- note: LE-ROH p. 78 adds that parents who have not grieved are "unlikely to be emotionally available". This states a condition, not a verdict: parents carrying a loss that nobody helped them grieve. It was left out of the first viewer text and can be carried. Menzam-Sills says what helps: parents grieving before, or telling the child the grief is not theirs; both need people around the parents who make that possible.
+- note: LE-ROH p. 78 adds that parents who have not grieved are "unlikely to be emotionally available". This states a condition, not a verdict: parents carrying a loss that nobody helped them grieve. It can be carried into the viewer text. Menzam-Sills says what helps: parents grieving before, or telling the child the grief is not theirs; both need people around the parents who make that possible.
 
 **H06** — Where this is met, the authors speak of a grateful sense of being “meant to be”.  
 - kind: what a well-met passage leaves; who: Linn and Emerson; register/warrant: cosmological (Christian frame), claimed
@@ -908,7 +907,7 @@ Not in the chapter text (no source in library or corpus located for this note). 
 3. Graham Farrant's cellular-consciousness patterns from conception (only second-hand through LE-ROH p. 53).
 4. Jane English, *Different Doorway*, on patterns of people born by caesarean (non-labour): not held.
 5. David Chamberlain, *Babies Remember Birth*: cited (HB ch. 36), not held.
-6. Thomas Verny's later-life lists (*The Secret Life of the Unborn Child*): not held; *The Embodied Mind* held, not searched.
+6. Thomas Verny's later-life lists: *The Secret Life of the Unborn Child* is held (note 66) and was not searched for them; *The Embodied Mind* held, not searched.
 7. Lake's full "Maternal-Foetal Distress Syndrome" with its levels of response (positive / negative / strongly negative; ideal → coping →
    opposition → transmarginal): known through Terry and Menzam-Sills (note 04), not read in Lake's own words.
 8. Hidas and Raffai's bonding-analysis readings of later patterns: `prenatal/hidas.txt` held, not searched.
@@ -930,7 +929,7 @@ reason in brackets where it is not obvious: Castellino's inlet "shame based" / o
 "predisposition for a later heart attack" (HB ch. 32 L123); Emerson's "many agnostics and atheists had severe traumas during this time"
 (LE-ROH p. 68) and separation as raising "the likelihood of aggression and violence in later life" (p. 118); Menzam-Sills's caesarean and
 preterm "sensory integration issues … learning, behavioral, and developmental challenges" (MS-PS ch. 4 L1456) and "The little one,
-however, will not have forgotten the life-threatening rejection" (L1736; kept out in the first viewer text as a verdict, though what it
+however, will not have forgotten the life-threatening rejection" (L1736; kept out as a verdict, though what it
 describes, a pregnancy that could not be welcomed, is carried in `s-unwanted`); Janov's migraine, cancer, sexuality and zebra-fish passages
 (*Primal Healing* ch. 7 L1324); Renggli's "ein Knick in ihrer Lebensfreude, an der sie ein Leben lang zu tragen haben" (script III p. 29,
 L1614), as a lifelong verdict; Terry's extension of core starvation to "religious fanaticism" (T-IJ ch. 3 L262); Grof's suicide typology
@@ -949,10 +948,10 @@ does not reopen.
   manual not held; Menzam-Sills reports Emerson. Agreement along such a chain is not independent confirmation (note 02).
 - **The mother's state is named, and so is what she lacked.** Several items name the mother's state (H48, H51, H52, H53, H05). They
   are to be read, and written for the viewer, as what they are: a woman carrying fear, grief, conflict or violence, usually without the
-  support she needed. The first viewer text avoided saying what a parent did; that avoidance is not required. What is required is that
+  support she needed. The entries say what a parent felt or did. What is required is that
   the sentence does not stop at the parent: the schools' own accounts point past her to the partner, the family, the helpers, the
   institution and the society that were or were not there. Menzam-Sills's sentence that birth trauma is not the parents' fault
-  (MS-PS L250) was quoted in the first version of the chapter and has been taken out of it by the owner; it remains a source here.
+  (MS-PS L250) is a source here and is not carried into the chapter.
 - **No diagnosis, no fate.** Diagnostic words in the sources (depression, eating disorders, addiction, TMJ) are rendered as plain
   descriptions or kept with the author's name; "many roads" and "many show none" are said in the chapter's `howToRead`.
 - **Research is attached only where it bears on the item**: worry in pregnancy (Buss 2010; DiPietro 2012; note 24), interventions (note 35:
@@ -964,10 +963,10 @@ does not reopen.
   lists that the same pattern has many roads, that many show none of it and that the lists are no diagnosis, keeps out predictions of
   illness and fate, and names attempted abortion, conception by force, twin loss, forceps and separation plainly, in one line each. It
   closes with the authors' own limits (Sills, Castellino). The hard events are named directly; nothing is withheld for being hard to say.
-- **What the first viewer text does not yet do.** It lists what is said to repeat in the person. It does not gather what the same
+- **What the viewer text does not do.** It lists what is said to repeat in the person. It does not gather what the same
   sources say a beginning needs from those around it (support for the mother and the couple, being welcomed, time at birth, no
   separation, grief that has company), although many entries carry it in their `resource` lines and notes. A section or a line per
-  stage stating that need, and whose it is to meet, would follow from the frame above; it has not been written.
+  stage stating that need, and whose it is to meet, would follow from the frame above; none is written.
 
 ## Verification
 

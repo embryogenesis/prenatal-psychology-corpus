@@ -2,15 +2,15 @@
 
 # The four stages of birth from the baby's side — Emerson, Sills, Castellino: who says what, how it maps onto obstetrics, and wording for the journey
 
-Search report, 2026-12-05. Local layer: `library/extracted/` (every locator is a line `L…` of the extracted file; the extracts are
+Search report. Local layer: `library/extracted/` (every locator is a line `L…` of the extracted file; the extracts are
 `.txt` and were read as data, by line excerpt and script, never run). Register for the whole note: `psychological` and `biodynamic`
 for what the school says (warrant `reported` for how a teacher describes the head's way, `claimed` for every reading of what a stage
 does to a person); `inferred` for textbook obstetrics where no primary source in notes 07/21/24/28 carries it; `measured` only where a
-MRI paper in those notes is cited. Corrects nothing in notes 04, 08, 10, 15; it collects what they scatter and adds the primary lines.
+MRI paper in those notes is cited. Agrees with notes 04, 08, 10, 15; it collects what they scatter and adds the primary lines.
 
 Source ids. Reused: S-F2 (Sills, *Foundations in Craniosacral Biodynamics*, vol. 2; note 04), MS-PS (Menzam-Sills, *The Prenatal Shadow*;
 note 04), P036, P071 (podcasts; note 04), T-NP, T-TL (Terry; note 04), SF4 and TK4 (the two video talks of note 10), RC-95 and V24-3
-(note 08), K1 (Harms (ed.) 2016; note 15). New: S-BB = SF4 read again from the file (`doku/stt_Sills_Being_and_Becoming_-_4_-_Birth_Dynamics.txt`),
+(note 08), K1 (Harms (ed.) 2016; note 15). Added here: S-BB = SF4 read again from the file (`doku/stt_Sills_Being_and_Becoming_-_4_-_Birth_Dynamics.txt`),
 T-HB = Terry's chapter in the Handbook, AP-49 = podcast 049 (Appleton), RC-10 = Castellino's 2010 interview, EM-HB = Emerson's Handbook
 chapter 34. Locators for EPUB books: chapter heading and line; the extracts keep no printed page numbers except where stated.
 
@@ -148,7 +148,7 @@ Obstetric division (note 07 §2f; S-F2 L2321 gives the same): first stage = regu
 | Rotation takes "about 10 minutes to about an hour", "the shortest stage" (T-HB L8622) | — | **no support**: "No paper has a measured time sequence" (fact sheet ch. 12; note 24 §6d: "There is no time sequence of birth in these papers — only snapshots"; note 28 §3); Terry's figure is unsourced |
 | The head faces the sacrum at the end of stage 2 (S) | occiput anterior | **supported** as an outcome (OA at the lowest level, 6 of 6 recorded) |
 | Stage 3: flexion, then extension around the pubic arch (S, Z 3A/3B) | flexion, extension | extension: **supported by one filmed birth**: "extension started as soon as the occiput was in close contact with the inferior margin of the symphysis pubis", then "simultaneous with gliding downward"; "a very late movement" (note 28 §2c; n = 1, 37 5/7 weeks, birth not imaged). Flexion: **silent** (not measured, not reported, note 24 §6d, note 28 §2c). 3A/3B labels: Z's own |
-| "a ninety-degree angle at the pubic symphysis" (S L2683) | the canal's bend | **weakly agrees**: "the birth canal curved 90° upward" (Bamberg 2012, stated, no method; note 28 §2c) |
+| "a ninety-degree angle at the pubic symphysis" (S L2683) | the canal's bend | **weakly agrees**: "the birth canal curved 90° upward" (Bamberg 2012, stated, no method; note 28 §2c; Bamberg 2017 repeats the 90° sentence as "previously published", also with no method, note 78) |
 | The face is dragged across the sacrum and coccyx; the forehead flattened against them (S) | the contact | **silent**; MRI shows the coccyx "pushed backward in every case" (note 24 §5d; its own discussion says the opposite) and the floor "compressed and inverted into a concave shape" (§5e) |
 | The mother's pelvis "shifting into nutation … iliac crests moving closer together and the ischial tuberosities moving wider apart" (S L2687) | pelvic change in the second stage | **in tension**: "no lateral widening of the bony pelvis occurred at the inlet, mid-pelvis, or outlet"; front-back +0.78–0.80 cm, "a rigid ring" (note 24 §5d; 7 women, on the back, epidural, snapshots). The papers do not measure iliac crests, so not contradicted as worded |
 | Crowning is in 3B (Z) | crowning | **silent**: no scan caught crowning; the intrapartum scan was a median 32.5 min before birth (note 24 §5e) |
@@ -199,4 +199,4 @@ Plain-words hold-card for the marks: "A division of birth into four stages by Wi
 
 ## Quotations checked
 
-Every verbatim quotation in sections 1, 2 and 4 was re-checked by script against the extracted file named at its locator (whitespace and curly quotes normalised, subtitle time markers removed) on 2026-12-05; line numbers are those of the extract. German quotations from K1 are given with the OCR's line-end hyphens removed. The English glosses of German lines are mine. Where a transcript or an extract is garbled it is said at the quotation ("code" for "cord", "Groff" for Grof, "synclic").
+Every verbatim quotation in sections 1, 2 and 4 was re-checked by script against the extracted file named at its locator (whitespace and curly quotes normalised, subtitle time markers removed); line numbers are those of the extract. German quotations from K1 are given with the OCR's line-end hyphens removed. The English glosses of German lines are mine. Where a transcript or an extract is garbled it is said at the quotation ("code" for "cord", "Groff" for Grof, "synclic").

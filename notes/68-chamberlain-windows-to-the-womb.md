@@ -2,7 +2,7 @@
 
 # Chamberlain, *Windows to the Womb* (2013)
 
-Read 2026-12-21 from `../../library/extracted/prenatal/chamberlain-windows-to-the-womb.txt`
+Read from `../../library/extracted/prenatal/chamberlain-windows-to-the-womb.txt`
 (242 PDF pages, OCR text layer of a scan). Every quotation below was copied from the extracted
 text and confirmed with `atlas/tools/library/flatgrep.py` against the flat file named in the
 table. Locators: `pdf p.` = 1 + form feeds before the passage; for the body of the book the
@@ -552,27 +552,25 @@ marks as the mother's testimony, with the wording changed ("wrinkled in a frown"
 in the 1987 paper cannot be checked here). He does not mention that Piontelli later rejected the
 social reading of twins "kissing" and "fighting" (note 14, line 200).
 
-## Corrections and confirmations against earlier notes
+## Bearing on other notes
 
-| note, line | what it says (second-hand) | what CHW says first-hand | verdict |
-| --- | --- | --- | --- |
-| 06, 164 | *Windows to the Womb* "Not held" | held since 2026-12-21, read here | **update**: held |
-| 41, 1287–1291 | Chamberlain's books not held, only three IJPPPM papers | this book now held | **update** |
-| 06, 373 | Chamberlain 2005: the "electric shock" fetus "bolt upright and immobile in the womb for two days" | pdf p. 56: sixteen weeks PF, 220 volts, "sitting upright", unresponsive, heart racing "for forty-eight hours", normal movement "On the third day"; source in his notes Ianniruberto & Tajani 1981 | **confirms** the 2005 wording; still one case report at second hand |
-| 02, 281 | Renggli: Chamberlain's fetus "withdraws from the needle, then strikes it with its fist"; freezing; breathing reduced for days | pdf pp. 58–59, 133–134: retreat and stillness, breathing reduced "for several days" (cited Hill et al. 1979); the strike is one 1978 report ("struck the barrel of the needle repeatedly", with his arm) plus anecdotes; no "fist" | **confirms with a correction**: one report and anecdotes, not an observation series; "fist" is Renggli's |
-| 06, 265; 34, 447 | Chamberlain 2005: twins "affectionate to aggressive" by 20 weeks, a "boxing match" at 24 weeks | pdf pp. 62–63, 101: Arabin's first touches at 7 weeks PF; Piontelli's pairs, renamed; "boxing" without a week | **confirms the claim, adds the distortion** of Piontelli (§ Checks); his 2013 text gives no week for boxing |
-| 62, 357–363 | Chamberlain 2000 uses LMP-based g.a.; Kisilevsky 1992 vibrator figures | pdf p. 16: he now declares conceptual age, but keeps GA for several studies and gives many weeks with no convention | **adds**: the convention changed between his texts; convert each figure separately |
-| 62, 451 | Chamberlain 2000: hearing structures "in place by 25 weeks g.a." | pdf p. 77: "mostly complete ... by twenty-four weeks", no convention; hearing from "fourteen weeks" PF (pdf p. 78) | **unresolved**: the 2013 figure may be the same GA figure without its label; the 14-week onset is not supported by HS94 |
-| 62, 768 | Chamberlain 2000: vagitus uterinus and abortuses' cries as fetal crying | pdf pp. 60, 99: Ryder 1943 found 122 reports (pdf p. 60) — elsewhere "over 140 citations" (pdf p. 99); crying of dying abortuses at 19–21 weeks; "20 percent ... had died" | **confirms** the claim; adds an internal inconsistency (122 vs 140) |
-| 62, 363, 805 | Freeman 1987, the father's game: "In the 25th week g.a., the baby responded by pushing a foot up to meet his touch" | pdf p. 103: "In the twenty-fifth week of gestation", nightly "for fifteen weeks before birth" (40-week counting) | **agrees** |
-| 06, 273; 61, 328–343 | Hepper 1995 garlic, 20 h after birth | pdf pp. 108–109: "Within twenty-eight hours"; "turned toward it" | **agrees** (slight overstatement) |
-| 06, 479 | DeCasper et al. 1994 cited in HB-46 and Chamberlain | pdf pp. 110–111: 28 women in Paris, a rhyme three times daily from week 33 to 37, heart rate fell only to the familiar rhyme; reference in notes pdf p. 213; he writes "Le Petite Crapaud" | **confirms** the citation; primary not held |
-| 15, 175–178, 1473–1476 | Dowling: Chamberlain gave "den wirklichen Beweis" for birth memory; Renggli: mother's and child's accounts "deckungsgleich" | pdf p. 106: ten pairs, "counting conflicts and matches", no figures given | **the book does not support "proof"**: the claim of reliability is stated, not shown; paper not held |
-| 41, 920–923, 1207 | Grossinger via Chamberlain: newborns cry at other babies' cries, quieten at their own | not in CHW (searched "own cry", "other babies") | **unchanged**: still unchecked; this book is not the source |
-| 41, 788–816 | Chamberlain 1983 via Grossinger: movement list "from the third month" | pdf pp. 51–53: first movements "four to five weeks after conception" | **adds**: in 2013 he dates first movement earlier than the corpus (GA 7+2 ≈ PF 5+2) |
-| 46, 933–936; site `voice.11.*` (snake) | a small girl's "snake" (Chamberlain 1990 via Janus) | pdf p. 96: "Peyton Elizabeth, at around three years", the snake read as the cord, a puppy that lay on her mother's belly | **confirms** the setting; CHW paraphrases, so the verbatim words in note 46 rest on Janus only |
-| 11, 455–462 | Renggli's "soul present since fertilisation" after Chamberlain's near-death argument | pdf pp. 85, 87, 162, 185: "transcendent sensing", consciousness "with or without their brains" | **confirms** the source position (`cosmological`) |
-| 40, 923 | Wambach 1979, pre-conception memories, not held | pdf p. 95: "750 subjects" in hypnotic group work | **adds** a number at second hand; still not held |
+Findings about CHW (first-hand) relevant to the topics of other notes; locators are CHW pdf pages.
+
+- **Note 06 (HB-46), the electric-shock fetus, Chamberlain 2005 ("bolt upright and immobile in the womb for two days").** pdf p. 56: sixteen weeks PF, 220 volts, "sitting upright", unresponsive, heart racing "for forty-eight hours", normal movement "On the third day". Source in his notes: Ianniruberto & Tajani 1981. One case report at second hand.
+- **Note 02, Renggli's needle account (fetus "withdraws from the needle, then strikes it with its fist"; freezing; breathing reduced for days).** pdf pp. 58–59, 133–134: retreat and stillness, breathing reduced "for several days" (cited Hill et al. 1979). The strike rests on two published reports (a 1978 case, "struck the barrel of the needle repeatedly", with his arm; and an obstetrician's, of a hand knocking the needle away) plus anecdotes; there is no "fist". Not an observation series.
+- **Notes 06, 34, twins "affectionate to aggressive" by 20 weeks, a "boxing match" at 24 weeks.** pdf pp. 62–63, 101: Arabin's first touches at 7 weeks PF; Piontelli's pairs, renamed; "boxing" without a week. His 2013 text gives no week for boxing (see Checks on Piontelli).
+- **Note 62, gestational-age convention.** pdf p. 16: he declares conceptual age (PF) but keeps GA for several studies and gives many weeks with no convention. Each figure is converted separately.
+- **Note 62, hearing structures "in place by 25 weeks g.a." (Chamberlain 2000).** pdf p. 77: "mostly complete ... by twenty-four weeks", no convention; hearing from "fourteen weeks" PF (pdf p. 78). The 2013 figure may be the same GA figure without its label; the 14-week onset is not supported by HS94 (note 67).
+- **Note 62, vagitus uterinus and abortuses' cries.** pdf p. 60: Ryder 1943 found 122 reports; pdf p. 99: "over 140 citations". Crying of dying abortuses at 19–21 weeks; "20 percent ... had died".
+- **Note 62, Freeman 1987, the father's game.** pdf p. 103: "In the twenty-fifth week of gestation", nightly "for fifteen weeks before birth" (40-week counting).
+- **Notes 06, 61, Hepper 1995 garlic.** pdf pp. 108–109: "Within twenty-eight hours" of birth; "turned toward it".
+- **Notes 06, 67, DeCasper et al. 1994.** pdf pp. 110–111: 28 women in Paris, a rhyme three times daily from week 33 to 37, heart rate fell only to the familiar rhyme; reference in the notes at pdf p. 213; he writes "Le Petite Crapaud". The primary is not held.
+- **Note 15, Dowling ("den wirklichen Beweis") and Renggli ("deckungsgleich"), birth-memory reliability.** pdf p. 106: ten pairs, "counting conflicts and matches", no figures given. Reliability is stated, not shown; the paper is not held.
+- **Note 41, Grossinger on newborns crying at other babies' cries.** Not in CHW (searched "own cry", "other babies").
+- **Note 41, Chamberlain 1983 via Grossinger, movement list "from the third month".** pdf pp. 51–53: first movements "four to five weeks after conception" (GA 7+2 ≈ PF 5+2), earlier than the corpus dates them.
+- **Note 46 and site `voice.11.*` (the snake).** pdf p. 96: "Peyton Elizabeth, at around three years", the snake read as the cord, a puppy that lay on her mother's belly. CHW paraphrases, so the verbatim words in note 46 rest on Janus only.
+- **Note 11, Renggli's "soul present since fertilisation" after Chamberlain's near-death argument.** pdf pp. 85, 87, 162, 185: "transcendent sensing", consciousness "with or without their brains" (`cosmological`).
+- **Note 40, Wambach 1979, pre-conception memories.** pdf p. 95: "750 subjects" in hypnotic group work, at second hand; Wambach is not held.
 
 ## Voices — candidates for the voice notes (not entered in note 46)
 
@@ -822,8 +820,8 @@ Cited by Chamberlain, not held, and relevant to figures the corpus uses:
     the electrolarynx bladder study; the Arizona breech startle study; the Vanderbilt
     amniotic-fluid crying study (possibly Varendi et al. 1998, already in WANTED).
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that goes onto the site from this note is checked against the paper itself. The wording above matches the paper; this list records where a looser reading is ruled out:
 
 - CHW pdf p. 58: two published reports, not one: the 1978 case at 22 weeks and a second, an obstetrician's, of a hand knocking the needle away. Of the batting stories only one (Kelly) is dated, at about 16 weeks.

@@ -2,10 +2,8 @@
 
 # Franz Ruppert and co-authors — *Frühes Trauma. Schwangerschaft, Geburt und erste Lebensjahre* (2014): read again for the journey, with a high bar
 
-Reading pass 2026-12-06, after the owner's line "also mine "Frühes Trauma" by Franz Ruppert. only add substantially new facts to the
-journey. potentially none." Nothing in the prototype was changed. Ids R01–R09 belong to this note. Proposals, as data:
-`/private/tmp/claude-503/w/reflection-additions-ruppert.json` (5 needs lines, 2 Reflection items) and
-`/private/tmp/claude-503/w/voices/m10-ruppert.jsonl` (1 voice). The book had been read in part before: note 05 (§§ 1.9, 1.10, 1.16,
+Ids R01–R09 belong to this note. Proposals were 5 needs lines, 2 Reflection items and 1 voice; the adopted entries are in
+`a-beginning/tools/data/reflection.json` and `a-beginning/src/data/voices.js`. The book is also read in part in note 05 (§§ 1.9, 1.10, 1.16,
 2.1, 7.12–7.13) and note 46 (voices from §§ 5.9, 6.2, 11, 16). The frame of note 48 ("Frame: responsibility, stated plainly") governs
 the wording of the proposals.
 
@@ -57,8 +55,8 @@ ignored). **There are no page numbers.** Locator = `L` line in the extract, with
 | Anhang (glossary, literature, press, links, authors, notes) | — | 2929–3472 | consulted for references and footnotes |
 
 About 50 candidate passages were weighed against the corpus notes (rg over `prenatal-psychology-corpus/notes/`), against
-`a-beginning/prototype/tools/data/reflection.json` (all 141 items and 55 needs lines, read whole) and against
-`a-beginning/prototype/src/data/voices.js` and `/private/tmp/claude-503/w/voices/EXISTING.txt`.
+`a-beginning/tools/data/reflection.json` (all 141 items and 55 needs lines, read whole) and against
+`a-beginning/src/data/voices.js`.
 
 ## What the journey can use from this
 
@@ -75,7 +73,7 @@ Little, and nothing that changes a drawn chapter. Most of the book restates what
 - **One fact, as a lead only (R08, ch. 13):** mothers' first touch of a newborn, fingertips, then palm, then onto the belly. It is cited
   through popular books. Use it only after the primary observation is found.
 
-Two locator errors in existing data are reported under "Corrections".
+Two locator errors in existing data are reported under "Bearing on other notes".
 
 ## The finds
 
@@ -316,16 +314,16 @@ drawable: the first touches it meets come as fingertips, then a palm.
 - **Ruppert's § 19.2** "Die Geburt sollte nur im Einverständnis mit dem noch Ungeborenen geplant und vollzogen werden" (the unborn
   child's consent to the birth) is not checkable and is left out.
 
-## Corrections to existing locators (found while checking)
+## Bearing on other notes
 
-- The four **"Sabine"** voices (voices.js; note 46, RUP-FT) are given as "ch. 10.9 (Cordula Schulte)". The passage (L2205–2241) is in
-  **ch. 11, »Psychosen« nach der Geburt, by Petra Lardschneider** (chapter head L2161–2163). § 10.9 ends at L2156. The speech is also a
+- Note 46, the four **"Sabine"** voices (voices.js; RUP-FT): the passage (L2205–2241) is in **ch. 11, »Psychosen« nach der Geburt, by
+  Petra Lardschneider** (chapter head L2161–2163), not in "ch. 10.9 (Cordula Schulte)"; § 10.9 ends at L2156. The speech is also a
   guided regression: each statement answers a therapist's leading question (L2207–2237).
-- The two **Hildegard** voices are given as "ch. 5.8". Her report (L1589–1615) stands under **§ 5.9** (heading L1551).
+- The two **Hildegard** voices: her report (L1589–1615) stands under **§ 5.9** (heading L1551), not "ch. 5.8".
 
 ## Verification
 
 `$TMPDIR/r51/verify.py` (run with `python3 -I`) normalises whitespace in the extract and in each quotation. It treats " … " as a gap of
 up to 400 characters, searches for each quotation exactly, and checks that it starts on the line given. Result: **42 of 42 found at the
 stated line** (front matter, footnote 1, every R quotation and "also", R09, the near-misses, the D·I·R figure, the left-out quotations,
-the two correction anchors). No line-break hyphen had to be joined. The proposal files carry only quotations from this list.
+the two locator anchors). No line-break hyphen had to be joined. The proposal files carry only quotations from this list.

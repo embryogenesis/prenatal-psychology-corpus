@@ -15,7 +15,7 @@ use "weeks of gestation" without defining it.
 Sections: 1 sources · 2 Ami 2019 (head moulding in labour) · 3 Vidal 2025
 (uterine peristalsis) · 4 Tun 2021 (placental micro-architecture) · 5
 Kaiser 2024 (chondrocranium 13–19 wk) · 6 Ebbing 2025 (cord length) · 7
-Parga 2018 (womb sounds) · 8 corrections to notes 07 and 14 · 9 specimens
+Parga 2018 (womb sounds) · 8 bearing on notes 07 and 14 · 9 specimens
 and consent · 10 still unanswered · 11 cautions.
 
 Locators: XML papers (Europe PMC JATS) are cited by section heading as
@@ -25,13 +25,12 @@ text by a local script (`python3 -I`, $TMPDIR); tables were read as the
 JATS rows. Supplementary files (XLSX, DOCX, electronic supplementary
 material, 3D PDF) are not in the XML and were not read.
 
-## Later corrections II (2026-11-29, from the primary papers in notes 22–28)
+## Further findings on these papers, from notes 22–28
 
-The rows below are left as written; where they differ, these statements
-hold. Details and locators are in the note named.
+Details and locators are in the note named.
 
 - §2 (Ami 2019): the scans were at Hôpital Privé de l'Essonne, Evry; the
-  later papers by the group (note 24) describe the same seven women and
+  other papers by the group (note 24) describe the same seven women and
   are not replications; the lead author has a declared financial interest
   in the reconstruction software. Patient parity and the timing of the
   pre-labour scan are `contested` between the papers.
@@ -48,7 +47,7 @@ hold. Details and locators are in the note named.
 
 | id | citation | file | read how |
 | --- | --- | --- | --- |
-| AMI | O. Ami, J. C. Maran, P. Gabor, E. B. Whitacre, D. Musset, C. Dubray, G. Mage, L. Boyer, N. Todd, "Three-dimensional magnetic resonance imaging of fetal head molding and brain shape changes during the second stage of labor", *PLoS ONE* 14(5) (2019) e0215721, doi:10.1371/journal.pone.0215721 | `Ami_O_et_al_2019_...PMC6519794.xml` | full text read in full: abstract, introduction, methods, results, tables 1–2, figure captions 1–5, discussion, limitations; supporting XLSX not held; per-patient demographics are in the companion paper (Maran et al. 2018, ref. 6), not held |
+| AMI | O. Ami, J. C. Maran, P. Gabor, E. B. Whitacre, D. Musset, C. Dubray, G. Mage, L. Boyer, N. Todd, "Three-dimensional magnetic resonance imaging of fetal head molding and brain shape changes during the second stage of labor", *PLoS ONE* 14(5) (2019) e0215721, doi:10.1371/journal.pone.0215721 | `Ami_O_et_al_2019_...PMC6519794.xml` | full text read in full: abstract, introduction, methods, results, tables 1–2, figure captions 1–5, discussion, limitations; supporting XLSX not held; per-patient demographics are in the companion paper (Maran et al. 2018, ref. 6; held, note 71) |
 | VID | A. Vidal, C. Bora, J. von Holzen, M. Gulz, V. C. Obmann, J. Pape, T. Karrer, G. Yilmaz, M. von Wolff, J. Malejczyk, "Cine-MRI for quantifying uterine peristalsis: a systematic review and meta-analysis", *J Clin Med* 14(3) (2025) 1021, doi:10.3390/jcm14031021 | `Vidal_A_et_al_2025_...PMC11818271.xml` | read in full: all sections, tables 1–3, figure captions 1–3; supplementary search strategy (S1) and cine video (S2) not held; none of the 13 included primary studies held |
 | TUN | W. M. Tun, G. Poologasundarampillai, H. Bischof, G. Nye, O. N. F. King, M. Basham, Y. Tokudome, R. M. Lewis, E. D. Johnstone, P. Brownbill, M. Darrow, I. L. Chernyavsky, "A massively multi-scale approach to characterizing tissue architecture by synchrotron micro-CT applied to the human placenta", *J R Soc Interface* 18(179) (2021) 20210140, doi:10.1098/rsif.2021.0140 | `Tun_WM_et_al_2021_...PMC8169212.xml` | read in full: results, discussion, methods, ethics, table 1, figure captions 1–4; electronic supplementary material (table S1 of specimens, figures S1–S9, notes S8–S9) not held — several numbers the text points to live there |
 | KAI | M. Kaiser, T. Zikmund, S. Vora, B. Metscher, I. Adameyko, J. M. Richman, J. Kaiser, "3D atlas of the human fetal chondrocranium in the middle trimester", *Sci Data* 11 (2024) 626, doi:10.1038/s41597-024-03455-1 | `Kaiser_M_et_al_2024_...PMC11176318.xml` | read in full (short data descriptor: background, methods, table 1, data records, technical validation, figure captions 1–3); the 3D models themselves (BioStudies S-BSST1227) and the interactive 3D PDF not opened |
@@ -72,7 +71,7 @@ the maternity building; study IMAGINAITRE (§Materials and methods).
 | second-stage MRI | 7 of the 27; the paper's n for every moulding result is 7 | Abstract; §Materials and methods | `measured` |
 | inclusion | aged 21–39, effective epidural, "primipara, secundipara or tertipara", no known factor impairing vaginal delivery, strictly cephalic | §Clinical protocol | stated |
 | exclusion | scarred uterus, > 3 prior pregnancies, Magnin score < 22 cm, among others | §Clinical protocol | stated |
-| the 7 women | 23–34 years, "beyond 39 weeks gestation", Magnin score 25.1–27.5 (cm) | §Patient population | `measured`; details "described" in Maran et al. 2018 (ref. 6, not held) |
+| the 7 women | 23–34 years, "beyond 39 weeks gestation", Magnin score 25.1–27.5 (cm) | §Patient population | `measured`; details "described" in Maran et al. 2018 (ref. 6; held, note 71) |
 | parity per case | not given per case except patient 4, "the tertipara patient" | §Results II | — |
 | membranes | ruptured in 6 of 7 | §Patient population | `measured` |
 | timing in labour | second-stage MRI "no more than 10 minutes before the onset of expulsive efforts"; second stage defined as full dilatation with the head engaged "between the superior pelvic strait and the middle of the pelvic brim" (clinical exam) | §Clinical protocol | stated |
@@ -527,9 +526,9 @@ only relative to the empirical distribution: short < 5th percentile,
 long ≥ 95th percentile (§Exposures). The cm cut-offs are not printed in
 the text or tables read (they may be in supplements, not held). The
 reference distribution itself is from the authors' earlier paper, Linde,
-Rasmussen, Kessler, Ebbing, *PLoS One* 13(3) (2018) e0194814 (EBB ref. 12,
-not held) and the Finnish register study Georgiadis et al., *Placenta* 35
-(2014) 275–280 (ref. 15, not held). Note 07's "50–60 cm at birth" (SAD)
+Rasmussen, Kessler, Ebbing, *PLoS One* 13(3) (2018) e0194814 (EBB ref. 12;
+held, note 23) and the Finnish register study Georgiadis et al., *Placenta* 35
+(2014) 275–280 (ref. 15; held, note 27). Note 07's "50–60 cm at birth" (SAD)
 cannot be checked against EBB.
 
 What EBB does say about length (all `cited`, not measured here):
@@ -708,7 +707,7 @@ Consent: "The UCLA Institutional Review Board approved the study, and
 informed written consent was obtained from all participants" (pdf p. 3).
 No specific funding; stethoscopes donated by Thinklabs (pdf pp. 1, 13).
 
-## 8. Corrections to earlier notes
+## 8. Bearing on other notes
 
 None of the six papers flatly refutes a row in note 07 or 14; the items
 below sharpen, qualify or re-warrant them.
@@ -787,16 +786,21 @@ note 18 does for the Hertig–Rock ova.
 
 - Absolute fetal head diameters (FOD, BPD) before and in labour, and how
   quickly the shape returns after birth (hours? days?) — AMI gives only
-  ΔFOD and a yes/no post-natal exam. Bamberg et al. 2016 (AMI ref. 13) and
-  Kriewall 1977 (ref. 14) not held.
+  ΔFOD and a yes/no post-natal exam. Kriewall 1977 (AMI ref. 14) is not
+  held. Bamberg et al. (AMI ref. 13) is held as *J Perinat Med* 45:305–308
+  (2017, online 2016; note 78); it is the same single birth as Bamberg 2012
+  (note 28) and gives three head diameters at three stills (FOD 10.3 → 10.8
+  → 11.2 cm; vertex–skull base 6.4 → 5.6 cm), no time axis, no rotation
+  angle. One fetus, 37 5/7 weeks, 2585 g, epidural, supine. The
+  cardinal-movement gap is open.
 - The head *during* a contraction or a push, and at crowning: not imaged
   by AMI.
 - Cord length in cm by week and sex (percentiles): Linde et al. 2018
-  (*PLoS One* e0194814) and Georgiadis et al. 2014 (*Placenta* 35:275) are
-  the sources to fetch.
+  (*PLoS One* e0194814; note 23) and Georgiadis et al. 2014 (*Placenta*
+  35:275; note 27) are held and read there.
 - Villous-tree branching generations, villus diameters by type, whole
   placenta villous volume and surface: not in TUN; needs a stereology
-  source (e.g. Mayhew; Benirschke & Kaufmann) — not held.
+  source: Mayhew 2003 is held (note 31); Benirschke & Kaufmann is not.
 - Which cranial-base ossification centres appear in which week: in the
   KAI 3D models (BioStudies S-BSST1227), not in its text; and KAI's age
   convention and volume unit.
@@ -804,8 +808,9 @@ note 18 does for the Hertig–Rock ova.
   (per min vs per 2 min), and the Kunz/Leyendecker transport experiments
   in full (only KUN's abstract is held, note 07).
 - Calibrated intrauterine sound levels with weighting and spectra
-  (Querleu 1988, Richards 1992, Benzaquen 1990, Gerhardt & Abrams 1996 —
-  all cited by PAR, none held).
+  (Querleu 1988, Richards 1992, Gerhardt & Abrams 1996 — all cited by PAR,
+  none held; Benzaquen 1990, also cited by PAR, is held and read in full,
+  note 78).
 - Uterine peristalsis in *pregnancy* (all VID data are non-pregnant).
 
 ## 11. Cautions

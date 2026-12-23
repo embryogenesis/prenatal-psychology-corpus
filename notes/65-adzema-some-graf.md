@@ -2,9 +2,9 @@
 
 # Adzema, Somé, Graf
 
-Read 2026-12-21 against `../../library/flat/womb/` (flat copies of all eight
-files present, dated 2026-12-19, matching `extracted/womb/`). Three unrelated
-lineages that arrived together in the library: a self-published primal
+Read against `../../library/flat/womb/` (flat copies of all eight
+files present, matching `extracted/womb/`). Three unrelated
+lineages in the library: a self-published primal
 therapist (Adzema), a Dagara teacher of ritual from Burkina Faso (Somé), and a
 German hypnobirthing course author (Graf). They are kept apart here as they
 must be in the piece. Adzema's *Dance of the Seven Veils II* is already in

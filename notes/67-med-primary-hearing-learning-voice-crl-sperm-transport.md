@@ -2,7 +2,7 @@
 
 # Primary papers: fetal hearing, fetal learning, the mother's voice, crown–rump length, sperm transport
 
-Read 2026-12-21. Seven short papers that earlier notes knew only second-hand
+Seven short papers, read in full; other notes know them second-hand
 (abstracts, a review's summary, a textbook sentence). All seven are in
 `../../library/extracted/` with search copies in `../../library/flat/`.
 Every quotation below was confirmed against the flat file with
@@ -134,7 +134,7 @@ cites: latency ≈ 3 s, acceleration in 94 % of cases, about +20 beats a minute 
 
 ### `fet.senses` — the sounds that arrive (QUE88)
 
-- **What it says happens.** The most careful part of QUE88, and the part that earlier notes have not had. All
+- **What it says happens.** The most careful part of QUE88, and the part that other notes do not have. All
   human levels were taken in labour, through the cervix, after the membranes had broken, with a hydrophone and
   later a microphone near the fetal head. The review's own 1985 measurement (Versyp's thesis) with a B&K
   prepolarised microphone and A-weighting gives a basal noise of **28 dB(A)** "away from the placenta" (pdf p. 6,
@@ -465,84 +465,63 @@ proposed: `fet.size-dating` — crown–rump length as the clinical clock, GA 8 
 
 — SET73, pdf p. 2 (printed 656); `morphological`, `measured`
 
-## Corrections and confirmations against earlier notes
+## Bearing on other notes
 
-Verdicts: **confirmed**, **corrected**, **sharpened** (confirmed with a number or a limit the earlier note lacked),
-**different** (the primary says something else), **new** (a gap now closed). Note numbers and lines are those of the
-files as they stood on 2026-12-21.
+Findings about the seven papers, filed by the note and topic they bear on. Page references are pdf pages.
 
 ### Hearing — onset and the frequency series
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 27 line 533 (§5e) | "one fetus responded to a 0.5-kHz tone at 19 wk; by 27 wk 96 % responded to 0.25 and 0.5 kHz, none to 1.0 or 3.0 kHz; 1.0 kHz at 29 wk and 3.0 kHz at 31 wk; 100 % at 33–35 wk … 450 fetuses" (as cited in GER00) | HS94 pdf p. 1–2: same; adds **50 per age at nine ages (19, 21 … 35)**; 1000 Hz 100 % at 33 wk, 3000 Hz 100 % at 35; first responses 29 and 31 | **confirmed, sharpened** |
-| 06 line 24–26; 27 lines 949–951; 54 line 45 (HES94, abstract only) | the same series, "cited" | read in full; the figure's per-week counts are not in the text layer | **confirmed**; 54's HES94 can drop "abstract only" |
-| 60 line 325 | the 1992 IJPPPM paper's earlier onset against "one fetus at 19 weeks" (HS94, as cited) | HS94 begins at 19 wk; there are no data below 19 wk in it; the single-fetus 19-wk response is in the **results** and abstract | **confirmed**; the 16-week figure is not in HS94 |
-| 27 line 425 | HEP96: habituation not shown before ≈ 22 wk because the fetus "is unable to respond to auditory stimuli before this time", citing HS94 | HS94: one fetus at 19 wk, "increased with gestational age"; the per-week numbers at 21 and 23 wk are not in the text | **sharpened**: "before about 22 weeks" is the HEP96 wording; HS94 has a rare response from 19 weeks |
-| 27 lines 568–571; 32 line 431 | attenuation 2, 14, 20.4, 26 dB at 250/500/1000/2000 Hz (Querleu 1981 via WOO92) | QUE88 pdf p. 7 (printed 197): "we measured this attenuation loss: 2 dB at 250 Hz, 14 dB at 500 Hz, 20 dB at 1000 Hz, 26 dB at 2000 Hz" (whole numbers) | **confirmed** (QUE88 states them as its own 1981 result) |
-| (new) | HS94 states "2 dB(A) at 100 Hz and 250 Hz … 24 dB(A) at 3000 Hz" as Querleu's | QUE88 has no 100 Hz or 3000 Hz attenuation; it gives 26 at 2000 Hz, ≈ 30 dB for higher bands and cites Walker's 60 dB at 3000 Hz | **different**: two of HS94's five correction values are not QUE88's |
-| 27 line 532 (§5e) | "Human fetal auditory responsiveness begins about the 24th week" (Crade & Lovett, Birnholz, via GER00) beside one fetus at 19 wk | KH11 gives "about 29 weeks" with loud noise; QUE88 gives "28 weeks" consistent and "rare responses at 25 weeks"; HS94 19 wk | **sharpened**: the three labs use different stimuli and criteria; see `fet.hearing` above |
+- **Notes 27 §5e, 06, 54 (the 19–35 week series).** HS94 pdf p. 1–2 gives 50 fetuses per age at nine ages (19, 21 … 35 weeks), 450 in all: one fetus responded to a 0.5-kHz tone at 19 weeks; by 27 weeks 96 % responded to 0.25 and 0.5 kHz and none to 1.0 or 3.0 kHz; first responses to 1000 Hz at 29 and to 3000 Hz at 31 weeks; 100 % at 33 (1000 Hz) and 35 weeks (3000 Hz). The per-week counts of the figure are not in the text layer.
+- **Note 60, the 16-week figure.** HS94 begins at 19 weeks; it has no data below that. The single-fetus 19-week response is in its results and abstract.
+- **Note 27, HEP96 habituation.** HS94 reports one responding fetus at 19 weeks and a response that "increased with gestational age"; the per-week numbers at 21 and 23 weeks are not in the text. "Before about 22 weeks" is HEP96's wording, not HS94's.
+- **Notes 27, 32, attenuation values.** QUE88 pdf p. 7 (printed 197) gives its own 1981 measurement: "2 dB at 250 Hz, 14 dB at 500 Hz, 20 dB at 1000 Hz, 26 dB at 2000 Hz" (whole numbers).
+- **HS94's quoted Querleu values.** HS94 gives "2 dB(A) at 100 Hz and 250 Hz … 24 dB(A) at 3000 Hz" as Querleu's. QUE88 has no 100 Hz or 3000 Hz attenuation: it gives 26 dB at 2000 Hz and about 30 dB for higher bands, and cites Walker's 60 dB at 3000 Hz. Two of HS94's five values are not QUE88's.
+- **Note 27 §5e, onset of responsiveness.** Three labs, three onsets: "about 24 weeks" (Crade & Lovett, Birnholz, via GER00); KH11 "about 29 weeks" with loud noise; QUE88 "28 weeks" consistent and "rare responses at 25 weeks"; HS94 19 weeks. Stimuli and criteria differ; see `fet.hearing`.
 
 ### The "70–90 dB" and the womb's sound level
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 21 lines 633–634, 695, 767; 06 lines 39–40; 27 lines 568, 575, 1030–1031 | "the womb environment is noisy, ranging from 70–90 dB" (cited Querleu et al. 1988, via Parga); "the 70–90 dB figure is Querleu's" | **QUE88 contains no "70–90 dB".** Its own basal-noise measurement is **28 dB(A)** (1985, away from the placenta); the earlier 85–90 dB values (Walker 1971: average 85, peak 95; Bench 1968: 72 dB) are attributed to others and declared to lie "within 32 Hz" | **corrected**: the figure cannot be traced to QUE88 as written; the nearest numbers are Walker's, which QUE88 dismisses |
-| 21 lines 639–641; 27 line 1032 | "maternal voice … amplified … by approximately 5 dB, reaching 60–75 dB" (cited Richards 1992) | not in QUE88; QUE88: mother's voice **+24 dB above basal noise**, 52 dB(A) (direct speech) at about 60 dB(A) outside level, outside voices +8 to +12 dB | **different quantity** (gain vs height above the background): the two are not the same measurement and both stay |
-| 32 lines 442–444 | a web-search summary of QUE88 ("heartbeat-linked noise peaking at 95 dB 300 ms after the R wave; mother's voice emerging +24 dB") "could not be checked and is not used" | the +24 dB is QUE88's own (p. 9). The 95 dB / 300 ms peak is **Walker et al. 1971, cited** (p. 5), not Querleu's | **checked**: +24 dB confirmed; the 95 dB peak is Walker's and QUE88 treats it as a < 32 Hz artefact |
-| 32 lines 416, 425; 34 lines 173–176 | WOO92: mother's voice +25 dB, external +15; QUE88 not read | QUE88: +24 and +8–12 | **confirmed**: two labour measurements (Lille, Cape Town) agree on the mother's voice; the level for others differs by 3–7 dB |
-| 32 line 433 | abstract: "rarely by more than 30 decibels"; "Only 30 % of the phonetic information …" | confirmed (pdf p. 1); the 30 % is adult listeners' recognition of phonemes on recordings made inside (n = 6, 3,120 phonemes; p. 13) | **confirmed, sharpened**: not fetal perception; "rarely over 30 dB" mixes sheep and human data |
-| (27 §5g line 569) | "the human attenuation picture is still partly Querleu's" | yes; QUE88's own human numbers are those of 1981 (3 women, per WOO92) plus Versyp 1985 | **confirmed** |
-| 32 line 612 | DOI 10.1016/0028-2243(88)90030-5 | no DOI in the PDF text; header "EJO 00625" | **not checked here** (not contradicted) |
-| 32 lines 397–399, 21 line 44 ("every human level is from labour") | | QUE88 p. 5, 16: all human recordings after rupture of the membranes, near the head; its own caveat that this "could overestimate the importance of the background noise" | **confirmed, and stronger**: the authors say it |
+- **Notes 21, 06, 27, "the womb environment is noisy, ranging from 70–90 dB" (Querleu 1988, via Parga).** QUE88 contains no "70–90 dB". Its own basal-noise measurement is 28 dB(A) (1985, away from the placenta). The higher values (Walker 1971: average 85, peak 95; Bench 1968: 72 dB) are attributed to others and declared to lie "within 32 Hz". The nearest numbers to the 70–90 range are Walker's, which QUE88 dismisses.
+- **Notes 21, 27, "maternal voice amplified by about 5 dB, reaching 60–75 dB" (Richards 1992).** Not in QUE88. QUE88 gives the mother's voice at +24 dB above basal noise, 52 dB(A) (direct speech) at about 60 dB(A) outside level; outside voices +8 to +12 dB. Gain and height above background are different quantities; both stay.
+- **Note 32, the web-search summary of QUE88.** The +24 dB is QUE88's own (p. 9). The 95 dB / 300 ms peak after the R wave is Walker et al. 1971, cited (p. 5), not Querleu's; QUE88 treats it as a < 32 Hz artefact.
+- **Notes 32, 34, WOO92 (mother's voice +25 dB, external +15).** Two labour measurements (Lille, Cape Town) agree on the mother's voice; the level for other voices differs by 3–7 dB (QUE88 +8–12).
+- **Note 32, abstract: "rarely by more than 30 decibels"; "Only 30 % of the phonetic information …".** Confirmed at pdf p. 1. The 30 % is adult listeners' recognition of phonemes on recordings made inside (n = 6, 3,120 phonemes; p. 13). It is not fetal perception; "rarely over 30 dB" mixes sheep and human data.
+- **Note 27 §5g, "the human attenuation picture is still partly Querleu's".** QUE88's own human numbers are those of 1981 (3 women, per WOO92) plus Versyp 1985.
+- **Note 32, DOI 10.1016/0028-2243(88)90030-5.** The PDF text has no DOI; the header reads "EJO 00625".
+- **Notes 32, 21, "every human level is from labour".** QUE88 p. 5, 16: all human recordings were made after rupture of the membranes, near the head; the authors' own caveat is that this "could overestimate the importance of the background noise".
 
 ### Learning — the tune and the story
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 27 line 401 | "Neighbours" exp. 1: n "not given"; exposed newborns "became alert, stopped moving, heart rate fell" | n = 15 exposed and 15 control (Exp. 1a); 10 per group in 1b; 8 at 21 days. Heart rate 138.9 → 124.8, movements 5.2 → 2.9, state 3.7 → 2.9 | **confirmed, sharpened** |
-| 27 line 402; 34 line 169–170; 54 line 134 | exp. 2: "30 and 37 wk"; "unexposed: no response at either age → recognition begins between 30 and 37 weeks" | tested at **29–30** and **36–37** weeks; at 36–37, exposed (n = 10) vs control (n = 10); at 29–30 **exposed only (n = 10), no control**; the "between" is Hepper's inference; also a backwards-tune group (n = 10) at 36–37 | **corrected**: ages; no 29–30 control; what is shown is a difference between exposed and control at 36–37 and no change in the exposed at 29–30 |
-| 27 line 403; 34 line 216; 54 line 134 | "any recognition or memory is lost by 21 days" | 8 exposed infants, one test, no same-child comparison; "suggests" (pdf p. 8) | **confirmed, qualified** |
-| 27 line 1093; 54 line 134 ("n not given in HEP96") | primary (HEP91) not held | held; n above; Hepper 1988 *Lancet* still not held | **new** |
-| 06 line 32 | "the tune studies give no n" | now: 10 and 15 per group | **new** |
-| 27 line 405 | DS86 cited by HEP96 as "the fetus learns its mother's speech characteristics; the newborn prefers her voice" | DS86 tested a **recited story** in 16 newborns; effect independent of whose voice was on the tape (9 own mothers, 7 others); voice-specific cues "cannot be directly tested" | **different**: DS86 is about a passage, not the mother's voice; the voice preference belongs to DeCasper & Fifer 1980 (not held) |
-| 06 line 126 (HB-46 as cited: "Newborns prefer a familiar story (DeCasper et al. 1994)") | | the newborn story-preference study is DS86 (1986); the 1994 paper is the fetal heart-rate study, as KH11 describes it ("DeCasper, Lecanuet, Busnel, Granier-Deferre & Maugeais, 1994 … a tape-recorded familiar rhyme (read daily by the mother from 33 to 37 weeks)", pdf p. 1–2) | **corrected**: the citation in HB-46 mixes two papers |
-| 06 line 273 (Chamberlain: rhyme from week 33 to 37); 34 line 213 (GD11: "GA 35–38 wk (DeCasper 1994)") | | KH11 states 33 to 37 weeks; GD11's 35–38 is not matched; DeCasper 1994 itself not held | **sharpened**: two secondary sources disagree; KH11 sides with Chamberlain |
+- **Note 27, "Neighbours" experiment 1.** n = 15 exposed and 15 control (Exp. 1a); 10 per group in 1b; 8 at 21 days. Heart rate 138.9 → 124.8, movements 5.2 → 2.9, state 3.7 → 2.9.
+- **Notes 27, 34, 54, experiment 2.** Tested at 29–30 and 36–37 weeks (not 30 and 37). At 36–37: exposed (n = 10) vs control (n = 10). At 29–30: exposed only (n = 10), no control. A backwards-tune group (n = 10) was also tested at 36–37. "Recognition begins between 30 and 37 weeks" is Hepper's inference; what is shown is a difference between exposed and control at 36–37 and no change in the exposed at 29–30.
+- **Notes 27, 34, 54, "recognition or memory is lost by 21 days".** 8 exposed infants, one test, no same-child comparison; HEP91 says "suggests" (pdf p. 8).
+- **Notes 27, 54, 06, n of the tune studies.** HEP91 gives 10 and 15 per group. HEP91 is the primary for the tune; Hepper 1988 *Lancet* is not held.
+- **Note 27, DS86 as cited by HEP96 ("the fetus learns its mother's speech characteristics; the newborn prefers her voice").** DS86 tested a recited story in 16 newborns; the effect was independent of whose voice was on the tape (9 own mothers, 7 others); voice-specific cues "cannot be directly tested". It is about a passage, not the mother's voice; the voice preference belongs to DeCasper & Fifer 1980 (not held).
+- **Note 06, HB-46 "Newborns prefer a familiar story (DeCasper et al. 1994)".** The newborn story-preference study is DS86 (1986). The 1994 paper is the fetal heart-rate study, which KH11 describes as "DeCasper, Lecanuet, Busnel, Granier-Deferre & Maugeais, 1994 … a tape-recorded familiar rhyme (read daily by the mother from 33 to 37 weeks)" (pdf p. 1–2).
+- **Notes 06, 34, rhyme weeks.** KH11 states 33 to 37 weeks (as Chamberlain, note 06); GD11 states 35–38 (DeCasper 1994 cited), not matched by KH11. DeCasper 1994 itself is not held.
 
 ### The mother's voice in the fetus
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 34 line 206 (row 2.5, abstract only) | onset 32–34 wk; responders 46 % → 83 % | n = 12, 13, 82, 36; responders 4/12, 6/13, 57/82, 30/36. Only the 35–37 and term proportions are shown above chance; the 32–34 group is not | **confirmed, sharpened**: onset claim rests on the group time course of 13 fetuses |
-| 34 line 501 (qualify as "a heart-rate response to a recording of the mother's voice in about half of fetuses at 32–34 wk") | | "about half" = 6 of 13, not shown above chance | **confirmed**, add "13 fetuses" |
-| 06 line 126 (HB-46: "begins to respond to maternal speech … at 32 weeks (Kisilevsky and Hains 2011)") | | the response is to a **recording** of her reading *Bambi*, at 95 dB(A), 10 cm above the belly; no other voice; "onset … 32–34 weeks" | **sharpened**: "responds to maternal speech" should read "to a recording of her voice" |
-| 34 line 181–182; 34 lines 207–208 | Kisilevsky 2003 (mother vs stranger), Hepper 1993 (live vs recorded) as cited | KH11 pdf p. 2: "they found no differences in body movements to the mother’s vs. a stranger’s voice" for the 2003 study (movement, not heart rate); KH11 reports a heart-rate increase replicates in a Mandarin sample vs this one (latency 10 s vs 26 s; both sustained for 2 min) | **confirmed** for the 2003 design; **sharpened**: the 2003/2011 agreement is on the term increase |
-| 27 line 405; 34 lines 181–182 | KH11 "publicly criticised" (DeCasper, Granier-Deferre, Fifer & Moon 2011) | KH11's own text does not mention the critique | **unchanged**; the critique remains unread |
+- **Note 34, row 2.5 (KH11, onset 32–34 weeks; responders 46 % → 83 %).** n = 12, 13, 82, 36; responders 4/12, 6/13, 57/82, 30/36. Only the 35–37 week and term proportions are shown above chance; the 32–34 week group is not. The onset claim rests on the group time course of 13 fetuses. "About half" at 32–34 weeks = 6 of 13.
+- **Note 06, HB-46 "begins to respond to maternal speech … at 32 weeks (Kisilevsky and Hains 2011)".** The response is to a recording of her reading *Bambi*, at 95 dB(A), 10 cm above the belly; no other voice; "onset … 32–34 weeks".
+- **Note 34, Kisilevsky 2003 and Hepper 1993 as cited.** KH11 pdf p. 2: "they found no differences in body movements to the mother's vs. a stranger's voice" for the 2003 study (movement, not heart rate). KH11 reports a heart-rate increase replicating in a Mandarin sample (latency 10 s vs 26 s here; both sustained for 2 min); the 2003/2011 agreement is on the term increase.
+- **Notes 27, 34, the published criticism of KH11 (DeCasper, Granier-Deferre, Fifer & Moon 2011).** KH11's own text does not mention it; the critique itself is unread.
 
 ### Crown–rump length and dating
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 07 lines 46–48 | "Sadler remains the only source for crown–rump length" | PAP14b gives a measured CRL standard for 9+0–13+6 weeks (means by completed week, equations) | **new**: second source |
-| 07 line 479 (open item 13: "week-by-week fetal size 9–38 — only Sadler's 4-week bins") | | PAP14b fills weeks 9–13 for length (Table 2); 14–38 still open | **partly closed** |
-| 27 line 1081 (§12) | "IG CRL standard (Papageorghiou 2014 *UOG*, IG ref. 49) not held" | held (PAP14b) | **closed** |
-| 27 §7 (IG14, Lancet 2014) | IG14's dates: "LMP certain … discrepancy ≤ 7 days" | PAP14b uses the same dating rule and the same population; the CRL measurement is the selection test | **confirmed** |
-| 23 line 943 | "CRL and crown–heel length by week in a modern standard" wanted | CRL to 13+6 weeks now; crown–heel not in IG | **partly closed** |
-| 30 lines 192, 194 (ISUOG "within 5 days either way in 95 %"; ACOG ±5–7 days) | secondary | PAP14b's SD of GA at a given CRL: 2.68 days at 15 mm, 3.36 at 50, 4.02 at 84, 4.23 at 95; ±1.88 SD = ±5.0, ±6.3, ±7.6, ±8.0 days (my arithmetic, `inferred`) | **sharpened**: ±5 days is the small-CRL end; at 84 mm (ISUOG's switch to head circumference) it is about ±8 |
-| 07 line 46 (dating "by last period confirmed by CRL, not 'by ultrasound'") | | PAP14b: LMP and CRL must agree within 7 days; the standard is built on pregnancies that did | **confirmed** |
-| site card (c11-cards line 176) "At 10 weeks the middle value was 34.5 mm (30,416 pregnancies dated by IVF)" | Ouyang 2020 | PAP14b: mean 32.6 mm at exactly 10+0 (equation), 36.2 ± 6.1 mm over 10+0–10+6; naturally conceived, LMP-dated | **cross-check**, within about 0.4 SD (`inferred`) |
+- **Note 07, CRL source.** PAP14b is a second source beside Sadler: a measured CRL standard for 9+0–13+6 weeks (means by completed week, equations; Table 2). Weeks 14–38 stay open in note 07's item on week-by-week fetal size; crown–heel length is not in IG (note 23).
+- **Note 27 §12, IG CRL standard.** PAP14b is that standard (Papageorghiou 2014 *UOG*).
+- **Note 27 §7, IG14 dating.** PAP14b uses the same dating rule and population: LMP certain, discrepancy ≤ 7 days with CRL; the CRL measurement is the selection test. Note 07's "dating by last period confirmed by CRL, not 'by ultrasound'" is the same rule.
+- **Note 30, ISUOG "within 5 days either way in 95 %"; ACOG ±5–7 days.** PAP14b's SD of gestational age at a given CRL is 2.68 days at 15 mm, 3.36 at 50, 4.02 at 84, 4.23 at 95; ±1.88 SD = ±5.0, ±6.3, ±7.6, ±8.0 days (my arithmetic, `inferred`). ±5 days is the small-CRL end; at 84 mm (ISUOG's switch to head circumference) it is about ±8.
+- **Site card c11-cards line 176, "At 10 weeks the middle value was 34.5 mm (30,416 pregnancies dated by IVF)" (Ouyang 2020).** PAP14b: mean 32.6 mm at exactly 10+0 (equation), 36.2 ± 6.1 mm over 10+0–10+6; naturally conceived, LMP-dated. The two agree within about 0.4 SD (`inferred`).
 
 ### Sperm transport
 
-| note, line | earlier statement | primary | verdict |
-| --- | --- | --- | --- |
-| 25 lines 542, 791 (SP06 as cited) | "sperm in the **fimbrial ampulla** of 2 women whose tubes were removed 5 min after insemination into the **cranial vagina**; all along the tubes in 2 more at 10 min" | SET73: insemination with a syringe at the **external cervical os**, the pool "remained in the proximal vagina"; 5-min tubes held **4 and 4** sperm, which by my row sums lie in the **fimbrial** segment (one with 1 in the isthmus), not the ampulla (`inferred`; Table 3 garbled); 10-min tubes held 26 and 15 sperm | **corrected** on site of insemination and on segment; **confirmed** on 2 women at 5 min |
-| 25 line 748 (SP06: "abstinent ≥ 16 days") | | SET73: restricted 11–14 days; Table 1 last coitus 11 to 22 days (and one entry read 90) | **corrected**: minimum 11 days |
-| 25 line 748, 811 | "Settlage 1973 (minutes-scale sperm arrival) not held" | held | **closed** |
-| 12 line 196 (row 12: MOO "bereits fünf Minuten … in der Ampulle"; Settlage likely basis) | | "oviducts"; two women; 4 sperm each, from up to 750 million placed; not coitus | **confirmed as the likely basis**, with the qualifiers on the left |
-| 07 line 256 (TRE/Settlage: "sperm in oviducts maximal 10–45 min after insemination") | | the ratio of tubal to inseminated sperm rises from 5 to 10 to 15 min (p < .05; p < .01), then is constant to 45 min | **sharpened**: plateau from 15 min, not from 10 |
-| 07 line 162 (TRE, Settlage 1973 "doi:10.1016/s0015-0282(16)39908-3") | | no DOI in the PDF text; volume, issue and pages are as given (24(9), 655–661) | **volume/pages confirmed**; DOI unchecked |
-| 07 line 257 (WIL93: median 251 sperm at ~18 h) | | SET73: 4–53 per tube at 5–45 min; both measure insemination at the cervix, not coitus; doses differ (SET73 50–750 million total, WIL93 6.1 million motile) | **consistent in order of magnitude** (tens by 15–45 min, hundreds by 18 h); not the same dose |
+- **Note 25, SP06 as cited ("sperm in the fimbrial ampulla of 2 women whose tubes were removed 5 min after insemination into the cranial vagina; all along the tubes in 2 more at 10 min").** SET73: insemination with a syringe at the external cervical os; the pool "remained in the proximal vagina". The 5-min tubes held 4 and 4 sperm, which by my row sums lie in the fimbrial segment (one with 1 in the isthmus), not the ampulla (`inferred`; Table 3 garbled). The 10-min tubes held 26 and 15 sperm.
+- **Note 25, SP06 "abstinent ≥ 16 days".** SET73: restricted from coitus 11–14 days; Table 1 last coitus 11 to 22 days (one entry reads 90). Minimum 11 days.
+- **Note 12, row 12 (MOO "bereits fünf Minuten … in der Ampulle").** SET73 is the likely basis, with these qualifiers: "oviducts"; two women; 4 sperm each, from up to 750 million placed; not coitus.
+- **Note 07, TRE/Settlage ("sperm in oviducts maximal 10–45 min after insemination").** The ratio of tubal to inseminated sperm rises from 5 to 10 to 15 min (p < .05; p < .01), then is constant to 45 min: plateau from 15 min.
+- **Note 07, TRE doi:10.1016/s0015-0282(16)39908-3.** No DOI in the PDF text; volume, issue and pages (24(9), 655–661) are as given.
+- **Note 07, WIL93 (median 251 sperm at ~18 h).** SET73 has 4–53 per tube at 5–45 min. Both measure insemination at the cervix, not coitus; doses differ (SET73 50–750 million total, WIL93 6.1 million motile). Order of magnitude consistent: tens by 15–45 min, hundreds by 18 h.
 
 ## Design implications for the atlas
 
@@ -620,9 +599,9 @@ interpretation of the decrease as "attention" (speculative, by the authors' own 
 | 3 | DeCasper AJ, Fifer WP, "Of human bonding: newborns prefer their mothers' voices", *Science* 208 (1980) 1174–1176; Fifer 1980 thesis | the maternal-voice preference DS86 builds on |
 | 3 | Spence MJ, DeCasper AJ, 1982 conference (five weeks, cited by QUE88) | explains the "five vs six weeks" difference |
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that goes onto the site from this note is checked against the paper itself. The wording above matches the paper; this list records where a looser reading is ruled out:
 
 - KH11: at 32–34 weeks the 6 of 13 (46 %) was not shown to be above chance; only 35–37 weeks and term were (pdf p. 6).
 - SET73: sperm were found in every woman whose tubes were removed later than 2 minutes; two of the eight had tubes taken only at 0–2 minutes (Table 3).

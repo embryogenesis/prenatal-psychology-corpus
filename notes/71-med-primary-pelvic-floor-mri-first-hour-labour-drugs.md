@@ -7,11 +7,10 @@ Registers: `morphological` (Maran: MRI of the mother's pelvic floor),
 hospital records). Warrants per datum: `measured` (in the paper named),
 `inferred` (my reading or arithmetic, or the authors' interpretation beyond
 their data), `reported` (the paper repeats a number from another study;
-written "cited" in prose). Written 2026-12-21.
+written "cited" in prose).
 
 Sections: 1 sources · 2 not read · 3 summary · 4 Maran 2018 (MAR18) · 5
-Brimdyr 2015 (BRI15) · 6 Cadwell 2018 (CAD18) · 7 corrections and
-confirmations against earlier notes · 8 what the piece can use · 9 design
+Brimdyr 2015 (BRI15) · 6 Cadwell 2018 (CAD18) · 7 bearing on other notes · 8 what the piece can use · 9 design
 implications · 10 cautions · 11 still open / wanted.
 
 Locators: "pdf p." = 1 + form feeds before the passage in the extracted
@@ -28,7 +27,7 @@ DOI only; no printed folios in the file.
 | BRI15 | K. Brimdyr, K. Cadwell, A.-M. Widström, K. Svensson, M. Neumann, E. A. Hart, S. Harrington, R. Phillips, "The association between common labor drugs and suckling when skin-to-skin during the first hour after birth", *Birth* 42(4) (2015) 319–328 | `library/extracted/fetal/brimdyr-2015-labour-drugs-suckling.txt` | 41,270 B, 10 pdf pp. | **full**: text, Fig. 1 (stage list), Fig. 2 (flow chart), Tables 1–2 from the text layer; Figs. 3–6 (curves) not read for values; references |
 | CAD18 | K. Cadwell, K. Brimdyr, R. Phillips, "Mapping, measuring, and analyzing the process of skin-to-skin contact and early breastfeeding in the first hour after birth", *Breastfeeding Medicine* (2018), DOI 10.1089/bfm.2018.0048 | `library/extracted/fetal/cadwell-2018-skin-to-skin-first-hour.txt` | 37,472 B, 8 pdf pp. | **full**: text, Table 1 (stages), Table 2 (Robson groups), Fig. 1 (algorithm counts, text layer); Table 3 is scrambled in the text layer and was read only where its totals match the text |
 
-All three are listed in `catalog/WANTED.md` (lines 85 and 100). Quotations
+Quotations
 checked against `library/flat/` with `atlas/tools/library/flatgrep.py`.
 
 ## 2. Not read / failed
@@ -368,94 +367,73 @@ checks on the chest, reducing delays and interruptions (pdf p. 7,
 no maternal failing. **Visual cues**: none beyond the stage list (CAD18
 Table 1 = BRI15 Fig. 1, adapted from Widström 2011; near-identical wording).
 
-## 7. Corrections and confirmations against earlier notes
+## 7. Bearing on other notes
 
-1. **Note 21 line 72** (Ami 2019: pre-labour MRI "between 36 and 39 weeks
-   of gestation") and **note 24 lines 599–601** ("Three versions"):
-   MAR18 gives a **fourth**: "during the final 4 days of their pregnancy"
-   (pdf p. 2). Four papers on the same seven women give four timings for
-   the pre-labour scan. None is confirmed; treat pre-labour timing as
-   unsettled. **Says something else.**
-2. **Note 24 lines 462–464 and 604** (tertipara: patient 4 in Ami 2019,
-   patient 6 in MAR26): MAR18 Table 1 prints parity 1, 2, 1, 2, 2, 3, 1
-   for patients 1–7 — **patient 6 is the tertipara**, with MAR26 against
-   Ami 2019. Two of three now agree. **Confirms MAR26; corrects Ami 2019
-   and note 21 §2.**
-3. **Note 21 line 75** ("details 'described' in Maran et al. 2018 (ref. 6,
-   not held)"): now held. Per-case age, parity, weeks, Magnin, weight,
-   length, perineum, delivery and Dietz values in MAR18 Table 1 are
-   identical to MAR26 Table 2 as transcribed in note 24 §5b (lines
-   451–457). **Confirms.**
-4. **Note 24 line 251** (AMI22 "median ... 26 (IQR 25.1-27.5)" is a
-   range): MAR18 prints "26 (25.1–27.5)" without calling it IQR, and
-   Table 1 shows 25.1 and 27.5 as minimum and maximum. **Confirms note
-   24.**
-5. **Note 24 lines 520, 535 and 1025–1027** (no levator-hiatus dimensions
-   or perineal thickness in MAR26; hoped for in MAR18): MAR18 says 2-D
-   hiatal dimensions "were assessed" (Methods) but reports **no value**,
+1. **Note 21, Ami 2019 (pre-labour MRI timing); note 24 ("Three versions").**
+   MAR18 gives a fourth timing for the pre-labour scan: "during the final 4
+   days of their pregnancy" (pdf p. 2). Four papers on the same seven women
+   give four timings; pre-labour timing is unsettled.
+2. **Note 24, tertipara (patient 4 in Ami 2019, patient 6 in MAR26); note 21
+   §2.** MAR18 Table 1 prints parity 1, 2, 1, 2, 2, 3, 1 for patients 1–7:
+   patient 6 is the tertipara, as in MAR26.
+3. **Note 21, Maran et al. 2018 (ref. 6); note 24 §5b.** Per-case age,
+   parity, weeks, Magnin, weight, length, perineum, delivery and Dietz values
+   in MAR18 Table 1 are identical to MAR26 Table 2.
+4. **Note 24, AMI22 "median ... 26 (IQR 25.1-27.5)".** MAR18 prints "26
+   (25.1–27.5)" without calling it IQR, and Table 1 shows 25.1 and 27.5 as
+   minimum and maximum: a range.
+5. **Note 24, levator-hiatus dimensions and perineal thickness.** MAR18 says
+   2-D hiatal dimensions "were assessed" (Methods) but reports no value,
    drops transverse diameters, and says 2-D distances "were not measured"
-   (Results). The lead closes **negative**. Perineal thickness also absent.
-6. **Note 24 line 588 and lines 527–530** (MAR26: TALA moves 4–16 mm
-   caudally, inter-TALA distance 0.5 mm, deformation "predominantly in the
-   sagittal plane"): MAR18 says the TALA keeps its length and is "pushed
-   downward and sideways" (pdf p. 4). Down: **confirms**. Sideways: in
-   tension with MAR26's near-zero change in inter-TALA distance — MAR18
-   reports no lateral measurement, so its "sideways" is qualitative.
-   **Says something slightly else.**
-7. **Note 24 line 519 and site `fact.12.rigid-pelvis`** (levator "convex
-   hammock" inverted to concave): MAR18 "inversion of the levator ani
-   muscle's curvature ... in all cases". **Confirms**, but from the same
-   seven women and the same group: not independent.
-8. **Note 24 lines 532 and 589** (bladder above the pubis 6/7;
-   empty one pulled down 1/7): MAR18 the same, plus the urethra pressed
-   against the symphysis. **Confirms** (same women).
-9. **Note 24 lines 687–691 and 1019–1020** (per-stage onsets, durations,
-   spreads and n "must come from Widström 2011 ... and Cadwell, Brimdyr &
-   Phillips 2018"): **CAD18 gives no stage timings at all** — only
-   whether Stage 8 was reached within the hour. BRI15 likewise. **Corrects
-   the expectation.** Note 24 also gives CAD18 as "*Breastfeed Med*
-   13:485": the held file is the advance version without volume or pages;
-   not confirmable here.
-10. **Note 24 line 1021–1022 and note 28 lines 971–972** ("Stage timings
-    after caesarean and after labour medication (Brimdyr 2015)"; "First-hour
-    stage timings after caesarean, instrumental birth and epidural ...
-    Brimdyr 2015, Cadwell 2018 remain candidates"): BRI15 excludes
-    caesareans and times no stage; CAD18 times none. **Neither fills the
-    gap.** The gap remains open.
-11. **Note 24 line 706** (WID 2019 citing BRI15: epidural fentanyl
-    depresses suckling "in a dose-dependent manner"): BRI15 shows a
-    dose-related decline, starting at about 150 µg (pdf p. 5). **Confirms
-    the direction**, with qualifications WID does not carry: self-selected,
-    not randomised, R² = 0.264, fentanyl confounded with synOT (r = 0.402)
-    and with epidural duration (r = 0.936), caesareans and the 25 women who
-    became high-risk excluded. WID's "A placental transfer of 90%" matches
-    BRI15's cited ratio 0.892 (Moisés 2005). **Confirms.**
-12. **Note 24 line 707** (WID: synthetic oxytocin and breastfeeding, citing
-    ref. 29 = BRI15): BRI15 multiple regression synOT p = 0.026. **Confirms**,
-    same caveats.
-13. **Note 24 line 708** (WID: "Medicated babies can successfully go through
-    the nine stages and self-attach", no reference): BRI15 does not report
-    how many medicated babies suckled; its curves imply some did. Neither
-    supports nor refutes on printed numbers. **Open.**
-14. **Note 24 line 699** (WID: "Separation causes a critical break of the
-    stages", citing Brimdyr 2018 algorithm): CAD18 measures separation as
-    a process step, and only 4 of 12 babies delayed < 5 min and 3 of 10
-    delayed 5–10 min suckled in the hour (pdf p. 5), against 23 of 48 with
-    uninterrupted contact. Association, small n, confounded with the
-    reasons for separation. **Consistent; does not show the break
-    mechanism.**
-15. **Note 35 line 222** (row 2.10, BRI19, "63", "low-income convenience
-    sample"): BRI15's analysed n is also 63, same authors, same hospital.
-    BRI19 is probably a reanalysis of the same 2013 cohort (`inferred`;
-    BRI19 read from its abstract only). BRI15 does not describe the women as
-    low-income. If BRI19 and BRI15 are one cohort, they are not two
-    confirmations.
-16. **Note 02 line 18 and site `fact.13.golden-hour`** (Widström 2011:
-    suckling median 62 min, 15 of 28): BRI15 cites the usual range as
-    "60–90 minutes" (`reported`); CAD18 measures 23 of 48 (47.9 %) with
-    uninterrupted contact suckling within 60 min. Different measure
-    (proportion within an hour, not median onset), compatible with about
-    half reaching suckling by one hour. **Confirms, as a second dataset.**
+   (Results). Perineal thickness is also absent.
+6. **Note 24, TALA (MAR26: 4–16 mm caudally, inter-TALA distance 0.5 mm,
+   deformation "predominantly in the sagittal plane").** MAR18 says the TALA
+   keeps its length and is "pushed downward and sideways" (pdf p. 4). MAR18
+   reports no lateral measurement, so its "sideways" is qualitative and sits
+   in tension with MAR26's near-zero change in inter-TALA distance.
+7. **Note 24 and site `fact.12.rigid-pelvis`, levator "convex hammock"
+   inverted to concave.** MAR18: "inversion of the levator ani muscle's
+   curvature ... in all cases". Same seven women, same group: not
+   independent.
+8. **Note 24, bladder above the pubis 6/7, empty one pulled down 1/7.** MAR18
+   gives the same, plus the urethra pressed against the symphysis (same
+   women).
+9. **Note 24, per-stage onsets, durations, spreads and n.** CAD18 gives no
+   stage timings, only whether Stage 8 was reached within the hour. BRI15
+   likewise. The held CAD18 file is the advance version without volume or
+   pages, so note 24's "*Breastfeed Med* 13:485" cannot be checked in it.
+10. **Note 24 and note 28, stage timings after caesarean, instrumental birth,
+    epidural.** BRI15 excludes caesareans and times no stage; CAD18 times
+    none. The gap stays open.
+11. **Note 24, WID 2019 citing BRI15 (epidural fentanyl depresses suckling
+    "in a dose-dependent manner").** BRI15 shows a dose-related decline
+    starting at about 150 µg (pdf p. 5). Qualifications WID does not carry:
+    self-selected, not randomised, R² = 0.264, fentanyl confounded with synOT
+    (r = 0.402) and with epidural duration (r = 0.936), caesareans and the 25
+    women who became high-risk excluded. WID's "placental transfer of 90%"
+    matches BRI15's cited ratio 0.892 (Moisés 2005).
+12. **Note 24, WID: synthetic oxytocin and breastfeeding (ref. 29 = BRI15).**
+    BRI15 multiple regression: synOT p = 0.026, same caveats.
+13. **Note 24, WID: "Medicated babies can successfully go through the nine
+    stages and self-attach".** BRI15 does not report how many medicated
+    babies suckled; its curves imply some did. The printed numbers neither
+    support nor refute the sentence.
+14. **Note 24, WID: "Separation causes a critical break of the stages".**
+    CAD18 measures separation as a process step: 4 of 12 babies delayed < 5
+    min and 3 of 10 delayed 5–10 min suckled in the hour (pdf p. 5), against
+    23 of 48 with uninterrupted contact. Association, small n, confounded
+    with the reasons for separation; no break mechanism is shown.
+15. **Note 35, row 2.10 (BRI19, "63", "low-income convenience sample").**
+    BRI15's analysed n is also 63, same authors, same hospital. BRI19 is
+    probably a reanalysis of the same 2013 cohort (`inferred`; BRI19 read
+    from its abstract only). BRI15 does not describe the women as low-income.
+    If BRI19 and BRI15 are one cohort, they are not two confirmations.
+16. **Note 02 and site `fact.13.golden-hour` (Widström 2011: suckling median
+    62 min, 15 of 28).** BRI15 cites the usual range as "60–90 minutes"
+    (`reported`); CAD18 measures 23 of 48 (47.9 %) with uninterrupted contact
+    suckling within 60 min. A different measure (proportion within an hour,
+    not median onset), compatible with about half reaching suckling by one
+    hour.
 
 ## 8. What the piece can use
 
@@ -529,7 +507,7 @@ labour. Name that.
 
 - **Stage timings after medicated labour, instrumental birth and
   caesarean**: not in BRI15 or CAD18 (§7 item 10). Candidates: Brimdyr et
-  al. 2019 *Early Hum Dev* (note 35 BRI19, held as abstract only) — time in
+  al. 2019 *Early Hum Dev* (note 35 BRI19, abstract only) — time in
   each of the nine stages by drug exposure, probably the same cohort;
   Ransjö-Arvidson et al. 2001 *Birth* 28:5 (BRI15 ref. 8; note 35 row 2.9,
   abstract only).
@@ -551,14 +529,15 @@ labour. Name that.
 - **Implementation algorithm**: Brimdyr et al. 2017 *Matern Child Nutr*
   e12571 (CAD18 ref. 26; WID ref. 31, the separation claim). Not held.
 - **Pelvic floor in labour**: Güttler et al. 2012 *Eur Radiol* 22:2020
-  (MAR18 ref. 12); Bamberg et al. 2016 *J Perinat Med* (ref. 4, head
-  dimensions in open MRI); Lien et al. 2005 *Am J Obstet Gynecol* 192:1669
-  (ref. 23, pudendal nerve stretch model). Levator hiatus dimensions in
-  labour remain unmeasured in anything held.
+  (MAR18 ref. 12); Lien et al. 2005 *Am J Obstet Gynecol* 192:1669 (ref. 23,
+  pudendal nerve stretch model). Bamberg et al. 2017 (MAR18 ref. 4, head
+  dimensions in open MRI) is held (note 78): the same single birth as
+  Bamberg 2012, three head diameters, no time axis. Levator hiatus dimensions
+  in labour are unmeasured in anything held.
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above matches the paper; this list records the points where a figure or reading is easy to get wrong:
 
 - MAR18 p. 4: the iliococcygeus and pubococcygeus lengthened; the puborectalis did not; the right–left difference is measured for the iliococcygeus only. The bladder moving above the pubis is not described as clearing the way: the urethra was pressed against the pubis. That these are the women of Ami 2019 is not stated in MAR18.
 - BRI15 p. 4: the authors analysed fentanyl and oxytocin separately and together; the women chose whether to have an epidural, not the oxytocin.

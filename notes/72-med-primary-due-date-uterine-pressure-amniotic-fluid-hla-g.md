@@ -9,13 +9,12 @@ datum: `measured` (in the paper named, from its own data), `reported` (the
 paper repeats another study's number or a historical text; written "cited" in
 prose), `claimed` (a committee's position or an author's proposal),
 `contested` (sources disagree), `inferred` (my reading or arithmetic, or the
-authors' interpretation beyond their data). Written 2026-12-21.
+authors' interpretation beyond their data).
 
 Sections: 1 sources · 2 not read / failed · 3 summary · 4 the rule and its
 history (BAS, LOY) · 5 the committee texts (ACO579, ACO700) · 6 how often the
 day comes true (KHA, MON) · 7 Braaksma 1970 (BRA70) · 8 Magann 2001 (MAG01) ·
-9 Poehlmann 2006 (POE06) · 10 moments · 11 corrections and confirmations
-against earlier notes · 12 what the piece can use · 13 design implications ·
+9 Poehlmann 2006 (POE06) · 10 moments · 11 bearing on other notes · 12 what the piece can use · 13 design implications ·
 14 cautions · 15 still open / wanted.
 
 Locators: "pdf p." = 1 + form feeds before the passage in the extracted
@@ -65,8 +64,7 @@ June 2006; *AJRI* 56:275–285).
 
 ## 3. Summary of the lineage (≤ 400 words)
 
-Four separate threads, all brought in to check figures earlier notes had
-only second-hand.
+Four separate threads, all brought in to check figures known only second-hand.
 
 **The due date.** BAS (2000) traces the rule back past Naegele: Boerhaave's
 lectures (ed. Haller 1744) counted nine months from "one week after the last
@@ -96,7 +94,7 @@ true pressure, balloons do not. `morphological`, `measured`.
 can tell low, normal and high fluid at 15–23 weeks (it can tell normal, not
 the extremes). POE06 is the Jena laboratory's (Markert's) in-vitro study:
 soluble HLA-G1 damps the IL-2-driven killing of NK cells taken from the
-decidua of **term** placentas. Neither is the paper earlier notes hoped for.
+decidua of **term** placentas. Neither is the paper that was hoped for.
 
 ## 4. The rule and its history (BAS, LOY)
 
@@ -104,7 +102,7 @@ decidua of **term** placentas. Neither is the paper earlier notes hoped for.
 last period. What the sources argue about: who set the rule down, and from
 which day of the period it counts.
 
-### 4a. The rule as now taught, and where it came from
+### 4a. The rule as taught, and where it came from
 
 > Naegele’s rule assumes a 28-day-cycle with ovulation on day fourteen. By adding seven to the first day of the last menstrual period and counting back three months the expected date of confinement is reached.
 
@@ -209,7 +207,7 @@ LMP: 280; `measured`).
 — ACO579, pdf p. 1 (printed 1139), citing Tita 2009 and Reddy 2011; `morphological`, `reported`
 
 Box 1 (render of pdf p. 2): early term 37 0/7–38 6/7; full term 39 0/7–40
-6/7; late term 41 0/7–41 6/7; postterm 42 0/7 and beyond. The work group
+6/7; late term 41 0/7–41 6/7; postterm 42 0/7 and beyond (the postterm interval is ACO579's; Spong 2013 prints only the classical "after 42 weeks", note 78). The work group
 discouraged "term" for "all deliveries between 37 0/7 weeks of gestation and
 41 6/7 weeks of gestation" (pdf p. 1).
 
@@ -491,24 +489,59 @@ measured in a dish, at term.
   post-term (11.5 % by LMP, 3.5 % by scan, past 294 days). BAS: induction
   for "post dates" as the practical stake of the history.
 
-## 11. Corrections and confirmations against earlier notes
+## 11. Bearing on other notes
 
-| earlier note, line | what it says | what the primary says | verdict |
-| --- | --- | --- | --- |
-| 30, l. 38 (BAS "abstract only") and l. 89 (row 1.2) | Boerhaave "first set down" the calculation; Haller's edition "Göttingen 1744"; Naegele 1812 p. 281 quoted it | BAS pdf p. 1: confirmed; BAS cites the Amsterdam (Wetstein) printing, LOY the Göttingen (Vandenhoeck) one — two 1744 printings; Naegele 1812 pp. 280–281 | **confirmed**; add the second printing |
-| 30, l. 91 (row 1.4) and l. 428 | BAS vs LOY `contested`, neither read in full; "forward by five days" | LOY quotes Naegele 1847 ("sich eingestellt hat" = began); BAS used only the 1812 book. The "five days" is LOY's figure, not BAS's (BAS: 3 days early; proposes +10 instead of +7) | **resolved for Naegele's own teaching** (first day); Boerhaave's meaning still open; "five days" to be attributed to LOY |
-| 30, ll. 98–103 and l. 428 | "Not established … that Naegele (or Boerhaave) assumed a 28-day cycle with ovulation on day 14"; do not attribute 28/14 to Naegele | BAS asserts the 28/14 premise for the rule (pdf p. 1) but its own translations show Naegele placed conception "immediately after menstruation" and called the second half of the cycle "unusual"; ACO700 attributes the 28/14 premise to "this practice" (the convention), not to Naegele | **confirmed and sharpened**: Naegele did *not* assume mid-cycle ovulation; the 28/14 premise is a later reading |
-| 30, l. 152 (row 2.20, BER abstract only) | Sweden: mean 281, median 282, mode 283 days | BAS pdf p. 2 relays the same three values (427,582 singletons) | **confirmed** (second-hand again, consistent) |
-| 30, l. 169 (row 3.1) and l. 198 (4.7) | KHA 5 % on the day, ≈ 66 % within 7 days, abstract only | full text: 4.9–5.5 % by method, LMP 5.2 %; within ±7 d 60.8–67.9 %; spontaneous labour only; LMP date cycle-adjusted; ±3 d about a third | **confirmed**, now `measured` from Table 2; add the cycle adjustment |
-| 30, l. 170 (row 3.2) | MON population "not stated in abstract (all births?)" | accuracy computed for 31,968 births beyond 37 weeks; 2,281 preterm set aside; inductions not stated | **filled**: term births only |
-| 30, l. 171 (row 3.3) and l. 430 | JUK: "Only 4% … at 280 days and only 70% within 10 days … even when … ultrasound", citing MON; "the 4 % is not in MON's abstract" | MON pdf p. 2: 3.6 % (LMP), 4.3 % (scan) on the day; 70.3 % within ±10 d by scan | **confirmed**: JUK's 4 % is MON's 4.3 % (scan) rounded; the 70 % is MON's scan figure |
-| 30, l. 194 (row 4.3) and l. 479; 67, l. 531 | ACOG "±5–7 days" CRL accuracy known only from a search excerpt | ACO700 pdf p. 2 (printed e151): sentence verbatim, citing refs 11–14 | **confirmed at source** |
-| 30, l. 195 (row 4.4) | ACOG position from the abstract | body adds Table 1 thresholds (> 5 d before 9 wk; > 7, > 7, > 10, > 14, > 21 d by band), ±7–10 / ±10–14 / ±21–30 d accuracy, IVF 261/263 days, "one half of women accurately recall their LMP" | **confirmed, extended** |
-| 30, l. 224 (row 5.1) | "i.e. 37+0 to 41+6 … `inferred` from 280 d ± 21/14 d" | ACO579 pdf p. 1 names the span: "all deliveries between 37 0/7 weeks of gestation and 41 6/7 weeks of gestation" | **confirmed**: now stated, not inferred |
-| 30, l. 226 (row 5.3) | the four labels, from the abstract | Box 1 (render): identical | **confirmed** |
-| 25, l. 292 and l. 298; l. 790; l. 801 | "Braaksma 1970 (thesis)": menses amplitude 13.6, mid/late follicular 5.2/2.9 mmHg, basal 4.9 / 22.9 / 15.8 | the held BRA70 is the *Gynec Invest* methods paper, not the thesis; it gives **no** amplitude table. It confirms the method (open/sponge tips accurate; the thesis is its ref. 3). Its two sponge-tip tracings (one woman each, days 1 and 11) show the same pattern — low resting level and tall slow waves at menses, higher resting level and small fast waves at day 11; single peaks reach higher than the thesis means (`inferred`) | **method confirmed; the numbers remain second-hand** (via VGE); the thesis stays wanted |
-| 23, l. 938; 27, l. 1097; WANTED l. 82 | Magann 2001 wanted for amniotic fluid volume (stand-in: Magann 2021) | MAG01 reports **no volume values** — only whether ultrasound classifies the volume correctly at 15–23 weeks (42 terminations for anomaly). It classes against Brace & Wolf 1989 (its ref. 15, misprinted "Wolfe") | **corrects the expectation**: MAG01 cannot supply a volume by week; Brace & Wolf (note 27 §8) stays the curve |
-| 62, ll. 276–279; l. 793 | Blazy 2008 relays press reports: Markert (Jena) says HLA-G changes the mother's NK cells "in a way that they become protectors"; "accepted direction: the uterine NK cells support placentation" | POE06 (Markert senior author): soluble HLA-G1 **reduces** the IL-2-driven killing, perforin, STAT3 and proliferation of NK cells from **term** decidua, **in vitro**; the authors themselves say relevance to earlier pregnancy is "difficult to estimate". Nothing on "protectors", nothing on the embryo, nothing on placentation. Whether this is the work the press report meant cannot be established | **partly confirmed** (HLA-G does change decidual NK behaviour), **the "protectors" wording is not supported by this paper**; the support-of-placentation sentence in note 62 rests on other literature and stays `reported` |
+- **Note 30, rows 1.2 and 1.4, Boerhaave/Haller/Naegele.** BAS pdf p. 1 cites
+  the Amsterdam (Wetstein) 1744 printing, LOY the Göttingen (Vandenhoeck) one;
+  Naegele 1812 pp. 280–281. LOY quotes Naegele 1847 ("sich eingestellt hat" =
+  began), so Naegele's own teaching counts from the first day; BAS used only
+  the 1812 book. The "five days" is LOY's figure; BAS says 3 days early and
+  proposes +10 instead of +7. What Boerhaave meant stays open.
+- **Note 30, rows 1.4 and 2.x, 28-day cycle with ovulation on day 14.** BAS
+  asserts the premise for the rule (pdf p. 1) but its own translations show
+  Naegele placed conception "immediately after menstruation" and called the
+  second half of the cycle "unusual". ACO700 attributes the 28/14 premise to
+  "this practice" (the convention), not to Naegele.
+- **Note 30, row 2.20 (BER, Sweden: mean 281, median 282, mode 283 days).**
+  BAS pdf p. 2 relays the same three values (427,582 singletons).
+- **Note 30, rows 3.1 and 4.7 (KHA).** Full text: 4.9–5.5 % on the day by
+  method, LMP 5.2 %; within ±7 d 60.8–67.9 %; spontaneous labour only; LMP
+  date cycle-adjusted; ±3 d about a third (`measured`, Table 2).
+- **Note 30, row 3.2 (MON).** Accuracy computed for 31,968 births beyond 37
+  weeks; 2,281 preterm set aside; inductions not stated: term births only.
+- **Note 30, row 3.3 (JUK citing MON).** MON pdf p. 2: 3.6 % (LMP), 4.3 %
+  (scan) on the day; 70.3 % within ±10 d by scan. JUK's "4 %" is MON's 4.3 %
+  rounded; the 70 % is MON's scan figure.
+- **Note 30, row 4.3 and note 67 (ACOG "±5–7 days" CRL accuracy).** ACO700
+  pdf p. 2 (printed e151) has the sentence verbatim, citing refs 11–14.
+- **Note 30, row 4.4 (ACOG position).** The body adds Table 1 thresholds
+  (> 5 d before 9 wk; > 7, > 7, > 10, > 14, > 21 d by band), ±7–10 / ±10–14 /
+  ±21–30 d accuracy, IVF 261/263 days, "one half of women accurately recall
+  their LMP".
+- **Note 30, rows 5.1 and 5.3 (term labels).** ACO579 pdf p. 1 names the
+  span: "all deliveries between 37 0/7 weeks of gestation and 41 6/7 weeks of
+  gestation". Box 1 (render) carries the four labels.
+- **Note 25, Braaksma 1970 amplitudes (menses 13.6, mid/late follicular
+  5.2/2.9 mmHg, basal 4.9 / 22.9 / 15.8).** The held BRA70 is the *Gynec
+  Invest* methods paper, not the thesis (its ref. 3); it gives no amplitude
+  table. It confirms the method (open/sponge tips accurate). Its two
+  sponge-tip tracings (one woman each, days 1 and 11) show low resting level
+  and tall slow waves at menses, higher resting level and small fast waves at
+  day 11; single peaks reach higher than the thesis means (`inferred`). The
+  numbers stay second-hand (via VGE).
+- **Notes 23 and 27, amniotic fluid volume by week.** MAG01 reports no
+  volume values, only whether ultrasound classifies the volume correctly at
+  15–23 weeks (42 terminations for anomaly). It classes against Brace & Wolf
+  1989 (its ref. 15, misprinted "Wolfe"); Brace & Wolf (note 27 §8) remains
+  the curve.
+- **Note 62, Blazy 2008 on Markert (HLA-G makes NK cells "protectors").**
+  POE06 (Markert senior author): soluble HLA-G1 reduces the IL-2-driven
+  killing, perforin, STAT3 and proliferation of NK cells from term decidua,
+  in vitro; the authors say relevance to earlier pregnancy is "difficult to
+  estimate". Nothing on "protectors", the embryo or placentation. Whether
+  this is the work the press report meant cannot be established. The
+  support-of-placentation sentence in note 62 rests on other literature and
+  stays `reported`.
 
 ## 12. What the piece can use
 
@@ -517,7 +550,7 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
 
 1. **Corrects a label** — `fact.12.due-date-is-a-middle` "how" (factoids.js
    l. 935), the chapter-12 chart card (c12-cards.js ll. 258–261) and the
-   comment in c12.js l. 29 say KHA was read as "abstract only". It is now
+   comment in c12.js l. 29 say KHA was read as "abstract only". It is
    read in full: "Khambalia: 18,708 spontaneous labours, one Australian
    district; 4.9–5.5 % began on the estimated day whatever the dating
    method (5.2 % by a reliable last period, adjusted for cycle length);
@@ -549,7 +582,9 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
    about 5 to 7 days" (ACO700 pdf p. 2, `reported`).
 6. **Adds** the term labels if the chart wants them: early term 37–38,
    full term 39–40, late term 41, post-term 42 weeks and over (ACO579
-   Box 1). Not on the site now.
+   Box 1). Not on the site. The labels are confirmed in Spong 2013 itself (note 78);
+   the reason is a U-shaped outcome curve with its nadir at 39+0–40+6. The
+   postterm interval "42 weeks and over" is ACO579's, not Spong's.
 7. **Adds** to the water card's "how" (c11-cards.js l. 143): "How much
    water there is cannot simply be seen: at 15 to 23 weeks, experienced
    examiners and the usual ultrasound measurements recognised normal
@@ -612,23 +647,21 @@ Naegele, HLA, NK, mmHg, peristalsis and fluid. Nothing edited.
   (1744), p. 437, the Latin.
 - Speert 1996, *Obstetric and Gynecologic Milestones* — the Bedford
   attribution.
-- Spong 2013, *JAMA* 309:2445 — the work group's own report (ACO579 relays
-  it; still not read).
 - Wegienka & Baird 2005 (*J Womens Health* 14:248) — recall of the LMP,
   behind ACO700's "one half".
 - Saunders & Paterson 1991 (*Lancet* 337:600) and Katz 2001 ("Why we should
   eliminate the due date", *Obstet Gynecol* 98:1127) — the range-of-dates
   argument.
 - Magann et al. 1997 and Ounpraseuth et al. 2017 — measured volume curves
-  (still not held; MAG01 is no substitute).
+  (not held; MAG01 is no substitute).
 - Koopman 2003 (*J Exp Med* 198:1201) and Kopcow 2005 (*PNAS* 102:15563) —
   decidual NK cells as a distinct, weakly cytotoxic subset, first
   trimester; the primary behind the "support placentation" direction.
 - Hunt 2000 (*AJOG* 183:682) — soluble HLA-G in maternal blood.
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that went onto the site from this note was checked against the paper itself. The wording above matches the paper; this list records the points where a figure or reading is easy to get wrong:
 
 - MON96: the scans were biparietal diameters at 13–24 weeks in 95.5 %, not early first-trimester scans.
 - MAG01: the examiners found half of the low-fluid cases (4 of 8); the ultrasound measures fewer (12.5–50 %, 31 % combined).

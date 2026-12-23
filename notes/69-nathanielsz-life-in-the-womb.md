@@ -2,7 +2,7 @@
 
 # Nathanielsz, *Life in the Womb: The Origin of Health and Disease*
 
-Read 2026-12-21. One book by a fetal physiologist whose own work is on the
+One book by a fetal physiologist whose own work is on the
 pregnant sheep and the pregnant rhesus monkey and baboon: how the fetus starts
 labour, the uterus at rest and in labour, the fetal stress axis. The book is a
 popular account of developmental programming written in 1998 for general
@@ -474,27 +474,26 @@ the Dutch birthweight drop disagree with each other (150 g, 250 g, "half" of
 - **Dated**: 1998 knowledge; the home uterine monitoring polemic (pp. 245–250)
   and drug-industry letters are period pieces.
 
-## Corrections and confirmations against earlier notes
+## Bearing on other notes
 
-Grep for Nathanielsz across `notes/` finds him only second-hand, in notes 02,
-04, 11 and 15; the topics (CRH, placental clock, cortisol, fetal breathing,
-contractions at night) were checked in notes 07, 21, 24, 27, 30, 32, 37 and 43.
+Nathanielsz appears in notes 02, 04, 11 and 15 only second-hand; the topics (CRH, placental clock, cortisol, fetal
+breathing, contractions at night) are treated in notes 07, 21, 24, 27, 30, 32, 37 and 43.
 
-| note, line | what it says | what NAT says | verdict |
-| --- | --- | --- | --- |
-| 43, ll. 499–506 (§12.3) | placental CRH clock: theory supported by cohort data; agrees with `fact.12.what-starts-labour` "a hypothesis, beside others" | the clock appears only in endnotes as "some researchers" (pp. 309, 343, 347); the body of the book puts the fetal adrenal → placental oestrogen pathway first, and reports the McMillen–Challis dispute | **confirms** the hypothesis standing; **adds** that the leading sheep-parturition physiologist of 1998 did not adopt it |
-| 30, l. 276–277 (§7b, 6.16–6.17) | human placenta lacks CYP17, unlike sheep; sheep fetal cortisol rises late | "Primate placentas … lack the enzymes required to convert progesterone to estrogen"; fetal androgen → placental oestrogen in monkey and woman; maternal progesterone does not fall in primates | **confirms**; **adds** the primate androgen route, PVN-lesion and corn-lily prolongation and embryo-transfer gestation length (all sheep) |
-| site `fact.12.what-starts-labour` "how" | "the child's own signal starts labor is still found in books as recent as 2000" | NAT 1999 is such a book — and also the book that says primates differ from sheep | **confirms**; NAT can be named as the source of the reading, with its sheep basis |
-| 32, ll. 350, 358 (§6) | Braxton Hicks: two thirds at night from GA 24 (MOO94, abstract) | monkeys and baboons switch to labour contractions at nightfall for several nights; mother's nocturnal oxytocin (monkey); women "most common" at night by common experience | **agrees** in direction; the human onset-of-labour hour is still unmeasured in the corpus |
-| 32, l. 463; site `fact.13.first-breath` | first breath 14 s vaginal vs 19 s caesarean; l. 468 no difference in respiratory rate at 2 h | caesarean delays "regular, efficient" breathing and impairs temperature control (no data) | **confirms the direction** only for the first breath, by seconds; the measured 2-hour rate shows no lasting difference; thermoregulation unchecked |
-| 27, l. 357 | breathing movements needed for lung growth, animal work, cited | same, animal, with prostaglandin and alcohol suppression (sheep) | **confirms**, still animal only |
-| 27, l. 303 | fetal diurnal rhythm "inverse to maternal adrenal hormonal activity" | the mother's melatonin as the night signal (sheep) | **adds** a second candidate signal; not contradictory |
-| 27 §4; 06, l. 32 (Hepper) | fetal conditioning and habituation reported by Hepper (measured, own) | ch. 9: "no evidence that the fetus can learn"; ch. 1 endnote accepts limited retention | **says something else** in the main text; the endnote agrees with note 27 |
-| 24, l. 850–851 (§9, DiPietro point 5) | smoking–ADHD associations look spurious in sibling and IVF-donor designs | 22 % vs 8 % smoking, "balanced for … parental IQ and parental ADHD" (p. 176) | **note 24 corrects NAT** |
-| 24, l. 855–856 (§9, point 6) | maternal distress and cortisol share ~3 % of variance | maternal stress → maternal cortisol → fetus is presented as the route (pp. 118–124), from rat restraint data | **note 24 qualifies NAT**: the human link is weak; the rat data stand |
-| 43, ll. 333–335 (§11.2) | Dutch famine, early exposure: "of normal size at birth" (GH05) | early-only exposure gave "larger head sizes, weighed more and were longer than controls" (p. 46; no numbers, no source in text) | **says something else**; NAT gives no figure, GH05 stands |
-| 04, ll. 549–550, 879 | Terry's "shunting toxins" is "inference from Nathanielsz", contested | NAT describes redistribution of blood flow towards heart, brain, adrenals, placenta under low oxygen (endnote p. 284), and drugs altered in the fetus so that they cannot pass back (endnote pp. 333–334); nothing on sending toxins to the tail end | **corrects the attribution**: the physiology is oxygen-sparing, not toxin disposal |
-| 02, l. 1420 | Renggli: medicine (incl. Nathanielsz) shows the first three months shape later risk | NAT stresses the last third for growth, the first third for the placenta, and "critical from the very first day —and before" (p. 191) | **partly**: NAT does not single out the first trimester |
+| note, topic | what NAT says |
+| --- | --- |
+| 43 §12.3, placental CRH clock; site `fact.12.what-starts-labour` ("a hypothesis, beside others") | the clock appears only in endnotes as "some researchers" (pp. 309, 343, 347); the body of the book puts the fetal adrenal → placental oestrogen pathway first and reports the McMillen–Challis dispute. The leading sheep-parturition physiologist of 1998 did not adopt the clock, which fits the hypothesis standing |
+| 30 §7b, 6.16–6.17: human placenta lacks CYP17, unlike sheep | "Primate placentas … lack the enzymes required to convert progesterone to estrogen"; fetal androgen → placental oestrogen in monkey and woman; maternal progesterone does not fall in primates. Also PVN-lesion and corn-lily prolongation and embryo-transfer gestation length (all sheep) |
+| site `fact.12.what-starts-labour`, "how": "the child's own signal starts labor is still found in books as recent as 2000" | NAT (1999) is such a book, and also the book that says primates differ from sheep; it can be named as the source of the reading, with its sheep basis |
+| 32 §6, Braxton Hicks: two thirds at night from GA 24 (MOO94) | monkeys and baboons switch to labour contractions at nightfall for several nights; the mother's nocturnal oxytocin (monkey); in women "most common" at night by common experience. Same direction; the human onset-of-labour hour is unmeasured in the corpus |
+| 32, first breath 14 s vaginal vs 19 s caesarean; 2-hour respiratory rate without difference; site `fact.13.first-breath` | caesarean delays "regular, efficient" breathing and impairs temperature control (no data). The direction fits for the first breath, by seconds; the measured 2-hour rate shows no lasting difference; thermoregulation unchecked |
+| 27, breathing movements needed for lung growth | the same, animal work, with prostaglandin and alcohol suppression (sheep) |
+| 27, fetal diurnal rhythm "inverse to maternal adrenal hormonal activity" | the mother's melatonin as the night signal (sheep): a second candidate signal, not contradictory |
+| 27 §4; 06 (Hepper): fetal conditioning and habituation | ch. 9: "no evidence that the fetus can learn"; the ch. 1 endnote accepts limited retention, in line with note 27 |
+| 24 §9, DiPietro point 5: smoking–ADHD associations look spurious in sibling and IVF-donor designs | NAT reports 22 % vs 8 % smoking, "balanced for … parental IQ and parental ADHD" (p. 176); sibling and donor designs (note 24) qualify it |
+| 24 §9, point 6: maternal distress and cortisol share ~3 % of variance | maternal stress → maternal cortisol → fetus is presented as the route (pp. 118–124), from rat restraint data; the human link is weak (note 24), the rat data stand |
+| 43 §11.2, Dutch famine, early exposure "of normal size at birth" (GH05) | early-only exposure gave "larger head sizes, weighed more and were longer than controls" (p. 46; no numbers, no source in text); GH05 stands |
+| 04, Terry's "shunting toxins" | NAT describes redistribution of blood flow towards heart, brain, adrenals and placenta under low oxygen (endnote p. 284), and drugs altered in the fetus so that they cannot pass back (endnote pp. 333–334); nothing on sending toxins to the tail end. The physiology is oxygen-sparing, not toxin disposal |
+| 02, Renggli: medicine (incl. Nathanielsz) shows the first three months shape later risk | NAT stresses the last third for growth, the first third for the placenta, and "critical from the very first day —and before" (p. 191); he does not single out the first trimester |
 
 ## What the piece can use
 
@@ -560,8 +559,8 @@ Checked against `a-beginning/src/data/` (factoids, hard, reflection) and
 - Bassett J. M. et al., *Q J Exp Physiol* 73 (1988) 241–244 (photoperiod and
   fetal lamb prolactin).
 
-## Fact check against the papers (2026-12-22)
+## Fact check against the papers
 
-Every figure that went onto the site from this note was checked against the paper itself. The wording above has been corrected in place to match the paper; this list records what was changed:
+Every figure that goes onto the site from this note is checked against the paper itself. The wording above follows the paper; this list records the points where the paper's wording limits the claim:
 
 - NAT pp. 227–228, 342–343: in primates too he names a fetal route (fetal adrenal androgen, turned into oestrogen by the placenta) and holds that the fetus sets the length of pregnancy.

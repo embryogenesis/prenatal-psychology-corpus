@@ -16,7 +16,7 @@ Sections: 1 sources · 2 de Vries, Visser & Prechtl 1982/1985/1988 (the primary 
 list) · 3 de Vries & Fong 2006, Lüchinger 2008, Einspieler 2021 · 4 Hepper 1996 (memory) ·
 5 Gerhardt & Abrams 2000 (sound) · 6 DiPietro 2006 (synchrony) · 7 Papageorghiou 2014
 (INTERGROWTH-21st) · 8 Brace & Wolf 1989 (amniotic fluid volume) · 9 Georgiadis 2014 (cord
-length) · 10 corrections to earlier notes · 11 subjects, consent, ethics · 12 still
+length) · 10 bearing on other notes · 11 subjects, consent, ethics · 12 still
 unanswered · 13 cautions.
 
 Locators: "pdf p." = page of the PDF file (1 + form feeds in the `pdftotext -layout`
@@ -35,7 +35,7 @@ fails (figures and tables named per section).
 | DVF06 | J. I. P. de Vries, B. F. Fong, "Normal fetal motility: an overview", *Ultrasound Obstet Gynecol* 27 (2006) 701–711, DOI: 10.1002/uog.2740 | `devries2006.pdf` (11 pdf pp.) | **main text read in full** (Abstract to Discussion, Tables 1–2); Fig. 2 read from a 200-dpi render; reference list (126 refs) skimmed |
 | LUC08 | A. B. Lüchinger, M. Hadders-Algra, C. M. van Kan, J. I. P. de Vries, "Fetal onset of general movements", *Pediatric Research* 63(2) (2008) 191–195. DOI not printed in the PDF (file name 10.1203/pdr.0b013e31815ed03e) | `10.1203@pdr.0b013e31815ed03e.pdf` (5 pdf pp.) | **read in full** incl. Tables 1–3; Fig. 1 read from a 170-dpi render; Figs. 2–3 (scatter plots) not read for values |
 | EIN21 | C. Einspieler, D. Prayer, P. B. Marschik, "Fetal movements: the origin of human behaviour", *Developmental Medicine & Child Neurology* (2021), DOI: 10.1111/dmcn.14918 (volume/pages not printed in the PDF) | `einspieler2021.pdf` (7 pdf pp.) | **read in full** incl. Tables 1–2; Fig. 1 read from a 130-dpi render; videos S1–S8 not held; references skimmed |
-| HEP96 | P. G. Hepper, "Fetal memory: does it exist? What does it do?", *Acta Paediatrica* Suppl 416 (1996) 16–20. No DOI printed | `hepper1996.pdf` (5 pdf pp.); library text `fetal/hepper-1996-fetal-memory` (added 2026-12-21, `pdftotext` without `-layout`: same pdf pages) | **read in full** (text layer of a scan, legible) |
+| HEP96 | P. G. Hepper, "Fetal memory: does it exist? What does it do?", *Acta Paediatrica* Suppl 416 (1996) 16–20. No DOI printed | `hepper1996.pdf` (5 pdf pp.); library text `fetal/hepper-1996-fetal-memory` (`pdftotext` without `-layout`: same pdf pages) | **read in full** (text layer of a scan, legible) |
 | GER00 | K. J. Gerhardt, R. M. Abrams, "Fetal exposures to sound and vibroacoustic stimulation", *Journal of Perinatology* 20 (2000) S20–S29. No DOI printed | `gerhardt2000.pdf` (10 pdf pp.) | **read in full**; Figs. 1–5 (plots) not read for values — all numbers from the text |
 | DIP06 | J. A. DiPietro, L. E. Caulfield, R. A. Irizarry, P. Chen, M. Merialdi, N. Zavaleta, "Prenatal development of intrafetal and maternal–fetal synchrony", *Behavioral Neuroscience* 120(3) (2006) 687–701, DOI: 10.1037/0735-7044.120.3.687 | `dipietro2006.pdf` (15 pdf pp.) | **text read in full**; Figs. 1–8 (cross-correlation plots) not read for values — numbers from the text; reference list skimmed |
 | IG14 | A. T. Papageorghiou, E. O. Ohuma, D. G. Altman, et al. (INTERGROWTH-21st), "International standards for fetal growth based on serial ultrasound measurements: the Fetal Growth Longitudinal Study of the INTERGROWTH-21st Project", *Lancet* 384 (2014) 869–879. DOI not printed in the text layer read | `papageorghiou2014.pdf` (11 pdf pp.) | **read in full** (text, Table 1, Table 2 checked on a 200-dpi render, figure captions); Figs. 2–3 not read for values; the **online appendix with the centile tables is not in the PDF and not held**; references skimmed |
@@ -926,14 +926,12 @@ per week); LIN found no significant sex effect below 29 wk. (3) GEO ignores pari
 LIN shows moves the median ≈ 1–2 cm. (4) GEO starts at 22 wk; LIN's 17–21 wk rows are
 probably extrapolated (note 23 addendum); neither measures a cord in utero.
 
-## 10. Corrections to earlier notes
-
-Earlier notes are left unedited; where they differ, these statements hold.
+## 10. Bearing on other notes
 
 **Note 06 ("Fetal capacities by week")**
 
 1. EV25 row "First appearance of foetal behaviour (deVries 1982; DiPietro 2008)", marked
-   "convention not stated (... the cited de Vries studies are not held)". DV82 is now read:
+   "convention not stated (... the cited de Vries studies are not held)". DV82 is read (§2):
    the convention is **postmenstrual (LMP, checked by CRL)**, n = 11, 60-min weekly sessions
    (§2a). EV25's dates are DV82's *earliest* first-occurrence per pattern written as ordinal
    weeks ("7th week" for DV82's 7+4, which lies in the 8th week), so EV25 shifts each date
@@ -951,7 +949,7 @@ Earlier notes are left unedited; where they differ, these statements hold.
    Birnholz & Benacerraf 1983 (236): blink responses "from 16 to 32 weeks" (§5e). The
    "16 weeks (López-Teijón 2015)" and EV25 "16th week" figures remain single-source; the
    frequency-by-week sequence is the better-supported picture.
-5. "Habituation, learning (Hepper 1996 ...)", week not given — HEP96 now read: habituation
+5. "Habituation, learning (Hepper 1996 ...)", week not given — HEP96: habituation
    earliest 22–23 wk (`cited`, Leader 1982); conditioning in 10/19 fetuses at 32–39 wk (own,
    unpublished in HEP96); TV-tune recognition at 37 wk but not 30 wk; retained 2–4 days after
    birth, gone at 21 days (own). HEP96 gives no n for the tune studies (§4).
@@ -979,8 +977,8 @@ Earlier notes are left unedited; where they differ, these statements hold.
 
 11. §2e: "INTERGROWTH-21st or the WHO fetal growth charts — these use **GA by ultrasound**".
     Wrong for IG14 as for WHO (note 23 item 1): IG14 uses **LMP-based GA**, admitted only if
-    certain LMP, regular 24–32-day cycle, and CRL at 9+0–13+6 within 7 days (§7a). IG14 is now
-    read; its fetal paper has no CRL, no EFW, no humerus.
+    certain LMP, regular 24–32-day cycle, and CRL at 9+0–13+6 within 7 days (§7a). IG14 is
+    read (§7); its fetal paper has no CRL, no EFW, no humerus.
 12. §2e row 17–20 PF ("the mother can feel movements of the fetus" in month 5, SAD): EIN21
     quickening 14–22 wk GA (`cited`); DV82 "after 16–18 weeks of pregnancy" (`cited`).
     Mothers feel 82 % of movements involving trunk and limbs, 56 % of limb-only ones, 51 % of
@@ -991,8 +989,8 @@ Earlier notes are left unedited; where they differ, these statements hold.
 
 **Note 14**
 
-14. "The de Vries et al. papers are not held in the library" — 1982, 1985, 1988 now read
-    (§2). Note 14 cites "1982, 1984, 1988"; the 1984 item is a book chapter (LUC08 ref. 13);
+14. "The de Vries et al. papers are not held in the library" — 1982, 1985, 1988 are held and
+    read (§2). Note 14 cites "1982, 1984, 1988"; the 1984 item is a book chapter (LUC08 ref. 13);
     the quantitative paper is 1985.
 15. Swallowing row: "cites de Vries et al. for 11" — DV82 Fig. 9: earliest sucking +
     swallowing 12+4, latest 14+4; DV82 itself matches Hooker's 12.5 wk. **De Vries never gave
@@ -1019,7 +1017,7 @@ Earlier notes are left unedited; where they differ, these statements hold.
     with PIO10's 23–24 for lid opening.
 22. Hiccups "agrees with de Vries et al. (9 weeks)" — DV82 earliest 8+5, latest 10+2; DV85:
     present in all fetuses 10–17 wk, median ≈ 100/h 11–17 wk, interval 1–3 s (15–60/min).
-23. "Later corrections — hearing onset still open" — GER00 adds the frequency-by-week series
+23. Hearing onset (note 14) — GER00 adds the frequency-by-week series
     (item 4); onset remains a range 16–24 wk depending on method and stimulus.
 
 **Note 21 (§7 Parga; §10)**
@@ -1033,8 +1031,8 @@ Earlier notes are left unedited; where they differ, these statements hold.
     Richards 1992 but **does not repeat these numbers**; it gives no maternal-voice level.
 26. §10: "Georgiadis et al. 2014 ... the sources to fetch" — read (§9). "Calibrated
     intrauterine sound levels (Querleu 1988, Richards 1992, Benzaquen 1990, Gerhardt & Abrams
-    1996 — none held)": a later Gerhardt & Abrams review (2000) is now read; the primaries
-    remain unread.
+    1996 — none held)": the Gerhardt & Abrams review of 2000 is read here; Benzaquen 1990 is
+    held and read in full (note 78); Querleu, Richards and the 1996 paper remain unread.
 
 **Note 23**
 
@@ -1086,7 +1084,7 @@ amniocentesis-type dye studies; hysterotomy before viability means surgical term
   paper read.
 - **LUC08's breathing at 8.1 wk** is not discussed by its authors; unconfirmed.
 - **Human intrauterine sound levels with weighting and bandwidth**: Querleu 1988, Richards
-  1992, Gagnon 1992, Benzaquen 1990 — none held. The mother's own voice level in utero: no
+  1992, Gagnon 1992 — none held; Benzaquen 1990 is held and read in full (note 78). The mother's own voice level in utero: no
   measured figure in any paper read.
 - **Vibroacoustic stimulation**: Abrams & Gerhardt's chapter in the same supplement (2000)
   not held; GER00 does not cover it.
@@ -1094,7 +1092,7 @@ amniocentesis-type dye studies; hysterotomy before viability means surgical term
   Hepper & Shahidullah 1994 (hearing development, 450 fetuses) as primaries — not held.
 - **Amniotic fluid**: week convention of BW89's 12 source studies; fluid turnover
   (swallowing mL/day — EIN21's 500 mL/day is from a book, not traced; fetal urine);
-  Magann 1997 and Ounpraseuth 2017 volume curves still not held.
+  Magann 1997 and Ounpraseuth 2017 volume curves not held.
 - **Cord length in utero** (ultrasound) and post-term: LIN and GEO disagree after 41 wk.
 - **DIP06 ethics statement** — not found in the pages read.
 

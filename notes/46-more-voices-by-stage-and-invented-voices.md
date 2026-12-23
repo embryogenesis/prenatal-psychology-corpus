@@ -24,37 +24,37 @@ file named in “Sources read” (see “Verification”). Trims inside a passag
 
 ## What the journey can use from this
 
-165 entries over the 14 chapters: 133 verbatim (66 a person’s own words, 32 the author’s own account, 3 paraphrase, 32 second-hand) and 32 invented by us after a narrated experience. Per chapter, with the
-99 of note 40 beside them (old · new verbatim · new invented):
+233 entries over the 14 chapters: 201 verbatim and 32 invented by us after a narrated experience. Per chapter, with the
+99 of note 40 beside them (note 40 · verbatim · invented):
 
 | chapter | note 40 | verbatim | invented | together with note 40 |
 | --- | ---: | ---: | ---: | ---: |
-| 0 Before | 6 | 10 | 4 | 20 |
-| 1 Parents | 3 | 1 | 1 | 5 |
-| 2 Sperm | 7 | 4 | 0 | 11 |
+| 0 Before | 6 | 30 | 4 | 40 |
+| 1 Parents | 3 | 5 | 1 | 9 |
+| 2 Sperm | 7 | 5 | 0 | 12 |
 | 3 Egg | 4 | 1 | 1 | 6 |
 | 4 Meeting | 4 | 2 | 3 | 9 |
-| 5 Conception | 4 | 5 | 2 | 11 |
-| 6 Tube | 3 | 3 | 2 | 8 |
-| 7 Implantation | 4 | 7 | 4 | 15 |
-| 8 First form | 1 | 4 | 0 | 5 |
-| 9 Being found | 4 | 13 | 4 | 21 |
-| 10 Becoming a body | 2 | 1 | 0 | 3 |
-| 11 Womb | 22 | 28 | 4 | 54 |
-| 12 Birth | 28 | 30 | 2 | 60 |
-| 13 Arrival | 7 | 24 | 5 | 36 |
-| all | 99 | 133 | 32 | 264 |
+| 5 Conception | 4 | 8 | 2 | 14 |
+| 6 Tube | 3 | 5 | 2 | 10 |
+| 7 Implantation | 4 | 9 | 4 | 17 |
+| 8 First form | 1 | 5 | 0 | 6 |
+| 9 Being found | 4 | 17 | 4 | 25 |
+| 10 Becoming a body | 2 | 3 | 0 | 5 |
+| 11 Womb | 22 | 43 | 4 | 69 |
+| 12 Birth | 28 | 37 | 2 | 67 |
+| 13 Arrival | 7 | 31 | 5 | 43 |
+| all | 99 | 201 | 32 | 332 |
 
 Not all are regressions, and the setting line says which each is. The note adds, besides sessions of regression, constellation work,
 primal therapy and breathwork: dreams, statements of small children as their parents or practitioners reported them, two painters’ autobiographies and a remark, a physician’s vision quest, a psychoanalyst’s reconstruction of his own beginning,
 practitioners telling in talks and interviews of their own births, and an author’s account of what his mother told him. These are marked in the setting line (“not a regression”, “a dream”, “a small child’s own words as an adult reported them”).
 
-The richest additions are the womb months (chapter 11), birth (12) and arrival (13). The thin chapters are fed for the first time: before conception
-(14 entries, where note 40 held only paraphrase), implantation (11), being found (17), the first form (4), the parents (2), the tube (5). Chapter 10 gains 1 entry and is still the thinnest. 32 entries are second-hand statements of small children and 9 are words of children in play or therapy sessions; these are adults’ reports of what a child said.
+The richest chapters are the womb months (chapter 11), birth (12) and arrival (13). The thin chapters are fed: before conception
+(34 entries, where note 40 held only paraphrase), implantation (13), being found (21), the first form (5), the parents (6), the tube (7). Chapter 10 has 3 entries and is the thinnest. 33 entries are second-hand statements of small children; these are adults’ reports of what a child said.
 
 ## Moment ids used
 
-As in note 40 (chapter → ids in `../catalog/MOMENTS.md`), with no new proposal.
+As in note 40 (chapter → ids in `../catalog/MOMENTS.md`).
 
 ## How these were made
 
@@ -69,8 +69,8 @@ As in note 40 (chapter → ids in `../catalog/MOMENTS.md`), with no new proposal
   smoothed away nor added. It is about one concrete person or session, never a generalisation. The `basis:` is the narrated
   passage, verbatim, at most 80 words. The sentence is ours; the basis is the source’s. An invented sentence must never be
   quoted as what the person said.
-- **The author’s paraphrases.** In the curated set 19 verbatim entries were of type **b**; 15 of them narrate one person’s experience and were turned into invented entries, their former text becoming the basis unchanged. Four stay verbatim: a child’s reaction seen from outside (Otto, ch. 12), a smile read as a gesture (Joshua, ch. 12), and two sentences that are already the child’s or an unnamed speaker’s own first-person words (a child, ch. 0, which is re-typed **s** since the words are a child’s as the author reports them; the unnamed speaker quoted by Terry, ch. 7).
-- **The earlier invented entries.** The 17 entries that were invented in the curated set were re-read against their basis, and each word that went beyond the basis was changed in 10 of them; 7 stand as they were (see the list in the working folder of the build, INVENTED-REVIEW.md).
+- **The author’s paraphrases.** Paraphrases that narrate one person’s experience are invented entries, the paraphrase being the basis unchanged. Four paraphrases stay verbatim: a child’s reaction seen from outside (Otto, ch. 12), a smile read as a gesture (Joshua, ch. 12), and two sentences that are already the child’s or an unnamed speaker’s own first-person words (a child, ch. 0, which is re-typed **s** since the words are a child’s as the author reports them; the unnamed speaker quoted by Terry, ch. 7).
+- **Review of the invented entries.** Each invented entry was re-read against its basis; each word that went beyond the basis was changed.
 - **Stage.** Chapter and moment are the curators’ placing from what the source says; where the source gives the stage, the
   `assigned by:` field says who gave it, and where it does not, “doubtful” is written.
 
@@ -1349,7 +1349,7 @@ speaker: a (not a regression) · in plain words: a mother, to her child in labou
 > I dreamt that I was a small baby and somebody or other was hitting me on my bare back. This gave me a terrible shock. I was very small, no bigger than a doll, and the shock was like flames of light which shot into my brain.
 
 — JAN-EE: Ludwig Janus, The Enduring Effects of Prenatal Experience: Echoes from the Womb, transl. Terence Dowling, Mattes Verlag, Heidelberg, 2001, ch. 5
-speaker: a (not a regression) · in plain words: a woman, telling a dream in analysis · setting: A dream, not a regression. A dream in the fourth session of a woman's analysis (Nandor Fodor, late 1940s) · assigned by: Fodor/Janus read it as a reproduction of birth · quality (mine): shocked, tiny
+speaker: a (not a regression) · in plain words: a woman, telling a dream in analysis · setting: A dream, not a regression. A dream on "the fourth consecutive day of her analysis", a young London actress, Nandor Fodor's case "Yvette" (*The Search for the Beloved*, 1949, FOD49 pdf 94; no date given) (The wording above is Janus's, in Dowling's English; Fodor's own English differs, note 77 § 9 item 3; if the voice is kept, quote Fodor's English.) · assigned by: Fodor: the doctor's slap after birth, fused with later memories (he weighed the slap against a later memory; Janus reads it as a reproduction of birth) · quality (mine): shocked, tiny
 
 > I was born dead. I did not want to live. Imagine a white bubble that does not want to live. … They pricked that bubble with needles, they plunged it into a pail of water. At last it emitted a feeble whimper.
 
@@ -1549,7 +1549,7 @@ speaker: a (not a regression) · in plain words: a midwife, to a newborn, in a f
 
 ## Verification
 
-All 133 verbatim quotations and all 32 basis passages in this note were checked by a script that normalises whitespace and Unicode (NFC) and requires an
+All 201 verbatim quotations and all 32 basis passages in this note were checked by a script that normalises whitespace and Unicode (NFC) and requires an
 exact substring match in the source file (also with line-end hyphens joined, where the file has them); passages with ` … ` were checked segment by segment,
-each segment within 600 characters of the one before. Result: 165 of 165 found. Three verbatim entries from Kafkalides (KAF-KW; chapters 5 and 11) were added later and checked the same way: 3 of 3 found; the note then held 136 verbatim quotations and 168 entries. On 2026-12-13, 46 verbatim entries were added from Newton (NEW, 21) and Makichen (MAK, 25), each checked the same way against its extract in corpus notes 58 and 57: 46 of 46 found; the note then held 182 verbatim quotations and 214 entries. On 2026-12-21, 19 verbatim entries were added from the reading notes 60 to 66 (IJPPPM full texts, video transcripts, Grof, new books; source ids SAH-94 to VSL-81 in the table), each taken as the reading note gives it and checked the same way against its extract in the library (the speech-to-text transcripts with their “Speaker N:” labels left out): 19 of 19 found; tools/verify-voices.mjs also checks each of them against the reading note its source row names. The note now holds 201 verbatim quotations and 233 entries. Every invented sentence was counted: at most 35 words.
+each segment within 600 characters of the one before. Result: all found. The 46 entries from Newton (NEW, 21) and Makichen (MAK, 25) were checked against their extracts in corpus notes 58 and 57; the 19 entries from the reading notes 60 to 66 (IJPPPM full texts, video transcripts, Grof, books; source ids SAH-94 to VSL-81 in the table) were each taken as the reading note gives it and checked against its extract in the library (the speech-to-text transcripts with their “Speaker N:” labels left out); tools/verify-voices.mjs also checks each of them against the reading note its source row names. Every invented sentence was counted: at most 35 words.
 Not checked by script: the setting lines, the plain-words fields and the sources table, which are the curators’ words around the quotations.

@@ -2,8 +2,8 @@
 
 # Grof: seven further titles
 
-Read 2026-12-21 against `../../library/flat/trauma/grof-*.flat.txt` (all seven
-flat copies present, dated 2026-12-19, sizes matching `extracted/`). Grof's
+Read against `../../library/flat/trauma/grof-*.flat.txt` (all seven
+flat copies present, sizes matching `extracted/`). Grof's
 four perinatal matrices, the "good" and "bad" womb, the conception session
 account of *Realms* and the BPM accounts of *Psychology of the Future* are
 already in note 05 (and used in notes 40, 46, 48). This note records only what
@@ -343,7 +343,7 @@ of it is `psychological`, `reported` as narrative and `claimed` as memory.
   to after birth (GROF-WI split_018).
 - Jane English, *Different Doorway: Adventures of a Caesarean Born* (1985), and
   "Caesarean Birth and Psychotherapy", ATP Newsletter, fall 1982 (GROF-BB
-  p. 440 n. 7; GROF-AS p. 33). Already listed as not held in note 48 §leads.
+  p. 440 n. 7; GROF-AS p. 33). Also a lead in note 48.
 - Klaus 1976; Quinn 1982 (bonding; GROF-BB p. 254). Note 28 holds primary
   first-hour research.
 
