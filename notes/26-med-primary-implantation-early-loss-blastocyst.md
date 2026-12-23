@@ -176,7 +176,7 @@ Hertig material.
 
 ### 2e. Against Jarvis (note 23 §4)
 
-| Jarvis as held in note 23 | W88 as printed | verdict |
+| Jarvis 2016 (JAR) | W88 as printed | verdict |
 | --- | --- | --- |
 | Wilcox early loss 21.7 % (pdf p. 15, Macklon critique) | 22 % (43/198); 43/198 = 21.7 % | agrees (JAR gives the unrounded ratio) |
 | Wilcox hCG+ → live birth loss 31.3 % (Table 3) | 31 % (62/198) "did not progress to delivery"; 62/198 = 31.3 % | agrees |
@@ -519,7 +519,7 @@ hatching**: the last annotated event is tEB.
 
 ### 5e. The four hour-values in the Istanbul 2025 update (note 20 §3b)
 
-Note 20 holds, from IST 2025 §6: "blastocyst formation in embryos that
+IST 2025 §6 gives: "blastocyst formation in embryos that
 became live births | day 4 98.4 ± 0.4 hpi; day 5 112.4 ± 0.1; day 6 131.6
 ± 0.1; day 7 151.2 ± 0.5 | `cited` (Coticchio 2023)".
 
@@ -529,9 +529,8 @@ times were 98.4 ± 0.4, 112.4 ± 0.1, 131.6 ± 0.1, and 151.2 ± 0.5 h"
 (Abstract; Results; Table 3), for **all 9 609 cryopreserved blastocysts**
 of each day group (n = 70 / 6 147 / 3 243 / 149), **not** for embryos
 that became live births (which were 23 / 1 400 / 242 / 3), and ± is SEM.
-Full-blastocyst times (tB) are 91.9 / 103.4 / 118.0 / 133.9 h. Whether
-the mislabel is in IST 2025 or in note 20's paraphrase cannot be decided
-here (IST 2025 XML not re-read in this task).
+Full-blastocyst times (tB) are 91.9 / 103.4 / 118.0 / 133.9 h. The
+mislabel is in IST 2025 itself (see the Addendum).
 
 ## 6. Istanbul consensus 2011 (IST11)
 
@@ -687,9 +686,9 @@ morphologically normal embryos 30 % (women 35–39) to > 60 % (> 40);
 blastocyst mosaicism mostly tetraploid cells, "no more than 30% on
 average" abnormal cells.
 
-### 6g. What changed 2011 → 2025 (2025 side as held in note 20 §3)
+### 6g. 2011 against 2025 (2025 side: IST 2025, note 20 §3)
 
-| item | 2011 (IST11) | 2025 (note 20 §3) |
+| item | 2011 (IST11) | 2025 (IST 2025) |
 | --- | --- | --- |
 | fertilisation check | 17 ± 1 hpi | 16–17 hpi for IVF and ICSI (Barrie 2021b: > 98 % show PN at 16.0–16.5 h) |
 | syngamy check | 23 ± 1 hpi, 50 % in syngamy | static syngamy check "not recommended"; Table 1 gives tPNf median 23 / 24 h and best look 25 / 26 h |
@@ -701,15 +700,15 @@ average" abnormal cells.
 | zygote size | none | < 113 µm associated with lower blastocyst rate |
 | single large PN | none | ≥ 31 µm or ≥ 710 µm² |
 | halo | no prognostic value | timing described (forms 2–4 h after PN, gone ≈1 h before PNBD), 82–98 % of zygotes |
-| PN scoring | Table V, 3 categories | (note 20 does not record a changed PN scheme) |
+| PN scoring | Table V, 3 categories | no changed PN scheme recorded in IST 2025 as read (note 20 §3) |
 | fragment size | < 45 µm d2, < 40 µm d3 | same thresholds (Johansson 2003) |
 | fragmentation degrees | < 10 / 10–25 / > 25 % | < 10 / ≤ 25 / > 25 % — same |
 | unequal cells | binary "stage appropriate" | defined as 25 % difference in mean diameter |
 | multinucleation | day-2 binary | TLT: 29–43 % at 2 cells, falling by 4 cells |
-| early compaction | "on Day 3 is atypical" | note 20: compaction "on day 2 atypical"; usually starts at 8–16 cells — **check whether 2025 says day 2 or day 3** |
-| morula | Table VII, 3 grades | Table 7 (morula ranking, image; content not recorded in note 20); partly compacted morula, exclusion vs extrusion |
+| early compaction | "on Day 3 is atypical" | compaction "on day 2 atypical" (note 20 §3); the evidence table reads "Negative correlation with Day 3 development (atypical early compaction)" — **day 2 or day 3 is not settled**; compaction usually starts at 8–16 cells |
+| morula | Table VII, 3 grades | Table 7 (morula ranking, image; content not recorded in note 20 §3); partly compacted morula, exclusion vs extrusion |
 | blastocyst stage scale | 4 steps (early, blastocyst, expanded, hatched/hatching), grades 1–3 | Gardner 6 stages (1 early < ½, 2 ≥ ½, 3 full, 4 expanded, 5 hatching, 6 hatched), grades A–C (Table 9) |
-| collapse | "regular cycles of collapse and re-expansion … is normal" | ≈1 in 4 blastocysts collapse (Marcos 2015), collapsing ones more often aneuploid — no longer simply "normal" |
+| collapse | "regular cycles of collapse and re-expansion … is normal" | ≈1 in 4 blastocysts collapse (Marcos 2015), collapsing ones more often aneuploid — not simply "normal" |
 | cytoplasmic strings | variant of unknown significance | 55–85 % of expanded transferred blastocysts |
 | hatching definition | "obvious emergence of the TE with enclosed blastocoel through a thinning zona" | stage 5 "trophectoderm starting to herniate though the zona", 6 "completely escaped" |
 
@@ -779,27 +778,24 @@ observable in human embryos by these methods.
 
 ## 9. Bearing on other notes
 
-| note, place | statement in that note | what these papers say |
-| --- | --- | --- |
-| 07 §2c `imp.implantation` | "6–12 days after ovulation; 84 % on day 8, 9 or 10 … 189 conceptions" | the 6–12 d range and 84 % refer to the **141 pregnancies lasting ≥ 6 weeks after LMP** (118/141; live births 106/126), not to all 189; the 48 early losses ranged **6–18 d** (mean 10.5). 199 conceptions, 189 analysed. "Implantation" = first day urinary hCG > 0.015 ng/ml, i.e. after invasion, not attachment (W99 Methods, Discussion pdf pp. 1–2) |
-| 07 §1 WIL row | WIL "abstract" read | read in full (§3) |
-| 07 §1 IST row | 2011 Table IV "via search summary" | read directly: 17 ± 1, 23 ± 1 (syngamy, 50 %), 26 ± 1 ICSI / 28 ± 1 IVF, 44 ± 1, 68 ± 1, 92 ± 2, 116 ± 2 hpi (IST11 Table IV, pdf p. 8) |
-| 07 §3 screen-time row "fusion → implantation (hCG) 8–10 d after ovulation" | single window | 8–10 d is where 84 % of successful pregnancies fall; full range 6–12 d (successful), 6–18 d (early losses) |
-| 13 §4 (line ≈412) | "Wilcox 1999 … hCG first appears 6–12 days after ovulation, 84 % on days 8–10" | the denominator is pregnancies lasting ≥ 6 weeks, and early losses extend to 18 d; W88: hCG detectable in half of clinical pregnancies by cycle day 25 and 80 % by day 28 (pdf p. 5) |
-| 13 §5 loss row ("Implantation loss 40–70 %…") | Wilcox 1988/1999 named as "primary leads" | W88 measured: of 198 hCG-detected pregnancies **22 % (43) lost before clinical recognition** (95 % CI 16–28 %), **31 % (62) lost in total** before delivery (95 % CI 25–38 %); loss before implantation "presumably … undetectable with our methods". No loss figure for week 1 exists in W88/W99 |
-| 13 §6 item 6 | Deglincerti 2016 as a lead for amnion origin | DEG: amniotic cavity as a lumen inside the compacted epiblast at d10 (phalloidin-lined); no amnion epithelium distinguished. Agrees with SHA (note 20 §6) on hollowing within the epiblast |
-| 13 §6 item 7 | yolk-sac origin open | DEG: yolk-sac cavity on the far side of the hypoblast at d10, lined by hypoblast **and** a CDX2+ "ysTE" population — the latter is not in any other note; identity is the authors' claim |
-| 18 §7 | "Wilcox/Jarvis still not read" | W88, W99 are read here. W88 cites Hertig 1959 as **18** implanted blastocysts in women operated at cycle days 25–28, **5 (28 %) abnormal**; W99 cites the same paper as **26** implanted blastocysts. HRA 1956 (note 18 §2c): 9 of 26 implanted abnormal (34.6 %). Three different Hertig numbers in circulation; W88's 18 is a subset (by operation day) |
-| 18 §3 Stage 4 / §5 | attachment ≈5–6 d, no human stage-4 specimen | W99 adds that hCG-dated implantation in living women centres on 8–10 d after ovulation, ≈2–4 days after ORM87's stage-4 age — consistent if hCG marks invasion (§7) |
-| 20 §3b row "blastocyst formation in embryos that became live births" | 98.4 / 112.4 / 131.6 / 151.2 h | these are **tEB (expanded blastocyst)** means ± **SEM** for **all 9 609 cryopreserved blastocysts** by day group, not live-birth embryos; tB = 91.9 / 103.4 / 118.0 / 133.9 h (COT Table 3) |
-| 20 §8 row "full blastocyst" | same four values under full blastocyst | the values belong in the "expanded" row, labelled COT tEB, all cryopreserved blastocysts |
-| 20 §9 point 4 | "Wilcox's hCG appearance at 8–10 days after ovulation … fits the dish timing about as well" | W99 dates invasion-level hCG, not attachment; compare with MOL's 8 d implantation peak / 10 d sub-surface, not with 7 d adhesion (§7) |
-| 20 §6c / §8 syncytium row | SHA multinucleated cells with lacunae from day 8 | DEG found **no hCGβ** at d8 and first hCGβ+ cells at d10, multinucleated cells with nascent lacunae at d12 — the two sister studies disagree by 2–4 days |
-| 20 §6c epiblast count | SHA 328 epiblast cells at day 11 | DEG ≈107 OCT4-high cells at d12 (n = 2) and ≈63 at d10 (n = 4), read from ED Fig. 1b — a ≈3-fold difference; treat any day-11 count as ± 3× |
-| 20 §13 / §12 | no blastocyst diameter in the dish papers | COT gives clinical vitrification thresholds: blastocyst diameter 160 µm (days 4–6) and 180 µm (day 7) (Ueno 2020, `cited`) — a selection cut-off, not a mean size |
-| 23 §4b | "sub-fertile 28.1 % Wilcox" | no 28.1 % found in W88 as read; W88's closest data: 14 women not pregnant in two years had early losses in 3 % of cycles (3/93) vs 10 % in women who conceived. Trace JAR Table 3 before using 28.1 % |
-| 23 §4 (JAR Fig 1 caption) | implantation "approximately 6–7 days after fertilisation" | in the hCG sense W99 gives 6–12 d after ovulation (mean ≈9); 6–7 d PF fits attachment, not hCG appearance |
-| 23 §4c item 5 | Wilcox early loss 21.7 %, hCG+ loss 31 % | confirmed against W88: 43/198 = 21.7 % (printed 22 %), 62/198 = 31.3 % (printed 31 %) |
+| topic | finding | source, locator | see |
+| --- | --- | --- | --- |
+| implantation window | the 6–12 d range and 84 % on day 8, 9 or 10 refer to the **141 pregnancies lasting ≥ 6 weeks after LMP** (118/141; live births 106/126), not to all 189 analysed; the 48 early losses ranged **6–18 d** (mean 10.5). 199 conceptions, 189 analysed. "Implantation" = first day urinary hCG > 0.015 ng/ml, i.e. after invasion, not attachment. 8–10 d is where 84 % of successful pregnancies fall | W99 Methods, Discussion, pdf pp. 1–2 | note 07 §2c `imp.implantation`, §3 screen-time row; note 13 §4 |
+| hCG detectable | hCG is detectable in half of clinical pregnancies by cycle day 25 and in 80 % by day 28 | W88 pdf p. 5 | note 13 §4 |
+| Istanbul 2011 Table IV | read directly: 17 ± 1, 23 ± 1 (syngamy, 50 %), 26 ± 1 ICSI / 28 ± 1 IVF, 44 ± 1, 68 ± 1, 92 ± 2, 116 ± 2 hpi | IST11 Table IV, pdf p. 8 | note 07 §1 IST row |
+| early loss | of 198 hCG-detected pregnancies **22 % (43) were lost before clinical recognition** (95 % CI 16–28 %), **31 % (62) in total** before delivery (95 % CI 25–38 %); loss before implantation is "presumably … undetectable with our methods". No loss figure for week 1 exists in W88/W99 | W88 | note 13 §5 loss row; note 07 `imp.implantation` |
+| amnion origin | DEG: amniotic cavity as a lumen inside the compacted epiblast at d10 (phalloidin-lined); no amnion epithelium distinguished. Agrees with SHA on hollowing within the epiblast | DEG, §4; SHA (note 20 §6) | note 13 §6 item 6 |
+| yolk-sac origin | DEG: yolk-sac cavity on the far side of the hypoblast at d10, lined by hypoblast **and** a CDX2+ "ysTE" population; its identity is the authors' claim | DEG, §4 | note 13 §6 item 7 |
+| Hertig numbers | W88 cites Hertig 1959 as **18** implanted blastocysts in women operated at cycle days 25–28, **5 (28 %) abnormal**; W99 cites the same paper as **26** implanted blastocysts. HRA 1956: 9 of 26 implanted abnormal (34.6 %). Three different Hertig numbers are in circulation; W88's 18 is a subset (by operation day) | W88; W99; HRA 1956 (note 18 §2c) | note 18 §7 |
+| in-vivo timing against the specimens | hCG-dated implantation in living women centres on 8–10 d after ovulation, ≈2–4 days after ORM87's stage-4 age — consistent if hCG marks invasion (§7) | W99; ORM87 | note 18 §3 Stage 4, §5 |
+| Coticchio values in IST 2025 | the four values are **tEB (expanded blastocyst)** means ± **SEM** for **all 9 609 cryopreserved blastocysts** by day group, not live-birth embryos; tB = 91.9 / 103.4 / 118.0 / 133.9 h | COT Table 3 | note 20 §3b, §8 (expanded row) |
+| Wilcox hCG against the dish | W99 dates invasion-level hCG, not attachment; compare with MOL's 8 d implantation peak and 10 d sub-surface, not with 7 d adhesion (§7) | W99; MOL | note 20 §9 point 4 |
+| syncytium timing | DEG found **no hCGβ** at d8 and first hCGβ+ cells at d10, multinucleated cells with nascent lacunae at d12; SHA reports multinucleated cells with lacunae from day 8: the two sister studies differ by 2–4 days | DEG, SHA, §4e | note 20 §6c, §8 |
+| epiblast count | DEG ≈107 OCT4-high cells at d12 (n = 2) and ≈63 at d10 (n = 4), read from ED Fig. 1b; SHA 328 at day 11: a ≈3-fold difference, so treat any day-11 count as ± 3× | DEG ED Fig. 1b; SHA | note 20 §6c |
+| blastocyst diameter | COT gives clinical vitrification thresholds: blastocyst diameter 160 µm (days 4–6) and 180 µm (day 7) (Ueno 2020, `cited`) — a selection cut-off, not a mean size | COT | note 20 §11 item 1 |
+| Jarvis's "sub-fertile 28.1 % Wilcox" | no 28.1 % found in W88 as read; W88's closest data: 14 women not pregnant in two years had early losses in 3 % of cycles (3/93) vs 10 % in women who conceived. Trace JAR Table 3 before using 28.1 % | W88 | note 23 §4b |
+| Jarvis's implantation day | in the hCG sense W99 gives 6–12 d after ovulation (mean ≈9); 6–7 d post-fertilisation fits attachment, not hCG appearance | W99; JAR Fig 1 caption | note 23 §4 |
+| Wilcox loss figures as printed | 43/198 = 21.7 % (printed 22 %), 62/198 = 31.3 % (printed 31 %), as JAR gives them | W88; JAR | note 23 §4c item 5 |
 
 ## 10. Still unanswered
 

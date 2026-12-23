@@ -1281,7 +1281,7 @@ reason"; quotations are kept to a minimum.
   as" supported attachment (V24-3, [00:38]–[00:43]; the term is "Supported
   Attachment" in BF-04's 2009 preface, replacing Righard & Alade's "Delivery
   Self Attachment", because it "takes several layers of support"). Some
-  newborns lie looking for about 20 minutes before moving (ET-2, p. 17).
+  newborns lie looking for about 20 minutes before moving (ET-2, p. 17); Widström 2011 has the active phase at a median of 8 min, and Righard & Alade's 19 min counts only movements "in an attempt to reach the breast" (note 28 §4–5).
 - *Can mean*: interruption leaves the sequence open; after very long or very
   fast labours a baby may not be ready "until the next day, or even a week
   later, a month later or later in life" (V24-3); separated, "the glue starts" / "to dry a little bit" (Jackson, V24-5,
@@ -1718,7 +1718,8 @@ Other leads:
 - Linn, Emerson, Linn, Linn, *Remembering Our Home* (1999), epilogue (held,
   note 01) — re-read against CV-17's 1991–93 co-leadership.
 - Righard & Alade, *Lancet* 1990 (delivery self-attachment) — `measured`
-  primary literature behind BF-04; for note 07.
+  primary literature behind BF-04, observational, non-randomised, n = 72; its
+  means (19.0 and 49.0 min) fit BF-04's window (note 28 §4); for note 07.
 - Jacobson et al., *BMJ* 1990; Nyberg et al., *Epidemiology* 2000 (obstetric
   opiates and later drug use) — to check V24-4.
 - Anna Chitty, "Body into Being" (with Castellino, 2013) and her Blueprint

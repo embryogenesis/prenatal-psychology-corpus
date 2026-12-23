@@ -1377,7 +1377,7 @@
   "year": 2002,
   "file": "doi:10.1006/jtbi.2001.2464",
   "size": null,
-  "read": "full text read (note 25 §1); mechanical model, no observation",
+  "read": "full text read (note 25 §2); mechanical model, no observation",
   "definedAt": 28
  },
  {
@@ -1481,7 +1481,7 @@
   "year": 2006,
   "file": "doi:10.1093/humupd/dmi047",
   "size": null,
-  "read": "abstract",
+  "read": "full text read (note 25 §4b)",
   "definedAt": 36
  },
  {
@@ -1546,7 +1546,7 @@
   "year": 1993,
   "file": "doi:10.1093/oxfordjournals.humrep.a137975",
   "size": null,
-  "read": "full text read (note 25 §3)",
+  "read": "full text read (note 25 §4a)",
   "definedAt": 41
  },
  {
@@ -1559,7 +1559,7 @@
   "year": 1996,
   "file": "doi:10.1093/humrep/11.3.627",
   "size": null,
-  "read": "full text read (note 25 §2)",
+  "read": "full text read (note 25 §3a)",
   "definedAt": 42
  },
  {
@@ -1754,7 +1754,7 @@
   "year": 2011,
   "file": "doi:10.1093/humrep/der037",
   "size": null,
-  "read": "2011 Table IV via search summary; 2025 text and timing table read (note 20 §3; no hatching row); 2011 text read (note 26 §6)",
+  "read": "2025 text and timing table read (note 20 §3; no hatching row); 2011 text and Table IV read (note 26 §6)",
   "definedAt": 57
  },
  {

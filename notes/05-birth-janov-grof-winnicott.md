@@ -496,7 +496,7 @@ gloss: Such a child comes into the world by caesarean completely disoriented and
 - **Resource.** Leboyer's sequence: no drugs, dim light, quiet, cord left, warm
   bath, the mother's belly, massage. Janov's adjectives for such children:
   calm, curious, rarely crying. His evidence is his own observation and one
-  uncontrolled French study (Rapaport) — `reported`.
+  uncontrolled French study (Rapaport in JAN-FP; "Rappoport" 1976 in Nelson 1980 ref. 2, note 28) — `reported`.
 - **Visual cues.** Dim room; warm water; the child opening its eyes and
   looking; a flute played softly (Leboyer). Against it: glare, steel, the
   inverted body.

@@ -60,8 +60,9 @@ names S. Kattimani, apparently the academic editor; not listed).
 ## 2. Ami et al. 2019 — the head in the second stage of labour (AMI)
 
 Register `morphological` (MRI shapes), with clinical outcome data.
-Setting: Clermont-Ferrand, France, open 1-tesla Philips Panorama MRI in
-the maternity building; study IMAGINAITRE (§Materials and methods).
+Setting: France; promoter University of Clermont-Ferrand Medical Center,
+scans at Hôpital Privé de l'Essonne, Evry (AMI22 §Research Protocol;
+note 24 §6c); open 1-tesla Philips Panorama MRI in the maternity building; study IMAGINAITRE (§Materials and methods).
 
 ### 2a. Who was scanned
 
@@ -216,7 +217,7 @@ refs 2–4).
 Table 3 is not from cine-MRI: its footnote credits van Gestel, IJland,
 Hoogland, Evers, *Hum Reprod Update* 9 (2003) 131–138 (a review of
 ultrasound and pressure studies; n not given in VID). Amplitude in mmHg
-can only come from intrauterine pressure recording (`inferred`). Values as
+comes from intrauterine pressure recording: VGE Table I lists 1964–1972 open-tip catheter studies, and 13.6 / 5.2 / 2.9 mmHg are Braaksma 1970 (thesis) for menses / mid / late follicular (note 25 §3c). Values as
 printed:
 
 | phase | subphase | frequency (as printed "Contractions/min") | amplitude (mmHg) | direction |
@@ -235,7 +236,7 @@ cervix → fundus in the late follicular phase around ovulation, with the
 smallest pressure amplitude; slow, large, fundus → cervix waves at
 menstruation; quieting and opposing waves in the late luteal phase
 (`cited`, van Gestel 2003; units as printed, not checked against van
-Gestel).
+Gestel). The Maastricht group (IJland, via VGE) counts many FC waves (~3.9/min) in the late follicular phase; the groups disagree (note 25 §3c).
 
 ### 3b. Per study (VID Table 1; all cine-MRI; values `cited` from the named study)
 
@@ -637,7 +638,8 @@ stethoscope chest-piece.
     Abrams 1996).
   - maternal voice "likely amplified as it enters the uterus by
     approximately 5dB, reaching levels of 60-75dB" (pdf p. 12, cited
-    Richards et al. 1992).
+    Richards et al. 1992); GER00 cites Richards 1992 but does not repeat these
+    numbers and gives no maternal-voice level (note 27 §5d).
   - intra-abdominal sounds exceed NICU recommendations (45–50 dB baseline,
     65 dB spikes) "by 10 to 30 dB" (pdf p. 2, cited refs 9–10, i.e. sheep
     and in-labour hydrophone studies).
@@ -709,62 +711,58 @@ No specific funding; stethoscopes donated by Thinklabs (pdf pp. 1, 13).
 
 ## 8. Bearing on other notes
 
-None of the six papers flatly refutes a row in note 07 or 14; the items
-below sharpen, qualify or re-warrant them.
+None of the six papers flatly refutes a row in note 07 or 14. They sharpen,
+qualify or re-warrant the items below.
 
-1. **07 `birth.stage2` skull moulding** ("flat skull bones separated by
-   sutures and six fontanelles; their softness lets the head change shape",
-   MOO [R]). AMI (n = 7, MRI, second stage): moulding is mainly *overlap*
-   of bones at the coronal and lambdoid sutures, less at sagittal and
+1. **Skull moulding, note 07 `birth.stage2`** (textbook MOO: "flat skull bones
+   separated by sutures and six fontanelles; their softness lets the head
+   change shape"). AMI (n = 7, MRI, second stage): moulding is mainly
+   *overlap* of bones at the coronal and lambdoid sutures, less at sagittal and
    metopic, none at the sphenoidal and occipitomastoid sutures; the head
-   shortens front to back by 1.8–15.2 mm (ΔFOD) into a "sugarloaf";
-   anterior and posterior fontanelles shrink, the sphenoid fontanelle
-   *enlarges*; the brain changes shape with the skull in all 7; 5 of 7
-   heads looked normal again on the post-natal exam (AMI §Results I,
-   Tables 1–2). Replace "softness" with sliding and overlapping at named
-   sutures; add the brain. Which bone rides over which at the coronal
-   suture is contradictory within AMI (§2c).
-2. **07 `post.cord`** (cord "50–60 cm long at birth", SAD p. 121 [R]).
-   EBB does not give a cm distribution, so this row stays at textbook
-   warrant. EBB adds (`cited` from Linde 2018 and Georgiadis 2014): boys'
-   cords longer than girls', from 28 weeks; short/long are defined as
-   < 5th / ≥ 95th empirical percentile, not by fixed cm. Do not write
-   "normal 50–60 cm" as if it were a measured range.
-3. **07 `con.sperm-journey` and the "sperm race" row** (peristalsis
-   "cervico-fundal waves increasing towards ovulation", KUN). VID agrees
-   (`cited` van Gestel 2003; cine-MRI controls ~4.4 per 2 min
-   periovulatory, CF direction in Kido 2007, Leonhardt 2012, Kido 2014),
-   and adds that waves run fundus → cervix at menstruation and become
-   "opposing" or absent late luteal (VID Table 3). But VID contributes no
-   new evidence that peristalsis transports sperm: none of the 13 cine-MRI
-   studies measured transport. The transport claim still rests on KUN
-   (with TRE for oviduct timing); keep its warrant at what note 07 gave KUN (abstract-level read)
-   and do not cite VID as confirmation.
-4. **14 `fet.umbilical`** ("cord windings come from fetal movement",
-   PIO92 citing Moessinger). EBB states the movement–cord-length link both
-   ways: activity "has been demonstrated to stimulate umbilical cord
-   growth" (Miller 1981–82, `cited`) and its role "is disputed"
-   (§Introduction). EBB's own data are associations of cord length with
-   later diagnoses, consistent with but not testing the stretch
-   hypothesis. Mark the movement → cord-length link `cited`, contested.
-5. **14 hearing onset** (PIO92: responses at 22–24 weeks GA, citing
+   shortens front to back by 1.8–15.2 mm (ΔFOD) into a "sugarloaf"; anterior
+   and posterior fontanelles shrink, the sphenoid fontanelle *enlarges*; the
+   brain changes shape with the skull in all 7; 5 of 7 heads looked normal
+   again on the post-natal exam (AMI §Results I, Tables 1–2). Which bone
+   rides over which at the coronal suture is contradictory within AMI (§2c).
+2. **Cord length, note 07 `post.cord`** (textbook SAD p. 121: "50–60 cm long
+   at birth"). EBB does not give a cm distribution. EBB adds (`cited` from
+   Linde 2018 and Georgiadis 2014): boys' cords longer than girls', from 28
+   weeks; short and long are defined as < 5th / ≥ 95th empirical percentile,
+   not by fixed cm. LIN 2018, the reference-range paper, uses < 10th / > 90th
+   and gives measured medians at 40 weeks of about 59–61 cm; "50–60 cm" is the
+   lower half of normal (note 23 §8 items 4–5).
+3. **Peristalsis and sperm transport, note 07 `con.sperm-journey`** (KUN:
+   "cervico-fundal waves increasing towards ovulation"). VID agrees (`cited`
+   van Gestel 2003; cine-MRI controls ~4.4 per 2 min periovulatory, CF
+   direction in Kido 2007, Leonhardt 2012, Kido 2014), and adds that waves run
+   fundus → cervix at menstruation and become "opposing" or absent late
+   luteal (VID Table 3). VID contributes no new evidence that peristalsis
+   transports sperm: none of the 13 cine-MRI studies measured transport. The
+   transport claim rests on KUN (note 25), with TRE for oviduct timing.
+4. **Cord windings, note 14 `fet.umbilical`** (PIO92 citing Moessinger: windings
+   come from fetal movement). EBB states the movement–cord-length link both
+   ways: activity "has been demonstrated to stimulate umbilical cord growth"
+   (Miller 1981–82, `cited`) and its role "is disputed" (§Introduction). EBB's
+   own data are associations of cord length with later diagnoses, consistent
+   with but not testing the stretch hypothesis. The link is `cited`,
+   contested.
+5. **Hearing onset, note 14** (PIO92: responses at 22–24 weeks GA, citing
    Birnholz & Benacerraf). PAR gives a further cited range, "fetal hearing
    develops between 16 and 24 weeks" (pdf p. 3, citing Sohmer & Freeman
-   2001). Another secondary figure, not a measurement; the onset question
-   stays open (see note 14 item 10).
-6. **07 week 9–12 row** ("primary ossification centres by wk 12", age
-   post-fertilisation in that table). KAI's 13-week skull base already
-   carries bone (ossification volume 34 vs cartilage 798, unit
-   problematic) — consistent. But KAI's weeks are of unstated convention;
-   do not place KAI data on 07's post-fertilisation axis without saying
-   so.
-7. **Outside scope, note 06** (EV25: womb sound "mainly below 100 Hz and
-   60–90 dB, high frequencies above 200 Hz are largely filtered and reach
-   a maximum of 40 dB"; HW: "pelvis resonates at 2500–3000 Hz"). PAR finds
-   substantial energy in 100–500 Hz at the belly surface (falling with
-   gestation, not absent), and resonance spacings of ~81 and ~166 Hz in one
-   mother, nothing at 2500–3000 Hz. PAR's 70–90 dB is Querleu 1988, the
-   same lineage as EV25's figure — not an independent confirmation.
+   2001): another secondary figure, not a measurement (note 14 item 10).
+6. **Ossification, note 07 week 9–12 row** ("primary ossification centres by
+   wk 12", age post-fertilisation in that table). KAI's 13-week skull base
+   already carries bone (ossification volume 34 vs cartilage 798, unit
+   problematic), consistent with the row. KAI's weeks are of unstated
+   convention, so its data do not sit on the post-fertilisation axis of note
+   07 without saying so.
+7. **Womb sound, note 06** (EV25: womb sound "mainly below 100 Hz and 60–90
+   dB, high frequencies above 200 Hz are largely filtered and reach a maximum
+   of 40 dB"; HW: "pelvis resonates at 2500–3000 Hz"). PAR finds substantial
+   energy in 100–500 Hz at the belly surface (falling with gestation, not
+   absent), and resonance spacings of ~81 and ~166 Hz in one mother, nothing at
+   2500–3000 Hz. PAR's 70–90 dB is Querleu 1988, the same lineage as EV25's
+   figure, so not an independent confirmation.
 
 ## 9. Specimens and consent as each paper states them
 

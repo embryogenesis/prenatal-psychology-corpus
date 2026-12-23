@@ -928,130 +928,37 @@ probably extrapolated (note 23 addendum); neither measures a cord in utero.
 
 ## 10. Bearing on other notes
 
-**Note 06 ("Fetal capacities by week")**
-
-1. EV25 row "First appearance of foetal behaviour (deVries 1982; DiPietro 2008)", marked
-   "convention not stated (... the cited de Vries studies are not held)". DV82 is read (§2):
-   the convention is **postmenstrual (LMP, checked by CRL)**, n = 11, 60-min weekly sessions
-   (§2a). EV25's dates are DV82's *earliest* first-occurrence per pattern written as ordinal
-   weeks ("7th week" for DV82's 7+4, which lies in the 8th week), so EV25 shifts each date
-   ≈ 1 week early on top of the LMP/PF offset. "Finger movement 12th", "burrowing movements
-   14th", "eye movements 16th" are not DV82 data (§2g). PF dates: §2b.
-2. "Yawning: fetuses yawn from 12 weeks" (PIO22) — DV82 earliest yawn 11+3 GA, DV85 saw 2
-   yawns at 11 wk in 12 fetuses; EIN21 says 12; PIO10 not before 15 (§2g).
-3. "Generalized body and limb movements: 9–10 weeks" (HB-24, Einspieler 2012) — DV82: GMs
-   8+3–9+4, isolated limbs 9+2–12+2; LUC08 (transvaginal, IVF-dated): GMs with variation
-   from 9–10 wk, sideways bending from 7+2 (§3b). HB-24's 9–10 matches LUC08's definition of
-   GM, not DV82's.
-4. Hearing onset rows: GER00 (`cited`): auditory responsiveness "begins about the 24th week";
-   Hepper & Shahidullah 1994 (450 fetuses): one response to 0.5 kHz at 19 wk, 96 % responding
-   to 0.25/0.5 kHz at 27 wk, 1.0 kHz from 29 wk, 3.0 kHz from 31 wk, 100 % at 33–35 wk;
-   Birnholz & Benacerraf 1983 (236): blink responses "from 16 to 32 weeks" (§5e). The
-   "16 weeks (López-Teijón 2015)" and EV25 "16th week" figures remain single-source; the
-   frequency-by-week sequence is the better-supported picture.
-5. "Habituation, learning (Hepper 1996 ...)", week not given — HEP96: habituation
-   earliest 22–23 wk (`cited`, Leader 1982); conditioning in 10/19 fetuses at 32–39 wk (own,
-   unpublished in HEP96); TV-tune recognition at 37 wk but not 30 wk; retained 2–4 days after
-   birth, gone at 21 days (own). HEP96 gives no n for the tune studies (§4).
-6. "Mother's voice also reaches the fetus through spine and pelvis bone conduction; pelvis
-   resonates at 2500–3000 Hz" (HW) — GER00's bone conduction is the route from the
-   **amniotic fluid into the fetal inner ear** (sheep, hooded-head test), not transmission
-   through the mother's skeleton; nothing in GER00 supports a 2.5–3 kHz pelvic resonance;
-   GER00 has energy above 0.5 kHz reduced 40–50 dB at the fetal cochlea (sheep) (§5c).
-7. EV25 womb sound "mainly below 100 Hz and 60–90 dB, high frequencies above 200 Hz ...
-   maximum of 40 dB" (note 21 item 7) — matches GER00's citation of Gagnon et al. (human, in
-   labour, hydrophone by the fetal neck): 60 dB at 0.1 kHz, < 40 dB at ≥ 0.2 kHz; and GER00's
-   sheep figure (up to 90 dB SPL below 0.1 kHz). So EV25's numbers have a source outside
-   Querleu, but mixed species and no weighting (§5g).
-8. "Response to maternal stress ... (DiPietro 2002)" — DIP06 (n = 195, Lima) adds the
-   opposite direction at second-by-second scale: fetal movement **precedes** small rises in
-   maternal heart rate (lag 2 s) and skin conductance (lag 3 s), peak r 0.04–0.06; no
-   maternal–fetal heart-rate synchrony at all (§6).
-9. "Startle ... brainstem-generated" (PIO) — the spinal/brainstem origin of the earliest
-   movements is `inferred` from animal work and timing in DVF06 and LUC08; no human
-   recording (§3d).
-10. "Isolated arm and leg movements 9th" (EV25) vs EIN21 "10–11wks" — DV82 earliest 9+2,
-    LUC08 8.1 (arm) / 8.6 (leg) (§2b, §3b).
-
-**Note 07**
-
-11. §2e: "INTERGROWTH-21st or the WHO fetal growth charts — these use **GA by ultrasound**".
-    Wrong for IG14 as for WHO (note 23 item 1): IG14 uses **LMP-based GA**, admitted only if
-    certain LMP, regular 24–32-day cycle, and CRL at 9+0–13+6 within 7 days (§7a). IG14 is
-    read (§7); its fetal paper has no CRL, no EFW, no humerus.
-12. §2e row 17–20 PF ("the mother can feel movements of the fetus" in month 5, SAD): EIN21
-    quickening 14–22 wk GA (`cited`); DV82 "after 16–18 weeks of pregnancy" (`cited`).
-    Mothers feel 82 % of movements involving trunk and limbs, 56 % of limb-only ones, 51 % of
-    movements < 1 s (DVF06, `cited`).
-13. `post.cord` "50–60 cm long at birth" (SAD) — GEO14 (Finland, n = 47,284): term median
-    60.2 cm boys, 57.7 cm girls; at 40 wk P10–P90 43.8–75.3 (girls), 45.7–78.5 (boys). Agrees
-    with LIN S1 (note 23 addendum). "50–60 cm" is the lower half of normal.
-
-**Note 14**
-
-14. "The de Vries et al. papers are not held in the library" — 1982, 1985, 1988 are held and
-    read (§2). Note 14 cites "1982, 1984, 1988"; the 1984 item is a book chapter (LUC08 ref. 13);
-    the quantitative paper is 1985.
-15. Swallowing row: "cites de Vries et al. for 11" — DV82 Fig. 9: earliest sucking +
-    swallowing 12+4, latest 14+4; DV82 itself matches Hooker's 12.5 wk. **De Vries never gave
-    11.** DVF06's Fig. 2 bar for "Suck and swallow" starting at 9 wk contradicts DV82 too
-    (§3a).
-16. Yawning row: "de Vries et al. (and EV25) say 12 weeks" — DV82 earliest 11+3 (DV85: yawns
-    at 11, 12, 13 wk). The disagreement with PIO10 (not before 15) is 3.5 weeks, not 3.
-17. Startles row: PIO10's claim that up to 13 wk each GM is preceded by a startle within 1–2 s
-    is **contradicted** by DV85 (6 fetuses, 8–19 wk: 807 startles in the 10 s before GM
-    onsets, 864 in the 10 s after, 539 during: "no special relationship"). PIO10's startle
-    peak at 13 wk vs DV85 median peak ≈ 42/h at 9 wk, ≈ 14/h from 14 wk (§2c, §2g).
-18. General movements row: "peak 10–11, decline to 15, then steady" — DV85: rise 2 % → 12.5 %
-    (8 → 10 wk), plateau 11.5–15.5 % of time 10–19 wk; DV88: 9 % at 21, 7 % at 29, 4 % at 37 wk.
-    No decline before 20 wk in DV's data (§2c).
-19. Localized movements "outnumber general movements from 13–14 (crossover 13)" — DV88 Table
-    I ranks GM first at every week 8–19 (units differ: GM in % time vs counts; see §2g).
-20. Heart-rate coupling row ("to 20–22 weeks movement is not accompanied by heart-rate
-    acceleration") — DIP06: FM–FHR cross-correlation already present at 20 wk (peak r 0.098),
-    rising to 0.267 at 38 wk; lag settles at 5 s from 24 wk; Baltimore sample: weak and diffuse
-    with a 16-s lag before 28 wk (§6b). "Not accompanied" should read "weakly and loosely
-    coupled".
-21. Eye movements (PIO10 16–18 wk): DV82 incidental 18–20; DVF06 14 wk (de Elejalde 1985);
-    EIN21 15–17 wk; eyelid opening 26 wk (DVF06) or blinking 23–26 wk (EIN21) — compatible
-    with PIO10's 23–24 for lid opening.
-22. Hiccups "agrees with de Vries et al. (9 weeks)" — DV82 earliest 8+5, latest 10+2; DV85:
-    present in all fetuses 10–17 wk, median ≈ 100/h 11–17 wk, interval 1–3 s (15–60/min).
-23. Hearing onset (note 14) — GER00 adds the frequency-by-week series
-    (item 4); onset remains a range 16–24 wk depending on method and stimulus.
-
-**Note 21 (§7 Parga; §10)**
-
-24. §7b/§8 item 7: "the dB figures all trace to Querleu" — GER00 provides a second lineage
-    (Gainesville): sheep internal noise up to 90 dB SPL < 0.1 kHz; human level by the fetal
-    neck 60 dB at 0.1 kHz, < 40 dB ≥ 0.2 kHz (Gagnon, in labour); low-pass ≈ 6 dB/octave;
-    < 5 dB loss or ≈ 5 dB gain below 0.2 kHz; ≈ 20 dB loss by 4 kHz (§5). The overall "70–90
-    dB" remains Querleu's alone; GER00's only human level is lower.
-25. Parga's "maternal voice amplified ≈ 5 dB, 60–75 dB" (cited Richards 1992): GER00 cites
-    Richards 1992 but **does not repeat these numbers**; it gives no maternal-voice level.
-26. §10: "Georgiadis et al. 2014 ... the sources to fetch" — read (§9). "Calibrated
-    intrauterine sound levels (Querleu 1988, Richards 1992, Benzaquen 1990, Gerhardt & Abrams
-    1996 — none held)": the Gerhardt & Abrams review of 2000 is read here; Benzaquen 1990 is
-    held and read in full (note 78); Querleu, Richards and the 1996 paper remain unread.
-
-**Note 23**
-
-27. §10 "Amniotic fluid volume in mL by gestational week ... Brace & Wolf 1989 ... none held"
-    — **closed**: BW89 read; 50th percentile and 95 % band by week in §8c (`modelled` from
-    BW89's own equation and SD; 705 pooled measurements). The MAG term figure (median 450 mL,
-    17 women at elective caesarean, note 23 §7b) lies inside BW89's 95 % band at 38–40 wk
-    (261–1,976 mL) and below its median (670–769 mL) (`inferred`).
-28. §10 "Movement rates in hourly windows across 7–20 wk ... de Vries ... not held" — closed
-    for 7–19 wk (§2c); still none 20–37 wk except GMs (DV88).
-29. §6c / §8 item 7 (LU vs note 14 on GMs): DV85's plateau from 10 wk makes LU's "rise" from
-    11 to 14 wk and PIO10's "decline" both deviations from the primary series; the strongest
-    disagreement is LU's hiccup incidence (22 %) vs DV85 (all fetuses 10–17 wk, ≈ 100/h)
-    (§2g).
-30. §3b note: "Georgiadis 2014 ... not held" — read; agreement with LIN holds 24–40 wk, not
-    post-term (§9c).
-31. §2d: "Intergrowth-21st (Papageorghiou 2014, cited) is the prescriptive alternative; it
-    published no EFW" — confirmed for IG14; its centile tables are in an appendix not held
-    (§7c).
+| topic | finding | source, locator | see |
+| --- | --- | --- | --- |
+| first appearance of fetal behaviour (EV25 list, "deVries 1982; DiPietro 2008") | the convention in DV82 is **postmenstrual (LMP, checked by CRL)**, n = 11, 60-min weekly sessions. EV25's dates are DV82's *earliest* first-occurrence per pattern written as ordinal weeks ("7th week" for DV82's 7+4, which lies in the 8th week), so EV25 shifts each date ≈ 1 week early on top of the LMP/PF offset. "Finger movement 12th", "burrowing movements 14th", "eye movements 16th" are not DV82 data | DV82, §2a, §2b, §2g | note 06 (EV25 row) |
+| yawning "from 12 weeks" (PIO22) | DV82 earliest yawn 11+3 GA; DV85 saw 2 yawns at 11 wk in 12 fetuses; EIN21 says 12; PIO10 not before 15. The disagreement with PIO10 is 3.5 weeks, not 3; DV85: yawns at 11, 12, 13 wk | DV82; DV85 Table V; EIN21; §2g | notes 06, 14 |
+| generalized movements "9–10 weeks" (HB-24, Einspieler 2012) | DV82: GMs 8+3–9+4, isolated limbs 9+2–12+2; LUC08 (transvaginal, IVF-dated): GMs with variation from 9–10 wk, sideways bending from 7+2. HB-24's 9–10 matches LUC08's definition of GM, not DV82's | DV82; LUC08, §3b | note 06 |
+| hearing onset | GER00 (`cited`): auditory responsiveness "begins about the 24th week"; Hepper & Shahidullah 1994 (450 fetuses): one response to 0.5 kHz at 19 wk, 96 % responding to 0.25/0.5 kHz at 27 wk, 1.0 kHz from 29 wk, 3.0 kHz from 31 wk, 100 % at 33–35 wk; Birnholz & Benacerraf 1983 (236): blink responses "from 16 to 32 weeks". The "16 weeks (López-Teijón 2015)" and EV25 "16th week" figures remain single-source; the frequency-by-week sequence is the better-supported picture. Onset remains a range 16–24 wk depending on method and stimulus | GER00, §5e | notes 06, 14 |
+| habituation, learning (Hepper 1996) | HEP96: habituation earliest 22–23 wk (`cited`, Leader 1982); conditioning in 10/19 fetuses at 32–39 wk (own, unpublished in HEP96); TV-tune recognition at 37 wk but not 30 wk; retained 2–4 days after birth, gone at 21 days (own). No n for the tune studies | HEP96, §4 | note 06 |
+| mother's voice by "spine and pelvis bone conduction; pelvis resonates at 2500–3000 Hz" (HW) | GER00's bone conduction is the route from the **amniotic fluid into the fetal inner ear** (sheep, hooded-head test), not transmission through the mother's skeleton; nothing in GER00 supports a 2.5–3 kHz pelvic resonance; energy above 0.5 kHz is reduced 40–50 dB at the fetal cochlea (sheep) | GER00, §5c | note 06 |
+| womb sound "mainly below 100 Hz and 60–90 dB … maximum of 40 dB" (EV25) | matches GER00's citation of Gagnon et al. (human, in labour, hydrophone by the fetal neck): 60 dB at 0.1 kHz, < 40 dB at ≥ 0.2 kHz; and GER00's sheep figure (up to 90 dB SPL below 0.1 kHz). So EV25's numbers have a source outside Querleu, but mixed species and no weighting | GER00, §5g | notes 06, 21 §7 |
+| maternal stress and fetal movement (DiPietro 2002) | DIP06 (n = 195, Lima) adds the opposite direction at second-by-second scale: fetal movement **precedes** small rises in maternal heart rate (lag 2 s) and skin conductance (lag 3 s), peak r 0.04–0.06; no maternal–fetal heart-rate synchrony at all | DIP06, §6 | note 06 |
+| startle "brainstem-generated" (PIO) | the spinal/brainstem origin of the earliest movements is `inferred` from animal work and timing in DVF06 and LUC08; no human recording | §3d | note 06 |
+| isolated arm and leg movements "9th" (EV25) vs "10–11 wks" (EIN21) | DV82 earliest 9+2; LUC08 8.1 (arm) / 8.6 (leg) | §2b, §3b | note 06 |
+| gestational age in IG14 and WHO charts | IG14 uses **LMP-based GA**, admitted only if certain LMP, regular 24–32-day cycle, and CRL at 9+0–13+6 within 7 days; WHO likewise (note 23 item 1), so neither is "GA by ultrasound". IG14's fetal paper has no CRL, no EFW, no humerus | IG14, §7a, §7 | note 07 §2e |
+| quickening | EIN21 quickening 14–22 wk GA (`cited`); DV82 "after 16–18 weeks of pregnancy" (`cited`). Mothers feel 82 % of movements involving trunk and limbs, 56 % of limb-only ones, 51 % of movements < 1 s (DVF06, `cited`) | EIN21; DV82; DVF06 | note 07 §2e rows 17–20 PF |
+| cord length at birth | GEO14 (Finland, n = 47,284): term median 60.2 cm boys, 57.7 cm girls; at 40 wk P10–P90 43.8–75.3 (girls), 45.7–78.5 (boys). Agrees with LIN S1 (note 23 addendum). "50–60 cm" is the lower half of normal | GEO14, §9 | note 07 `post.cord` |
+| de Vries papers | 1982, 1985, 1988 are read (§2). PIO10 cites "1982, 1984, 1988"; the 1984 item is a book chapter (LUC08 ref. 13); the quantitative paper is 1985 | §2; LUC08 | note 14 |
+| swallowing onset | PIO10 "cites de Vries et al. for 11": DV82 Fig. 9 earliest sucking + swallowing 12+4, latest 14+4; DV82 itself matches Hooker's 12.5 wk. **De Vries never gave 11.** DVF06's Fig. 2 bar for "Suck and swallow" starting at 9 wk contradicts DV82 too | DV82 Fig. 9; DVF06, §3a | note 14 |
+| startle–GM coupling | PIO10's claim that up to 13 wk each GM is preceded by a startle within 1–2 s is **contradicted** by DV85 (6 fetuses, 8–19 wk: 807 startles in the 10 s before GM onsets, 864 in the 10 s after, 539 during: "no special relationship"). PIO10's startle peak at 13 wk vs DV85 median peak ≈ 42/h at 9 wk, ≈ 14/h from 14 wk | DV85, §2c, §2g | note 14 |
+| general-movement course | PIO10 "peak 10–11, decline to 15, then steady"; DV85: rise 2 % → 12.5 % (8 → 10 wk), plateau 11.5–15.5 % of time 10–19 wk; DV88: 9 % at 21, 7 % at 29, 4 % at 37 wk. No decline before 20 wk in DV's data | DV85; DV88, §2c | note 14 |
+| localized vs general movements | PIO10: localized "outnumber general movements from 13–14 (crossover 13)"; DV88 Table I ranks GM first at every week 8–19 (units differ: GM in % time vs counts) | DV88 Table I, §2g | note 14 |
+| movement and heart rate | PIO10: "to 20–22 weeks movement is not accompanied by heart-rate acceleration"; DIP06: FM–FHR cross-correlation already present at 20 wk (peak r 0.098), rising to 0.267 at 38 wk; lag settles at 5 s from 24 wk; Baltimore sample: weak and diffuse with a 16-s lag before 28 wk. "Not accompanied" should read "weakly and loosely coupled" | DIP06, §6b | note 14 |
+| eye movements | PIO10 16–18 wk; DV82 incidental 18–20; DVF06 14 wk (de Elejalde 1985); EIN21 15–17 wk; eyelid opening 26 wk (DVF06) or blinking 23–26 wk (EIN21) — compatible with PIO10's 23–24 for lid opening | DV82; DVF06; EIN21 | note 14 |
+| hiccups | PIO10 "agrees with de Vries et al. (9 weeks)": DV82 earliest 8+5, latest 10+2; DV85: present in all fetuses 10–17 wk, median ≈ 100/h 11–17 wk, interval 1–3 s (15–60/min) | DV82; DV85 | note 14 |
+| "the dB figures all trace to Querleu" | GER00 provides a second lineage (Gainesville): sheep internal noise up to 90 dB SPL < 0.1 kHz; human level by the fetal neck 60 dB at 0.1 kHz, < 40 dB ≥ 0.2 kHz (Gagnon, in labour); low-pass ≈ 6 dB/octave; < 5 dB loss or ≈ 5 dB gain below 0.2 kHz; ≈ 20 dB loss by 4 kHz. The overall "70–90 dB" remains Querleu's alone; GER00's only human level is lower | GER00, §5 | note 21 §7b, §8 item 7 |
+| Parga's "maternal voice amplified ≈ 5 dB, 60–75 dB" (cited Richards 1992) | GER00 cites Richards 1992 but **does not repeat these numbers**; it gives no maternal-voice level | GER00, §5d | note 21 §7 |
+| sources to fetch | Georgiadis 2014 is read (§9). The Gerhardt & Abrams review of 2000 is read here; Benzaquen 1990 is held and read in full (note 78); Querleu, Richards and the 1996 paper remain unread | §5, §9 | note 21 §10 |
+| amniotic fluid volume by week (Brace & Wolf 1989) | BW89 is read: 50th percentile and 95 % band by week in §8c (`modelled` from BW89's own equation and SD; 705 pooled measurements). The MAG term figure (median 450 mL, 17 women at elective caesarean, note 23 §7b) lies inside BW89's 95 % band at 38–40 wk (261–1,976 mL) and below its median (670–769 mL) (`inferred`) | BW89, §8c | note 23 §10 |
+| movement rates in hourly windows | covered for 7–19 wk (§2c); for 20–37 wk only GMs (DV88) | §2c | note 23 §10 |
+| GMs: Lu 2016 against PIO10 | DV85's plateau from 10 wk makes LU's "rise" from 11 to 14 wk and PIO10's "decline" both deviations from the primary series; the strongest disagreement is LU's hiccup incidence (22 %) vs DV85 (all fetuses 10–17 wk, ≈ 100/h) | DV85, §2g | note 23 §6c |
+| Georgiadis 2014 against Linde 2018 | agreement with LIN holds 24–40 wk, not post-term | GEO14, §9c | note 23 §3b |
+| Intergrowth-21st EFW | IG14 published no EFW; its centile tables are in an appendix not held | IG14, §7c | note 23 §2d |
 
 ## 11. Subjects, consent and ethics as the papers state them
 

@@ -505,7 +505,7 @@ Register `epidemiological`. A review and re-analysis, not a new cohort. Time con
 uses both; his glossary (Box 1, pdf p. 4) defines gestational pregnancy from LMP (≈ 40 wk)
 and developmental pregnancy from fertilisation (≈ 38 wk); "4 weeks' gestation (i.e., approx.
 2 weeks' post-fertilisation)" (pdf p. 7). Implantation "approximately 6–7 days after
-fertilisation"; the missed period ≈ 14 days after ovulation/ fertilisation (Fig 1 caption,
+fertilisation" (in the hCG sense W99 gives 6–12 d after ovulation, mean ≈9; 6–7 d fits attachment, not hCG appearance; note 26 §3); the missed period ≈ 14 days after ovulation/ fertilisation (Fig 1 caption,
 pdf p. 5).
 
 ### 4a. His framework (pdf p. 3; `modelled` as a definition)
@@ -528,7 +528,7 @@ pre-implantation loss cannot be computed directly.
 | what he rejects | "estimates of 90%, 85%, 80%, 78%, 76% and 70% total loss are excessive and not supported by available data" | — | pdf p. 15 (also Abstract) | stated |
 
 Individual variation: fertile and sub-fertile sub-cohorts exist in the hCG studies
-(sub-fertile 28.1 % Wilcox, 22.8 % Zinaman, 6.0 % Wang); "human fertility is as numerically
+(sub-fertile 28.1 % Wilcox, 22.8 % Zinaman, 6.0 % Wang; the 28.1 % is not found in W88 as read, whose nearest figure is 3 early losses in 93 cycles (3 %) among 14 women not pregnant in 24 months; note 26 §2e); "human fertility is as numerically
 heterogeneous as it could possibly be" (pdf pp. 10, 14). The 40–60 % "will vary
 substantially between individual women" (Abstract).
 
@@ -739,9 +739,9 @@ Register `physiological` (motor behaviour), `measured`. Chengdu, China.
   especially; the secondary plane is through the arms) may be missed; one sonologist; 11–14
   wk only; no comparison group.
 
-### 6c. Against note 14 (Piontelli 2010, PIO10; both use gestational weeks from LMP — PIO10 states it, LU does not)
+### 6c. Piontelli 2010 (PIO10, note 14; both use gestational weeks from LMP — PIO10 states it, LU does not)
 
-| movement | LU (11–14 wk, 10 min, n = 50) | note 14 (PIO10, 1-h sessions, 30 per week) | verdict |
+| movement | LU (11–14 wk, 10 min, n = 50) | PIO10 (note 14; 1-h sessions, 30 per week) | verdict |
 | --- | --- | --- | --- |
 | general movements | in every fetus; median 5 per 10 min; frequency **rises** with GA from 11 to 14 wk | start 7–8 wk, "peak 10–11, decline to 15" | **disagreement in trend** across 11–14 wk; the measures may differ (LU counts episodes in 10 min; note 14 does not record what PIO10's "peak" counts) — unresolved |
 | startle | 84 %, median 5 per 10 min, range to 34 | rise 10–13, peak 13, fall 13–14; whole-body jerk ≈ 1 s; up to 13 wk each GM preceded by a startle | agreement (frequent at 11–14; 1 s); LU's equal GM and startle medians fit PIO10's startle–GM coupling but LU did not test coupling |
@@ -750,7 +750,7 @@ Register `physiological` (motor behaviour), `measured`. Chengdu, China.
 | breathing | 36 %; paradoxical by definition | sporadic from 10 wk, paradoxical, steep rise from 11–12 | agreement |
 | stretching | 40 % | spine stretches "important from the start"; stretch as part of yawn only 24–25 | agreement (present at 11–14) |
 | jaw opening | 18 % | mouth opening in swallowing sequences from 11–12; yawns not before 15 | compatible; LU does not separate yawns (none listed) |
-| head retroflexion / anteflexion (isolated) | 10 % / 14 % | not in note 14's table | new to the corpus (cited from de Vries 1985 as categories) |
+| head retroflexion / anteflexion (isolated) | 10 % / 14 % | not in PIO10's table | cited from de Vries 1985 as categories |
 | method | 3D matrix-probe live xPlane, 19 Hz | real-time 2D method of record; 4D criticised for limits | LU argues 4D is poor for hiccups, breathing and jaw opening, agreeing with PIO10's preference for real-time imaging |
 
 ## 7. Magann et al. 2021 — amniotic fluid volume, "eight lessons" (MAG)
@@ -816,14 +816,14 @@ a production/clearance figure.
 
 ## 8. Bearing on other notes
 
-None of the rows in the other notes is overturned outright except the WHO-chart age
-convention in note 07; the rest are re-warranted or sharpened.
+The papers re-warrant or sharpen rows in other notes; the one outright reversal is the
+age convention of the WHO charts, which is LMP-based.
 
-1. **07 §2e, last paragraph** ("WHO fetal growth charts — these use **GA by ultrasound**,
-   not PF"). For the WHO chart that is wrong: KIS uses **LMP-based GA**, admitted
+1. **WHO chart age convention (note 07 §2e).** KIS uses **LMP-based GA**, admitted
    only if CRL at 8+0–12+6 wk agreed within 7 days; "The LMP-based age was used for the
-   analyses" (KIS pdf p. 6). The chart is read in §2 here. Intergrowth-21st is read in note 27 (IG14).
-2. **07 §2e weight column** (SAD Table 8.1, 4-week PF bins). Placed on the WHO GA axis (PF +
+   analyses" (KIS pdf p. 6). The chart is not dated "by ultrasound". It is read in §2
+   here. Intergrowth-21st is read in note 27 (IG14).
+2. **Weight against SAD (note 07 §2e weight column, SAD Table 8.1, 4-week PF bins).** Placed on the WHO GA axis (PF +
    2), SAD's ranges sit **below the WHO EFW medians** throughout and near WHO's 10th–25th
    percentile in late pregnancy (`inferred` comparison of a textbook round series with a
    `modelled` EFW chart):
@@ -839,39 +839,39 @@ convention in note 07; the rest are re-warranted or sharpened.
    | 33–36 (35–38) | 2,200–2,900 | 2,527–3,186 | 2,167–2,723 |
    | 37–38 (39–40) | 3,000–3,400 | 3,403–3,617 | 2,905–3,084 |
 
-   Use KIS Table 11 (or 14/15 by sex) for week-by-week weight; keep SAD only for CRL, which
-   WHO does not give. The 45 g vs 90 g gap at GA 14 may partly reflect Hadlock's formula
+   KIS Table 11 (or 14/15 by sex) gives week-by-week weight; SAD remains the source for
+   CRL, which WHO does not give. The 45 g vs 90 g gap at GA 14 may partly reflect Hadlock's formula
    applied at the edge of its range (`inferred`; KIS does not discuss validity at 14 wk).
-3. **07 §2e** "a week-by-week table (9 … 38) needs a growth standard": KIS covers GA 14–40
+3. **Coverage of the WHO charts (note 07 §2e).** KIS covers GA 14–40
    (PF ≈ 12–38) for BPD, HC, AC, FL, HL, EFW — **not CRL, not crown–heel length**. Weeks PF
    9–11 and all length-of-body values still need another source.
-4. **07 `post.cord`** ("1–2 cm diameter, 50–60 cm long at birth", SAD p. 121 [R]) and **note
-   21 §8 item 2**. LIN Fig 3 (registry, n = 797,096 lengths, midwife-measured): at 40 wk GA
+4. **Cord length at birth (note 07 `post.cord`, SAD p. 121 "1–2 cm diameter, 50–60 cm long";
+   note 21 §8 item 2).** LIN Fig 3 (registry, n = 797,096 lengths, midwife-measured): at 40 wk GA
    the median is ≈ 59 cm (girls) to ≈ 61 cm (boys), P10 ≈ 44–47, P90 ≈ 77–80 cm (read off
    the figure, ± 2 cm; S1 Table in the addendum gives a median of 57.5–62.1 cm by sex and
    parity). "50–60 cm" is the lower half of normal, not the normal range.
    Diameter: not in LIN.
-5. **Note 21 §6a / §8 item 2** state short/long cords as defined "< 5th / ≥ 95th" percentile
-   — that is EBB 2025's definition. **LIN 2018, the reference-range paper, uses < 10th / >
+5. **Short and long cords (note 21 §6a, §8 item 2).** The "< 5th / ≥ 95th" percentile
+   definition is EBB 2025's. **LIN 2018, the reference-range paper, uses < 10th / >
    90th** (GA-, sex- and parity-specific). The two papers by the same group use different
    cut-offs. LIN's percentiles are sex- and parity-specific only above 28 wk (no sex effect
    below 29 wk), which bears on the Table 1 vs §Exposures discrepancy noted for EBB.
-6. **14, cord winding from movement** — LIN repeats the stretch
+6. **Cord winding from movement (note 14).** LIN repeats the stretch
    hypothesis as `cited` and "disputed" (pdf p. 17) and adds only indirect support (breech:
    fewer long cords, knots, entanglements). Status unchanged: `cited`, contested.
    Entanglement (neck **or** body, not separated) is found in 20.7 % of births, rising from
    7 % at 22–27 wk to 21–23 % at term; knots 1.3 % (LIN Table 1). Note 14's gasping case
    with cord round the neck is one instance of a common finding.
-7. **14 §1 movement table, weeks 11–14** — LU (n = 50, 10 min each) agrees that startles,
+7. **Movements at weeks 11–14 (note 14 §1 table).** LU (n = 50, 10 min each) agrees that startles,
    breathing (paradoxical), hiccups, stretching and isolated arm movements are all present
    by 11–14 wk GA. It disagrees on two points: GM frequency **rises** from 11 to 14 wk (r =
-   0.36) where note 14 has GMs peaking at 10–11 and declining; and isolated arm movements
-   stay far below GMs (median 1 vs 5 per 10 min) where note 14 has localized movements
+   0.36) where PIO10 has GMs peaking at 10–11 and declining (note 14); and isolated arm movements
+   stay far below GMs (median 1 vs 5 per 10 min) where PIO10 has localized movements
    overtaking GMs from 13–14. Both disagreements may come from method (two ultrasound
-   planes, 10-min window). Record both readings; neither is settled (§6c).
-8. **13 §3 "Early loss, as stated"** (LAR 30 % before implantation; "as many as half"; SAD
+   planes, 10-min window). Both readings stand; neither is settled (§6c).
+8. **Early loss (note 13 §3 "Early loss, as stated": LAR 30 % before implantation; "as many as half"; SAD
    chain 15 % → 10–15 % → 58 % → 42 %; CAR > 50 %; MOO ≈ 45 %, one third to one half never
-   implant). Per JAR: the SAD chain is Hertig's 1959/1967 analysis (fertilised 84/100,
+   implant).** Per JAR: the SAD chain is Hertig's 1959/1967 analysis (fertilised 84/100,
    implanted 58 or 69, alive at missed period 42 — JAR Table 5, pdf p. 13), whose confidence
    intervals are "impossibly wide" (pre-implantation loss 30 %, CI −28 to 73 %).
    Best-supported (JAR): pre-implantation loss **not measurable**, modelled 10–40 %;
@@ -880,22 +880,18 @@ convention in note 07; the rest are re-warranted or sharpened.
    pre-implantation = Hertig's point estimate; "as many as half" fits JAR's 40–60 % total.
    MOO's and CAR's ">50 %"/"45 %" sit inside or at the top of JAR's range; the 70 %+ figures
    in the lineage sources are excessive per JAR.
-9. **18 §7** — "any percentage of conceptions lost needs Wilcox 1988/1999 or Jarvis 2016
-   (not read)": JAR is read here. It confirms note 18's attribution: the textbook chain comes
+9. **Hertig's loss chain (note 18 §7, §4 item 12).** JAR confirms the attribution: the textbook chain comes
    from Hertig et al. 1959 (*Pediatrics*, JAR ref. 100, its Fig 4 → JAR Table 4) and Hertig
    1967 ("The Overall Problem in Man", Fig 9: 16 % not fertilised, 42 % die, 42 % survive),
    not from HRA 1956. JAR also confirms the 211/210 women and the 24/10 vs 21/13
    normal/abnormal split (three re-classified specimens: C-8299, C-8000, C-8290 — the first
    two appear in note 18's abnormal list for stage 5c, the third for stage 6). JAR adds that
-   Hertig's analysis omits the 47 cases at cycle days 20–24 (44 % of the data). Note 18 §4
-   item 12 ("Wilcox/Jarvis still not read"): Jarvis is read here; Wilcox 1988 and 1999 are
-   read in note 26.
-10. **The project SAFETY doc** (`a-beginning/docs/SAFETY-AND-ETHICS.md`, line 73: loss
-    figures in the sources "uncited and contradictory"). JAR explains the contradiction
-    (four source types, one of them speculative, one statistically empty) and gives
-    defensible ranges (item 8). The doc's rule (no statistic thrown at the
-    viewer) is unaffected.
-11. **20, 21** — no row in note 20 is contradicted by DOM. DOM adds for note 20's dish
+   Hertig's analysis omits the 47 cases at cycle days 20–24 (44 % of the data). Jarvis is
+   read here; Wilcox 1988 and 1999 are read in note 26.
+10. **Contradictory loss figures.** JAR explains why the figures in the sources
+    contradict each other (four source types, one of them speculative, one
+    statistically empty) and gives defensible ranges (item 8).
+11. **Notes 20, 21.** DOM contradicts nothing in note 20. It adds for note 20's dish
     embryos (all `measured`, in vitro, N = 3–6): compaction begins at 12–14 cells, lasts
     6–10 h; at least one inner cell exists before compaction completes; blastocyst cell
     cycles ≈ 15–16 h; human nuclear budding is raised 0.7 % → 6.0 % by biopsy. Note 13's

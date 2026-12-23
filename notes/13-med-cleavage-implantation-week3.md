@@ -152,7 +152,7 @@ rodent-based. LAR adds that the zona can be "tougher" in women over 40, the
 indication for assisted hatching. What a hatched human blastocyst looks like:
 only CAR Fig. 3.3C (hatching, IVF) and LAR Fig. 1.19I (hatched, IVF); WEB
 claims the ICM "rotates to become aligned with the decidua" if not facing it
-(uncited; no other book says so).
+(uncited; no other book says so). In the dish hatching is on day 5, complete by day 6, and the empty zona is left behind (Molè 2025, Fig. 3B); no completely hatched blastocyst was seen by day 5 in a photographed series of 2 344 (Kromp 2023) (note 20).
 
 **The endometrium.** Layers: epithelium, glands, stroma, spiral arteries
 (CAR ch. 1); at implantation three strata — compact, spongy, thin basal (SAD
@@ -215,7 +215,7 @@ investigators"); ENG says the "epithelial roof forms from cytotrophoblast
 cells" (pdf p. 46). CAR: "Because of the paucity of specimens, the earliest
 stages in the formation of the human amnion and amniotic cavity are not
 completely understood." The amnion is at first smaller than the blastocyst
-cavity and expands; encloses the whole embryo by week 8 (LAR).
+cavity and expands; encloses the whole embryo by week 8 (LAR). In cultured human embryos the cavity opens inside the epiblast by polarisation at day 8–9, without apoptosis, and flat OCT4+ cells lie opposite the disc at day 10–11 (Shahbazi 2016; Molè 2025; note 20 §10): an origin within the epiblast, not by delamination from the cytotrophoblast, for embryos in a dish.
 
 **Primary yolk sac (exocoelomic cavity, Heuser's membrane).** Flat cells
 lining the cytotrophoblast on the inside, from day 8–9; origin: hypoblast
@@ -227,7 +227,7 @@ breaking into exocoelomic cysts at the abembryonic end (LAR Fig. 2.3). LAR:
 study at this stage makes it readily understandable why the origin of the
 yolk sac is uncertain". Function: blood islands (LAR day 17; ENG day 13),
 primordial germ cells in its wall; CAR mentions possible histiotrophic uptake
-of folate and vitamins A, B12, E before the placenta works ("some evidence").
+of folate and vitamins A, B12, E before the placenta works ("some evidence"). In cultured embryos the yolk-sac cavity is lined by hypoblast (GATA6+ at day 11, Shahbazi 2016; flat SOX17+ at 10 d, Molè 2025; note 20 §10).
 
 **Extraembryonic mesoderm, chorion, chorionic cavity, connecting stalk.**
 Loose mesoderm ("Magma reticulare", MOO) fills the old blastocyst cavity from
@@ -392,7 +392,7 @@ disagreement. Moore: hCG is released into the maternal blood in the lacunae
   "usually no tests are done before the menstrual period has been missed for
   a week" — the embryo is then at the end of its third week (pdf p. 44).
 - Wilcox 1999 (note 07, WIL row there): hCG first appears 6–12 days after
-  ovulation, 84 % on days 8–10 — the only in-vivo human timing; textbooks
+  ovulation in pregnancies that lasted ≥ 6 weeks after LMP, 84 % on days 8–10, early losses to day 18 (note 26 §3) — the only in-vivo human timing; textbooks
   give week-level statements.
 
 So the earliest biological "being found" (a positive test) is possible from
@@ -457,9 +457,9 @@ Claims as listed in note 04 (Cautions and the moment sections). "Textbooks"
    trimester intervillous space and gland secretion (histotroph) entering it.
 6. **How the human amnion forms** — three textbook accounts (§3), CAR says
    not understood. → cultured human embryos days 7–14 (Deglincerti 2016,
-   Shahbazi 2016, Xiang 2020) and primate data.
+   Shahbazi 2016, Xiang 2020) and primate data; Deglincerti 2016 shows the amniotic cavity as a lumen inside the compacted epiblast at d10, with no amnion epithelium distinguished (note 26 §4); in the dish the cavity forms by hollowing of the epiblast (Shahbazi 2016, note 20 §11).
 7. **Origin of the primary yolk sac and extraembryonic mesoderm** —
-   hypoblast vs trophoblast vs streak; the books disagree (§3).
+   hypoblast vs trophoblast vs streak; the books disagree (§3); in the dish the yolk sac is lined by hypoblast (note 20 §11); Deglincerti 2016: yolk-sac cavity on the far side of the hypoblast at d10, lined by hypoblast and a CDX2+ "ysTE" population, whose identity is the authors' claim (note 26 §4).
 8. **Implantation depth and orientation**: depth in mm from the uterine
    surface on days 7–14; whether the disc axis has a relation to the uterine
    axis; WEB's ICM rotation (uncited).

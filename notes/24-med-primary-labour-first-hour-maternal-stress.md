@@ -594,7 +594,7 @@ not make n = 21.
 
 1. **Site**: the scanner was at "Hopital Privé de l'Essonne", Evry
    (AMI22 §Research Protocol); Ami 2019 names Clermont-Ferrand only as
-   promoter. Note 21 §2 is wrong on this (§11 item 6).
+   promoter (note 21 §2).
 2. **Pre-labour scan**: 36–39 weeks (2019) / "the date closest to the
    start of the term period" (AMI22) / "within approximately 2 h prior to
    the onset of labor" and "5 days" / "16 days" (MAR26). Three versions.
@@ -905,74 +905,22 @@ as a dose.
 
 ## 11. Bearing on other notes
 
-1. **07 §2f `birth.stage1`** ("mean 12 h nullipara, 7 h multipara",
-   MOO; "modern labour curves (Zhang et al. 2010) are slower in early
-   labour — not read"). ZHA gives no mean first-stage duration
-   from onset; it gives cumulative time **from admission** in nulliparas:
-   median 8.4 h (95th 20.0 h) from 2–2.5 cm to 10 cm, 5.3 h (16.4 h) from
-   4–4.5 cm (Table 3). Active phase from ~6 cm, not 4 cm (§Discussion);
-   4→5 cm may take > 6 h (95th 6.4–7.3 h) in all parities (Table 2).
-   These numbers replace "contested as a norm", with the caveat that
-   84 % of nulliparas had epidurals and 47 % oxytocin (Table 1).
-2. **07 §2f `birth.stage2`** ("mean 50 min nullipara, 20 min multipara",
-   MOO). ZHA medians: nullipara 1.1 h with epidural (95th 3.6 h), 0.6 h
-   without (2.8 h); parity 1: 0.4 / 0.2 h; parity 2+: 0.3 / 0.1 h (Table
-   2). MOO's 50 min lies between ZHA's nulliparous medians without
-   (0.6 h) and with (1.1 h) epidural. ZHA is association, not a trial.
-3. **07 §3 screen-time table** ("labour, stage 1 | 7–12 h"). From ZHA
-   Table 3, a nulliparous first stage observed from 2–2.5 cm has a
-   median of 8.4 h and a 95th percentile of 20 h; the range 7–12 h
-   understates the spread.
-4. **07 §2f `birth.stage2` cardinal movements** (`inferred`). Unchanged:
-   no paper in notes 21 or 24 measures them as a sequence. Partial data:
-   descent and angle of progression at two time points, occiput position
-   at three levels, one dynamic image of extension (§6d). MAR26 Table
-   3 is the only per-case rotation record (6 LOA, 1 OP → OA).
-5. **07 §2f `birth.stage2` skull moulding** (see note 21). AMI22 adds CSF shift to the posterior fossa (qualitative, n = 7).
-   No numbers change.
-6. **Note 21 §2 setting** "Clermont-Ferrand". The scans were done at
-   Hôpital Privé de l'Essonne, Evry (AMI22 §Research Protocol);
-   Clermont-Ferrand was the promoter. Ami 2019 names no city for the
-   scanner.
-7. **Note 21 §2a/§2b patient 4 "tertipara"** (from Ami 2019 §Results II).
-   MAR26 Table 2 lists patient 4 with parity 2 and patient 6 with parity
-   3. Patient 4's parity is contested between the two papers.
-8. **Note 21 §2a "pre-labour MRI 36–39 weeks"**: MAR26 says within ~2 h
-   before labour onset (Methods) or within 12 h of delivery in 5 of 7,
-   5 and 16 days in the others (Results). The timing is contested.
-9. **Note 21 §2f** "The paper declares 'no competing interests exist'".
-   AMA23 discloses that Ami is the PREDIBIRTH inventor and holds
-   stock in Babyprogress; the reconstructions in Ami 2019 used
-   Predibirth.
-10. **Note 21 §2f** "The shapes are therefore those of a head between
-    pushes at mid-pelvis, not at crowning" — MAR26's intrapartum scans were a median 32.5 min (14–57) before
-    birth.
-11. **Note 07 `birth.emergence` / `post.cord`**: WID recommends cord
-    clamping > 180 s (`cited` refs 55–58); consistent with note 07's
-    placental-transfusion figures; no new measurement.
-12. **07 §Open questions item 14** ("Labour norms ... Zhang 2010 not
-    read; cardinal movements from no source read"). First half answered by
-    §2; second half open (§6d, §13).
-13. **02 (Renggli R-K2 p. 21) "self-attach to the breast within ¾ hour
-    (Righard)"**. WID does not confirm a 45-min figure: it gives eye
-    contact "around half an hour", familiarisation "20 minutes or more",
-    sleep "about an hour and a half after birth", and no suckling onset
-    time. Righard & Alade 1990 (WID ref. 13) is cited only for
-    interruption effects and latch. Keep ¾ hour as Renggli's figure,
-    `reported`; Righard & Alade 1990 and Widström 2011 are read in note 28.
-14. **04 `post.self-attachment`** (crawl and latch "completing the birth
-    sequence within the 'golden hour'"). WID's sequence ends in sleep at
-    ~90 min, i.e. beyond one hour; and WID's scope is healthy, unmedicated
-    (mostly), non-instrumental vaginal birth. WID also supplies the repair
-    facts the lineage needs: "Medicated babies can successfully go
-    through the nine stages and self-attach" (§Stage 8); self-attachment
-    "could happen even weeks after birth" (§Stage 7, `cited` ref. 87).
-15. **02 / 05 "sensitive period" of the first hours** (Klaus & Kennell,
-    Odent; marked `contested` in note 02). WID states it as fact — "a
-    sensitive period ... which has been biologically predetermined"
-    (§Introduction, `cited` refs 15–16, Klaus et al. 1972; Kennell et al., Novartis Foundation Symposia) —
-    but presents no new evidence. The contested mark stands; WID is a
-    further citation of the same sources, not independent confirmation.
+| topic | finding | source, locator | see |
+| --- | --- | --- | --- |
+| first-stage duration | ZHA gives no mean first-stage duration from onset; it gives cumulative time **from admission** in nulliparas: median 8.4 h (95th 20.0 h) from 2–2.5 cm to 10 cm, 5.3 h (16.4 h) from 4–4.5 cm. Active phase from ~6 cm, not 4 cm; 4→5 cm may take > 6 h (95th 6.4–7.3 h) in all parities. 84 % of nulliparas had epidurals and 47 % oxytocin | ZHA Tables 1–3, §Discussion | note 07 §2f `birth.stage1`, §3 screen-time table. The range 7–12 h understates the spread |
+| second-stage duration | ZHA medians: nullipara 1.1 h with epidural (95th 3.6 h), 0.6 h without (2.8 h); parity 1: 0.4 / 0.2 h; parity 2+: 0.3 / 0.1 h. MOO's 50 min lies between the nulliparous medians without (0.6 h) and with (1.1 h) epidural. Association, not a trial | ZHA Table 2; MOO | note 07 §2f `birth.stage2` |
+| cardinal movements | no paper in notes 21 or 24 measures them as a sequence. Partial data: descent and angle of progression at two time points, occiput position at three levels, one dynamic image of extension. MAR26 Table 3 is the only per-case rotation record (6 LOA, 1 OP → OA) | §6d; MAR26 Table 3 | note 07 §2f `birth.stage2` (`inferred`) |
+| skull moulding | AMI22 adds CSF shift to the posterior fossa (qualitative, n = 7). No numbers change | AMI22 | note 07 §2f; note 21 |
+| scanner site | the scans were done at Hôpital Privé de l'Essonne, Evry; Clermont-Ferrand was the promoter. Ami 2019 names no city for the scanner | AMI22 §Research Protocol | note 21 §2 |
+| parity of patient 4 | Ami 2019 calls patient 4 "the tertipara patient"; MAR26 Table 2 lists patient 4 with parity 2 and patient 6 with parity 3. The two papers disagree | Ami 2019 §Results II; MAR26 Table 2 | note 21 §2a/§2b |
+| timing of the pre-labour MRI | Ami 2019: 36–39 weeks; MAR26: within ~2 h before labour onset (Methods) or within 12 h of delivery in 5 of 7, 5 and 16 days in the others (Results). The papers disagree | Ami 2019 §Clinical protocol; MAR26 Methods, Results | note 21 §2a |
+| competing interests | Ami 2019 declares "no competing interests exist"; AMA23 discloses that Ami is the PREDIBIRTH inventor and holds stock in Babyprogress; the reconstructions in Ami 2019 used Predibirth | Ami 2019 front matter; AMA23 §Competing interests | note 21 §2f |
+| scan timing in the second stage | Ami 2019 shapes are those of a head between pushes at mid-pelvis, not at crowning (note 21 §2f, `inferred`); MAR26's intrapartum scans were a median 32.5 min (14–57) before birth | MAR26 | note 21 §2f |
+| cord clamping | WID recommends clamping > 180 s (`cited` refs 55–58); no new measurement | WID | note 07 `birth.emergence`, `post.cord` (placental-transfusion figures) |
+| labour norms | Zhang 2010 answers the first half of "labour norms"; the cardinal movements stay open | §2; §6d, §13 | note 07 open question 14 |
+| Righard's "¾ hour" self-attachment | WID does not give a 45-min figure: eye contact "around half an hour", familiarisation "20 minutes or more", sleep "about an hour and a half after birth", no suckling onset time. Righard & Alade 1990 (WID ref. 13) is cited only for interruption effects and latch. ¾ hour stays Renggli's figure, `reported`; Righard & Alade 1990 and Widström 2011 are read in note 28 | WID §Stages 1–9 | note 02 (R-K2 p. 21) |
+| the "golden hour" | WID's sequence ends in sleep at ~90 min, beyond one hour; WID's scope is healthy, (mostly) unmedicated, non-instrumental vaginal birth. "Medicated babies can successfully go through the nine stages and self-attach" (§Stage 8); self-attachment "could happen even weeks after birth" (§Stage 7, `cited` ref. 87) | WID §Stages 7–8 | note 04 `post.self-attachment` |
+| "sensitive period" of the first hours | WID states it as fact — "a sensitive period ... which has been biologically predetermined" (§Introduction, `cited` refs 15–16, Klaus et al. 1972; Kennell et al., Novartis Foundation Symposia) — but presents no new evidence. It is a further citation of the same sources, not independent confirmation | WID §Introduction | notes 02, 05 (`contested`) |
 
 ## 12. Populations, consent and ethics as the papers state them
 

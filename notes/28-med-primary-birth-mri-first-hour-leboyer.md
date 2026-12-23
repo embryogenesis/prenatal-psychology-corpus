@@ -170,11 +170,11 @@ Exactly how far it goes:
 
 Combined with note 24 §6d (seven women, MAR26 Table 3 occiput position
 at three levels, MAR26 Fig 6 two frames of de-rotation under the pubis):
-the corpus now holds **eight** second-stage MRI births, all supine and
+the corpus holds **eight** second-stage MRI births, all supine and
 under epidural, and still no continuous kinematics. The cardinal-movement
 row in note 07 stays `inferred` (standard obstetric description), with
 "extension begins at occiput–symphysis contact, simultaneous with further
-descent" now `measured` (visual, n = 1, BAM).
+descent" `measured` (visual, n = 1, BAM).
 
 ## 4. Righard & Alade 1990 — separation, pethidine and the first breast-feed (RIG)
 
@@ -480,11 +480,11 @@ hypothesis, not a finding.
 
 ## 6. Widström 2011 against note 24's stage list (WID 2019)
 
-Note 24 §7a carried WID 2019's timing column (eye contact "around half
-an hour"; familiarisation "20 minutes or more"; sleep "about an hour and
-a half"; no others) and noted that WID 2019's Table 1 lacks a row 6.
+WID 2019's timing column (note 24 §7a) gives eye contact "around half
+an hour", familiarisation "20 minutes or more", sleep "about an hour and
+a half", and nothing else; its Table 1 lacks a row 6.
 
-| # | stage | note 24 (WID 2019) | W11 measured (median onset, IQR, n showing) | verdict |
+| # | stage | WID 2019 (note 24 §7a) | W11 measured (median onset, IQR, n showing) | verdict |
 | --- | --- | --- | --- | --- |
 | 1 | birth cry | "just after birth" | onset 0 (0–0), 28/28; crying stopped at 2 (2–4) min | confirmed; add the 2-min stop |
 | 2 | relaxation | none | onset 2 (2–4), 24 evaluable; lasted "less than a minute" | new |
@@ -857,89 +857,25 @@ protocols).
 
 ## 10. Bearing on other notes
 
-1. **02 (R-K2 p. 21; §6 item 6) "self-attach to the breast within ¾ hour
-   (Righard)"**. RIG: "After a mean of 49·0 (22·2) min most of the
-   infants took the breast by their own efforts" (p. 2); Summary "at an
-   average of 50 min". ¾ h understates the mean, drops the SD of 22 min,
-   and drops the 10 of 38 contact infants (all pethidine-exposed) who
-   did not suck within 2 h. W11: suckling median 62 min, 15 of 28.
-   "On average about 50 minutes, widely spread" is the primary-source statement.
-2. **02 (R-VA-pdf p. 135) gently born babies "müssen nicht weinen"**.
-   NEL: first-hour crying mean 6 (Leboyer) vs 7.5 (control) min, ns;
-   bath: 9 of 19 irritable crying. Keep `reported`; no measured
-   Leboyer-specific effect on crying. Mutual gaze is real but in W11 it
-   follows breast-looking (face looks start ~15.5 min, peak 21–30 min).
-3. **02 / 04 / 05 sensitive period of the first hours** (`contested`).
-   None of the four papers measured bonding or attachment; RIG and NEL
-   cite Klaus 1972 as background. The mark stands.
-4. **04 `post.self-attachment`** ("unmedicated newborn on the mother's
-   belly crawls ... within the 'golden hour'"; "Righard and Alade's
-   film"): (a) RIG babies were on the abdomen (matches "belly"), W11's on
-   the chest at nipple level; (b) crawling seen in 21 of 28 (W11), not
-   all; (c) breast at mean 49 min (RIG), suckling median 62 min (W11) —
-   the golden hour holds for about half; (d) the Lancet paper mentions no
-   film; (e) the "pause to gaze" exists but W11's order is breast first
-   (0–20 min), face later (21–50 min).
-5. **05 `post.cord` and §Still unanswered ("a controlled trial of the
-   Leboyer method")**. NEL is read (§7–8). Janov's uncontrolled study
-   is "Rappoport" 1976 (NEL ref. 2; note 05 spells "Rapaport"). Leboyer's
-   late cord: in NEL's Leboyer arm median 180 s (30–375). Replace "is
-   recalled as showing no advantage — verify" with §8's wording.
-6. **05 Leboyer resource list ("no drugs, dim light, quiet, cord left,
-   warm bath, the mother's belly, massage")** — matches NEL's protocol
-   except "no drugs" (epidural in 9 of 28 Leboyer mothers). Leboyer
-   babies were cooler at 15–60 min (P 0.05–0.01), none below 35 °C.
-7. **07 §2f `birth.stage2` cardinal movements** (`inferred`). BAM adds an extension
-   finding (n = 1, `measured` visual); the rest of the row is
-   `inferred` (§3).
-8. **07 `post.cord`**: NEL's clamping times (median 180 s vs 45 s),
-   residual placental blood trend (68 vs 53.5 ml, P = 0.09), equal 24-h
-   Hb (19.3 vs 19.6 g/100 ml), n = 54 (p. 4), bear on it.
-9. **07 §5 open question 14**: BAM is read; cardinal movements still without
-   a measured sequence.
-10. **07 has no `post.self-attachment` row.** Proposed: W11 Table 4
-    onsets (cry 0; relaxation 2; active 8; first look at mother 15.5;
-    rooting 17; crawling 36; familiarisation 43; suckling 62; sleep 70
-    min; medians, IQR, n = 28) + RIG mean 49 min; `measured`.
-11. **21 §10** ("The head during a contraction or a push, and at
-    crowning: not imaged by AMI"): true for AMI; BAM imaged pushing into
-    extension by real-time cine (n = 1), stopping before the head was
-    born; not quantified, video not seen. Bamberg et al. 2016 is a different
-    paper, held as *J Perinat Med* 45:305–308 (2017, online 2016; note 78).
-    It is the same single birth, not a second case; it gives three head
-    diameters at three stills (FOD 10.3 → 10.8 → 11.2 cm; vertex–skull base
-    6.4 → 5.6 cm), no time axis, no rotation angle. It reports head shape
-    for this case, so "head shape / moulding: not reported" (§2c) is true
-    of the 2012 paper only. The cardinal-movement gap is open.
-12. **24 §7a timing column** — §6 gives: first look at the mother
-    15.5 min (≈30 min is the peak, not the onset); familiarisation mean
-    14 min (not "20 minutes or more"); suckling median 62 min in 15/28
-    (not "during this first hour" as a rule); sleep median 70 min (not
-    ~90). Crawling: onset 36 (18–54) min, 21/28.
-13. **24 §7a "no row 6"** — W11 Table 1 has all nine phases, crawling
-    listed before resting (p. 2).
-14. **24 §7b "interruption in first 2 h reduces chance of early
-    breastfeed" (`cited` Righard)**: primary data are a ~20-min
-    separation at ~20 min, correct sucking 7/34 vs 24/38 (p < 0.001),
-    non-randomised, outcome within 2 h; "was associated with" is the fitting wording.
-15. **24 §7b pethidine row**: RIG primary numbers 8/40 vs 23/32 correct;
-    25 of 26 non-suckers exposed; injection 45 min–2 h before birth
-    better than > 2 h (5/11 vs 3/29, p < 0.05). W11 meperidine +78
-    (minutes `inferred`) to the areola, p = 0.0006.
-16. **24 §7b "Medicated babies can successfully go through the nine
-    stages and self-attach"** (no reference): partly supported (RIG 8/40;
-    W11 5 of 10). "Can" holds; "as reliably" does not.
-17. **24 §7a self-attachment "defensible for its existence"**:
-    18/28 reached the areola and 15/28 suckled unaided (W11); 24/38
-    correct with uninterrupted contact (RIG).
-18. **24 §13**: Bamberg 2012, Righard & Alade 1990, Widström 2011 are
-    read here; the cardinal-movement gap is open.
-19. **08 (BF-04 "the optimal forty minute window that begins about twenty
-    minutes after the baby is born"; Righard marked `measured`)**: RIG's
-    means (19.0 and 49.0 min) fit the window; `measured` is observational, non-randomised, n = 72. ET-2's "lie looking for about
-    20 minutes before moving" conflicts with W11's active phase at 8 min;
-    RIG's 19 min counts only movements "in an attempt to reach the
-    breast".
+| topic | finding | source, locator | see |
+| --- | --- | --- | --- |
+| Righard's "¾ hour" self-attachment | RIG: "After a mean of 49·0 (22·2) min most of the infants took the breast by their own efforts"; Summary "at an average of 50 min". ¾ h understates the mean, drops the SD of 22 min, and drops the 10 of 38 contact infants (all pethidine-exposed) who did not suck within 2 h. W11: suckling median 62 min, 15 of 28. "On average about 50 minutes, widely spread" is the primary-source statement | RIG p. 2; W11 | note 02 (R-K2 p. 21; §6 item 6) |
+| "gently born babies must not cry" | NEL: first-hour crying mean 6 (Leboyer) vs 7.5 (control) min, ns; bath: 9 of 19 irritable crying. No measured Leboyer-specific effect on crying. Mutual gaze is real but in W11 it follows breast-looking (face looks start ~15.5 min, peak 21–30 min) | NEL; W11 | note 02 (R-VA-pdf p. 135); `reported` |
+| sensitive period of the first hours | none of the four papers measured bonding or attachment; RIG and NEL cite Klaus 1972 as background | RIG; NEL | notes 02, 04, 05 (`contested`) |
+| self-attachment and the "golden hour" | (a) RIG babies were on the abdomen, W11's on the chest at nipple level; (b) crawling seen in 21 of 28 (W11), not all; (c) breast at mean 49 min (RIG), suckling median 62 min (W11) — the golden hour holds for about half; (d) the Lancet paper mentions no film; (e) the "pause to gaze" exists but W11's order is breast first (0–20 min), face later (21–50 min) | RIG; W11 | note 04 `post.self-attachment` |
+| Janov's Leboyer evidence | NEL is read (§7–8). Janov's uncontrolled study is "Rappoport" 1976 (NEL ref. 2; note 05 reads "Rapaport" in JAN-FP). Leboyer's late cord: in NEL's Leboyer arm median 180 s (30–375) | NEL | note 05 `post.cord`, §Still unanswered |
+| Leboyer's sequence | matches NEL's protocol except "no drugs" (epidural in 9 of 28 Leboyer mothers). Leboyer babies were cooler at 15–60 min (P 0.05–0.01), none below 35 °C | NEL | note 05 Leboyer resource list |
+| cardinal movements | BAM adds an extension finding (n = 1, `measured` visual); the rest of the row is `inferred` (§3). Cardinal movements remain without a measured sequence | BAM, §3 | note 07 §2f `birth.stage2`; open question 14 |
+| cord clamping | NEL's clamping times (median 180 s vs 45 s), residual placental blood trend (68 vs 53.5 ml, P = 0.09), equal 24-h Hb (19.3 vs 19.6 g/100 ml), n = 54 | NEL p. 4 | note 07 `post.cord` |
+| first-hour timings (candidate rows) | W11 Table 4 onsets (cry 0; relaxation 2; active 8; first look at mother 15.5; rooting 17; crawling 36; familiarisation 43; suckling 62; sleep 70 min; medians, IQR, n = 28) + RIG mean 49 min; `measured` | W11 Table 4; RIG | note 07 (no `post.self-attachment` row) |
+| the head at crowning | "The head during a contraction or a push, and at crowning: not imaged" is true of AMI; BAM imaged pushing into extension by real-time cine (n = 1), stopping before the head was born; not quantified, video not seen. Bamberg et al. 2016 is a different paper, held as *J Perinat Med* 45:305–308 (2017, online 2016; note 78): the same single birth, not a second case; three head diameters at three stills (FOD 10.3 → 10.8 → 11.2 cm; vertex–skull base 6.4 → 5.6 cm), no time axis, no rotation angle. It reports head shape for this case, so "head shape / moulding: not reported" (§2c) is true of the 2012 paper only. The cardinal-movement gap is open | BAM; Bamberg 2016 | note 21 §10 |
+| WID 2019 timing column | first look at the mother 15.5 min (≈30 min is the peak, not the onset); familiarisation mean 14 min (not "20 minutes or more"); suckling median 62 min in 15/28 (not "during this first hour" as a rule); sleep median 70 min (not ~90). Crawling: onset 36 (18–54) min, 21/28 | W11, §6 | note 24 §7a |
+| WID Table 1 "no row 6" | W11 Table 1 has all nine phases, crawling listed before resting | W11 p. 2 | note 24 §7a |
+| interruption in the first 2 h | WID: reduces chance of early breastfeed (`cited` Righard). Primary data: a ~20-min separation at ~20 min, correct sucking 7/34 vs 24/38 (p < 0.001), non-randomised, outcome within 2 h; "was associated with" is the fitting wording | RIG | note 24 §7b |
+| pethidine | RIG: 8/40 vs 23/32 correct; 25 of 26 non-suckers exposed; injection 45 min–2 h before birth better than > 2 h (5/11 vs 3/29, p < 0.05). W11: meperidine +78 (minutes `inferred`) to the areola, p = 0.0006 | RIG; W11 | note 24 §7b |
+| medicated babies | WID: "Medicated babies can successfully go through the nine stages and self-attach" (no reference). Partly supported (RIG 8/40; W11 5 of 10). "Can" holds; "as reliably" does not | RIG; W11 | note 24 §7b |
+| self-attachment as "best-evidenced" | 18/28 reached the areola and 15/28 suckled unaided (W11); 24/38 correct with uninterrupted contact (RIG) | W11; RIG | note 24 §7a |
+| Castellino's "forty minute window" (BF-04) | RIG's means (19.0 and 49.0 min) fit the window; `measured` is observational, non-randomised, n = 72. ET-2's "lie looking for about 20 minutes before moving" conflicts with W11's active phase at 8 min; RIG's 19 min counts only movements "in an attempt to reach the breast" | RIG; W11 | note 08 (BF-04, ET-2) |
 
 ## 11. Subjects, consent, ethics — as the papers state them
 

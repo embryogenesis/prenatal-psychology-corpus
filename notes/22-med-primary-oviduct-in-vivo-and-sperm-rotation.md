@@ -792,31 +792,31 @@ at the egg remains CHU17's 0.58 ± 0.15 per COC (note 19).
 
 ## 6. Bearing on other notes
 
-| note / place | statement in that note | what these papers say | verdict |
-| --- | --- | --- | --- |
-| 07 rotation verdict, WL21 row | driver "probably ciliary flow plus asymmetric mucosal folds" | WL21 names cilia ("likely a contributor") and "spatial variation of ciliary behaviors"; asymmetric mucosal folds are not named as a driver in WL21 (they may come from SCU25's abstract, not checked) | **refines**: attribute folds to SCU25 or drop |
-| 07 rotation verdict, row and item 3 | WL21 + SCU25 as sources; "unmated females" | WL23: WL21 used "natural ovulation and mating" — oocytes naturally ovulated, not superovulated | **adds**: natural ovulation |
-| 07 rotation verdict item 3; myths row "The rotating egg" | COC circling "carried by the tube, independent of sperm"; "no sperm required" | sperm were absent; independence from sperm was not tested | **qualifies**: "in the absence of sperm" |
-| 07 item 3 | "slowly circling … ~10 µm/s with a lap of a few minutes" | 7.0–18.4 µm/s, mean "around 13.8 µm/s"; plus a slow net progression held by a gate over hours; plus lower-ampulla 30 s oscillation | **refines** numbers; adds the gate and the rocking |
-| 07 add to the verdict | — | forward transport fimbria → fertilisation site is cilia-driven against an ovary-ward fluid current, 139 s (34–222), n = 6 (HIN25, superovulated, fixed COC) | **adds** |
-| 07 sources, SCU25 | Scully et al. 2025, *Biol Reprod* 112, 651–662, ioaf005, abstract | the file named "Scully_2025b" is a different paper: T. Hino, *Biol Reprod* 113(3), 557 (2025), ioaf139; SCU25 itself is read in note 25 | **HIN25 is a separate source**; SCU25 is note 25's |
-| 07 open question 1 | "Larina-lab OCT imaging of mated mice … is the place to look" | WL21 imaged mated mice only after cumulus loss and could not see fertilisation or tell oocytes from zygotes; WL23: OCT cannot follow sperm inside the cumulus | **open**; the place to look does not contain the answer |
-| 07 `con.sperm-journey` guidance | rheotaxis against oviduct flow, "flow generated within 4 h of coitus in mice — MIK" | HIN25: Miki & Clapham's uterine-ward flow is from isolated oviducts; in vivo the flow runs to the ovary (Battalia & Yanagimachi 1979; Hino & Yanagimachi 2019; HIN25 ink) and carries sperm upward | **contested**: in-vivo mouse flow direction opposes the rheotaxis picture |
-| 07 CatSper statement; note 19 §2d note, §7 | "the CatSper dependence [of rolling/rheotaxis] is a mouse result" | SCH20: *Catsper1*⁻/⁻ mouse sperm roll (2.6 ± 0.7 Hz) and rheotax; conflicts with Miki & Clapham 2013 | **refines**: CatSper-independent in human; disputed in mouse |
-| 07 `con.sperm-journey` hyperactivation | YOU24 "title only" | read: spontaneous hyperactivation 12.2 ± 6.1 % donors vs 0.8 ± 1.0 % patients; IVF 0/5 with zona-bound sperm; ICSI 9/15; "in vivo" = couples' failed natural conception, OI, IUI | **fills**; "in vivo" is clinical inference, not observation |
-| 07 `con.sperm-journey` the sperm itself; screen-time row "head roll … rate not obtained" | rate not obtained; CCW from COR | human roll 4.8 ± 1.5 Hz non-capacitated, 7.0 ± 2.2 Hz capacitated (SCH20, n > 1,000 each), 7.8 ± 2.7 (GON21); direction contested (COR23 vs GON21) | **fills** the rate (~0.13–0.2 s per turn); direction stays `contested` |
-| 07 same row | beat 10–20 Hz (GAF) | MUS18: one human cell ~7 Hz at **room temperature**; YOU24: progesterone lowers tethered beat by 3.1 ± 1.5 Hz (absolute values only in figures) | **unverified** at 37 °C |
-| 07 open question 8 | "3D flagellar beat … should be taken from COR 2023" | COR23 measures head-rotation direction only, no beat parameters and no rotation rate | beat comes from GON21/HER24/MON25 (note 19), not COR23 |
-| 12 §2.6 tube | "Ciliary beat frequency and direction: no source gives" | mouse: cilia propel the COC towards the uterus against an ovary-ward current (HIN25); beat frequency only in a figure | **partly filled (mouse)** |
-| 12 §3 row 8 | COC reaches ampulla "in 25 minutes" (SIN) | mouse in vivo: 139 s fimbria → lower ampulla (HIN25), but WL21 shows hours of holding in the upper ampulla | **no human value**; SIN's figure remains unsupported |
-| 12 §2.6 muscle | contractions "subdivide the tube into compartments", churning gametes (CAR) | mouse: ampullary "gate" holding COCs (WL21); isthmic peristalsis bidirectional at 0.6–1.2 mm/s, 0.02–0.06 Hz; IAJ queue of single embryos | **consistent in kind (mouse)**; adds numbers |
-| 12 §2.7 pickup | cumulus bulk aids capture; fimbriae sweep | mouse: pickup takes seconds and needs cilia, not muscle (HIN25: 0/4 with vanadate; nicardipine no effect) | **extends (mouse)** |
-| 12 §5 items 4, 10 | flow speed, cilia direction; "none says how the COC moves in the ampulla" | §3 and §5c here (mouse) | **filled for mouse; human still empty** |
-| 19 §2c EIS25 rows; §3b fluid-flow row | after coitus a ciliary + secretory flow towards the uterus (Miki & Clapham); contractions push isthmic fluid to the ovary | in vivo the flow is adovarian at all times of the cycle and early pregnancy and persists without contractions (Hino & Yanagimachi 2019, via WL23; HIN25) | **refines**: the uterine-ward flow is an isolated-organ finding |
-| 19 §4b item 4 | "Speed in the tube: none" | no fluid speed; isthmic contraction-wave speed 0.6–1.2 mm/s (WL21) and ink timings (HIN25) | **partly filled** (wave, not fluid) |
-| 19 addendum, COR23 table | setting "37 °C" (earlier reading) | COR23 states 37 °C for swim-up and for the viscosity estimate only; no recording temperature given | temperature not stated |
-| 19 addendum | COR23's reference list holds Muschol 2018, attributed to the same group | MUS18 is by Muschol, Wenders and Wennemuth (Essen) — not the Corkidi group and not GON21's | Muschol 2018 is a third laboratory's paper |
-| 19 §3a / CHU17 | mouse rotation rates 2.4 → 3.1, "units not printed" | SCH20 mouse wild type 2.9 ± 1.3 Hz by a stated method | **supports** reading CHU17's units as Hz (`inferred`) |
+| topic | finding | see |
+| --- | --- | --- |
+| Driver of cumulus–oocyte complex circling | WL21 names cilia ("likely a contributor") and "spatial variation of ciliary behaviors"; asymmetric mucosal folds are not named as a driver in WL21 (they may come from SCU25's abstract, not checked) | note 07 rotation verdict, WL21 row |
+| Ovulation mode in WL21 | WL23: WL21 used "natural ovulation and mating"; the oocytes were naturally ovulated, not superovulated | note 07 rotation verdict |
+| Circling and sperm | sperm were absent; independence of the circling from sperm was not tested | note 07 rotation verdict item 3; myths row "The rotating egg" |
+| Circling speed and gate | 7.0–18.4 µm/s, mean "around 13.8 µm/s"; a slow net progression held by a gate over hours; a lower-ampulla 30 s oscillation | note 07 rotation verdict item 3 |
+| Forward transport | fimbria → fertilisation site is cilia-driven against an ovary-ward fluid current, 139 s (34–222), n = 6 (HIN25, superovulated, fixed COC) | note 07 rotation verdict |
+| Source identity | the file named "Scully_2025b" is a different paper from SCU25: T. Hino, *Biol Reprod* 113(3), 557 (2025), ioaf139 (HIN25). SCU25 itself is read in note 25 | note 07 sources |
+| Mated mice | WL21 imaged mated mice only after cumulus loss and could not see fertilisation or tell oocytes from zygotes; WL23: OCT cannot follow sperm inside the cumulus | note 07 open question 1 |
+| Flow direction and rheotaxis | HIN25: Miki & Clapham's uterine-ward flow comes from isolated oviducts; in vivo the flow runs to the ovary (Battalia & Yanagimachi 1979; Hino & Yanagimachi 2019; HIN25 ink) and carries sperm upward. In vivo mouse flow direction opposes the rheotaxis picture: `contested` | note 07 `con.sperm-journey` guidance; note 19 §2c, §3b |
+| Contractions and flow | in vivo the flow is adovarian at all times of the cycle and early pregnancy and persists without contractions (Hino & Yanagimachi 2019, via WL23; HIN25) | note 19 §2c EIS25 rows, §3b fluid-flow row |
+| CatSper and rolling/rheotaxis | SCH20: *Catsper1*⁻/⁻ mouse sperm roll (2.6 ± 0.7 Hz) and rheotax, which conflicts with Miki & Clapham 2013. CatSper-independent in human; disputed in mouse | note 07 `con.sperm-journey`; note 19 §2d note, §7 |
+| Hyperactivation, YOU24 | spontaneous hyperactivation 12.2 ± 6.1 % in donors against 0.8 ± 1.0 % in patients; IVF 0/5 with zona-bound sperm; ICSI 9/15; "in vivo" = couples' failed natural conception, OI, IUI, a clinical inference and not an observation | note 07 `con.sperm-journey` hyperactivation |
+| Head-roll rate | human roll 4.8 ± 1.5 Hz non-capacitated, 7.0 ± 2.2 Hz capacitated (SCH20, n > 1,000 each), 7.8 ± 2.7 (GON21), about 0.13–0.2 s per turn; direction `contested` (COR23 against GON21) | note 07 `con.sperm-journey`, screen-time row |
+| Beat frequency | MUS18: one human cell ~7 Hz at **room temperature**; YOU24: progesterone lowers tethered beat by 3.1 ± 1.5 Hz (absolute values only in figures). Unverified at 37 °C | note 07 `con.sperm-journey` |
+| 3D beat source | COR23 measures head-rotation direction only, no beat parameters and no rotation rate; beat comes from GON21/HER24/MON25 | note 07 open question 8; note 19 |
+| Ciliary beat | mouse: cilia propel the COC towards the uterus against an ovary-ward current (HIN25); beat frequency only in a figure | note 12 §2.6 tube |
+| Time to the ampulla | mouse in vivo: 139 s fimbria → lower ampulla (HIN25), but WL21 shows hours of holding in the upper ampulla. No human value | note 12 §3 row 8 |
+| Tubal muscle | mouse: ampullary "gate" holding COCs (WL21); isthmic peristalsis bidirectional at 0.6–1.2 mm/s, 0.02–0.06 Hz; IAJ queue of single embryos | note 12 §2.6 muscle |
+| Pickup | mouse: pickup takes seconds and needs cilia, not muscle (HIN25: 0/4 with vanadate; nicardipine no effect) | note 12 §2.7 |
+| Movement of the egg in the ampulla | flow speed, cilia direction and the movement of the COC in the ampulla are answered for mouse in §3 and §5c; human still empty | note 12 §5 items 4, 10 |
+| Speed in the tube | no fluid speed; isthmic contraction-wave speed 0.6–1.2 mm/s (WL21) and ink timings (HIN25); a wave, not fluid | note 19 §4b item 4 |
+| COR23 recording temperature | COR23 states 37 °C for swim-up and for the viscosity estimate only; no recording temperature given | note 19 addendum, COR23 table |
+| Muschol 2018 | MUS18 is by Muschol, Wenders and Wennemuth (Essen), not the Corkidi group and not GON21's; a third laboratory's paper | note 19 addendum |
+| CHU17 rotation units | SCH20 mouse wild type 2.9 ± 1.3 Hz by a stated method, which supports reading CHU17's units as Hz (`inferred`) | note 19 §3a |
 
 ## 7. Still unanswered
 

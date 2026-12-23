@@ -457,7 +457,7 @@ quantifies lumen size in stem-cell organoids, not embryos.
   able to fully recapitulate all the complex aspects of human
   embryogenesis in vivo" (Discussion).
 
-### 6e. Against note 18 (Hertig / Carnegie)
+### 6e. The dish and the Hertig / Carnegie specimens (note 18)
 
 - **Amnion origin**: SHA shows a lumen opening *inside* the epiblast by
   polarisation (hollowing), then flat OCT4+ cells on the far side — i.e.
@@ -671,11 +671,11 @@ euploid ICSI embryos, `cited` there).
 | apposition / adhesion | — | — | — | MOL ≈6–7 d / ≈7 d |
 | implantation (into stroma) | — | — | — | MOL ≈8 d (range 6–10, peak 8: ≈46 %); SHA attachment to plastic end of day 7 |
 | epi/hypo segregated | — | — | — | SHA day 7–8 (not in free day 5–6 blastocysts); ≈20 epi + ≈50 hypo |
-| syncytium, lacunae | — | — | — | SHA multinucleated + lacunae from day 8; MOL lacunae, columns, EVT from 12 d |
+| syncytium, lacunae | — | — | — | SHA multinucleated + lacunae from day 8; DEG no hCGβ at d8, first hCGβ+ cells at d10, multinucleated cells with nascent lacunae at d12 (note 26 §4e); MOL lacunae, columns, EVT from 12 d |
 | pro-amniotic cavity | — | — | — | SHA day 8–9 (lumen in epiblast); MOL amniotic cavity starting 12 d |
 | yolk-sac cavity | — | — | — | MOL 10 d; SHA 11 d |
 | bilaminar disc + amnion | — | — | — | SHA day 10–11; MOL 14 d (CS5c–6a by the authors) |
-| epiblast count | — | — | — | SHA 328 (day 11); MOL ≈19 (10 d), ≈24 (12 d), ≈118 (14 d) |
+| epiblast count | — | — | — | SHA 328 (day 11); DEG ≈63 OCT4-high cells at d10 (n = 4), ≈107 at d12 (n = 2), read from ED Fig. 1b (note 26 §4e), a ≈3-fold difference; MOL ≈19 (10 d), ≈24 (12 d), ≈118 (14 d) |
 | culture stopped | — | — | — | SHA day 13; MOL 14 d (UK, Spain) / 12 d (US) |
 
 GOM sits ≈1–5 h later than BAY from PN fading onward (24.6 vs 23.3; 93.8
@@ -708,7 +708,7 @@ What these papers say or show about in-vivo difference, with the evidence:
    of attachment is 5½–6 d and his 7-day specimens are already
    superficially implanted (note 18 §5). On the Hertig ages the dish is
    ≈1–2 days late (`inferred`); Wilcox's hCG appearance at 8–10 days
-   after ovulation (note 07, `cited`) fits the dish timing about as well.
+   after ovulation (note 07, `cited`) dates invasion-level hCG, not attachment; it is to be compared with MOL's 8 d implantation peak and 10 d sub-surface, not with the 7 d adhesion (note 26 §3, §7).
    Ages on both sides are ± 1 day.
 5. **Post-implantation pace**: SHA's bilaminar disc / amnion at day 10–11
    and MOL's CS5c–6a hallmarks at day 14 vs Hertig's CS5c at 11–12 d and
@@ -732,21 +732,20 @@ What these papers say or show about in-vivo difference, with the evidence:
 
 ## 10. Bearing on other notes
 
-| note, place | statement in that note | what these papers say |
+| topic | finding | see |
 | --- | --- | --- |
-| 07 §1 IST row; 07 §2c `imp.hatching` | Istanbul 2025 timing table "is an image and was not read"; tHB "not read" | the table is read (§3): medians for pronuclear fading to expanded blastocyst, **no hatching row**. Hatching timing in the dish: MOL 5 d hatching, hatched by 6 d; KRO none hatched by day 5; GOM tHB n = 5 (median 138 h) — no usable time-lapse reference for hatching in these sources |
-| 07 §2a `pre.ovulation` | normal MII ooplasm ≈103–119 µm, zona ≈15–18 µm via IST (`inferred`) | IST gives only thresholds: < 100 µm and ≥ 125 µm low potential, > 180 µm giant (Bassil 2021; §2 "Oocyte size"). **IST gives no zona thickness and no normal range.** 103–119 µm and 15–18 µm rest on OOC's other, secondary sources (Pelletier 2004 via summary) or on ORM87 (zona 16–18 µm, note 18), not on IST |
-| 07 §2b `con.pronuclei` | "PN ~20–30 µm (1PN cutoff "≥31 µm" diameter, IST 2025)" | ≥ 31 µm (or ≥ 710 µm²) is the cut-off for a *single large* pronucleus that may be diploid (IST §3 "Nulli- …"), not a normal size; normal PN diameter is **not** given in IST. Keep 20–30 µm only as `inferred` |
-| 07 §2b `tube.cleavage` | "zygote <113 µm (IST)" | < 113 µm is a risk threshold from one study (Kljajic 2023, IST Table 3), not the normal zygote size |
-| 07 §2b–c timings (BAY) | BAY medians | GOM (704 ICSI embryos, mixed quality) agrees in order and magnitude, GOM 1–5 h later from PN fading on (§8); a second source |
-| 13 §2 day 5 | epiblast and hypoblast precursors "segregating into two layers by 5.5–6 d" (SAD) | in cultured human embryos the segregation was **not** seen in free day 5–6 blastocysts and was clear at day 7–8, after attachment (SHA, "Development of the embryonic …"). Contradicted for the dish; in vivo untested here |
-| 13 §2 day 6; 07 `imp.implantation` "by the sixth day" | attachment day 6 | dish: apposition ≈6–7, adhesion ≈7, implantation into stroma peak 8 d (MOL Fig. 3). Day 6 is the early tail (≈1–2 %) |
-| 13 §2 day 4.5–5 | zona gone "end of the fourth day" (SAD), hatching day 5 (LAR) | dish: hatching on day 5, complete by day 6, empty zona left behind (MOL Fig. 3B); KRO found no completely hatched blastocyst by day 5 |
-| 13 §3, 18 §4.6 | amnion origin disputed (Hertig: from cytotrophoblast) | dish evidence for origin **within the epiblast**: lumen by polarisation at day 8–9 without apoptosis, flat OCT4+ cells opposite the disc at day 10–11 (SHA); TFAP2C+ OCT4+ SOX2− cells at the amniotic cavity at 14 d (MOL, "putative"). Supports Luckett / Enders against Hertig & Rock — for embryos without a uterus (SHA) or in a model uterus (MOL) |
-| 13 §3, 18 §4.7 | primary yolk-sac lining from cytotrophoblast (Hertig) vs hypoblast (Luckett) | dish: yolk-sac cavity lined by hypoblast (GATA6+ SHA day 11; flat SOX17+ MOL 10 d). Supports hypoblast origin |
-| 18 §4.3 | lacunae "derived from engulfed maternal vessels" (Böving 1981) | lacunae form in syncytium with no maternal vessels at all (SHA from day 8 on plastic; MOL from 12 d in avascular endometrium). Engulfment may still happen in vivo, but it is not required for lacunae to form |
-| 18 §4.2 | fate of the empty zona "not in the primary sources read" | in the dish the zona is left behind empty after hatching (MOL Fig. 3B, 6 d.p.f.) |
-| 18 §4.10 / 13 §6.13 twinning | splitting stage → chorionicity | IST: two ICMs in vitro are rare (few case reports), "splitting of the ICM is unlikely to occur until after embryo transfer" (§6); MOL: one of two 12-d embryos showed two epiblasts (Fig. 5B). n = 1 |
+| Istanbul 2025 timing table; hatching time | the table is read (§3): medians for pronuclear fading to expanded blastocyst, **no hatching row**. Hatching timing in the dish: MOL 5 d hatching, hatched by 6 d; KRO none hatched by day 5; GOM tHB n = 5 (median 138 h). No usable time-lapse reference for hatching in these sources | note 07 §1 IST row, `imp.hatching` |
+| Oocyte size, zona thickness | IST gives only thresholds: < 100 µm and ≥ 125 µm low potential, > 180 µm giant (Bassil 2021; §2 "Oocyte size"); **no zona thickness and no normal range**. The figures ooplasm 103–119 µm and zona 15–18 µm rest on OOC's secondary sources (Pelletier 2004 via summary) or on ORM87 (zona 16–18 µm, note 18) | note 07 §2a `pre.ovulation` |
+| Pronucleus size | ≥ 31 µm (or ≥ 710 µm²) is the cut-off for a *single large* pronucleus that may be diploid (IST §3 "Nulli- …"), not a normal size; normal PN diameter is **not** given in IST. 20–30 µm stays `inferred` | note 07 §2b `con.pronuclei` |
+| Zygote size | < 113 µm is a risk threshold from one study (Kljajic 2023, IST Table 3), not the normal zygote size | note 07 §2b `tube.cleavage` |
+| Morphokinetic timings | GOM (704 ICSI embryos, mixed quality) agrees with BAY in order and magnitude, 1–5 h later from PN fading on (§8); a second source | note 07 §2b–c |
+| Epiblast / hypoblast segregation | in cultured human embryos not seen in free day 5–6 blastocysts, clear at day 7–8, after attachment (SHA, "Development of the embryonic …"). In vivo untested here | note 13 §2 day 5 |
+| Attachment day | dish: apposition ≈6–7, adhesion ≈7, implantation into stroma peak 8 d (MOL Fig. 3). Day 6 is the early tail (≈1–2 %) | note 13 §2 day 6; note 07 `imp.implantation` |
+| Hatching and the zona | dish: hatching on day 5, complete by day 6, empty zona left behind (MOL Fig. 3B, 6 d.p.f.); KRO found no completely hatched blastocyst by day 5 | notes 13 §2 day 4.5–5, 18 §4.2 |
+| Amnion origin | dish evidence for origin **within the epiblast**: lumen by polarisation at day 8–9 without apoptosis, flat OCT4+ cells opposite the disc at day 10–11 (SHA); TFAP2C+ OCT4+ SOX2− cells at the amniotic cavity at 14 d (MOL, "putative"). Supports Luckett / Enders against Hertig & Rock — for embryos without a uterus (SHA) or in a model uterus (MOL) | notes 13 §3, 18 §4.6 |
+| Primary yolk-sac lining | dish: yolk-sac cavity lined by hypoblast (GATA6+ SHA day 11; flat SOX17+ MOL 10 d). Supports hypoblast origin | notes 13 §3, 18 §4.7 |
+| Lacunae | lacunae form in syncytium with no maternal vessels at all (SHA from day 8 on plastic; MOL from 12 d in avascular endometrium). Engulfment of maternal vessels (Böving 1981) may still happen in vivo; it is not required for lacunae to form | note 18 §4.3 |
+| Twinning | IST: two ICMs in vitro are rare (few case reports), "splitting of the ICM is unlikely to occur until after embryo transfer" (§6); MOL: one of two 12-d embryos showed two epiblasts (Fig. 5B). n = 1 | notes 18 §4.10, 13 §6.13 |
 
 ## 11. Note 13 §6 — what these papers answer
 
@@ -755,7 +754,7 @@ What these papers say or show about in-vivo difference, with the evidence:
    Available: oocyte thresholds (< 100, ≥ 125, > 180 µm), zygote < 113
    µm risk threshold, single large PN ≥ 31 µm, "fragments" < 45 µm
    (day 2) / < 40 µm (day 3), vacuoles > 25 µm (IST §§2–4); endometrial
-   scaffold 180 µm thick (MOL). Scale bars only in SHA/MOL figures.
+   scaffold 180 µm thick (MOL). Scale bars only in SHA/MOL figures. Coticchio 2023 (note 26 §5) gives clinical vitrification thresholds, blastocyst diameter 160 µm (days 4–6) and 180 µm (day 7) (Ueno 2020, `cited`): a selection cut-off, not a mean size.
    GOM images (500 × 500 px) could be measured if the pixel size were
    known — not stated in GOM.
 2. **Hatching** — *partly, dish only.* Day 5 hatching, hatched by day 6,
