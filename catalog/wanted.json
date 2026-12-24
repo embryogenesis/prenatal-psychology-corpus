@@ -60,40 +60,6 @@
   }
  },
  {
-  "id": "oxford-handbook-music-psychology",
-  "type": "book",
-  "editor": [
-   {
-    "family": "Hallam",
-    "given": "Susan"
-   },
-   {
-    "family": "Cross",
-    "given": "Ian"
-   },
-   {
-    "family": "Thaut",
-    "given": "Michael"
-   }
-  ],
-  "title": "The Oxford Handbook of Music Psychology",
-  "edition": "2",
-  "publisher": "Oxford University Press",
-  "issued": {
-   "date-parts": [
-    [
-     2016
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "held-unreadable",
-   "section": "held but not readable",
-   "why": "the file held is a saved Cloudflare 504 error page, not the book; download again"
-  }
- },
- {
   "id": "renggli-frueheste-erfahrungen",
   "type": "book",
   "author": [
@@ -477,6 +443,30 @@
   }
  },
  {
+  "id": "lake-1969",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Lake",
+    "given": "Frank"
+   }
+  ],
+  "title": "Birth Trauma, Claustrophobia and LSD Therapy",
+  "issued": {
+   "date-parts": [
+    [
+     1969
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "the womb-surround lineage",
+   "why": "first report of the 1968 LSD questionnaire that Lake 1978 gives; journal uncertain (note 82)"
+  }
+ },
+ {
   "id": "mott-1960",
   "type": "book",
   "author": [
@@ -568,22 +558,20 @@
   }
  },
  {
-  "id": "lake-1978",
-  "type": "article-journal",
+  "id": "moss-1984",
+  "type": "report",
   "author": [
    {
-    "family": "Lake",
-    "given": "Frank"
+    "family": "Moss",
+    "given": "Roger C. S."
    }
   ],
-  "title": "Treating psychosomatic disorders relating to birth trauma",
-  "container-title": "Journal of Psychosomatic Research",
-  "volume": "22",
-  "page": "227-238",
+  "title": "Review of Research: Frank Lake's Primal Integration Workshops",
+  "publisher": "Clinical Theology Association",
   "issued": {
    "date-parts": [
     [
-     1978
+     1984
     ]
    ]
   },
@@ -591,7 +579,7 @@
    "priority": 2,
    "status": "not held",
    "section": "the womb-surround lineage",
-   "why": "his one peer-reviewed paper on the method (note 76)"
+   "why": "the survey numbers Maret gives (281 returns, 200 'valid primal', 89 with outside confirmation); Moss's chapter in Verny (ed.) 1987, held, is an interim analysis with 170 returns (note 82)"
   }
  },
  {
@@ -599,7 +587,8 @@
   "type": "article-journal",
   "author": [
    {
-    "literal": "Moss"
+    "family": "Moss",
+    "given": "Roger C. S."
    }
   ],
   "container-title": "Pre- and Peri-Natal Psychology Journal",
@@ -616,8 +605,9 @@
    "priority": 2,
    "status": "not held",
    "section": "the womb-surround lineage",
-   "why": "survey of Lake's workshop participants, n = 281; held only via Maret (note 76); a 1987 version in Verny (ed.), pp. 201–208"
-  }
+   "why": "the published version nearest the survey (note 82)"
+  },
+  "title": "Frank Lake's Maternal-Fetal Distress Syndrome and Primal Integration Workshops"
  },
  {
   "id": "mott-1959",
@@ -705,7 +695,7 @@
   "issued": {
    "date-parts": [
     [
-     1964
+     1966
     ]
    ]
   },
@@ -713,8 +703,9 @@
    "priority": 3,
    "status": "not held",
    "section": "the womb-surround lineage",
-   "why": "the charts; the original 'womb of the spirit' (note 76)"
-  }
+   "why": "only the chart folder (charts Ha and Nb); the text is held, the folder is not in the scan; or the CTA Charts (1986) (note 82)"
+  },
+  "publisher": "Darton, Longman and Todd"
  },
  {
   "id": "mott-1948",
@@ -935,13 +926,114 @@
   }
  },
  {
-  "id": "glover-1999",
+  "id": "teixeira-glover-1999",
   "type": "article-journal",
   "author": [
    {
-    "literal": "Glover"
+    "family": "Teixeira",
+    "given": "J. M. A."
+   },
+   {
+    "family": "Fisk",
+    "given": "N. M."
+   },
+   {
+    "family": "Glover",
+    "given": "V."
    }
   ],
+  "container-title": "BMJ",
+  "volume": "318",
+  "page": "153-157",
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "with Glover 1999 (Practising Midwife 2(5):20–22): the '100 women at 32 weeks' Verny relays (note 06); the cortisol measurement itself is Gitau et al. 1998, held (note 83)"
+  }
+ },
+ {
+  "id": "linderkamp-2020",
+  "type": "manuscript",
+  "author": [
+   {
+    "family": "Linderkamp",
+    "given": "L. W."
+   },
+   {
+    "family": "Linderkamp",
+    "given": "F. E."
+   },
+   {
+    "family": "Linderkamp",
+    "given": "O."
+   }
+  ],
+  "title": "Intrauterine sound rhythms: Forerunners of Psytrance and Techno music? An acoustic analysis",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "'submitted'; the only remaining candidate source of the Handbook's tempo figures, which are in no Parncutt text held (note 84)"
+  }
+ },
+ {
+  "id": "parncutt-2009",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Parncutt",
+    "given": "Richard"
+   }
+  ],
+  "title": "Prenatal conditioning, the mother schema, and the origins of music and religion",
+  "container-title": "Musicae Scientiae",
+  "page": "119-150",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the full form of the mother-schema theory (note 84); with Parncutt 1993 and 1997, the 'happy womb' that Parncutt 2006 retracts"
+  }
+ },
+ {
+  "id": "mastropieri-turkewitz-1999",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Mastropieri",
+    "given": "D."
+   },
+   {
+    "family": "Turkewitz",
+    "given": "G."
+   }
+  ],
+  "title": "Prenatal experience and neonatal responsiveness to vocal expressions of emotion",
+  "container-title": "Developmental Psychobiology",
+  "volume": "35",
+  "page": "204-214",
   "issued": {
    "date-parts": [
     [
@@ -953,7 +1045,77 @@
    "priority": 2,
    "status": "not held",
    "section": "empirical fetal development",
-   "why": "maternal–fetal cortisol"
+   "why": "emotion in speech recognised only in the mother's language (note 84)"
+  }
+ },
+ {
+  "id": "kisilevsky-2004",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Kisilevsky",
+    "given": "B. S."
+   },
+   {
+    "family": "Hains",
+    "given": "S. M. J."
+   },
+   {
+    "family": "Jacquet",
+    "given": "A.-Y."
+   },
+   {
+    "family": "Granier-Deferre",
+    "given": "C."
+   },
+   {
+    "family": "Lecanuet",
+    "given": "J. P."
+   }
+  ],
+  "title": "Maturation of fetal responses to music",
+  "container-title": "Developmental Science",
+  "volume": "7",
+  "page": "550-559",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 2,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "the change in response to music at 33 weeks (note 84)"
+  }
+ },
+ {
+  "id": "sohmer-2001-gerhardt-1996",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Sohmer",
+    "given": "H."
+   }
+  ],
+  "title": "The pathway enabling external sounds to reach and excite the fetal inner ear",
+  "container-title": "Audiology and Neurotology",
+  "volume": "6",
+  "page": "109-116",
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "custom": {
+   "priority": 3,
+   "status": "not held",
+   "section": "empirical fetal development",
+   "why": "with Gerhardt et al. 1996, Am J Otolaryngol 17:374–379: bone conduction into the fetal ear, on which two Parncutt texts disagree (note 84)"
   }
  },
  {
@@ -1001,37 +1163,6 @@
    "status": "not held",
    "section": "empirical fetal development",
    "why": "with a crown–heel length standard by week: body length after the first trimester is in no source held (notes 23, 27)"
-  }
- },
- {
-  "id": "parncutt-2006",
-  "type": "chapter",
-  "author": [
-   {
-    "family": "Parncutt",
-    "given": "Richard"
-   }
-  ],
-  "title": "Prenatal development",
-  "container-title": "The Child as Musician",
-  "editor": [
-   {
-    "family": "McPherson",
-    "given": "Gary E."
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2006
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "empirical fetal development",
-   "why": "first edition of the chapter; the 2016 revision is held (note 73)"
   }
  },
  {
@@ -1403,30 +1534,6 @@
   }
  },
  {
-  "id": "windle-1940",
-  "type": "book",
-  "author": [
-   {
-    "family": "Windle",
-    "given": "William F."
-   }
-  ],
-  "title": "Physiology of the Fetus",
-  "issued": {
-   "date-parts": [
-    [
-     1940
-    ]
-   ]
-  },
-  "custom": {
-   "priority": 3,
-   "status": "not held",
-   "section": "depth psychology and birth",
-   "why": "source of Greenacre's fetal-quiet argument (note 78)"
-  }
- },
- {
   "id": "langworthy-1933",
   "type": "article-journal",
   "author": [
@@ -1453,15 +1560,26 @@
   }
  },
  {
-  "id": "newton-1966-1968",
+  "id": "newton-1966-obstet-gynecol",
   "type": "article-journal",
   "author": [
    {
     "family": "Newton",
     "given": "Niles"
+   },
+   {
+    "family": "Foshee",
+    "given": "Donald"
+   },
+   {
+    "family": "Newton",
+    "given": "Michael"
    }
   ],
-  "title": "Mouse experiments on disturbance and labour",
+  "title": "Experimental inhibition of labor through environmental disturbance",
+  "container-title": "Obstetrics and Gynecology",
+  "volume": "27",
+  "page": "371-377",
   "issued": {
    "date-parts": [
     [
@@ -1473,7 +1591,7 @@
    "priority": 3,
    "status": "not held",
    "section": "depth psychology and birth",
-   "why": "the experiments behind the fetus ejection reflex; Newton 1987 is held (note 74); titles not identified, 1966 and 1968"
+   "why": "the first fuller statement of the fetus ejection reflex; the Science 1966 and AJOG 1968 mouse papers are held (note 83)"
   }
  }
 ]

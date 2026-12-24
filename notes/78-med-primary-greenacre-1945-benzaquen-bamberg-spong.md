@@ -107,13 +107,31 @@ consensus statement with relayed data.
 - **What she says.** In a relatively good pregnancy the fetus "appears to live
   a life of comparative ease, relaxation and passivity", fed "in an effortless
   fashion through the blood stream"; its growth rate "will never again be
-  approximated" (pdf p. 7, printed 36). The reason she gives for the fetal quiet
-  is Preyer's and Windle's: motor discharge matures slightly before sensory
-  perception, so "incoming stimuli would be effectively discharged without any
-  degree of tension being established under ordinary conditions" (p. 9, printed
-  38), and Windle's "lack of adequate stimulation and high thresholds in the
-  fetal central nervous system". `morphological`, `reported` (Preyer 1885,
-  Hooker 1939, Windle 1940, via her).
+  approximated" (pdf p. 7, printed 36). Her reason for the fetal quiet is that
+  neuromotor function precedes neurosensory function "even slightly", so
+  "incoming stimuli would be effectively discharged without any degree of
+  tension being established under ordinary conditions" (p. 9, printed 38); she
+  then quotes Windle's "lack of adequate stimulation and high thresholds in the
+  fetal central nervous system" as the same point "stated in another way". The
+  two are separate. The motor-before-sensory order is in Windle, but as the
+  order in which tracts are built in the embryo (cat; "8th week in man"), not as
+  a lasting ratio in the fetus; the consequence for tension is Greenacre's own.
+  Windle's reason for the quiet is on the input side, little stimulation and
+  high thresholds, from cat and guinea-pig evidence (WIN40 pdf pp. 179, 183–184
+  [161, 165–166]; note 83). Her quotation of Windle has the page right (165)
+  and three small wording slips: "quiescences", "all of the activities", "The
+  reasons seem to be twofold" for Windle's "quiescence", "all the activities",
+  "The reason seems to be at least twofold" (note 83). `morphological`,
+  `reported` (Preyer 1885, Hooker 1939, Windle 1940, via her) for the order and
+  the quiet; `inferred` (hers) for the tension.
+- **Pain endings and reflexes.** Her sentence that the endings "which will later
+  serve as receptors of pain, are the most primitive of all sensory nerve
+  endings" (p. 9) is not Windle's: he has primitive free endings first and says
+  nothing shows "that some subserve pain and others touch" (WIN40 pdf p. 203 [185];
+  note 83). Her ref. 23, p. 141, is Windle's statement of the two schools
+  (reflexes by individuation from a "total pattern", or simple reflexes from the
+  start); she reports both as standing, where Windle concludes for simple
+  reflexes (WIN40 pdf p. 171 [153]; note 83).
 
 > the fetus appears to live a life of comparative ease, relaxation and passivity
 
@@ -131,8 +149,11 @@ consensus statement with relayed data.
   one, "not so much from these observations on the fetus … but rather from
   observations on the newborn … and especially from certain observations on
   psychoanalytic patients." This is **more open** than GRE41, which called the
-  fetal reaction "devoid of psychic content" (note 74 §5.4). `psychological`,
-  `claimed`.
+  fetal reaction "devoid of psychic content" (note 74 §5.4). Her "rudimentary
+  consciousness" leans on Langworthy's and "Windle's formulations" of a dormant
+  sensory-motor area (pdf p. 14); Windle himself disclaims conscious awareness
+  and holds that the fetus "experiences no sensation whatsoever" (WIN40 pdf pp. 201,
+  203 [183, 185]; note 83). `psychological`, `claimed`.
 - **The cortex as a store.** Preyer's passage, quoted at length (p. 8, printed
   37): the first movements "give rise to sensations, memory patterns of which
   remain in the cortex"; Greenacre grants that the cortex may be "a passive
@@ -797,7 +818,6 @@ consensus statement with relayed data.
 
 | pri. | author, title, year | why |
 | --- | --- | --- |
-| 2 | W. F. Windle, *Physiology of the Fetus*, Saunders 1940 (GRE45 ref. 23) | the source of her fetal quiet, high thresholds, "total pattern" v reflex |
 | 2 | O. R. Langworthy, "Development of behavior patterns and myelinization of the nervous system in the human fetus and infant", *Contrib Embryol* 24 no. 139 (Carnegie, 1933) (ref. 35) | the myelination-by-stimulation finding on which her "cerebral massage" argument rests; probably free scan |
 | 3 | W. Preyer, *Specielle Physiologie des Embryo* (1885), English "Embryonic motility and sensitivity", Monogr Soc Res Child Dev 1937 (ref. 11) | the memory-in-cortex passage and motility before sensitivity |
 | 3 | D. Hooker, "Fetal behavior" 1939 (ref. 12); M. Minkowski 1928 (ref. 26) | earliest human reflex data she relays |

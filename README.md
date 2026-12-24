@@ -108,6 +108,9 @@ tools/               extract.mjs (notes -> data/), validate.mjs (the checks)
 | 79 | Blechschmidt, *Der menschliche Embryo / The Human Embryo* (1963): method, specimens, plate index |
 | 80 | IJPPPM 1996–1999: Verny, Buchholz, Hungar, Mothander, Nesci et al., Dolto-Tolitch — contact in the womb, ultrasound, the incubator, prematurity |
 | 81 | the ISPPM congress "Prävention – Früher Dialog", Heidelberg 2008: index of the talks (report by R. Linder, German original and English) |
+| 82 | Frank Lake at first hand: the 1978 paper, *Clinical Theology* (1966), Moss's survey in Verny (ed.) 1987; bearing on 76 |
+| 83 | primary papers: Newton's mouse experiments on disturbance in labour, maternal and fetal cortisol (Gitau 1998), Windle's *Physiology of the Fetus* (1940) |
+| 84 | Parncutt 2006 against 2016, and the *Oxford Handbook of Music Psychology* (2016); bearing on 73 |
 
 ## How far to trust them
 

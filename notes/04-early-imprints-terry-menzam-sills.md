@@ -533,19 +533,24 @@ No pathology inside the stations; the imprint claims come only in the coda.
     Mott's terms are "umbilical flow" and "umbilical feeling(s)", the latter
     called a misnomer because the cord is not innervated (MOT64 pdf 755,
     329 fn). The term may come from *Mythology of the Prenatal Life* (1960),
-    which is not held. Moss 1987 (via MAR97 pdf 22 [14]) says the term was
-    "first used centuries earlier", naming no user. "Coined by Mott" is
+    which is not held. Moss 1987 says Mott "revived a term first used
+    centuries before", naming no earlier user (VER87 pdf p. 207 [203];
+    note 82). "Coined by Mott" is
     Lake's attribution. Fodor 1949 and Mott 1964 are held (note 77); Mott's
     1960 title is not named in MOT64 and is unsettled (the Leads list has
     *Mythology and the Prenatal Life*; notes 02, 11 and WANTED have
-    *Mythology of the Prenatal Life*). Lake's prenatal phase is 1976–82; his
-    1950s–60s work was LSD and birth (LAK81 pdf 43 [21], "ample earlier
+    *Mythology of the Prenatal Life*). Lake's prenatal phase is 1976–82; his LSD
+    work (1954–1970, LAK78; note 82) was on birth (LAK81 pdf 43 [21], "ample earlier
     evidence in the work of Fodor, Peerbolte and F. J. Mott").
   - Lake's grades: **positive / negative / strongly negative** umbilical affect
     (the last = "Maternal-Foetal Distress Syndrome").
   - Lake's hierarchy of response: **Ideal → Coping → Oppositional →
     Transmarginal Stress**; three coping strategies (tolerate; displace into
-    the body; become the "foetal therapist").
+    the body; become the "foetal therapist"). *Clinical Theology* (1966)
+    has an earlier four-step sequence, for the second stage of labour under
+    LSD (progress desired, will opposed, struggle to live, struggle to die;
+    LAK66 pdf p. 969 [935], note 82): a precursor at birth, not the
+    first-trimester scheme.
   - The grades and the hierarchy are Lake's, as set out in MAR97 pp. 25–30
     (note 76). The source is Lake's CTA typescripts *Studies in Constricted
     Confusion* (1979 / 1981d) and *Mutual Caring* (1982b), not *Tight
@@ -943,8 +948,10 @@ self-attachment); "sequencing" as a defined term.
   ("The Vulnerable Prenate"; IJPPPM 10/1), neither with the stage text (note 44).
 - Graham Farrant — sperm and egg journey memories (named in T-BT).
 - Frank Lake — research reports 1978–79 and the CTA typescripts (not held;
-  *Tight Corners* 1981 and Maret, *The Prenatal Person*, are held, notes
-  76–77); Moss 1987 on the Maternal-Foetal Distress Syndrome; Francis Mott,
+  *Tight Corners* 1981, Maret, *The Prenatal Person*, *Clinical Theology*
+  1966 and the 1978 paper on birth trauma are held, notes 76, 77, 82); Moss
+  1984 ("Review of Research", CTA) and 1986 (*PPPJ* 1) on the
+  Maternal-Foetal Distress Syndrome (Moss 1987 is read in note 82); Francis Mott,
   *Mythology of the Prenatal Life* (1960, not held); Dowling 1988; Laing 1982.
 - Ray Castellino — papers 1995–2000; Castellino, Takikawa & Wood on
   self-attachment; Righard & Alade, *Delivery Self-Attachment* (film).

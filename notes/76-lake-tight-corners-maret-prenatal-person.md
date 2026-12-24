@@ -84,7 +84,7 @@ unpublished CTA papers: three manifestations of umbilical affect
 (ideal, coping, opposition, transmarginal stress) — a scheme that is not in
 *Tight Corners* in this form. He reports the numbers behind it (the 1969
 LSD follow-up of 57 patients; 516 Lingdale participants 1979–82, 281
-survey returns). His verdict divides: for the second and third trimesters
+survey returns, from Moss 1984 as Maret relays it; note 82). His verdict divides: for the second and third trimesters
 the M-FDS, recast as maternal stress acting on the fetus through hormones
 and predisposing to later disorder, is "a qualified yes"; Lake's claims
 about what an embryo perceives and remembers, the first-trimester and
@@ -146,6 +146,11 @@ which do not reach the weeks Lake cared about most.
 > This is often felt to be a good experience of nonattachment, even of unitive and quite ‘transcendent’ bliss.
 
 — LAK81, pdf p. 37 [printed p. 15]; `psychological`, `reported` (the flat file joins "non-attachment" across a line break)
+
+- **In 1966.** *Clinical Theology* has the bliss under LSD "as it existed in
+  the womb, and sometimes in the early months after it" (LAK66 pdf p. 26
+  [xxii]), with no blastocyst week; the placing before implantation is
+  LAK81's (note 82).
 
 - **Who interprets it as mystical.** Lake is explicit that the link to
   mysticism is the subjects', and he treats it as a matter for Christian
@@ -247,9 +252,10 @@ which do not reach the weeks Lake cared about most.
   as Mott called it" (LAK81 pdf p. 72 [50]); displacement into the body "as
   Francis Mott showed" (pdf p. 54 [32]); the umbilical arteries as the
   route of counter-attack "as Francis Mott pointed out nearly thirty years
-  ago from his analysis of dreams" (pdf p. 154 [132]). Maret relays Moss
-  1987 that Mott used "a term first used centuries earlier" (MAR97 pdf p.
-  22 [14]); no earlier user is named.
+  ago from his analysis of dreams" (pdf p. 154 [132]). Moss 1987 has
+  "Mott (1965) revived a term first used centuries before" (VER87 pdf p.
+  207 [203]; note 82; Maret's relay, MAR97 pdf p. 22 [14], has "earlier");
+  no earlier user is named.
 - **The foetal response.** In LAK81 it is three-fold, not four-level:
 
 > The second element is the foetal response, either to ‘take it all to heart’ as a judgement against itself, to be passively endured, or strongly to oppose it, or ‘to get right out of it’ by splitting off the ego
@@ -350,7 +356,11 @@ which do not reach the weeks Lake cared about most.
   realized until 1976" (pdf p. 43 [21]); "In the years between 1976 and
   1980" (pdf p. 36 [14]). Under LSD the material was chiefly birth (the
   roots of claustrophobia, pdf p. 39 [17]); LSD removed prenatal experience
-  "to the realm of myths" (pdf p. 57 [35]).
+  "to the realm of myths" (pdf p. 57 [35]). LAK78, an address of 1977,
+  gives LSD "from 1954 to 1970" and the group method with deep breathing
+  "For the last seven years", simplified "From 1976/1977" (pdf pp. 1, 8
+  [227, 234]; note 82); LAK81's "twelve years" of deep breathing puts the
+  start at about 1969.
 
 > In the twelve years that we have used deep breathing, in preference to the LSD we administered for the fifteen years before that, the more natural method has proved superior.
 
@@ -380,18 +390,27 @@ which do not reach the weeks Lake cared about most.
 
 — LAK81, pdf p. 50 [printed p. 28]; `psychological`, `claimed`
 
-- **Counts as Maret gives them.** The 1969 LSD follow-up (from Moss
+- **Counts as Maret gives them.** The LSD follow-up (Maret cites Moss
   1983a, 1983b, 1987): 68 patients written to, 57 replied; 37 remembered
   being born, 21 had relived "some aspect of intrauterine life" (MAR97 pdf
   p. 26 [18]); 34 of 57 reported a psychosomatic complaint, 16 improved,
-  none worse (pdf p. 48 [40]). Lingdale residential workshops from 1975;
+  none worse (pdf p. 48 [40]). LAK78 confirms these counts (pdf pp. 5–6
+  [231–232]): the questionnaire went out "in 1968" to private patients
+  treated over eight years, averaging 6.2 sessions, and is cited as Lake
+  1969; Moss 1987 has no LSD figures (note 82). Lingdale residential workshops from 1975;
   "over 500 persons" 1979–82 (516 in Moss's count); "Another 700 persons"
   elsewhere, in Brazil, Australia, India and Finland (Lake 1981c) (pdf pp.
   27, 146 [19, 138]). Moss's postal survey of the Lingdale attenders
-  (October 1979 – April 1982): sent to 500, 281 returned (56.2 %); 200
+  (October 1979 – April 1982), as Maret gives it from Moss 1984 ("Review
+  of Research", CTA; not held): sent to 500, 281 returned (56.2 %); 200
   (71.2 %) judged to have had "a valid primal experience"; 89 (31.6 %)
   found confirmation from parents or relatives (pdf pp. 31, 146 [23,
   138]). `psychological`, `reported` (survey numbers relayed, not seen).
+  Moss 1987 gives an interim analysis of the same population and period:
+  "just over 500" participants, 170 returns (33.9 %), 93 % self-reported
+  benefit, 71.2 % clear or moderate benefit by Moss's own rating, no count
+  of confirmations (VER87 pdf pp. 208–209 [204–205]; note 82). The 71.2 %
+  of the two sources measures different things.
 
 > Of the 57, 37 reported that they remembered experiencing being born and 21 that they had relived some aspect of intrauterine life.
 
@@ -404,7 +423,7 @@ which do not reach the weeks Lake cared about most.
   dates Lake's LSD research "from 1953 to 1970" and Grof's start to 1953
   (pdf p. 20 [12]), against his own "1954-1969/70" (pdf p. 24 [16]) and
   Lake's 1954 (Sandison at Powick, quoted pdf p. 25 [17]). LAK81 has Lake
-  1954, Grof 1956.
+  1954, Grof 1956; LAK78 has LSD "from 1954 to 1970" (note 82).
 
 ### `fet.umbilical` — Maret's evaluation: what stands and what does not
 
@@ -515,11 +534,13 @@ which do not reach the weeks Lake cared about most.
 
 ### `ignition.conception` … `post.in-arms` as one span — the "womb of the spirit"
 
-- **Lake's two uses (from Maret).** In *Clinical Theology* (1964, chart
-  N.b.) the "womb of the spirit" is the nine months *after* birth, in which
-  "personal and spiritual being" comes to the baby through the mother's
-  face, as physical being came through the placenta (MAR97 pdf pp. 15–16
-  [7–8]). In 1982 Lake moved the term into pregnancy:
+- **Lake's two uses.** In *Clinical Theology* (1966; Maret dates it 1964)
+  the "womb of the spirit" is the first months *after* birth, up to a
+  "transition" late in the first year (LAK66 pdf pp. 415, 576 [381, 542];
+  note 82), in which "personal and spiritual being" comes to the baby
+  through the mother's face, as physical being came through the placenta
+  (MAR97 pdf pp. 15–16 [7–8]); chart N.b., as Maret quotes it, says "nine
+  months (more or less)". In 1982 Lake moved the term into pregnancy:
 
 > could now more accurately be transferred to the earlier developmental stage, within the first half of the nine months of pregnancy
 
@@ -617,8 +638,8 @@ which do not reach the weeks Lake cared about most.
   judges the method eisegesis (MAR97 pdf p. 171 [163]) and the theodicy
   narrowed by "tunnelvision regarding first trimester fetal suffering"
   (pdf p. 184 [176]).
-- **Maret's own slips** (dates of LSD; "1200 LSD and deep-breathing
-  re-experiences"; blastocyst "after implantation"; "1982d" for 1982b)
+- **Maret's own slips** (dates of LSD; 1964 for *Clinical Theology*, 1966,
+  note 82; "1200 LSD and deep-breathing re-experiences"; blastocyst "after implantation"; "1982d" for 1982b)
   mean that figures from MAR97 should be checked against LAK81 where both
   give them.
 
@@ -626,8 +647,8 @@ which do not reach the weeks Lake cared about most.
 
 1. **Note 04, umbilical affect.** The term is Lake's attribution to Mott:
    "the 'negative umbilical affect' as Mott called it" (LAK81 pdf p. 72
-   [50]). Moss 1987, via Maret, says Mott used "a term first used centuries
-   earlier" (MAR97 pdf p. 22 [14]); no earlier user is named.
+   [50]). Moss 1987 says "Mott (1965) revived a term first used centuries
+   before" (VER87 pdf p. 207 [203]; note 82); no earlier user is named.
 2. **Note 04, grades and hierarchy.** The scheme (positive / negative /
    strongly negative; Ideal → Coping → Oppositional → Transmarginal; three
    coping outcomes) is in the CTA typescripts *Studies in Constricted
@@ -652,10 +673,12 @@ which do not reach the weeks Lake cared about most.
    from Lake 1981d, C68, with the "maternal shop" image; Maret paraphrases
    the rest (pdf pp. 38–39 [30–31]).
 7. **Note 49, S40, the proposed opening for the Reflection page, and the chapter heading "womb of spirit".** In
-   *Clinical Theology* (1964, chart N.b.) the "womb of the spirit" is the
-   nine months after birth; in 1982 Lake moved it to "the first half of the
+   *Clinical Theology* (1966) the "womb of the spirit" is the first months
+   after birth, up to a "transition" late in the first year (LAK66 pdf pp.
+   415, 576 [381, 542]; note 82); chart N.b., as Maret quotes it, says "nine
+   months (more or less)"; in 1982 Lake moved it to "the first half of the
    nine months of pregnancy" (MAR97 pdf pp. 15–16, 24 [7–8, 16], quoting
-   Lake 1964 and 1982b, 127). The span conception-to-nine-months-after-birth
+   *Clinical Theology*, which he dates 1964, and 1982b, 127). The span conception-to-nine-months-after-birth
    (Sills L2061) joins the two: "Sills, after Lake".
 8. **Note 49, S05 (blastocyst bliss).** LAK81 (pdf p. 85 [63]) reports the
    experience and says of the mystical reading "It is they who make this
@@ -665,9 +688,18 @@ which do not reach the weeks Lake cared about most.
    space" has 0 hits in LAK81 and MAR97; it is Sills's relay of *Studies in
    Constricted Confusion*.
 10. **Note 49, S28 ("Never again dare I wait for attention …", chart Ha).**
-    Maret cites the hysteria chart as *Clinical Theology* 1964, "chart H.a."
-    (MAR97 pdf p. 43 [35]); Sills's "1986a Charts" is likely a later CTA
-    reprint of the 1964 charts. The sentence is not in LAK81 or MAR97.
+    Maret cites the hysteria chart as *Clinical Theology*, "chart H.a."
+    (MAR97 pdf p. 43 [35]). Chart Ha is in the 1966 book's chart list
+    (LAK66 pdf p. 14 [x]); the charts were in a rear-cover folder the held
+    scan lacks, and neither Maret's "chart H.a." wording nor Sills's
+    sentence is in the book's text. Sills's "1986a Charts" is a separate CTA
+    issue; whether its Ha is the 1966 chart unchanged is open (note 82). The
+    sentence is not in LAK81 or MAR97. In 1966 the hysterical position is
+    post-natal, "well within the first year of life", and the schizoid
+    "within the first few months" (LAK66 pdf pp. 203, 414, 517 [169, 380,
+    483]); Maret's reading that the hysteric's being was "not given in the
+    intra-uterine period" (MAR97 pdf p. 43 [35]) lays the late dating over
+    the 1966 chart (note 82).
 11. **Note 49, S12, S15 (MFDS; the "fetal therapist").** LAK81 pdf pp. 13–14
     [ix–x], 196 [174]; Lake 1978a via MAR97 pdf p. 22 [14] ("Others become
     'foetal therapists'").
@@ -696,10 +728,12 @@ which do not reach the weeks Lake cared about most.
 14. **Note 05, "Summary of the lineage", and note 04, fet.umbilical, "Definition and history" (lineage).** Lake's own
     statement: "ample earlier evidence in the work of Fodor, Peerbolte and
     F. J. Mott" (LAK81 pdf p. 43 [21]). Lake's prenatal phase is 1976–1982;
-    his 1950s–60s work was LSD and birth.
+    his LSD work, 1954–1970 (LAK78; note 82), was on birth.
 15. **Mott's title date.** LAK81's footnote has *The Universal Design of
     Creation*, Mark Beech, 1965 (pdf p. 43 [21]); MAR97's bibliography has
-    1964 (Edenbridge, Mark Beech). WANTED.md says 1964; the date is open.
+    1964 (Edenbridge, Mark Beech). Moss's references also give 1965 (VER87
+    pdf p. 212 [208]; note 82), against the 1964 imprint of the held copy
+    (note 77); the date is open.
 
 ## 8. Leads (sources cited there that we do not hold)
 
@@ -721,19 +755,17 @@ which do not reach the weeks Lake cared about most.
 - Lake, F. (1982b). "Mutual Caring." Oxford: CTA. — the late statement:
   talk-down, coping, opposition, transmarginal, womb of the spirit moved
   into pregnancy. Priority 2.
-- Lake, F. (1964). *Clinical Theology*. London: Darton, Longman & Todd (the
-  charts; the original "womb of the spirit"). Priority 3.
-- Lake, F. (1978e). "Treating Psychosomatic Disorders Relating to Birth
-  Trauma." *Journal of Psychosomatic Research* 22: 227–238. — Lake's one
-  peer-reviewed paper in the set. Priority 2.
+- Lake, F. *Clinical Theology* (1966; Maret: 1964), the chart folder, or
+  the CTA *Charts* (1986a): charts Nb and Ha. The text is held (LAK66, note
+  82), without the charts. Priority 3.
 - Lake, F. (1987). "Primal Integration Work." *Self & Society* 15: 167–173.
   Priority 3.
 - Moss, R. (1986). "Frank Lake's Maternal-Fetal Distress Syndrome and
   Primal Integration Workshops." *Pre- and Peri-Natal Psychology Journal*
-  1: 52–63; Moss (1987) in Verny (ed.), *Pre- and Peri-Natal Psychology: An
-  Introduction*, 201–208; Moss (1984) "Review of Research: Frank Lake's
-  Primal Integration Workshops", CTA. — the survey numbers at first hand.
-  Priority 2.
+  1: 52–63; Moss (1984) "Review of Research: Frank Lake's Primal
+  Integration Workshops", CTA. — the survey numbers (281 returns, 89
+  confirmations) at first hand; Moss 1987 in Verny (ed.) is read in note 82
+  and has only the interim analysis. Priority 2.
 - Peters, J. (1989). *Frank Lake: The Man and His Work*. London: DLT (with
   Lake's "The Work of Christ in the Healing of Primal Pain", pp. 223–242).
   Possibly the biography held as *In the Spirit of Truth*. Priority 3.

@@ -408,13 +408,19 @@ This section is GRE41 only. GRE45 has no sound, hearing or water-as-conductor pa
 — NEW87, pdf p. 1 (printed 106); `morphological`, `inferred`
 
 - **The experiments (in mice).** In 100 mice at term, continuous disturbance
-  delayed the first pup; after the delay, the disturbed mothers' labour
-  speeded up so that the litter came fast (Newton, Peeler and Newton 1968).
-  Pups born in glass bowls with cat odour died more often than pups born in
-  homelike cages. She reads both as ecological sense: a mother can hold the
-  young back until she is safe, and empty the birth canal fast when she
-  cannot flee. `morphological`, `measured` (mice; relayed by the
-  experimenter; the 1966 and 1968 papers are not held).
+  delayed the first pup (Newton, Peeler and Newton 1968). `morphological`,
+  `measured` (mice; NEW68 read in note 83). She writes that after the delay
+  the disturbed mothers' labour speeded up so that the litter came fast;
+  NEW68 measured no difference in mean first-to-last-pup time, only a less
+  variable later labour without inertia under continuous disturbance, and
+  the time to the last pup was longest in that group (not significant): the
+  speeding is the authors' reading, `inferred` (note 83). Pups born in glass
+  bowls with cat odour died more often than pups born in homelike cages; the
+  tested comparison is by group, 12.3 % (continuous disturbance) against
+  8.0 % (controls), p = 0.036, while the bowl-against-cage figures below are
+  counts the authors say "cannot be tested statistically" (NEW68; note 83).
+  She reads both as ecological sense: a mother can hold the young back until
+  she is safe, and empty the birth canal fast when she cannot flee.
 
 > Newton et al. demonstrated in experiments on 100 mice at term that the birth of the first pup was significantly delayed under conditions of continuous disturbance
 
@@ -422,7 +428,7 @@ This section is GRE41 only. GRE45 has no sound, hearing or water-as-conductor pa
 
 > 12.5 percent of 480 mouse pups born in glass bowls with cat odor were dead, whereas only 7.2 percent of 568 mouse pups born in homelike cages were dead.
 
-— NEW87, pdf p. 2 (printed 107); `morphological`, `measured`
+— NEW87, pdf p. 2 (printed 107); `morphological`, `measured` (the counts; the comparison is untested, NEW68 Table III, note 83)
 
 > The mother with a fetus in her birth canal is not in an optimal position to fight or flee, so that rapid emptying of the vagina promotes survival
 
@@ -630,11 +636,13 @@ This section is GRE41 only. GRE45 has no sound, hearing or water-as-conductor pa
    type 2, slowly augmenting); the reflex she proposes to name the "Odent
    fetus ejection reflex" is Ferguson's type 4, which Odent links to
    catecholamines (pdf p. 3, printed 108). The reflex was postulated in 1966
-   (pdf p. 3); the three experimental papers are 1966 (two) and 1968.
+   (pdf p. 3); the three experimental papers are 1966 (two) and 1968, and
+   NEW66 (*Science*) and NEW68 confirm CF1 mice (note 83).
 2. **Note 05, held texts.** Held and read:
    Laing 1976, Peerbolte 1951, Greenacre 1941 (Part I), Newton 1987, Martin
    1991 (this note); Greenacre 1945 (note 78); Fodor 1949 and Mott 1964 (note
-   77). Not held: Peerbolte's later *Psychic Energy*.
+   77); Newton, Foshee & Newton 1966 (*Science*) and Newton, Peeler & Newton
+   1968 (note 83). Not held: Peerbolte's later *Psychic Energy*.
 3. **Note 05, Greenacre's "pre-anxiety".** GRE41 spells it "preanxiety" (pdf
    pp. 6, 10, 22), with her own limit: in the fetal period it is "devoid of
    psychic content" and "pure reflex" (pdf p. 22, printed 86). "Pre-anxiety"
@@ -732,12 +740,14 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
 
 4. **Chapter 12, beside `fact.12.the-room-around-a-birth`** (Makichen's
    reading, the only card on the room): a finding card — "In mice, Niles
-   Newton's group found that continuous disturbance at term delayed the first
-   pup; pups born in glass bowls smelling of cat died more often than pups
-   born in homelike cages (12.5 % of 480 against 7.2 % of 568)." how: "100
-   mice with dated pregnancies (Newton, Peeler & Newton 1968), as the author
-   relays it in 1987; measured in mice; the primary paper not read." NEW87
-   pdf p. 2. **Adds** (the room as a measured variable, in animals; it moves
+   Newton's group found that continuous disturbance at term, by handling
+   every two hours in a glass fish bowl smelling of cat, delayed the first
+   pup, and that more pups died than among undisturbed mothers (12.3 %
+   against 8.0 %)." how: "100 first-time mothers with dated pregnancies
+   (Newton, Peeler & Newton 1968); measured in mice; the delay holds for
+   continuous disturbance, not for periodic. The figures often quoted, 12.5 %
+   of 480 in bowls against 7.2 % of 568 in cages, are counts the authors did
+   not test." NEW68 (note 83); NEW87 pdf p. 2. **Adds** (the room as a measured variable, in animals; it moves
    responsibility to the surroundings).
 5. **Chapter 12, the same place, human side:** "In one trial of over 400
    women, those given a continuous companion in labour had fewer caesareans
@@ -848,9 +858,10 @@ passive-egg, story.race, companion, continuous support, disturb, clamp, cord.
 
 ## 10. Still open / wanted
 
-- Newton, Foshee & Newton 1966 (*Obstet Gynecol* 27:371–377; *Science*
-  151:1560–1561) and Newton, Peeler & Newton 1968 (*Am J Obstet Gynecol*
-  101:1096–1102) — the mouse experiments, for the chapter 12 card.
+- Newton, Foshee & Newton 1966, "Experimental inhibition of labor through
+  environmental disturbance" (*Obstet Gynecol* 27:371–377) — the third mouse
+  paper, known only as NEW66 and NEW68 relay it (the *Science* 1966 and *Am J
+  Obstet Gynecol* 1968 papers are read in note 83).
 - Klaus, Kennell, Robertson & Sosa 1986 (*BMJ* 293:585–587) and Sosa et al.
   1980 (*NEJM* 303:597–600), or a current Cochrane review of continuous
   support in labour.

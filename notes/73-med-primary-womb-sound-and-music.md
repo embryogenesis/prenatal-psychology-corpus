@@ -35,7 +35,7 @@ prenatal memory, emotion and the origin of music). Warrants: `measured`, `inferr
   apart from the title line and the author initials.
 - **Not held: the full Richards paper** (*Obstet Gynecol* 80:186–190, 1992). Note 32 read its abstract only via
   Europe PMC. The two Gainesville reports disagree on the mother's voice (see Moments and Bearing on other notes).
-- PAR16's first-edition version (Parncutt 2006) is not held; HB-46 (note 06) may have taken its tempo figures from it.
+- PAR16's first-edition version (Parncutt 2006, PAR06) is read in note 84; it does not contain HB-46's (note 06) tempo figures.
 
 ## Summary of the lineage (≤ 400 words)
 
@@ -98,7 +98,7 @@ music education, the womb as a place of happiness.
   increasingly so, beyond about 2 kHz generally inaudible (Abrams et al. 1998, cited); 100–1,000 Hz "may even be
   amplified" (Richards et al. 1992, cited). Outside sounds lose 10–30 dB relative to inside ones and are easily
   masked. Muffling leaves pitch contour, rhythm, loudness changes and register intact but strips the timbre that
-  carries vowels and consonants (Smith et al. 2003, cited). On levels: the literature "is contradictory". `empirical-psych`,
+  carries vowels and consonants (Smith et al. 2003, cited). On levels: the literature "is contradictory" (a 2016 addition; PAR06 gives a "typical" 30 dB, note 84). `empirical-psych`,
   `measured` (cited, not his own) for the spectrum; `inferred` for the reading.
 - **Visual and sound cues.** A low, continuous bed; voices as melody without consonants; the mother's walking as a
   pulse felt and heard (cited, never measured in the texts held here; see `fact.11.her-state`).
@@ -224,7 +224,7 @@ music education, the womb as a place of happiness.
 
 - **PAR16 on memory.** Prenatal memory is implicit, statistical, built by many repetitions; no evidence of episodic
   memory. Transnatal studies cited: Hepper 1991 (*Neighbours* theme), Granier-Deferre 2011, Partanen 2013b (*Twinkle
-  Twinkle*, neural traces for months). He prefers Arabin's phrase "transnatal retention of auditory experience".
+  Twinkle*, neural traces for months; the *PLoS ONE* paper, note 34's PAR13b; note 84). He prefers Arabin's phrase "transnatal retention of auditory experience".
   `empirical-psych`, `measured` (cited studies) and `inferred` (his framing).
 
 > it may be more accurate to speak of “transnatal retention of auditory experience”
@@ -233,7 +233,7 @@ music education, the womb as a place of happiness.
 
 - **PAR16 on emotion.** A "mother schema": the fetus may associate her sound and movement patterns with hormonal
   changes by classical conditioning (Mastropieri & Turkewitz 1999; Parncutt 1993, 1997, 2009). He then states the
-  limit himself. `psychological`, `contested`.
+  limit himself, in a sentence the 2006 edition lacks (PAR06 has only a narrower arousal-not-valence caution; note 84). `psychological`, `contested`.
 
 > There is no conclusive evidence for the psychological or physiological reality of prenatal emotion.
 
@@ -241,7 +241,7 @@ music education, the womb as a place of happiness.
 
 - **PAR16 on the happy womb, retracting his own earlier view.** Animistic projection "can also explain the belief
   that the womb is a safe and happy place"; he names his own 1993 and 1997 chapters as having made "the same logical
-  error". `psychological`, `contested`.
+  error". The retraction is already in the 2006 edition (PAR06 pdf p. 41 [p. 17]; note 84). `psychological`, `contested`.
 
 > It can also explain the belief that the womb is a safe and happy place
 
@@ -288,7 +288,7 @@ music education, the womb as a place of happiness.
 - No study has separated prenatal from postnatal effects; Lafuente 1997 (violin sounds at 28–40 weeks, claims of
   superior development) is cited as uncontrolled; Hepper 1992 attributed apparent benefits to the mother's raised
   interest in the pregnancy. Contraindications, argued rather than measured: hearing damage (the fetus "is not
-  evolutionarily prepared" for sound louder than the mother hears; factory-noise studies, cited), noise stress, broken
+  evolutionarily prepared" for sound louder than the mother hears; factory-noise studies, cited on one side only; PAR06 shows them conflicting, note 84), noise stress, broken
   sleep, confusion of the "mother schema". His conclusion: "it may be better to avoid such procedures altogether".
   `empirical-psych`, `inferred`.
 
@@ -331,7 +331,7 @@ music education, the womb as a place of happiness.
 | 27: "16 weeks (López-Teijón 2015)" single-source | LT15: single centre, 30 fetuses over 16 weeks in the responding arm, device maker's patent, no follow-up |
 | 54: "A source for 'baby hears music at week 16': none found; the nearest is blinking to a belly buzzer from 16 (cited)" | LT15 is that source; music played on the belly drew nothing, so the popular claim is narrower than it sounds |
 | 54, 27 §5e: Birnholz & Benacerraf 1983, blink responses "from 16 to 32 weeks" | TEI16 cites the same paper for "able to hear at 24 weeks" (pdf p. 2); QUE88 cites it for responses "from 28 weeks onwards". Three readings of one paper (16, 24, 28 weeks); the paper is not held |
-| 06 (HB-46, Linderkamp): heartbeat 59–99 beats/min (rubato), walking 50–120 steps/min, respiration 12–18 breaths/min, "summarised from Parncutt and Teie" | neither PAR16 nor TEI16 gives these figures. TEI16: music's pulses of 40–240 beats per minute coincide with respiration (slowest) and running footfalls (fastest) (pdf p. 3); about four heartbeats per breath (pdf p. 4). PAR16 gives no tempo figures; the fetus "may prefer" tempos near the mother's resting heart rate (Whitwell, undated, cited; pdf p. 39). The numbers may come from Parncutt 2006 (not held) or HB-46's own synthesis |
+| 06 (HB-46, Linderkamp): heartbeat 59–99 beats/min (rubato), walking 50–120 steps/min, respiration 12–18 breaths/min, "summarised from Parncutt and Teie" | neither PAR16 nor TEI16 gives these figures. TEI16: music's pulses of 40–240 beats per minute coincide with respiration (slowest) and running footfalls (fastest) (pdf p. 3); about four heartbeats per breath (pdf p. 4). PAR16 gives no tempo figures; the fetus "may prefer" tempos near the mother's resting heart rate (Whitwell, undated, cited; pdf p. 39). PAR06 and OHMP23 have none of them either (note 84): they come from HB-46's own "submitted" acoustic analysis or its own synthesis |
 | 06 (leads): "Parncutt (2015, 2016), Teie (2016)" | PAR16 takes the sceptical side on most claims HB-46 builds on (dancing, education, prenatal emotion, the happy womb) |
 
 ## Design implications for the atlas
@@ -360,7 +360,7 @@ unborn child, belly speakers, or localisation.
 | --- | --- | --- | --- |
 | 1 | **The +5 decibels is disputed by its own laboratory.** In `fact.11.her-voice-loudest` "how" and `c11-cards.js` line 288: "The same team's first report, from five women in labour, found her voice weaker inside than in front of her belly; the later report of eight found it about 5 decibels louder. What stands: inside, her voice rises well above the background (Querleu)." Keep the display's "louder than any other" only if Woodward's +25 vs +15 is the basis | RIC92s pdf p. 1 (printed 375); note 32 §8; note 67 | **corrects** (the card rests on one of two disagreeing abstracts) |
 | 2 | **Music from the belly drew nothing; music from inside did.** "In one clinic in Barcelona, a flute tune played from headphones on the belly, loud enough to be 98.6 decibels at the skin, changed nothing in the child's face. The same tune played from a small device inside the vagina drew mouthing and tongue movements from 16 weeks; before 16 weeks no significant change in mouthing and no tongue thrust. The device's designer led the study." Moment `fet.hearing`. Fits the voice card's "No answer … before 16 weeks" (**confirms** it) | LT15 pdf pp. 1, 3, 5, 7 (printed 216, 218, 220, 222) | **adds** (the piece has no music at all); a "difficult" card, with the patent stated |
-| 3 | **Story: "Play music to your bump and the baby learns."** `notToBeReplacedBy` style card: "A music psychologist knows of no study that has separated what music before birth does from what happens after it. He warns that a loudspeaker on the belly can be louder for the child than for the mother, and could disturb its sleep" (his argument from evolution and cited noise studies, not a measurement). Name the books, websites and products as responsible, not the mothers | PAR16 pdf pp. 42–44 (printed 17–19) | **adds** a hard thing |
+| 3 | **Story: "Play music to your bump and the baby learns."** `notToBeReplacedBy` style card: "A music psychologist knows of no study that has separated what music before birth does from what happens after it. He warns that a loudspeaker on the belly can be louder for the child than for the mother, and could disturb its sleep" (his argument from evolution and cited noise studies, not a measurement; the noise studies conflict, for and against hearing loss and growth effects, as the 2006 edition sets out, while PAR16 cites only one side, note 84). The harm is a warning, not a finding: the card says "can" and "could", not "does". Name the books, websites and products as responsible, not the mothers | PAR16 pdf pp. 42–44 (printed 17–19) | **adds** a hard thing |
 | 4 | **The child cannot tell where a sound comes from.** "Inside, the child's head throws no sound shadow and its two ears are too close for the timing difference to help: it hears that someone speaks, not from where." Argued, not measured; say so | PAR16 pdf p. 30 (printed 5) | **adds**; matches the existing "the child hears that someone speaks, not what is said" (`c11-cards.js` line 285) |
 | 5 | **Story: "The baby dances to music."** "A music psychologist searched for evidence that the unborn child moves in time to music and found none; children keep a beat not before their second year, by some accounts their fourth." `voice.11.25` stays as a voice; this card holds the seam next to it | PAR16 pdf p. 37 (printed 12) | **adds** |
 | 6 | **Where the drum story comes from.** For `fact.11.not-a-drum`'s "story" field: the scholarly form is Teie 2016 (the drum resembles the heartbeat "heard … constantly for four months"). The card's correction already stands | TEI16 pdf p. 3; QUE88 pdf p. 7 | **duplicates** the correction; adds a named source for the story |
@@ -379,7 +379,7 @@ the device; PAR16's "parentification" framing of parents.
   shows it to be safe or useful for the child.
 - **TEI16 is a hypothesis paper.** Its cited premises must be checked one by one; two of them (the voice "four times"
   louder, the dominating heartbeat) do not hold as stated.
-- **PAR16 is a review with a declared bias** ("toward 'Type A'"); its figures are cited, and its arguments
+- **PAR16 is a review with a declared bias** ("toward 'Type A'"; PAR06 claims only "a middle course", note 84); its figures are cited, and its arguments
   (localisation, risks of belly speakers) are reasoned, not measured.
 
 ## Leads — cited here, not held, and would matter
@@ -388,9 +388,8 @@ the device; PAR16's "parentification" framing of parents.
 | --- | --- | --- |
 | 1 | Richards D. S., Frentzen B., Gerhardt K. J., McCann M. E., Abrams R. M., "Sound levels in the human uterus", *Obstet Gynecol* 80 (1992) 186–190 | decides the mother's-voice gain: +5.2 dB (later abstract) or attenuation (RIC92s); and whether 77.2 dB / 24 inches are in it |
 | 1 | Birnholz J. C., Benacerraf B. R., "The development of human fetal hearing", *Science* 222 (1983) 516–518 | read as 16, 24 or 28 weeks by different notes |
-| 2 | Parncutt R., "Prenatal development", in McPherson (ed.), *The Child as Musician*, 1st ed., 2006; Parncutt 2009, "Prenatal and infant conditioning, the mother schema, and the origins of music and religion" | possible source of HB-46's tempo figures; the mother-schema argument in full |
+| 2 | Parncutt 2009, "Prenatal and infant conditioning, the mother schema, and the origins of music and religion" | the mother-schema argument in full (absent from the 2006 edition, PAR06, note 84) |
 | 2 | Abrams R. M. et al. 1998 (the 300 Hz / 2 kHz limits in PAR16); Smith et al. 2003 (prosody survives muffling) | the spectrum figures PAR16 gives |
-| 2 | Partanen E. et al. 2013b; Granier-Deferre C. et al. 2011 | transnatal memory for melodies (note 34 holds Partanen 2013 *PLoS ONE*; check whether it is the same) |
 | 3 | Lafuente M. J. et al. 1997 (violin sounds 28–40 weeks); Kanenishi K. et al. (4D fetal facial expression) | prenatal music "education"; baseline tongue-expulsion rates |
 | 3 | Snowdon C. T., Teie D., *Biol Lett* 6 (2010) 30–32 | the only empirical test Teie offers (tamarins) |
 
@@ -398,6 +397,6 @@ the device; PAR16's "parentification" framing of parents.
 
 Every figure that goes onto the site from this note is checked against the paper itself. The wording above follows the paper; this list records the points where the paper's wording limits the claim:
 
-- PAR16: "to my knowledge" no study has separated prenatal from postnatal effects (pdf p. 42); synchronising to a beat from the second "or even fourth" year (p. 37); a belly loudspeaker "could disturb" sleep (p. 44); his argument is from evolution and cited noise studies, not from physics. He names books and writers as the source of the claims, not products.
+- PAR16: "to my knowledge" no study has separated prenatal from postnatal effects (pdf p. 42; PAR06 states it without the hedge, note 84); synchronising to a beat from the second "or even fourth" year (p. 37; "fourth" is absent from PAR06); a belly loudspeaker "could disturb" sleep (p. 44); his argument is from evolution and cited noise studies, not from physics; PAR06 shows those studies conflict (note 84). He names books and writers as the source of the claims, not products.
 - LT15 p. 3: before 16 weeks no significant change in mouthing and no tongue thrust.
 - QUE88 p. 6: the 85–90 dB values are "published earlier", not dated to the 1970s; Bench 1968 is among them.

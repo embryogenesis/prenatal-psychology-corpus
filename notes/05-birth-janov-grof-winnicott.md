@@ -383,7 +383,7 @@ gloss: The powerful expulsive contractions are not traumatic in themselves; they
   irresistible contractions; a sudden catecholamine surge; the woman rises,
   grasps something, bends forward, may voice fear of dying; any rational remark
   ("you are fully dilated, push now") can abort it. Term from Niles Newton's
-  rat studies (1960s), revived by Odent. `morphological` / `inferred`;
+  mouse studies (CF1 mice, 1966 and 1968; note 83), revived by Odent. `morphological` / `inferred`;
   his statement that the reflex "only very rarely" occurs with the father
   present is `claimed`.
 - **Imprint claim.** Janov: the *end* of the sequence is what is engraved.
@@ -831,7 +831,8 @@ source before the atlas prints them.
   1972; not held); Lloyd deMause, *Foundations of Psychohistory* (1982).
 - Frédérick Leboyer, *Pour une naissance sans violence* (1974); the Rapaport
   follow-up study Janov cites.
-- Niles Newton's papers on the fetus ejection reflex (1960s); Uvnäs-Moberg on
+- Niles Newton's *Obstet Gynecol* 27 (1966) paper on inhibition of labour (the
+  *Science* 1966 and *AJOG* 1968 mouse papers are read in note 83); Uvnäs-Moberg on
   oxytocin after delivery (Odent's note 14).
 - Haverkamp et al., Denver trial of electronic fetal monitoring; Blomberg on
   refused abortion and malformation; Ruth Rice on stroking premature infants.
